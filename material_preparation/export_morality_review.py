@@ -34,6 +34,18 @@ def review_root():
     return c.ROOT / 'material_preparation/review/mority'
 
 
+def has_substantive_comment(cell):
+    if not cell.comment:
+        return False
+    text = (cell.comment.text or '').strip()
+    if not text:
+        return False
+    author = (cell.comment.author or '').strip()
+    if author and re.fullmatch(re.escape(author) + r':\s*', text):
+        return False
+    return True
+
+
 def read_saved(path, manual):
     result = {}
     if not path.exists():
@@ -43,7 +55,7 @@ def read_saved(path, manual):
         sheet = book.worksheets[0]
         headers = [cell.value for cell in sheet[5]]
         for cells in sheet.iter_rows(min_row=FIRST_ROW):
-            if any(cell.comment for cell in cells):
+            if any(has_substantive_comment(cell) for cell in cells):
                 raise ValueError('审核文件有批注，停止覆盖：' + str(path))
             row = dict(zip(headers, [cell.value for cell in cells]))
             if not row.get('材料编号'):
@@ -242,21 +254,23 @@ def run(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--config', type=Path)
     p.add_argument('--run-id')
+    p.add_argument('--master-only', action='store_true', help='仅刷新道德材料汇总表，不重写个人审核表')
     base = Path.home() / '.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
     p.add_argument('--node', type=Path, default=os.environ.get('CODEX_PRIMARY_RUNTIME_NODE', base / 'bin/node.exe'))
     p.add_argument('--node-modules', type=Path, default=os.environ.get('CODEX_PRIMARY_RUNTIME_NODE_MODULES', base / 'node_modules'))
     args = p.parse_args(argv)
     config, protocol, catalog, tasks, settings, root, run_id = preview(args.config, args.run_id)
     payload, before = make_payload(config, protocol, catalog, tasks, settings, root, run_id)
+    write_specs = [payload['specs'][0]] if args.master_only else payload['specs']
     work = Path(tempfile.mkdtemp(prefix='ai_hr_morality_review_'))
     subprocess.run(['cmd', '/c', 'mklink', '/J', str(work / 'node_modules'), str(args.node_modules.resolve())], check=True, capture_output=True)
     builder = Path(__file__).with_suffix('.mjs')
     shutil.copy2(builder, work / builder.name)
-    (work / 'inputs.json').write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
+    (work / 'inputs.json').write_text(json.dumps({**payload, 'specs': write_specs}, ensure_ascii=False), encoding='utf-8')
     process = subprocess.run([str(args.node), str(work / builder.name), str(work / 'inputs.json'), str(work)], capture_output=True, text=True, encoding='utf-8', errors='replace')
     if process.returncode:
         raise ValueError('Excel生成失败：' + process.stderr[-2200:])
-    for index, spec in enumerate(payload['specs']):
+    for index, spec in enumerate(write_specs):
         candidate = work / (str(index) + '.xlsx')
         finish_workbook(work / (str(index) + '.authored.xlsx'), candidate, spec)
         validate_workbook(candidate, spec)
@@ -266,7 +280,7 @@ def run(argv=None):
         if actual != sha:
             raise ValueError('导出期间人工审核文件已变化，停止覆盖：' + file)
     review_root().mkdir(parents=True, exist_ok=True)
-    for index, spec in enumerate(payload['specs']):
+    for index, spec in enumerate(write_specs):
         target = Path(spec['review'])
         pending_file = target.with_name('.' + target.stem + '.pending.xlsx')
         shutil.copyfile(work / (str(index) + '.xlsx'), pending_file)
@@ -278,7 +292,10 @@ def run(argv=None):
                 'catalog_sha256': tasks[0]['metadata']['catalog_sha256'], 'prompt_sha256': tasks[0]['metadata']['prompt_sha256'],
                 'files': [{'path': s['review'], 'sha256': c.sha256(Path(s['review']).read_bytes())} for s in payload['specs']]}
     (review_root().parent / 'morality_review_manifest.json').write_text(c.canonical(manifest) + '\n', encoding='utf-8')
-    print('已生成1份总表和',len(payload['reviewers']),'份独立审核表；待生成任务不计为已有正文。预览：', work)
+    if args.master_only:
+        print('已仅刷新道德材料汇总表；', len(payload['reviewers']), '份个人审核表保持原样未改动。预览：', work)
+    else:
+        print('已生成1份总表和', len(payload['reviewers']), '份独立审核表；待生成任务不计为已有正文。预览：', work)
     return 0
 
 

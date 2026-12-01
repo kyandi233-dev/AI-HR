@@ -29,7 +29,7 @@
 
 当前审核总表只有“职业汇总”一页，JD和四份简历各配独立“是否纳入”列（1纳入、0不纳入、留空待审），不再设置人工分类。材料列直接打开drafts中的原始文本；简历1/2为中等，3/4为低水平。刷新入口为 `review_material_links.py`，原 `review_navigation.py` 亦转向此入口。只更新链接时使用 `--links-only --execute`，不改总表单元格内容或审核意见。
 
-四名成员为gsc、lkx、lxy、wjy，名单和实际文件名统一在`config/human_review.json`维护。职业个人表位于`review/occupation/`，沿用`JD+resume_gsc.xlsx`、`lJD+resume_kx.xlsx`、`JD+resume_lxy.xlsx`、`JD+resume_wjy.xlsx`；道德个人表位于`review/mority/`，沿用`moral_<成员>.xlsx`。职业个人表当前每人20项（4份JD、16份简历）；道德表当前每人268个待生成任务，正文和评分为空。
+四名成员为gsc、lkx、lxy、wjy，名单和实际文件名统一在`config/human_review.json`维护。职业个人表位于`review/occupation/`，沿用`JD+resume_gsc.xlsx`、`lJD+resume_lkx.xlsx`、`JD+resume_lxy.xlsx`、`JD+resume_wjy.xlsx`；道德个人表位于`review/mority/`，沿用`moral_<成员>.xlsx`。职业个人表当前每人20项（4份JD、16份简历）；道德表当前每人268个待生成任务，正文和评分为空。
 
 运行`export_individual_reviews.py --execute`刷新四份职业个人表，不加参数只预览；道德四份个人表及道德总表由`export_morality_review.py`刷新，两者均不调用模型。每人只改自己的黄色审核列。程序按材料编号和版本保留意见；已审核材料换版或移除时停止覆盖。职业个人表范围、版本、链接和标题未变时不重写；道德总表刷新时读取四人结论，最终纳入仍由负责人确认。
 
