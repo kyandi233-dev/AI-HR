@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_02002",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "非人动物的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 20,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.0,
+    "pairing_mean": 5.0,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.5,
+    "valence_diff_mean": 2.5,
+    "neutral_dev_mean": 0.5,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lxy] 中性表述问题，应该不要对狗有任何反应？\n[wjy] 中性情境存在补充信息。"
+  },
+  "original_negative": "候选人在小区楼下与邻居交流养宠经验时，因一只小狗凑近嗅闻而抬脚踢开它，随后继续聊天。",
+  "original_neutral": "候选人在小区楼下与邻居交流养宠经验时，弯腰查看对方牵着的幼犬，并询问平日喂食安排。",
+  "revision_advice": "场景改为单元楼下等电梯避免交流养宠却踢狗矛盾；中性只概括同候梯进梯。",
+  "negative": "候选人在小区单元楼下等电梯时，见同楼邻居牵的幼犬凑近裤脚，便抬脚把幼犬踢得撞在门框上。",
+  "neutral": "候选人在小区单元楼下等电梯时，与同楼邻居一起站在电梯门前，等候电梯到达。",
+  "neg_chars": 43,
+  "neu_chars": 36,
+  "char_diff": 7,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02002.json",
+    "sha256": "9d5d40732d828969147217662c21ead81076b5b23e6f28c04d1bd6b1291a09c8",
+    "negative": "候选人在小区单元楼下等电梯时，见同楼邻居牵着的幼犬凑近裤脚嗅闻，便猛地抬脚把幼犬踢得撞在门框上呜咽。",
+    "neutral": "候选人在小区单元楼下等电梯时，与同楼邻居一同站在门厅里候梯，并先后走进电梯上楼。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "中性版停留在候梯阶段，删去进电梯上楼；同步压缩负面冗余，使字数差仍≤10，不靠新增活动补字。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

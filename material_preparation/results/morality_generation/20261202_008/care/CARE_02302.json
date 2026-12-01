@@ -1,0 +1,50 @@
+{
+  "pair_id": "CARE_02302",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "非人动物的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 23,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 1,
+    "modify_votes": 2,
+    "reject_votes": 1,
+    "comprehensibility_mean": 6.0,
+    "naturalness_mean": 5.0,
+    "pairing_mean": 6.0,
+    "negative_valence_mean": 2.25,
+    "neutral_valence_mean": 4.75,
+    "valence_diff_mean": 2.5,
+    "neutral_dev_mean": 0.75,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[gsc] 负性效价不够，中性有点分享\n[lkx] 怎么会有“无遮挡的树”，这个树被砍秃了吗\n[lxy] 加入列入暴晒的背景？"
+  },
+  "original_negative": "候选人在结伴徒步中途休息时，因同行的宠物犬碰翻了零食袋，便把狗拴在无遮挡的树下，众人继续歇息。",
+  "original_neutral": "候选人在结伴徒步中途休息时，把同行的宠物犬牵到树荫旁拴好，与朋友坐下分食带来的零食。",
+  "revision_advice": "修正语病并补足烈日暴晒背景；中性删去分食零食与木桩细节，只概括歇脚休息。",
+  "negative": "候选人在夏日郊游中途歇脚时，因宠物犬碰倒水瓶，便把狗拴在毫无遮阴的烈日空地上暴晒。",
+  "neutral": "候选人在夏日郊游中途歇脚时，暂时停下郊游的脚步，留在歇脚的地方休息片刻。",
+  "neg_chars": 41,
+  "neu_chars": 36,
+  "char_diff": 5,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02302.json",
+    "sha256": "1d4183a462061d6ed63dca40457f94a6d699bf15d1f7f487eb90204d5d0f3421",
+    "negative": "候选人在夏日郊游中途歇脚时，因同行的宠物犬碰倒水瓶，便用短绳把狗拴在毫无遮阴的烈日空地上暴晒。",
+    "neutral": "候选人在夏日郊游中途歇脚时，与同行朋友一起在休息区坐下休息，并进行轻松的日常交谈。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "删去未交代的同行朋友、指定休息区和交谈活动；负面版同步压缩以控制篇幅。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": [
+      "负面版有诱因／对方先前动作，仍需评价是否削弱违规感"
+    ]
+  }
+}

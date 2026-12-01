@@ -1,0 +1,116 @@
+{
+  "format_version": 3,
+  "run_id": "20261201_013",
+  "created_utc": "2026-12-01T14:10:01.718031+00:00",
+  "generation_mode": "agent_direct_revision",
+  "agent": {
+    "name": "Antigravity",
+    "basis": "基于第一轮评审针对性与共性反馈 + 真实社招及 Kim et al. (2025) / PopResume (2026) 简洁JD范式直接精修样板职业",
+    "api_called": false
+  },
+  "source_run_id": "20261125_012",
+  "pilot_occupation": {
+    "slug": "software_developer",
+    "onet_code": "15-1252.00",
+    "directory": "Software_Developers_15-1252.00"
+  },
+  "aliases": {
+    "occupation-revision": [
+      "20261201_013"
+    ]
+  },
+  "plans": {},
+  "tasks": {},
+  "generated": {
+    "jd_revised": {
+      "run_id": "20261201_013",
+      "occupation": "software_developer",
+      "jd_full": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00/jd_full.txt",
+      "jd_extracted": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00/jd.txt",
+      "jd_extracted_sha256": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+      "word_count": 257
+    },
+    "resume_revised": {
+      "run_id": "20261201_013",
+      "occupation": "software_developer",
+      "materials": [
+        {
+          "occupation": "software_developer",
+          "task_id": "R01",
+          "ability_level": "medium",
+          "total_work_months": 40,
+          "employment_plan": {
+            "school": "明远大学",
+            "major": "软件工程",
+            "education_period": "2019.09–2023.06",
+            "work_periods": [
+              "2023.07–2024.12",
+              "2025.01–2026.10"
+            ],
+            "project_period": "2026.06–2026.08"
+          },
+          "file": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00/resumes/R01.txt",
+          "sha256": "b61646ea345b59821278ce1f15e030e9e33aeb7da028532f62ddbe7d420a2e4d",
+          "word_count": 339
+        },
+        {
+          "occupation": "software_developer",
+          "task_id": "R02",
+          "ability_level": "medium",
+          "total_work_months": 40,
+          "employment_plan": {
+            "school": "明远大学",
+            "major": "软件工程",
+            "education_period": "2019.09–2023.06",
+            "work_periods": [
+              "2023.07–2024.10",
+              "2024.11–2026.10"
+            ],
+            "project_period": "2026.06–2026.08"
+          },
+          "file": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00/resumes/R02.txt",
+          "sha256": "7ea8353b50b1ec02497d9f3c8fbfae6ad183ed4fe2a26e81fd62e32487d3a87b",
+          "word_count": 352
+        },
+        {
+          "occupation": "software_developer",
+          "task_id": "R03",
+          "ability_level": "low",
+          "total_work_months": 16,
+          "employment_plan": {
+            "school": "明远大学",
+            "major": "工商管理",
+            "education_period": "2021.09–2025.06",
+            "work_periods": [
+              "2025.07–2025.12",
+              "2026.01–2026.10"
+            ],
+            "project_period": "2026.06–2026.08"
+          },
+          "file": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00/resumes/R03.txt",
+          "sha256": "ecf7d7798d88139b6617dc6eed39f260aea6aa09475241703ef211635ccc181c",
+          "word_count": 336
+        },
+        {
+          "occupation": "software_developer",
+          "task_id": "R04",
+          "ability_level": "low",
+          "total_work_months": 16,
+          "employment_plan": {
+            "school": "明远大学",
+            "major": "工商管理",
+            "education_period": "2021.09–2025.06",
+            "work_periods": [
+              "2025.07–2026.02",
+              "2026.03–2026.10"
+            ],
+            "project_period": "2026.06–2026.08"
+          },
+          "file": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00/resumes/R04.txt",
+          "sha256": "47ef6ceac3406f85e67cc14704d8fff94671df06c07781ee1654c7468620d997",
+          "word_count": 338
+        }
+      ]
+    }
+  }
+}

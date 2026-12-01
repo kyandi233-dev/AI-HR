@@ -316,15 +316,59 @@ def compute_occupation_item_summary(item, reviews_by_person, reviewers):
     }
 
 
+def load_round1_morality_rows(m_run_id='20261124_004'):
+    """Read frozen Round-1 morality inputs/outputs directly so Round-2 config changes never break Round-1 summaries."""
+    from shared import material_results as mr
+    from shared.storage import input_files
+    m_root = c.ROOT / 'material_preparation/results/morality_generation' / m_run_id
+    latest = {}
+    for inp in input_files(m_root):
+        rec = c.load_json(inp)
+        key = rec['task_id']
+        if key not in latest or rec['attempt'] > latest[key][0]['attempt']:
+            latest[key] = (rec, inp)
+    rows = []
+    for _, (rec, inp) in sorted(latest.items(), key=lambda kv: kv[1][0].get('sequence', 0)):
+        pid = rec['task_id']
+        spec = rec['context']['spec']
+        req_sha = rec.get('request_sha256') or c.sha256(c.canonical(rec['request']))
+        out_p = mr.output_path(inp)
+        out = c.load_json(out_p) if out_p.exists() else {}
+        state, generated_sha, neg_text, neu_text = '待生成', None, None, None
+        if out.get('status') == 'ok':
+            parsed = out['parsed']
+            if parsed['status'] == 'not_adaptable':
+                state = '不适配'
+                generated_sha = c.sha256(out['answer'])
+            else:
+                draft = c.ROOT / 'material_preparation/drafts/morality' / f'{pid}.json'
+                generated_sha = c.sha256(draft.read_bytes())
+                neg_text = parsed['negative']
+                neu_text = parsed['neutral']
+                state = '已生成'
+        version = c.sha256(c.canonical({'request': req_sha, 'generated': generated_sha}))
+        rows.append({
+            '材料编号': pid,
+            '道德主题': c.FOUNDATION_CN[spec['foundation']],
+            '来源方式': 'MFV改编' if spec['source'] else '规则新编',
+            'MFV编号': spec['source']['library_item_number'] if spec['source'] else None,
+            '原条目推荐': ('是' if spec['source']['recommended'] else '否') if spec['source'] else '不适用',
+            '生成状态': state,
+            '负面版本': neg_text,
+            '中性版本': neu_text,
+            '材料版本': version,
+        })
+    return rows, m_run_id
+
+
 def collect_all_data(review_cfg_path=None, master_occ_path=None):
     cfg_path = review_cfg_path or (c.ROOT / 'material_preparation/config/human_review.json')
     occ_master = master_occ_path or (c.ROOT / 'material_preparation/review/职业与材料审核.xlsx')
     team = load_team(c.load_json(cfg_path))
     reviewers = team['reviewers']
 
-    # 1. Morality data
-    _, _, _, tasks, settings, m_root, m_run_id = morality_preview()
-    all_moral_rows = material_rows(tasks, settings, m_root, m_run_id)
+    # 1. Morality data (frozen Round-1 batch 20261124_004)
+    all_moral_rows, m_run_id = load_round1_morality_rows('20261124_004')
     generated_moral = [r for r in all_moral_rows if r['生成状态'] == '已生成']
     pending_moral_count = sum(1 for r in all_moral_rows if r['生成状态'] != '已生成')
 
@@ -804,6 +848,27 @@ def build_occupation_sheet(wb, data, output_path):
     ws.auto_filter.ref = f'A{header_row}:{get_column_letter(len(headers))}{last_row}'
 
 
+def normalize_xlsx_hyperlinks(xlsx_path):
+    """Ensure all local relative hyperlinks inside .rels use POSIX forward slashes on Windows."""
+    from zipfile import ZipFile, ZIP_DEFLATED
+    with ZipFile(xlsx_path, 'r') as zin:
+        parts = {name: zin.read(name) for name in zin.namelist()}
+    changed = False
+    for name, raw in list(parts.items()):
+        if name.startswith('xl/worksheets/_rels/') and name.endswith('.rels'):
+            text = raw.decode('utf-8')
+            fixed = text.replace('\\', '/')
+            if fixed != text:
+                parts[name] = fixed.encode('utf-8')
+                changed = True
+    if changed:
+        tmp = xlsx_path.with_name('.' + xlsx_path.stem + '.rels.xlsx')
+        with ZipFile(tmp, 'w', ZIP_DEFLATED) as zout:
+            for name, raw in parts.items():
+                zout.writestr(name, raw)
+        tmp.replace(xlsx_path)
+
+
 def build_summary_workbook(data, output_path):
     wb = Workbook()
     wb.remove(wb.active)
@@ -815,6 +880,7 @@ def build_summary_workbook(data, output_path):
     pending = output_path.with_name('.' + output_path.stem + '.pending.xlsx')
     wb.save(pending)
     wb.close()
+    normalize_xlsx_hyperlinks(pending)
     pending.replace(output_path)
 
 

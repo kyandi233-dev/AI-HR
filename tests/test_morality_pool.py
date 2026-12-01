@@ -26,6 +26,8 @@ class MoralityPoolTests(unittest.TestCase):
             shutil.copy2(PROJECT / 'material_preparation' / relative, target)
         path = root / 'material_preparation/config/morality_generation.json'
         config = c.load_json(path)
+        config.pop('active_foundations', None)
+        config.pop('target_per_foundation', None)
         config.update(variants_per_mfv=1, novel_per_foundation=0)
         path.write_text(c.canonical(config), encoding='utf-8')
         catalog_path = root / config['catalog']
@@ -45,17 +47,21 @@ class MoralityPoolTests(unittest.TestCase):
         _, _, catalog, tasks = build_tasks(PROJECT / 'material_preparation/config/morality_generation.json')
         self.assertEqual(len(catalog['items']), 132)
         self.assertEqual(sum(x['recommended'] for x in catalog['items']), 90)
-        self.assertEqual(len(tasks), 268)
+        self.assertEqual(len(tasks), 250)
+        by_f = {f: [t for t in tasks if t['metadata']['foundation'] == f] for f in ['fairness', 'loyalty', 'authority', 'sanctity', 'liberty']}
+        self.assertTrue(all(len(v) == 50 for v in by_f.values()))
+        self.assertFalse(any(t['metadata']['foundation'] == 'care' for t in tasks))
         source_ids = [t['metadata']['spec']['source_id'] for t in tasks if t['metadata']['spec']['source_id']]
-        self.assertEqual(len(set(source_ids)), 116)
+        self.assertEqual(len(set(source_ids)), 84)  # 116 total moral seeds minus 32 care seeds
         self.assertTrue(all(source_ids.count(x) == 2 for x in set(source_ids)))
         self.assertEqual(len({t['task_id'] for t in tasks}), len(tasks))
-        self.assertEqual(sum(t['metadata']['spec']['source_kind'] == 'principle_extension' for t in tasks), 36)
+        self.assertEqual(sum(t['metadata']['spec']['source_kind'] == 'principle_extension' for t in tasks), 82)
         for task in tasks:
             self.assertNotEqual(task['metadata']['spec'].get('source', {}).get('foundation') if task['metadata']['spec']['source'] else None, 'social_norm')
             text = task['messages'][0]['content']
             self.assertIn('原作者MFV编写规则', text)
             self.assertIn('中性版', text)
+            self.assertIn('双重中性', text)
 
     def test_preview_never_calls_api_and_freezes_actual_prompt_inputs(self):
         with tempfile.TemporaryDirectory() as temp, patch.object(c, 'ROOT', Path(temp)), patch.object(storage, 'api_request', side_effect=AssertionError('network')):

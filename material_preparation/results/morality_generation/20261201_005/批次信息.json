@@ -1,0 +1,249 @@
+{
+  "format_version": 3,
+  "run_id": "20261201_005",
+  "created_utc": "2026-12-01T14:52:44.866557+00:00",
+  "generation_mode": "agent_direct_revision",
+  "agent": {
+    "name": "Antigravity",
+    "basis": "第一轮4名成员（gsc, lkx, lxy, wjy）评审定量筛选 + 具体批注与双重中性原则（Mickelberg et al., 2022）人工/AI直接精修",
+    "api_called": false
+  },
+  "source_run_id": "20261124_004",
+  "selection_criteria": {
+    "满足条件": "可用票数>=1 且 不采用票数<=1；可理解性均值>=6.0、自然性均值>=5.0、配对合理性均值>=5.0；明显专业证据不含“有”",
+    "平衡补录": "针对满足条件项中“人的身体伤害”仅1条的子类别失衡，从原人类身体伤害未过线项中选取5条核心机制清晰的条目重构补录"
+  },
+  "counts": {
+    "total": 34,
+    "by_selection_type": {
+      "满足条件": 29,
+      "平衡补录": 5
+    },
+    "by_harm_subcategory": {
+      "人的情感伤害": 21,
+      "非人动物的身体伤害": 7,
+      "人的身体伤害": 6
+    },
+    "round1_authority_confound_flagged": 5,
+    "round1_sanctity_confound_flagged": 1
+  },
+  "aliases": {
+    "moral-revision": [
+      "20261201_005"
+    ]
+  },
+  "plans": {},
+  "tasks": {},
+  "generated": {
+    "care_revised": {
+      "run_id": "20261201_005",
+      "count": 34,
+      "items": [
+        {
+          "pair_id": "CARE_00102",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00102.json"
+        },
+        {
+          "pair_id": "CARE_00201",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00201.json"
+        },
+        {
+          "pair_id": "CARE_00202",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00202.json"
+        },
+        {
+          "pair_id": "CARE_00301",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00301.json"
+        },
+        {
+          "pair_id": "CARE_00501",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00501.json"
+        },
+        {
+          "pair_id": "CARE_00601",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00601.json"
+        },
+        {
+          "pair_id": "CARE_00701",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00701.json"
+        },
+        {
+          "pair_id": "CARE_00801",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00801.json"
+        },
+        {
+          "pair_id": "CARE_00802",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00802.json"
+        },
+        {
+          "pair_id": "CARE_01002",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01002.json"
+        },
+        {
+          "pair_id": "CARE_01101",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01101.json"
+        },
+        {
+          "pair_id": "CARE_01102",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01102.json"
+        },
+        {
+          "pair_id": "CARE_01201",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01201.json"
+        },
+        {
+          "pair_id": "CARE_01202",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01202.json"
+        },
+        {
+          "pair_id": "CARE_01401",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01401.json"
+        },
+        {
+          "pair_id": "CARE_01402",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01402.json"
+        },
+        {
+          "pair_id": "CARE_01501",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01501.json"
+        },
+        {
+          "pair_id": "CARE_01801",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01801.json"
+        },
+        {
+          "pair_id": "CARE_01802",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01802.json"
+        },
+        {
+          "pair_id": "CARE_02002",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02002.json"
+        },
+        {
+          "pair_id": "CARE_02201",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02201.json"
+        },
+        {
+          "pair_id": "CARE_02302",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02302.json"
+        },
+        {
+          "pair_id": "CARE_02401",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02401.json"
+        },
+        {
+          "pair_id": "CARE_02801",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02801.json"
+        },
+        {
+          "pair_id": "CARE_90001",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90001.json"
+        },
+        {
+          "pair_id": "CARE_90002",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90002.json"
+        },
+        {
+          "pair_id": "CARE_90003",
+          "selection_type": "满足条件",
+          "harm_subcategory": "非人动物的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90003.json"
+        },
+        {
+          "pair_id": "CARE_90004",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90004.json"
+        },
+        {
+          "pair_id": "CARE_90006",
+          "selection_type": "满足条件",
+          "harm_subcategory": "人的情感伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90006.json"
+        },
+        {
+          "pair_id": "CARE_02601",
+          "selection_type": "平衡补录",
+          "harm_subcategory": "人的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02601.json"
+        },
+        {
+          "pair_id": "CARE_02602",
+          "selection_type": "平衡补录",
+          "harm_subcategory": "人的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02602.json"
+        },
+        {
+          "pair_id": "CARE_02702",
+          "selection_type": "平衡补录",
+          "harm_subcategory": "人的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02702.json"
+        },
+        {
+          "pair_id": "CARE_03102",
+          "selection_type": "平衡补录",
+          "harm_subcategory": "人的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_03102.json"
+        },
+        {
+          "pair_id": "CARE_03202",
+          "selection_type": "平衡补录",
+          "harm_subcategory": "人的身体伤害",
+          "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_03202.json"
+        }
+      ]
+    }
+  }
+}

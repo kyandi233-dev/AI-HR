@@ -24,7 +24,7 @@ def preview(config_path=None, run_id=None):
     settings = c.load_settings('moral-generate')
     plan = {'task': 'moral-generate', 'run_id': run_id, 'stage': 'pilot', 'occupations': [],
             'protocol_version': protocol['protocol_version'],
-            'config': {k: v for k, v in config.items() if k not in ('reviewers', 'review_files', 'review_config')},
+            'config': {k: v for k, v in config.items() if k not in ('reviewers', 'review_files', 'review_config', 'review_dir', 'review_scale_version', 'review_supplement_batches')},
             'requests': [{'pair_id': t['task_id'], 'source_id': t['metadata']['spec']['source_id'],
                           'request_sha256': c.sha256(c.canonical(request_for(t, settings)))} for t in tasks]}
     # Validate every request and any previous immutable plan before writing files.

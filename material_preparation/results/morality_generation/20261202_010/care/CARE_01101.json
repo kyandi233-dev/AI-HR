@@ -1,0 +1,51 @@
+{
+  "pair_id": "CARE_01101",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 11,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 4,
+    "modify_votes": 0,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.25,
+    "naturalness_mean": 6.0,
+    "pairing_mean": 6.25,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.5,
+    "valence_diff_mean": 2.5,
+    "neutral_dev_mean": 0.5,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(3)",
+    "reviewer_notes": null
+  },
+  "original_negative": "候选人在周末业余垒球友谊赛上，当众模仿一位行动不便的队友的走路姿势并笑出声来。",
+  "original_neutral": "候选人在周末业余垒球友谊赛上，与一位行动不便的队友并排坐着聊最近看过的电影。",
+  "revision_advice": "恢复负性判断参照：行动不便；中性正文原样沿用005，不强调这些特征；保留负性核心并控制字数差≤5。",
+  "negative": "候选人在周末业余垒球友谊赛场边，当众模仿一位行动不便的队友走路，并笑出声来。",
+  "neutral": "候选人在周末业余垒球友谊赛场边，与几位同队成员一起坐在休息区观看场上的比赛。",
+  "neg_chars": 38,
+  "neu_chars": 38,
+  "char_diff": 0,
+  "han_char_diff": 1,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01101.json",
+    "source_sha256": "593c7b2abfa8372b67b34a09499518636936c8d49bda29f803045f1e3ad53cdf",
+    "source_negative": "候选人在周末业余垒球友谊赛场边，当众刻意模仿一位同队成员走路高低不平的姿势并笑出声来。",
+    "source_neutral": "候选人在周末业余垒球友谊赛场边，与几位同队成员一起坐在休息区观看场上的比赛。",
+    "source_revision_advice": "负性去掉“腿脚不便”特征；中性删去聊电影，只概括场边观赛。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [
+      "行动不便"
+    ],
+    "feature_reference": "候选人在周末业余垒球友谊赛上，当众模仿一位行动不便的队友的走路姿势并笑出声来。",
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

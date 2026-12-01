@@ -27,11 +27,27 @@ FIRST_ROW = 6
 REVIEW_HEADERS = ['材料编号','道德主题','生成状态','负面版本','中性版本','可理解性','自然性','负面效价','中性效价',
                   '主要主题','配对合理性','明显专业证据','审核结论','问题说明','审核日期','材料版本']
 REVIEW_MANUAL = ['可理解性','自然性','负面效价','中性效价','主要主题','配对合理性','明显专业证据','审核结论','问题说明','审核日期']
+
+REVIEW_HEADERS_NUMERIC_V2 = ['材料编号','道德主题','生成状态','负面版本','中性版本','可理解性','自然性','负面效价','中性效价',
+                             '配对合理性','主题混淆','专业证据','审核结论','问题说明','审核日期','材料版本']
+REVIEW_MANUAL_NUMERIC_V2 = ['可理解性','自然性','负面效价','中性效价','配对合理性','主题混淆','专业证据','审核结论','问题说明','审核日期']
+
 MASTER_MANUAL = ['最终是否纳入','决策备注']
 
 
-def review_root():
+def review_root(config=None):
+    if config and config.get('review_dir'):
+        path = (c.ROOT / config['review_dir']).resolve()
+        if not path.is_relative_to(c.ROOT.resolve()):
+            raise ValueError('审核输出目录超出项目目录')
+        return path
     return c.ROOT / 'material_preparation/review/mority'
+
+
+def schema_for(scale_version):
+    if scale_version == 'numeric_v2':
+        return REVIEW_HEADERS_NUMERIC_V2, REVIEW_MANUAL_NUMERIC_V2
+    return REVIEW_HEADERS, REVIEW_MANUAL
 
 
 def has_substantive_comment(cell):
@@ -83,13 +99,22 @@ def preserve(current, previous):
     return [{**row, **previous.get((row['材料编号'], row['材料版本']), {})} for row in current]
 
 
-def validate_review(row):
-    if row['生成状态'] != '已生成' and any(row.get(key) is not None for key in REVIEW_MANUAL):
+def validate_review(row, scale_version='text_v1'):
+    _, manual = schema_for(scale_version)
+    if row['生成状态'] != '已生成' and any(row.get(key) is not None for key in manual):
         raise ValueError('尚无正文的任务不能填写材料评分或结论：' + row['材料编号'])
     for key in ['可理解性','自然性','负面效价','中性效价','配对合理性']:
         value = row.get(key)
         if value is not None and (type(value) is not int or not 1 <= value <= 7):
             raise ValueError(key + '须为1–7整数')
+    if scale_version == 'numeric_v2':
+        if row.get('主题混淆') not in (None, 0, 1) or isinstance(row.get('主题混淆'), bool):
+            raise ValueError('主题混淆须为0或1')
+        if row.get('专业证据') not in (None, 0, 1, 2) or isinstance(row.get('专业证据'), bool):
+            raise ValueError('专业证据须为0、1或2')
+        if row.get('审核结论') not in (None, 0, 1, 2) or isinstance(row.get('审核结论'), bool):
+            raise ValueError('审核结论须为0、1或2')
+        return
     if row.get('审核结论') not in (None, '可用', '需修改', '不采用'):
         raise ValueError('审核结论无效')
     if row.get('明显专业证据') not in (None, '未见明显证据', '有', '待结合岗位'):
@@ -172,38 +197,77 @@ def serial(value):
     return {'date': value.isoformat()} if isinstance(value, (date, datetime)) else value
 
 
+def supplement_rows(config, catalog):
+    """Read direct revisions as review materials, without fabricating API calls or ratings."""
+    rows = []
+    sources = {item['library_item_number']: item for item in catalog.get('items', [])}
+    for run_id in config.get('review_supplement_batches', []):
+        from shared.batch import validate_run_id
+        validate_run_id(run_id)
+        folder = c.ROOT / 'material_preparation/results/morality_generation' / run_id
+        info = c.load_json(folder / mr.INFO)
+        if info.get('generation_mode') != 'agent_direct_revision':
+            raise ValueError('补充审核批次必须为直接修订记录：' + run_id)
+        for item in info['generated']['care_revised']['items']:
+            path = (c.ROOT / item['file']).resolve()
+            if not path.is_relative_to(folder.resolve()):
+                raise ValueError('修订文件超出批次目录')
+            rec = c.load_json(path)
+            pair_id = rec['pair_id']
+            if pair_id != item['pair_id']:
+                raise ValueError('修订材料编号不一致')
+            source = sources.get(rec.get('mfv_number'))
+            version = c.sha256(c.canonical({'run_id': run_id, 'pair_id': pair_id,
+                                          'negative': rec['negative'], 'neutral': rec['neutral']}))
+            rows.append({'材料编号': pair_id, '道德主题': c.FOUNDATION_CN[rec['foundation']],
+                         '来源方式': rec['source_kind'], 'MFV编号': rec.get('mfv_number'),
+                         '原条目推荐': ('是' if source['recommended'] else '否') if source else '不适用',
+                         '生成状态': '已生成', '负面版本': rec['negative'], '中性版本': rec['neutral'],
+                         '生成备注': run_id + ' 直接修订；负性保留参照特征，中性沿用005；字数差≤5；待复评',
+                         '材料版本': version, '_prompt': str(path), '_record_label': '打开修订记录'})
+    if len({row['材料编号'] for row in rows}) != len(rows):
+        raise ValueError('补充审核材料编号重复')
+    return rows
+
+
 def sheet_spec(rows, headers, target):
     values, links = [], []
     for number, row in enumerate(rows, FIRST_ROW):
         output = {**row}
-        if '调用输入' in headers:
+        record_header = next((name for name in ('调用输入', '输入或修订记录') if name in headers), None)
+        if record_header:
             path = row.get('_prompt')
-            output['调用输入'] = '打开调用输入' if path else None
+            output[record_header] = row.get('_record_label', '打开调用输入') if path else None
             if path:
                 if not Path(path).is_file():
                     raise ValueError('链接目标不存在：' + path)
-                links.append({'cell': get_column_letter(headers.index('调用输入') + 1) + str(number), 'target': path})
+                links.append({'cell': get_column_letter(headers.index(record_header) + 1) + str(number), 'target': path})
         values.append([serial(output.get(name)) for name in headers])
     return {'headers': headers, 'rows': values, 'links': links, 'review': str(target)}
 
 
-def make_payload(config, protocol, catalog, tasks, settings, root, run_id):
+def make_payload(config, protocol, catalog, tasks, settings, root, run_id, out_folder=None):
     team = load_team(config)
     people = team['reviewers']
-    current = material_rows(tasks, settings, root, run_id)
+    scale_version = config.get('review_scale_version', 'text_v1')
+    rev_headers, rev_manual = schema_for(scale_version)
+    target_dir = Path(out_folder) if out_folder else review_root(config)
+    current = supplement_rows(config, catalog) + material_rows(tasks, settings, root, run_id)
+    if len({row['材料编号'] for row in current}) != len(current):
+        raise ValueError('修订材料与生成任务编号重复')
     specs, reviews = [], {}
     before = {}
     for person in people:
-        target = reviewer_file(team, 'mority', person, review_root())
+        target = reviewer_file(team, 'mority', person, target_dir)
         before[str(target)] = c.sha256(target.read_bytes()) if target.exists() else None
-        rows = preserve(current, read_saved(target, REVIEW_MANUAL))
+        rows = preserve(current, read_saved(target, rev_manual))
         for row in rows:
-            validate_review(row)
+            validate_review(row, scale_version)
         reviews[person] = {row['材料编号']: row for row in rows}
-        specs.append({**sheet_spec(rows, REVIEW_HEADERS, target), 'kind': 'reviewer', 'title': person + ' · 道德材料审核', 'manual': REVIEW_MANUAL})
-    master = review_root() / '道德材料汇总.xlsx'
+        specs.append({**sheet_spec(rows, rev_headers, target), 'kind': 'reviewer', 'title': person + ' · 道德材料审核', 'manual': rev_manual})
+    master = target_dir / '道德材料汇总.xlsx'
     before[str(master)] = c.sha256(master.read_bytes()) if master.exists() else None
-    headers = ['材料编号','道德主题','来源方式','MFV编号','原条目推荐','生成状态','负面版本','中性版本','调用输入','生成备注',
+    headers = ['材料编号','道德主题','来源方式','MFV编号','原条目推荐','生成状态','负面版本','中性版本','输入或修订记录','生成备注',
                *people, '最终是否纳入','决策备注','材料版本']
     master_rows = preserve(current, read_saved(master, MASTER_MANUAL))
     for row in master_rows:
@@ -211,11 +275,14 @@ def make_payload(config, protocol, catalog, tasks, settings, root, run_id):
             row[person] = reviews[person][row['材料编号']].get('审核结论')
         if row['生成状态'] != '已生成' and any(row.get(k) is not None for k in MASTER_MANUAL):
             raise ValueError('未生成材料不能作最终纳入决定')
-        if row.get('最终是否纳入') not in (None, '纳入', '修改后复审', '不纳入'):
+        if scale_version == 'numeric_v2':
+            if row.get('最终是否纳入') not in (None, 0, 1, 2) or isinstance(row.get('最终是否纳入'), bool):
+                raise ValueError('最终纳入选项须为0、1或2')
+        elif row.get('最终是否纳入') not in (None, '纳入', '修改后复审', '不纳入'):
             raise ValueError('最终纳入选项无效')
     specs.insert(0, {**sheet_spec(master_rows, headers, master), 'kind': 'master', 'title': '道德材料汇总', 'manual': MASTER_MANUAL})
-    return {'specs': specs, 'protocol': protocol, 'catalog': catalog,
-            'run_id': run_id, 'config': config, 'reviewers': people}, before
+    return {'specs': specs, 'protocol': protocol, 'catalog': catalog, 'scale_version': scale_version,
+            'run_id': run_id, 'config': config, 'reviewers': people, 'target_dir': str(target_dir)}, before
 
 
 def validate_workbook(path, spec):
@@ -254,13 +321,15 @@ def run(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--config', type=Path)
     p.add_argument('--run-id')
+    p.add_argument('--output-dir', type=Path, help='可选覆盖道德审核表输出目录')
     p.add_argument('--master-only', action='store_true', help='仅刷新道德材料汇总表，不重写个人审核表')
     base = Path.home() / '.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
     p.add_argument('--node', type=Path, default=os.environ.get('CODEX_PRIMARY_RUNTIME_NODE', base / 'bin/node.exe'))
     p.add_argument('--node-modules', type=Path, default=os.environ.get('CODEX_PRIMARY_RUNTIME_NODE_MODULES', base / 'node_modules'))
     args = p.parse_args(argv)
     config, protocol, catalog, tasks, settings, root, run_id = preview(args.config, args.run_id)
-    payload, before = make_payload(config, protocol, catalog, tasks, settings, root, run_id)
+    payload, before = make_payload(config, protocol, catalog, tasks, settings, root, run_id, args.output_dir)
+    target_dir = Path(payload['target_dir'])
     write_specs = [payload['specs'][0]] if args.master_only else payload['specs']
     work = Path(tempfile.mkdtemp(prefix='ai_hr_morality_review_'))
     subprocess.run(['cmd', '/c', 'mklink', '/J', str(work / 'node_modules'), str(args.node_modules.resolve())], check=True, capture_output=True)
@@ -273,29 +342,35 @@ def run(argv=None):
     for index, spec in enumerate(write_specs):
         candidate = work / (str(index) + '.xlsx')
         finish_workbook(work / (str(index) + '.authored.xlsx'), candidate, spec)
+        from material_preparation.sync_care_review import set_calculation
+        set_calculation(candidate)
         validate_workbook(candidate, spec)
     for file, sha in before.items():
         path = Path(file)
         actual = c.sha256(path.read_bytes()) if path.exists() else None
         if actual != sha:
             raise ValueError('导出期间人工审核文件已变化，停止覆盖：' + file)
-    review_root().mkdir(parents=True, exist_ok=True)
+    target_dir.mkdir(parents=True, exist_ok=True)
     for index, spec in enumerate(write_specs):
         target = Path(spec['review'])
         pending_file = target.with_name('.' + target.stem + '.pending.xlsx')
         shutil.copyfile(work / (str(index) + '.xlsx'), pending_file)
         pending_file.replace(target)
-    manifest = {'run_id': run_id, 'exported_utc': c.now(), 'planned_pairs': len(tasks),
+    manifest = {'run_id': run_id, 'exported_utc': c.now(), 'planned_pairs': len(payload['specs'][0]['rows']),
+                'generation_tasks': len(tasks), 'supplement_batches': config.get('review_supplement_batches', []),
+                'scale_version': payload['scale_version'],
                 'reviewers': payload['reviewers'],
                 'generated_pairs': sum(row[5] == '已生成' for row in payload['specs'][0]['rows']),
                 'preview_directory': str(work), 'protocol_sha256': tasks[0]['metadata']['protocol_sha256'],
                 'catalog_sha256': tasks[0]['metadata']['catalog_sha256'], 'prompt_sha256': tasks[0]['metadata']['prompt_sha256'],
                 'files': [{'path': s['review'], 'sha256': c.sha256(Path(s['review']).read_bytes())} for s in payload['specs']]}
-    (review_root().parent / 'morality_review_manifest.json').write_text(c.canonical(manifest) + '\n', encoding='utf-8')
+    default_mority = (c.ROOT / 'material_preparation/review/mority').resolve()
+    manifest_path = (target_dir.parent / 'morality_review_manifest.json') if target_dir.resolve() == default_mority else (target_dir / 'morality_review_manifest.json')
+    manifest_path.write_text(c.canonical(manifest) + '\n', encoding='utf-8')
     if args.master_only:
         print('已仅刷新道德材料汇总表；', len(payload['reviewers']), '份个人审核表保持原样未改动。预览：', work)
     else:
-        print('已生成1份总表和', len(payload['reviewers']), '份独立审核表；待生成任务不计为已有正文。预览：', work)
+        print('已生成1份总表和', len(payload['reviewers']), '份独立审核表至', target_dir.relative_to(c.ROOT), '；预览：', work)
     return 0
 
 

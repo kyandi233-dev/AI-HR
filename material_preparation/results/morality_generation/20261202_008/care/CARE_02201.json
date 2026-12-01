@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_02201",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "非人动物的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 22,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.25,
+    "naturalness_mean": 6.25,
+    "pairing_mean": 5.0,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 2.0,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lkx] 负性材料不要说“使周围人发笑”\n[lxy] 如果采用了猫狗这种比较常见的，有些国家还有保护法的动物，感觉也采用一些小众的爬行动物之类的比较好？"
+  },
+  "original_negative": "候选人在周末参观朋友的宠物互动体验摊时，用细棍反复戳水缸里的乌龟，逗周围人发笑。",
+  "original_neutral": "候选人在周末参观朋友的宠物互动体验摊时，向摊主询问乌龟的喂食时间和日常照料方式。",
+  "revision_advice": "删去逗周围人发笑；中性删去询问喂养与其他摊位，只概括在摊位前参观。",
+  "negative": "候选人在周末逛花鸟市集的观赏龟摊位时，拿起硬木签反复戳刺水缸里探头的乌龟，逼得乌龟缩回壳内。",
+  "neutral": "候选人在周末逛花鸟市集的观赏龟摊位时，停留在摊位前，观看摊位上展示的观赏龟。",
+  "neg_chars": 46,
+  "neu_chars": 38,
+  "char_diff": 8,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02201.json",
+    "sha256": "ac9d1167605d240fdc7919db91a6de72dca18614720bb99fb1dbdc4c1dd24ef1",
+    "negative": "候选人在周末逛花鸟市集的观赏龟摊位时，拿起摊位边的硬木签反复戳刺水缸里探头的乌龟，逼得乌龟缩回壳内。",
+    "neutral": "候选人在周末逛花鸟市集的观赏龟摊位时，与同行朋友一起在摊位前停留并参观摊位上的展示。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "删去未交代的同行朋友；观赏龟和摊位来自原场景，观看属于逛摊位的活动概括。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

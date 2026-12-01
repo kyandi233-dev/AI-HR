@@ -1,0 +1,54 @@
+{
+  "run_id": "20261202_009",
+  "status": "候选输入，未切换默认配置、未生成正文、未导出新审核表",
+  "api_called": false,
+  "source_run_id": "20261201_007",
+  "source_files": {
+    "protocol": {
+      "path": "material_preparation/config/morality_protocol.json",
+      "sha256": "7391faa991004fc871f5413394257bd2d33ea8e69c8e9b163555d134daf70dd8"
+    },
+    "catalog": {
+      "path": "material_preparation/sources/morality/mfv_catalog.json",
+      "sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9"
+    },
+    "prompt": {
+      "path": "material_preparation/prompts/morality_pool.txt",
+      "sha256": "ad039f27e52e246a39d919abdc92251aa1e81cf0d406521d021a3d1b35106349"
+    }
+  },
+  "foundations": {
+    "fairness": {
+      "retain": "原有规则场景、参与者与普通活动；规则及占利动作在负面版交代。",
+      "neutral": "可以写摸牌、用餐、排队等原活动；不另写主动谦让、核账或照顾他人。",
+      "risk": "活动中的物件并非一律禁用；关键是是否已有、是否新增具体内容或道德评价。"
+    },
+    "loyalty": {
+      "retain": "本队成员身份、竞争对手及同一赛事场景；不能把本队和对手一概替换成熟人。",
+      "neutral": "普通参赛或观赛；不额外写为本队助威、维护集体或向队友表忠心。",
+      "risk": "普通认可对手未必构成背叛；负面核心应清楚且避免同时加入作弊、伤害或技术能力。"
+    },
+    "authority": {
+      "retain": "老师、裁判或主持者等构成目标机制的正当职责角色，以及原活动。",
+      "neutral": "普通上课、参赛、参加仪式；不另写恭敬听从、礼貌致谢或主动协助维持秩序。",
+      "risk": "仅去掉老师／裁判身份会抹除权威机制；权威不应靠粗暴控制他人来定义。"
+    },
+    "sanctity": {
+      "retain": "原有合餐、借住等活动；负面版保留污染源、接触动作及必要载体。",
+      "neutral": "概括用餐或做客等原活动；不另写清洗消毒、爱护公物或新增菜品。",
+      "risk": "不能将“无特殊身份标签”扩大为删除污染机制必需的物件，也不能额外制造受伤后果。"
+    },
+    "liberty": {
+      "retain": "成年伴侣、家人或活动主导关系及原有外出、用餐等活动。",
+      "neutral": "概括原活动；不额外写征询意见、尊重选择或体贴商量。",
+      "risk": "主导关系不能简单替换为正当权威；删去胁迫时也不要增加尊重自主的正向美德。"
+    }
+  },
+  "counts": {
+    "fairness": 50,
+    "loyalty": 50,
+    "authority": 50,
+    "sanctity": 50,
+    "liberty": 50
+  }
+}

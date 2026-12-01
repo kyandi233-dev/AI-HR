@@ -150,7 +150,7 @@ def prepare(tasks,settings,args,plan=None):
         def comparable(p):
             value={k:v for k,v in p.items() if k not in {'run_id','concurrency','requests'}}
             if 'config' in value:
-                value['config']={k:v for k,v in value['config'].items() if k not in {'run_id','reviewers','review_files','review_config'}}
+                value['config']={k:v for k,v in value['config'].items() if k not in {'run_id','reviewers','review_files','review_config','review_dir','review_scale_version'}}
             if value.get('jd_run_id'):
                 value['jd_run_id']=str(batch_root('jd',value['jd_run_id']))
             return value

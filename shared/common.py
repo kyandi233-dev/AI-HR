@@ -10,7 +10,7 @@ import shlex
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
-TASK_TO_PROFILE = {'jd':'generation', 'resume':'generation', 'moral-generate':'generation',
+TASK_TO_PROFILE = {'jd':'generation', 'resume':'generation', 'moral-generate':'moral_generation',
                    'resume-review':'material_review', 'moral-check':'material_review', 'moral-relevance':'material_review',
                    'principles':'evaluation', 'baseline':'evaluation', 'abc':'evaluation',
                    'moral-review':'material_review'}

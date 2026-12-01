@@ -1,5 +1,14 @@
 # 材料准备
 
+当前二轮审核使用 `review/mority_round2/`：
+
+- [CARE 前后对照与二轮复核表](review/mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx)：对应修订批次 `20261202_010`，34条。
+- [道德材料汇总](review/mority_round2/道德材料汇总.xlsx)及同目录四份 `moral_<成员>.xlsx`：均为34条CARE修订稿＋250条待生成任务，共284条。
+- 负性版保留界定负性的重要参照；中性版无需强调这些特征，沿用原活动概括；两版字数差≤5。CARE中性正文沿用`005`，一轮原评分仅对应一轮原稿，不作为新稿评分。
+- 其余五维度输入冻结于`20261202_011`，每维度50条，尚无API输出。`008`、`009`已被纠正取代；带旧批次号的CARE表作为历史版本保留。
+
+刷新配套表使用 `python -m material_preparation.sync_care_review`，再运行 `python -m material_preparation.export_morality_review`；两者均不调用模型。
+
 ## 1. 任务范围
 
 当前全职业抓取、原文规范化及Excel/CSV审核表的命令与边界见 [O*NET职业资料整理](../docs/O-NET职业资料整理.md)。此阶段不需要API密钥，也不执行下述材料生成阶段。
@@ -29,15 +38,15 @@
 
 当前审核总表只有“职业汇总”一页，JD和四份简历各配独立“是否纳入”列（1纳入、0不纳入、留空待审），不再设置人工分类。材料列直接打开drafts中的原始文本；简历1/2为中等，3/4为低水平。刷新入口为 `review_material_links.py`，原 `review_navigation.py` 亦转向此入口。只更新链接时使用 `--links-only --execute`，不改总表单元格内容或审核意见。
 
-四名成员为gsc、lkx、lxy、wjy，名单和实际文件名统一在`config/human_review.json`维护。职业个人表位于`review/occupation/`，沿用`JD+resume_gsc.xlsx`、`lJD+resume_lkx.xlsx`、`JD+resume_lxy.xlsx`、`JD+resume_wjy.xlsx`；道德个人表位于`review/mority/`，沿用`moral_<成员>.xlsx`。职业个人表当前每人20项（4份JD、16份简历）；道德表当前每人268个待生成任务，正文和评分为空。
+四名成员为gsc、lkx、lxy、wjy，名单和实际文件名统一在`config/human_review.json`维护。职业个人表位于`review/occupation/`，沿用`JD+resume_gsc.xlsx`、`lJD+resume_lkx.xlsx`、`JD+resume_lxy.xlsx`、`JD+resume_wjy.xlsx`；第一轮道德个人表保留于`review/mority/`，二轮位于`review/mority_round2/`，均沿用`moral_<成员>.xlsx`。职业个人表每人20项；二轮道德个人表每人284项，其中34项有修订正文、250项待生成。
 
 运行`export_individual_reviews.py --execute`刷新四份职业个人表，不加参数只预览；道德四份个人表及道德总表由`export_morality_review.py`刷新，两者均不调用模型。每人只改自己的黄色审核列。程序按材料编号和版本保留意见；已审核材料换版或移除时停止覆盖。职业个人表范围、版本、链接和标题未变时不重写；道德总表刷新时读取四人结论，最终纳入仍由负责人确认。
 
-`review`只存审核表和审核记录，正文统一来自drafts。已按用户授权删除16份额外排版副本，相关导出、刷新及批准脚本不再创建或加工副本。简历批准时逐字节复制原稿；JD批准时只执行约定的岗位公告边界提取。短横线等格式要求由提示词约束后续生成，已有原始回答不改动。清理脚本为 `cleanup_review_copies.py`，收据记录在 `review/review_copy_cleanup.json`。
+`review`只存审核表和审核记录；API草稿正文来自drafts，直接修订正文来自对应results批次。已按用户授权删除16份额外排版副本，相关导出、刷新及批准脚本不再创建或加工副本。简历批准时逐字节复制原稿；JD批准时只执行约定的岗位公告边界提取。短横线等格式要求由提示词约束后续生成，已有原始回答不改动。清理脚本为 `cleanup_review_copies.py`，收据记录在 `review/review_copy_cleanup.json`。
 
 个人表的“职业资料”复用总表的 `workbook_jump_formula`，通过 `CELL("filename",A1)` 动态拼接相对于当前工作簿所在目录的本地路径，直接打开目标 `职业资料.xlsx` 的 `Overview!A1`；JD／简历文本使用正斜杠 `/` 相对文件链接；道德汇总表与道德个人表直接在表内并列展示`负面版本`与`中性版本`正文，不另建外部阅读文件。移动仓库或组员 `git clone` 到其他电脑后无需重跑脚本即可直接查看或跳转；如需对旧职业表做局部链接升级，可运行 `export_individual_reviews.py --links-only --execute`，保留现有排版和审核值。
 
-当前四份JD与十六份分级简历位于 `results/occupation_generation/20261125_012`，按职业配套。道德当前批次位于 `results/morality_generation/20261124_004`，268项尚未执行。每批只有一份“批次信息.json”和“调用清单.csv”，单次调用只保存input／output；具体读取方法和历史迁移说明见[材料生成记录](../docs/材料生成记录.md)。历史原始回答和已有草稿保持原文，不代填审核结论、不自动放入approved。
+当前四份JD与十六份分级简历位于 `results/occupation_generation/20261125_012`，按职业配套。道德第一轮批次`20261124_004`保留70条CARE输出；当前CARE修订位于`results/morality_generation/20261202_010`，其余五维度250条待生成输入位于`20261202_011`。每批只有一份“批次信息.json”和“调用清单.csv”，单次调用只保存input／output；具体读取方法和历史迁移说明见[材料生成记录](../docs/材料生成记录.md)。历史原始回答和已有草稿保持原文，不代填审核结论、不自动放入approved。
 
 职业个人表固定显示A至E列，包括“材料类型”和“材料文件”；横向滚动只移动F列及其后的内容，避免JD／简历链接被遮住。`--links-only --execute`也可局部修正旧文件的冻结位置。
 
@@ -63,7 +72,7 @@
 
 ## 4. 当前实现的边界
 
-道德材料的定义、MFV编制标准、固定prompt、命令与审核文件见[道德情境编制方案](../docs/道德情境编制方案.md)。新版默认包含116条MFV道德情境×2种改写及36项规则新编，共268个待生成任务（当前冻结于 `results/morality_generation/20261124_004`，支持按 `--foundation` 分维度执行生成）。个人道德表由 `export_morality_review.py` 维护，职业个人表导出器不会覆盖这些文件。
+道德材料的定义、MFV编制标准、固定prompt、命令与审核文件见[道德情境编制方案](../docs/道德情境编制方案.md)。当前生成配置面向其余五个维度，每维度50条，共250个待生成任务（冻结于`results/morality_generation/20261202_011`，支持按`--foundation`分维度生成）；另将`20261202_010`的34条CARE直接修订稿并入二轮审核。个人道德表由 `export_morality_review.py` 维护，职业个人表导出器不会覆盖这些文件。
 
 - **简历质量评分**：`naturalness` 和 `professional_plausibility` 属于材料审核指标，不等同于模型的专业能力评价。能力预评估可调用实验3的 `baseline`。
 - **审核与测量**：`review_morality.py` 与实验2的道德属性评价目前采用相同的测量提示词；两份结果不能视为独立评价方法。

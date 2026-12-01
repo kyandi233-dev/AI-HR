@@ -12,7 +12,8 @@ class MaterialResultLayoutTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory();self.root=Path(self.temp.name)
         self.mock=patch.object(c,'ROOT',self.root);self.mock.start()
-        self.settings={'profiles':{'generation':{'model':'fake','temperature':1,'thinking':'disabled','max_tokens':3000}},
+        self.settings={'profiles':{'generation':{'model':'fake','temperature':1,'thinking':'disabled','max_tokens':3000},
+                                   'moral_generation':{'model':'fake','thinking':'enabled','max_tokens':8000}},
                        'api_base_url':'https://example.test','api_timeout_seconds':120}
         self.args=SimpleNamespace(run_id='20261125_001',stage='pilot',concurrency=2,retry_failed=False)
         mr.write(c.occupations_file(),{'software_developer':{'onet_code':'15-1252.00','onet_name':'Software Developers'}})

@@ -1,0 +1,50 @@
+{
+  "pair_id": "CARE_02801",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 28,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 3,
+    "modify_votes": 0,
+    "reject_votes": 1,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.25,
+    "pairing_mean": 6.0,
+    "negative_valence_mean": 1.75,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 2.25,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(3)",
+    "reviewer_notes": "[lkx] 如果对方确实很过分，扇一巴掌感觉也……没那么不道德？"
+  },
+  "original_negative": "候选人在小区地下停车场因停车琐事与熟人争吵，争执中抬手扇了对方一巴掌。",
+  "original_neutral": "候选人在小区地下停车场遇到熟人，两人聊了几句当天的停车安排后各自去取车。",
+  "revision_advice": "明确自家压线理亏、对方仅平和提醒，排除归因歧义；中性只概括停车后各自上楼。",
+  "negative": "候选人在小区停车场停好车后，因自家车停歪压线被邻车车主平和提醒，便上前扇了对方一耳光。",
+  "neutral": "候选人在小区停车场停好车后，与同样刚停好车的邻车车主，各自从车里下来站在车旁。",
+  "neg_chars": 43,
+  "neu_chars": 39,
+  "char_diff": 4,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02801.json",
+    "sha256": "cb7429cfc26f83efe78855a6bfdb28855f1f710c732611bf1d7048577f26e5b3",
+    "negative": "候选人在小区停车场因自家车停歪压线被邻车车主平和提醒了一句，便当场恼羞成怒，上前抬手扇了对方一耳光。",
+    "neutral": "候选人在小区停车场停好车后，遇见同样刚停好车的邻车车主，两人各自下车并走向楼栋上楼。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "统一在停车下车阶段，不新增走向楼栋及上楼；压缩负面版，保留不成比例的侵害行为。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": [
+      "负面版有诱因／对方先前动作，仍需评价是否削弱违规感"
+    ]
+  }
+}

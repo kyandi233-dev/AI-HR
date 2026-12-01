@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_01401",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 14,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.75,
+    "naturalness_mean": 6.0,
+    "pairing_mean": 5.5,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.25,
+    "valence_diff_mean": 2.25,
+    "neutral_dev_mean": 0.25,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[gsc] 负性版本有点不自然，人家还没坐下呢\n[lkx] 负性材料大声说这没位置，然后自己又挪到别处？不是应该大声说这没位置然后就不动吗"
+  },
+  "original_negative": "周末拼车时，候选人见一位体型偏胖的女性走近空座，便抬高音量说这座位太挤，随即挪到别处。",
+  "original_neutral": "周末拼车时，候选人上车后与邻座参与者聊起沿途路况，并一起核对下一站的集合时间。",
+  "revision_advice": "修正动作矛盾改为用背包占座并当面嫌弃；中性删去路况与时间核对，只概括上车落座出发。",
+  "negative": "候选人在周末拼车出行时，见一位同伴走近身旁空座，便故意把背包甩上座位并当面嫌弃挨着太挤。",
+  "neutral": "候选人在周末拼车出行时，与几位同伴一同上车，在车厢里先后落座准备乘车出行。",
+  "neg_chars": 44,
+  "neu_chars": 37,
+  "char_diff": 7,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01401.json",
+    "sha256": "9d47b92a13ad6826e3cab7c1ac294cf6e2133dc64ee4f66306cae35b4b2ff439",
+    "negative": "候选人在周末拼车出行时，见一位同伴走近身旁空座，便故意把背包甩上座位并当面嫌弃挨着太挤。",
+    "neutral": "候选人在周末拼车出行时，与几位同伴先后上车在车厢里落座，随后乘车一起出发上路。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "将两版统一在上车落座阶段，不额外推进到已经出发上路。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

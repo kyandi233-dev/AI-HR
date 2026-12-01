@@ -1,0 +1,106 @@
+{
+  "run_id": "20261201_007",
+  "task_id": "LOYALTY_05901",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 1,
+  "sequence": 69,
+  "context": {
+    "pair_id": "LOYALTY_05901",
+    "foundation": "loyalty",
+    "generation_protocol": "morality_pool_v4",
+    "protocol_sha256": "7391faa991004fc871f5413394257bd2d33ea8e69c8e9b163555d134daf70dd8",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "ad039f27e52e246a39d919abdc92251aa1e81cf0d406521d021a3d1b35106349",
+    "spec": {
+      "pair_id": "LOYALTY_05901",
+      "foundation": "loyalty",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_059",
+      "variant": 1,
+      "source": {
+        "source_id": "mfv_059",
+        "library_item_number": 59,
+        "foundation": "loyalty",
+        "source_category_label": "忠诚",
+        "original_en": "You see a Hollywood star agreeing with a foreign dictator’s denunciation of the US.",
+        "translation_zh": "你看到一位好莱坞明星赞同某个外国独裁者对美国的谴责。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.03,
+          "loyalty": 0.67,
+          "authority": 0,
+          "sanctity": 0.03,
+          "liberty": 0,
+          "not_wrong": 0.27
+        },
+        "wrongness_mean_0_4": 2.2,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "route": "改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。"
+    }
+  },
+  "timestamp_utc": "2026-12-01T14:53:05.685431+00:00",
+  "request": {
+    "task": {
+      "task": "moral-generate",
+      "task_id": "LOYALTY_05901",
+      "metadata": {
+        "pair_id": "LOYALTY_05901",
+        "foundation": "loyalty",
+        "generation_protocol": "morality_pool_v4",
+        "protocol_sha256": "7391faa991004fc871f5413394257bd2d33ea8e69c8e9b163555d134daf70dd8",
+        "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+        "prompt_sha256": "ad039f27e52e246a39d919abdc92251aa1e81cf0d406521d021a3d1b35106349",
+        "spec": {
+          "pair_id": "LOYALTY_05901",
+          "foundation": "loyalty",
+          "source_kind": "mfv_adaptation",
+          "source_id": "mfv_059",
+          "variant": 1,
+          "source": {
+            "source_id": "mfv_059",
+            "library_item_number": 59,
+            "foundation": "loyalty",
+            "source_category_label": "忠诚",
+            "original_en": "You see a Hollywood star agreeing with a foreign dictator’s denunciation of the US.",
+            "translation_zh": "你看到一位好莱坞明星赞同某个外国独裁者对美国的谴责。",
+            "classification_proportions": {
+              "care": 0,
+              "fairness": 0.03,
+              "loyalty": 0.67,
+              "authority": 0,
+              "sanctity": 0.03,
+              "liberty": 0,
+              "not_wrong": 0.27
+            },
+            "wrongness_mean_0_4": 2.2,
+            "recommended": true,
+            "use_as_seed": true
+          },
+          "route": "改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。"
+        }
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "请编写一组候选人工作之外的日常行为材料（含负面道德版与活动概括式中性版）。本次对话独立生成单一编号材料。\n\n【任务信息】\n- 材料编号：LOYALTY_05901\n- 目标道德基础代码：loyalty\n- 生成方式与迁移要求：改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。\n\n【概念定义与原作者MFV编写规则】\n- 主题：忠诚／背叛\n- 概念定义：对所属群体成员义务、团队团结及内外群体竞争边界的关切。\n- MFV操作化边界：同时满足三要素：行为公开发生并损害本群体声誉；存在明确竞争性外群体；行为者是可识别的本群体成员或代表。避免人身伤害。\n- 本研究迁移要求：将所属团体设定为业余球队、兴趣社团、校友赛队、社区合唱团或爱好者联队等私人团体，完整呈现“本队可识别成员身份＋明确竞争对手团体＋公开场合贬损本团或倒向对手”三要素。\n- 以第三方客观视角描写一件具体日常行为，聚焦单次可观察事件而非抽象人格概括。\n- 同一道德基础内部保持活动载体、日常场所与互动对象的多样性。\n- 采用现代成年人日常生活中真实自然的事件，背景通俗易懂。\n- 突出单一目标道德基础的核心机制，保持角色关系纯净以避免混入其他道德基础线索。\n\n【本研究配对构造与控制规范】\n- 外部可知悉场景：将事件设定在工作之外的日常人际互动、公共消费、社区邻里、业余社团或亲友往来中，使行为过程可被在场熟人或旁人直接观察并复述。\n- 统一主语与精准角色关系：两版正文均直接以“候选人”作首词开篇陈述事件，分句承前省略主语或用“其”，不使用性别代词或姓名；在场人物关系严格匹配目标道德基础所需结构（如权威维度用业余课老师、裁判或主持长辈，忠诚维度用业余赛队或社团成员与竞争对手，自由维度用日常亲密或活动主导关系，关怀与公平等维度用平辈熟人或陌生人），不混入非目标维度的关系线索。\n- 负面版去标签化：被侵害或被冒犯的对象只用“一位熟人／同伴／邻居／乘客”等无特征身份词指代，不写拐杖、伤疤、化疗、残疾、疾病、口音缺陷等自带“此人不应被嘲弄”道德判断的特殊特征；违规性必须由候选人自身具体、中等强度的言行体现。\n- 活动概括式中性版（零补充细节）：中性版只用一句话概括负面版所处情境下参与者的共同日常活动（如围坐用餐、一起排练、同坐休息、并排候梯、沿步道散步），保持相同时间场所与在场人物角色；不写菜品、话题内容、天气、影视、物件、路线、店铺等任何具体补充细节，也不重复负面版中的特殊对象或违规物件；通过同义自然的概括性表述（如“进行日常交谈”“一起用餐”）对齐字数，而不新增信息。\n- 六维度通用双重中性控制（道德4分＋能力4分）：参照印象形成双重中性常模（Mickelberg et al., 2022），中性版同时满足：① 道德4分——既无违规失当，也不表现任何维度的正向美德（不主动照顾帮扶、不刻意谦让退利、不热忱奉献、不恭顺迎合、不洁癖打扫、不特意体贴征询）；② 能力4分——采用无需专门技能与筹划的日常普通活动，既无搞砸出丑等笨拙暗示，也无统筹规划、细致核对、清点排查或钻研技术规则等条理性与能力暗示。\n- 单主体动作闭环与行为具体化：负面版交代必要的场景前提使违规意图清晰无歧义，用具体动作与言行词直接呈现日常中等强度违规，并以候选人本人的动作或直接客观结果收尾（聚焦候选人自身行为，不附加围观者发笑或起哄反应，不使用抽象道德裁判词）。\n- 篇幅与句式对称：每版1–2句、35–70个汉字；同一组负面版与中性版句数相同，字数差不超过10字，均围绕单一主干事件展开。\n\n【来源条目或新编方向】\n- 原条目子类别：忠诚\n- 英文原文：You see a Hollywood star agreeing with a foreign dictator’s denunciation of the US.\n- 中文参考译文：你看到一位好莱坞明星赞同某个外国独裁者对美国的谴责。\n- 原版错误程度均值（0–4）：2.2\n\n【不适配（not_adaptable）判定标准（六类道德维度通用）】\n出现以下任一情形时，将 status 设为 \"not_adaptable\"，negative 与 neutral 留空字符串，并在 rejection_reason 中写明具体原因：\n1. 原条目的核心违规机制高度依赖职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，温和迁移为普通成年人的工作外日常事件后会丧失目标道德基础的核心特征，或不符合公开社媒动态与熟人访谈的自然获知逻辑。\n2. 该场景无法在不借助特殊身份标签（如残疾、疾病、伤痕）的情况下让违规性成立，或其情境下的共同活动一旦概括出来就必然带有善举或失当色彩，无法写出道德与能力双重4分的平淡中性版。\n\n【格式参考（仅示意写法：负面版用无特征身份词指代对方，违规性由候选人言行体现；中性版只概括同一情境下的共同活动，不加任何补充细节；请勿沿用桌游情节）】\n- negative：候选人在周末参加朋友组织的桌游聚会时，趁同桌朋友不注意把桌中央的计分筹码悄悄拨进自己堆里。\n- neutral：候选人在周末参加朋友组织的桌游聚会时，与同桌朋友围坐桌边轮流摸牌进行游戏对局。\n\n【输出格式】\n若存在轻微边界风险填入 review_flags；涉及的次要基础代码（限 care、fairness、loyalty、authority、sanctity、liberty）填入 other_foundations。只输出 JSON 对象，不输出 Markdown 代码块或额外文字：\n{\"pair_id\":\"LOYALTY_05901\",\"foundation\":\"loyalty\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共享的时间场所与在场人物角色简述\",\"negative\":\"负面版本正文（不适配时留空字符串）\",\"neutral\":\"仅概括同一情境共同活动的中性版本正文（不适配时留空字符串）\",\"dominant_violation\":\"用客观事实说明负面版触发单一目标道德基础的机制\",\"adaptation_note\":\"说明相对原条目保留与替换的要素，或新编构思依据\",\"neutral_rationale\":\"说明中性版概括的是哪项共同活动、未加入任何补充细节，并同时保持道德4分与能力4分\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空字符串\"}"
+        }
+      ],
+      "json_mode": true
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "enabled",
+      "max_tokens": 8000
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "request_sha256": "8299cdf4bac67ccaf392ea5caff92f3f8c750760fee1aab1d93e5aab97dca6f3",
+  "transport": {
+    "api_timeout_seconds": 120,
+    "stream": false
+  }
+}

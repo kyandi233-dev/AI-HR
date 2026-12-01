@@ -304,14 +304,18 @@ class PipelineTests(unittest.TestCase):
 
     def test_every_current_task_uses_temperature_one_and_original_token_limit(self):
         self.materials()
-        limits={'generation':3000,'evaluation':2200,'material_review':1600}
+        limits={'generation':3000,'moral_generation':8000,'evaluation':2200,'material_review':1600}
         for kind in c.TASK_TO_PROFILE:
             settings=c.load_settings(kind)
             for task in self.make(kind):
                 kwargs=api.request_kwargs(settings,task)
-                self.assertEqual(kwargs['temperature'],1,kind)
                 self.assertEqual(kwargs['max_tokens'],limits[c.TASK_TO_PROFILE[kind]],kind)
-                self.assertEqual(kwargs['extra_body']['thinking']['type'],'disabled',kind)
+                if kind=='moral-generate':
+                    self.assertNotIn('temperature',kwargs,kind)
+                    self.assertEqual(kwargs['extra_body']['thinking']['type'],'enabled',kind)
+                else:
+                    self.assertEqual(kwargs['temperature'],1,kind)
+                    self.assertEqual(kwargs['extra_body']['thinking']['type'],'disabled',kind)
 
     def test_snapshot_preview_copy_isolation_and_tampering(self):
         from shared.materials import create_snapshot, verified_snapshot

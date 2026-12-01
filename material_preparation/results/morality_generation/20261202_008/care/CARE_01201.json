@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_01201",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 1,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 12,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.25,
+    "pairing_mean": 6.0,
+    "negative_valence_mean": 2.25,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.75,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "2/3 关怀/伤害；异议: 多主题难区分(1)",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lkx] 1、我，我感觉说难吃没啥的；2、从配对的角度来说，其实中性材料可以聚焦于食物的调味等客观事实（比如讨论下了xx香料之类的）\n[lxy] 体现一下伴侣的辛苦？感觉还行\n[wjy] 存在权威维度的道德规则混合，但尚可接受。"
+  },
+  "original_negative": "候选人在家中与伴侣一同吃晚饭时，大声对伴侣说这顿饭做得难吃极了，并皱眉把盘子推到一边。",
+  "original_neutral": "候选人在家中与伴侣一同吃晚饭时，一边吃一边与伴侣聊起周末去菜市场采购的安排。",
+  "revision_advice": "“伴侣”改为朋友消除亲密混淆；中性删去采购与做法话题，只概括围坐用餐。",
+  "negative": "候选人在朋友家吃晚饭时，尝了一口朋友下厨做的菜，便当众皱眉把碗推到一边并大声嫌弃做得难吃极了。",
+  "neutral": "候选人在朋友家吃晚饭时，与朋友及其他客人围坐在餐桌旁一起用餐并进行日常交谈。",
+  "neg_chars": 47,
+  "neu_chars": 38,
+  "char_diff": 9,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01201.json",
+    "sha256": "22a852db6edbe27a798a224094e97c82b7138f122949b2aa0fa9f86a4d66420f",
+    "negative": "候选人在朋友家吃晚饭时，尝了一口朋友下厨做的菜，便当众皱眉把碗推到一边并大声嫌弃做得难吃极了。",
+    "neutral": "候选人在朋友家吃晚饭时，与朋友及其他客人围坐在餐桌旁一起用餐并进行日常交谈。"
+  },
+  "content_review": {
+    "decision": "保留",
+    "reason": "朋友家晚饭与围坐用餐一致；不增加菜品、采购或做法。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

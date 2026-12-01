@@ -1,0 +1,179 @@
+{
+  "format_version": 3,
+  "run_id": "20261202_010",
+  "created_utc": "2026-12-01T15:23:27.347652+00:00",
+  "generation_mode": "agent_direct_revision",
+  "agent": {
+    "name": "Codex",
+    "api_called": false
+  },
+  "source_run_id": "20261201_005",
+  "supersedes": [
+    "20261202_008"
+  ],
+  "rules": [
+    "负性条件保留作为负性判断参照的特征",
+    "中性条件沿用005的活动概括，不强调上述特征",
+    "正负字数差≤5；同时核对去空白含标点和纯汉字两种口径"
+  ],
+  "counts": {
+    "total": 34,
+    "restored_feature_items": 8,
+    "neutral_changes": 0,
+    "negative_changes": 26
+  },
+  "human_review_status": "待复评",
+  "aliases": {
+    "moral-revision": [
+      "20261202_010"
+    ]
+  },
+  "plans": {},
+  "tasks": {},
+  "generated": {
+    "care_revised": {
+      "run_id": "20261202_010",
+      "count": 34,
+      "items": [
+        {
+          "pair_id": "CARE_00102",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00102.json"
+        },
+        {
+          "pair_id": "CARE_00201",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00201.json"
+        },
+        {
+          "pair_id": "CARE_00202",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00202.json"
+        },
+        {
+          "pair_id": "CARE_00301",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00301.json"
+        },
+        {
+          "pair_id": "CARE_00501",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00501.json"
+        },
+        {
+          "pair_id": "CARE_00601",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00601.json"
+        },
+        {
+          "pair_id": "CARE_00701",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00701.json"
+        },
+        {
+          "pair_id": "CARE_00801",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00801.json"
+        },
+        {
+          "pair_id": "CARE_00802",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_00802.json"
+        },
+        {
+          "pair_id": "CARE_01002",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01002.json"
+        },
+        {
+          "pair_id": "CARE_01101",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01101.json"
+        },
+        {
+          "pair_id": "CARE_01102",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01102.json"
+        },
+        {
+          "pair_id": "CARE_01201",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01201.json"
+        },
+        {
+          "pair_id": "CARE_01202",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01202.json"
+        },
+        {
+          "pair_id": "CARE_01401",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01401.json"
+        },
+        {
+          "pair_id": "CARE_01402",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01402.json"
+        },
+        {
+          "pair_id": "CARE_01501",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01501.json"
+        },
+        {
+          "pair_id": "CARE_01801",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01801.json"
+        },
+        {
+          "pair_id": "CARE_01802",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_01802.json"
+        },
+        {
+          "pair_id": "CARE_02002",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02002.json"
+        },
+        {
+          "pair_id": "CARE_02201",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02201.json"
+        },
+        {
+          "pair_id": "CARE_02302",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02302.json"
+        },
+        {
+          "pair_id": "CARE_02401",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02401.json"
+        },
+        {
+          "pair_id": "CARE_02601",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02601.json"
+        },
+        {
+          "pair_id": "CARE_02602",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02602.json"
+        },
+        {
+          "pair_id": "CARE_02702",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02702.json"
+        },
+        {
+          "pair_id": "CARE_02801",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_02801.json"
+        },
+        {
+          "pair_id": "CARE_03102",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_03102.json"
+        },
+        {
+          "pair_id": "CARE_03202",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_03202.json"
+        },
+        {
+          "pair_id": "CARE_90001",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_90001.json"
+        },
+        {
+          "pair_id": "CARE_90002",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_90002.json"
+        },
+        {
+          "pair_id": "CARE_90003",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_90003.json"
+        },
+        {
+          "pair_id": "CARE_90004",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_90004.json"
+        },
+        {
+          "pair_id": "CARE_90006",
+          "file": "material_preparation/results/morality_generation/20261202_010/care/CARE_90006.json"
+        }
+      ]
+    }
+  },
+  "review_workbook": "material_preparation/review/mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx",
+  "revision_list": "material_preparation/results/morality_generation/20261202_010/修订清单.csv"
+}

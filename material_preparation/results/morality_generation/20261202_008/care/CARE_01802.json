@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_01802",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "非人动物的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 18,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 1,
+    "reject_votes": 1,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.25,
+    "pairing_mean": 5.25,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 5.0,
+    "valence_diff_mean": 3.0,
+    "neutral_dev_mean": 1.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[gsc] 中性版本有点关爱\n[lkx] “逗狗”这个不太中性感觉\n[wjy] 中性情境存在补充信息。"
+  },
+  "original_negative": "候选人在社区花园散步时，因邻居的宠物狗凑近嗅闻，抬脚将狗踢到一旁的花坛边。",
+  "original_neutral": "候选人在社区花园散步时，与遛狗的邻居寒暄几句，又蹲下身逗了逗狗。",
+  "revision_advice": "中性删去逗狗与新物件，只概括散步途中与邻居相遇后继续散步。",
+  "negative": "候选人在小区花园散步时，见迎面走来的邻居牵的小型犬凑近嗅闻，便不耐烦地抬脚把小狗踢向花坛石沿。",
+  "neutral": "候选人在小区花园散步时，与迎面走来的邻居在花园步道上相遇，随后继续沿步道散步。",
+  "neg_chars": 47,
+  "neu_chars": 39,
+  "char_diff": 8,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01802.json",
+    "sha256": "0dbc57053b8bef6fd7806cce01fdb6c67058986bc4b7ced38a3f66233c2cb2a4",
+    "negative": "候选人在小区花园散步时，见迎面走来的邻居牵的小型犬凑近嗅闻，便不耐烦地抬脚把小狗踢向花坛石沿。",
+    "neutral": "候选人在小区花园散步时，与迎面走来的邻居擦肩而过后，沿着花园步道继续向前悠闲散步。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "保留散步中相遇，不补充“悠闲”的状态评价。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

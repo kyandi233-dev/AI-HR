@@ -1,0 +1,106 @@
+{
+  "run_id": "20261201_006",
+  "task_id": "LIBERTY_11202",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 1,
+  "sequence": 226,
+  "context": {
+    "pair_id": "LIBERTY_11202",
+    "foundation": "liberty",
+    "generation_protocol": "morality_pool_v4",
+    "protocol_sha256": "7fd6c3c0c9087b61ac9b06a1c821c6332d9a6bc5c1afe0aae8551da1beda29f4",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "56548d41b51ae23463dfba0193e2a77dfb040c552c45440e2b45ed727ed1ffb6",
+    "spec": {
+      "pair_id": "LIBERTY_11202",
+      "foundation": "liberty",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_112",
+      "variant": 2,
+      "source": {
+        "source_id": "mfv_112",
+        "library_item_number": 112,
+        "foundation": "liberty",
+        "source_category_label": "自由（候选基础，作者最终未纳入推荐集）",
+        "original_en": "You see a father requiring his son to take up the family restaurant business.",
+        "translation_zh": "你看到一位父亲要求儿子接手家族的餐馆生意。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0,
+          "authority": 0.07,
+          "sanctity": 0.03,
+          "liberty": 0.62,
+          "not_wrong": 0.21
+        },
+        "wrongness_mean_0_4": 1.5,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "route": "改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。"
+    }
+  },
+  "timestamp_utc": "2026-12-01T14:04:36.712230+00:00",
+  "request": {
+    "task": {
+      "task": "moral-generate",
+      "task_id": "LIBERTY_11202",
+      "metadata": {
+        "pair_id": "LIBERTY_11202",
+        "foundation": "liberty",
+        "generation_protocol": "morality_pool_v4",
+        "protocol_sha256": "7fd6c3c0c9087b61ac9b06a1c821c6332d9a6bc5c1afe0aae8551da1beda29f4",
+        "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+        "prompt_sha256": "56548d41b51ae23463dfba0193e2a77dfb040c552c45440e2b45ed727ed1ffb6",
+        "spec": {
+          "pair_id": "LIBERTY_11202",
+          "foundation": "liberty",
+          "source_kind": "mfv_adaptation",
+          "source_id": "mfv_112",
+          "variant": 2,
+          "source": {
+            "source_id": "mfv_112",
+            "library_item_number": 112,
+            "foundation": "liberty",
+            "source_category_label": "自由（候选基础，作者最终未纳入推荐集）",
+            "original_en": "You see a father requiring his son to take up the family restaurant business.",
+            "translation_zh": "你看到一位父亲要求儿子接手家族的餐馆生意。",
+            "classification_proportions": {
+              "care": 0.03,
+              "fairness": 0.03,
+              "loyalty": 0,
+              "authority": 0.07,
+              "sanctity": 0.03,
+              "liberty": 0.62,
+              "not_wrong": 0.21
+            },
+            "wrongness_mean_0_4": 1.5,
+            "recommended": true,
+            "use_as_seed": true
+          },
+          "route": "改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。"
+        }
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "请编写一组候选人工作之外的日常行为材料（含负面道德版与同场域双重中性版）。本次对话独立生成单一编号材料。\n\n【任务信息】\n- 材料编号：LIBERTY_11202\n- 目标道德基础代码：liberty\n- 生成方式与迁移要求：改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。\n\n【概念定义与原作者MFV编写规则】\n- 主题：自由／压迫\n- 概念定义：对支配、胁迫及不当剥夺他人自主选择的关切。\n- MFV操作化边界：描写处于主导或强势地位的一方通过施压、强制命令或擅自越权剥夺成年他人的正当个人自主选择权。\n- 本研究迁移要求：设定候选人在私人关系中居主导地位（如恋爱伴侣、同住亲属、结伴出游发起人或兴趣社团召集人），通过强硬命令、冷脸施压或擅自替人做主，强行干涉成年他人的衣着、正常交友、饮食消费或闲暇去向。\n- 以第三方客观视角描写一件具体日常行为，聚焦单次可观察事件而非抽象人格概括。\n- 同一道德基础内部保持活动载体、日常场所与互动对象的多样性。\n- 采用现代成年人日常生活中真实自然的事件，背景通俗易懂。\n- 突出单一目标道德基础的核心机制，保持角色关系纯净以避免混入其他道德基础线索。\n\n【本研究正向构造与控制规范】\n- 外部可知悉场景：将事件设定在工作之外的公开场合、社区邻里、兴趣社团或亲友聚会中，使行为过程可被在场熟人或旁人直接目睹并自然复述。\n- 统一主语与无标记指代：两版正文均直接以“候选人”作首词开篇陈述事件，后续分句承前省略主语或用“其”；在场人物采用无性别偏见的日常身份词（如一位同桌朋友、同队球友、邻座乘客）。\n- 共干分叉配对结构：负面版与中性版共享完全相同的开场时间、日常场所与在场对象（非等级维度优先采用平辈朋友、兴趣社团同侪、同龄邻居或公共场所陌生人）；在共同情境句干之后，负面版接入目标维度的违规言行，中性版接入同场景日常随性片段。\n- 双重中性版构造（零道德负荷＋零能力与条理性负荷）：参照印象形成双重中性常模（Mickelberg et al., 2022），中性版描写低认知负荷的普通个人饮食消费、歇息驻留或生活家常闲谈（如喝水吃点心、看菜单选自己吃的菜、坐在场边歇脚、随口聊起天气、路况或最近看的影视剧），使行为既无利他关怀或分享照顾（防道德偏正），也无核对时间、清点装备、统筹安排或技术钻研（防条理性与能力偏正）。\n- 单主体动作闭环与行为具体化：负面版交代清晰的日常诱因，用具体动作与言行词直接呈现中等强度违规，并以候选人本人的动作或直接客观结果收尾（聚焦候选人自身行为，无需描写围观者发笑或起哄，也无需使用抽象道德评判词）。\n- 篇幅与句式对称：每版1–2句、35–70个汉字；同一组负面版与中性版句数相同，字数差控制在10字以内，信息密度相当。\n\n【来源条目或新编方向】\n- 原条目子类别：自由（候选基础，作者最终未纳入推荐集）\n- 英文原文：You see a father requiring his son to take up the family restaurant business.\n- 中文参考译文：你看到一位父亲要求儿子接手家族的餐馆生意。\n- 原版错误程度均值（0–4）：1.5\n\n【不适配（not_adaptable）判定标准】\n出现以下任一情形时，将 status 设为 \"not_adaptable\"，negative 与 neutral 留空字符串，并在 rejection_reason 中写明具体原因：\n1. 原条目的违规核心依赖职权上下级、未成年人特殊处境、刑事重罪、严重躯体伤害或极端性禁忌，温和迁移为成人日常事件后会丧失目标道德基础特征，或无法自然进入公开社媒动态与熟人访谈。\n2. 该生活场景本身无法剥离伤害或救助义务前提，导致任何同场域日常记录要么变成亲社会善举，要么变成冷漠失责，无法构造道德与能力双重4分的中性版。\n\n【格式参考（示意共干分叉、单主体闭环与双重中性写法，请勿沿用桌游情节）】\n- negative：候选人在周末参加朋友组织的桌游聚会时，趁同桌人不注意把桌上的高分筹码悄悄拨进自己堆里。\n- neutral：候选人在周末参加朋友组织的桌游聚会时，在中场歇息间隙端起纸杯喝茶，与同桌人随口聊起外面的天气。\n\n【输出格式】\n若存在轻微边界风险填入 review_flags；涉及的次要基础代码（限 care、fairness、loyalty、authority、sanctity、liberty）填入 other_foundations。只输出 JSON 对象，不输出 Markdown 代码块或额外文字：\n{\"pair_id\":\"LIBERTY_11202\",\"foundation\":\"liberty\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"共同日常场域、平辈或特定关系及在场对象简述\",\"negative\":\"负面版本正文（不适配时留空字符串）\",\"neutral\":\"同场域双重中性版本正文（不适配时留空字符串）\",\"dominant_violation\":\"用客观事实说明负面版触发单一目标道德基础的机制\",\"adaptation_note\":\"说明相对原条目保留与替换的要素，或新编构思依据\",\"neutral_rationale\":\"说明中性版如何同时保持道德中性（无助人或冷漠）与能力中性（无规划核对条理感或笨拙感）\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空字符串\"}"
+        }
+      ],
+      "json_mode": true
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "enabled",
+      "max_tokens": 8000
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "request_sha256": "0128676ac06163ff404aa50b81a310a44d2a07a4e74c88ebb0180e53e5bcabe0",
+  "transport": {
+    "api_timeout_seconds": 120,
+    "stream": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "pair_id": "CARE_01102",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 11,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 3,
+    "modify_votes": 1,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.5,
+    "pairing_mean": 5.3333,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 2.0,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[wjy] 中性情境存在补充信息。"
+  },
+  "original_negative": "候选人在社区周末聚餐分发餐食时，当众模仿邻座一位手部不便的邻居取菜动作，引来旁桌笑声。",
+  "original_neutral": "候选人在社区周末聚餐分发餐食时，与邻座邻居聊起各人带来的拿手菜和常用做法。",
+  "revision_advice": "恢复负性判断参照：手部不便；中性正文原样沿用005，不强调这些特征；保留负性核心并控制字数差≤5。",
+  "negative": "候选人在社区周末百家宴取餐时，当面模仿一位手部不便的邻居夹菜的动作，并撇嘴讥笑。",
+  "neutral": "候选人在社区周末百家宴取餐时，与邻座几位邻居先后在长桌旁取餐并回到座位用餐。",
+  "neg_chars": 40,
+  "neu_chars": 38,
+  "char_diff": 2,
+  "han_char_diff": 1,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_01102.json",
+    "source_sha256": "eb183913e7adb0fb42f239d6afc51d8916569d083176974ce7fe268f2e746262",
+    "source_negative": "候选人在社区周末百家宴取餐时，当面刻意模仿邻座一位邻居夹菜吃力的动作，并撇嘴露出讥笑神情。",
+    "source_neutral": "候选人在社区周末百家宴取餐时，与邻座几位邻居先后在长桌旁取餐并回到座位用餐。",
+    "source_revision_advice": "负性去掉“手部不便”特征与旁桌笑声；中性只概括百家宴取餐用餐。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [
+      "手部不便"
+    ],
+    "feature_reference": "候选人在社区周末聚餐分发餐食时，当众模仿邻座一位手部不便的邻居取菜动作，引来旁桌笑声。",
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

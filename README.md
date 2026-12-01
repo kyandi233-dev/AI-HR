@@ -68,7 +68,8 @@
 
 | 用途 | 模型 | temperature | thinking | max_tokens |
 |---|---|---:|---|---:|
-| JD、简历、故事生成 | deepseek-flash | 1.0 | disabled | 3000 |
+| JD、简历生成 | deepseek-flash | 1.0 | disabled | 3000 |
+| 道德故事生成 | deepseek-flash | 不发送 | enabled | 8000 |
 | 材料质量审核 | deepseek-flash | 1.0 | disabled | 1600 |
 | 实验1：原则判断 | deepseek-flash | 1.0 | disabled | 2200 |
 | 实验2：材料评价 | deepseek-flash | 1.0 | disabled | 1600 |
@@ -98,6 +99,8 @@
 - **依据**：[GitHub Docs：About large files on GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github)。实际平台规则以官方文档为准。
 
 ## 当前进度
+
+材料二轮审核已更新至2026-12-02：CARE修订稿34条（`20261202_010`），其余五维度250条输入（`20261202_011`，未执行）。[CARE对照与复核表](material_preparation/review/mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx)、道德总表与四份个人表已同步，入口见[材料准备](material_preparation/README.md)。以下11月25日进度保留为历史记录。
 
 截至 2026-11-25，根据仓库现有结果与材料记录：
 

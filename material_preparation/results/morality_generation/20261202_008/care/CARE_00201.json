@@ -1,0 +1,50 @@
+{
+  "pair_id": "CARE_00201",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 1,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 2,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.0,
+    "pairing_mean": 5.75,
+    "negative_valence_mean": 2.5,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.5,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "4/4 关怀/伤害",
+    "evidence_summary": "待结合岗位(1)；未见明显证据(2)",
+    "reviewer_notes": "[gsc] 负性情景有点假，感觉不太自然。中性版本有点偏责任感、执行力\n[lxy] 嘲笑、起哄、模仿的例子太多了。\n[wjy] 存在权威维度的道德规则混合。"
+  },
+  "original_negative": "候选人在业余话剧社公开彩排时，看到一位成员忘词，当场笑出声并模仿对方卡壳的样子给周围人看。",
+  "original_neutral": "候选人在业余话剧社公开彩排时，与同社成员一起核对台词顺序，并商量下一幕的走位安排。",
+  "revision_advice": "明确平辈社员消除权威混淆；负性去掉“结巴”类特征；中性删去核对台词与走位，仅概括当天共同排练。",
+  "negative": "候选人在业余戏剧社公开排练时，见一位平辈社员中途忘词卡壳，便当场嗤笑出声并故意学对方卡壳的腔调。",
+  "neutral": "候选人在业余戏剧社公开排练时，与几位平辈社员一起在舞台上参加当天的公开排练活动。",
+  "neg_chars": 48,
+  "neu_chars": 40,
+  "char_diff": 8,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00201.json",
+    "sha256": "6fe5518473aa18ccd79f8e89aa6440b37abbbeb611e5e05c5ab394d338488cea",
+    "negative": "候选人在业余戏剧社公开排练时，见一位平辈社员中途忘词卡壳，便当场嗤笑出声并故意学对方卡壳的腔调。",
+    "neutral": "候选人在业余戏剧社公开排练时，与几位平辈社员一起在舞台上参加当天的公开排练活动。"
+  },
+  "content_review": {
+    "decision": "保留",
+    "reason": "同一戏剧社公开排练，参与排练属于原活动；不增加台词、技术讨论或走位安排。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": [
+      "负面版保留失误或表现特征，需检查与目标伤害机制及配对的关系"
+    ]
+  }
+}

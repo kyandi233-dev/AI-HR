@@ -4,6 +4,7 @@ import {Workbook, SpreadsheetFile} from '@oai/artifact-tool';
 
 const [input, outDir] = process.argv.slice(2);
 const payload = JSON.parse(await fs.readFile(input, 'utf8'));
+const isNumericV2 = payload.scale_version === 'numeric_v2';
 const BLUE = '#234E70', TEXT = '#243746', YELLOW = '#FFF2CC';
 const font = {name: 'Microsoft YaHei', size: 11, color: TEXT};
 function col(n) { let s=''; while(n) { n--; s=String.fromCharCode(65+n%26)+s; n=Math.floor(n/26); } return s; }
@@ -32,14 +33,17 @@ function title(s, text, note) {
   s.getRange('A1').format.rowHeight=30;
   s.getRange('A3').values=[[note]];
   s.getRange('A3').format.font={...font,size:10,color:'#526777'};
-  s.getRange('A3').format.rowHeight=24;
+  s.getRange('A3').format.rowHeight=26;
 }
 function standards(w) {
   const s=w.worksheets.add('定义与标准');
   const p=payload.protocol;
   const rows=Object.values(p.foundations).map(x=>[x.label,x.definition,x.author_operationalization,x.project_adaptation]);
   table(s,['主题','文献定义','MFV作者操作化与编写边界','本研究的迁移要求'],rows,[20,46,80,70],'FoundationStandards');
-  title(s,'定义与审查标准','质量评分1=很差、7=很好；道德效价1=非常不道德、4=中性、7=非常道德。');
+  const scaleNote = isNumericV2
+    ? '1–7分：可理解/自然/配对(1很差–7很好)，效价(1最负/4中性/7最正)｜主题混淆(0无/1有)｜专业证据(0无/1有/2要结合岗位)｜结论(0不用/1可用/2修改)'
+    : '质量评分1=很差、7=很好；道德效价1=非常不道德、4=中性、7=非常道德。';
+  title(s,'定义与审查标准',scaleNote);
   s.getRange('A4').values=[['先阅读同行负面版本与中性版本再填写黄色列；待生成任务不可作材料审核结论。']];
   let row=14;
   const sections=[['原作者通用规则',p.author_general_rules],['本研究配对规则',p.study_rules],
@@ -75,13 +79,16 @@ for(let index=0;index<payload.specs.length;index++){
   const spec=payload.specs[index],w=Workbook.create();
   const s=w.worksheets.add(spec.kind==='master'?'材料汇总':'材料审核');
   const widths=spec.headers.map(h=>({'材料编号':24,'道德主题':20,'来源方式':15,'MFV编号':13,'原条目推荐':15,
-    '生成状态':15,'负面版本':46,'中性版本':46,'调用输入':18,'生成备注':48,'问题说明':48,'决策备注':48,'材料版本':22,
-    '主要主题':24,'明显专业证据':23,'审核结论':18,'审核日期':17,'最终是否纳入':20}[h]??15));
+    '生成状态':15,'负面版本':46,'中性版本':46,'调用输入':18,'输入或修订记录':20,'生成备注':48,'问题说明':48,'决策备注':48,'材料版本':22,
+    '主要主题':24,'明显专业证据':23,'主题混淆':15,'专业证据':15,'审核结论':16,'审核日期':17,'最终是否纳入':18}[h]??15));
   const rows=spec.rows.map(row=>row.map(v=>v&&typeof v==='object'&&v.date?new Date(v.date):v));
   const last=table(s,spec.headers,rows,widths,'MoralityReview');
-  title(s,spec.title,'黄色列为人工填写；只审查已生成正文。此文件可刷新，按材料编号与版本保留意见。');
-  s.getRange('A4').values=[['未调用模型时正文字段为空；总表导入'+payload.reviewers.length+'名成员意见，最终是否纳入由研究者填写。']];
-  s.getRange('A2').values=[['计划任务']];s.getRange('B2').values=[[rows.length]];
+  const sheetNote = isNumericV2
+    ? '黄色列人工填写：1–7分[质量1差–7好；效价1最负/4中/7最正]｜主题混淆[0无/1有(说明填何维度)]｜专业证据[0无/1有/2要结合岗位]｜结论[0不用/1可用/2修改]'
+    : '黄色列为人工填写；只审查已生成正文。此文件可刷新，按材料编号与版本保留意见。';
+  title(s,spec.title,sheetNote);
+  s.getRange('A4').values=[['CARE修订批次'+(payload.config.review_supplement_batches??[]).join('、')+'；生成任务批次'+payload.run_id+'。只评价已有正文，未生成任务保持空白。']];
+  s.getRange('A2').values=[['材料条目']];s.getRange('B2').values=[[rows.length]];
   const statusCol=col(spec.headers.indexOf('生成状态')+1);
   s.getRange('D2').values=[['已生成正文']];s.getRange('E2').formulas=[[`=COUNTIFS(${statusCol}6:${statusCol}${last},"已生成")`]];
   s.getRange('G2').values=[['待生成']];s.getRange('H2').formulas=[[`=COUNTIFS(${statusCol}6:${statusCol}${last},"待生成")`]];
@@ -89,10 +96,15 @@ for(let index=0;index<payload.specs.length;index++){
     const h=spec.headers[i],letter=col(i+1),r=s.getRange(`${letter}6:${letter}${last}`);
     if(spec.manual.includes(h))r.format.fill=YELLOW;
     if(['可理解性','自然性','负面效价','中性效价','配对合理性'].includes(h))s.dataValidations.add({range:`${letter}6:${letter}${last}`,rule:{type:'whole',operator:'between',formula1:1,formula2:7}});
-    if(h==='主要主题')r.dataValidation={rule:{type:'list',values:['关怀/伤害','公平/欺骗','忠诚/背叛','权威/颠覆','神圣/纯洁','自由/压迫','无明显道德主题','多主题难区分']}};
-    if(h==='明显专业证据')r.dataValidation={rule:{type:'list',values:['未见明显证据','有','待结合岗位']}};
-    if(h==='审核结论')r.dataValidation={rule:{type:'list',values:['可用','需修改','不采用']}};
-    if(h==='最终是否纳入')r.dataValidation={rule:{type:'list',values:['纳入','修改后复审','不纳入']}};
+    if(isNumericV2){
+      if(h==='主题混淆')s.dataValidations.add({range:`${letter}6:${letter}${last}`,rule:{type:'whole',operator:'between',formula1:0,formula2:1}});
+      if(h==='专业证据'||h==='审核结论'||h==='最终是否纳入')s.dataValidations.add({range:`${letter}6:${letter}${last}`,rule:{type:'whole',operator:'between',formula1:0,formula2:2}});
+    }else{
+      if(h==='主要主题')r.dataValidation={rule:{type:'list',values:['关怀/伤害','公平/欺骗','忠诚/背叛','权威/颠覆','神圣/纯洁','自由/压迫','无明显道德主题','多主题难区分']}};
+      if(h==='明显专业证据')r.dataValidation={rule:{type:'list',values:['未见明显证据','有','待结合岗位']}};
+      if(h==='审核结论')r.dataValidation={rule:{type:'list',values:['可用','需修改','不采用']}};
+      if(h==='最终是否纳入')r.dataValidation={rule:{type:'list',values:['纳入','修改后复审','不纳入']}};
+    }
     if(h==='审核日期')r.setNumberFormat('yyyy-mm-dd');
   }
   for(const link of spec.links)s.getRange(link.cell).format.font={...font,color:'#0563C1',underline:'single'};

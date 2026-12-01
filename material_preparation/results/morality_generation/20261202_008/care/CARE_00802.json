@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_00802",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 8,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 6.5,
+    "pairing_mean": 5.25,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.5,
+    "valence_diff_mean": 2.5,
+    "neutral_dev_mean": 0.5,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[gsc] 中性版本招呼别人分享点心有点关怀\n[lkx] 中性材料中的行为的宜人性略高"
+  },
+  "original_negative": "候选人与几名朋友结伴徒步途中休息时，当众说另一位同行者身材太胖，不配和大家一起拍照留念。",
+  "original_neutral": "候选人与几名朋友结伴徒步途中休息时，招呼另一位同行者一起坐下来，边吃自带点心边聊沿途看到的风景。",
+  "revision_advice": "中性删去招呼与分享点心的宜人动作，只概括停下合影这一共同活动。",
+  "negative": "候选人与几位朋友郊游途中停下合影时，当众嫌弃一位同行者体型太胖占地方，催促其站到镜头外别影响画面。",
+  "neutral": "候选人与几位朋友郊游途中停下合影时，与同行者一起站在景点前面向镜头拍摄集体照。",
+  "neg_chars": 49,
+  "neu_chars": 39,
+  "char_diff": 10,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00802.json",
+    "sha256": "e362d01b8a7528a547960c16265dadcf3ed061ae4f10f0ce284fb57ac2b0114e",
+    "negative": "候选人与几位朋友郊游途中停下合影时，当众嫌弃一位同行者体型太胖占地方，催促其站到镜头外别影响画面。",
+    "neutral": "候选人与几位朋友郊游途中停下合影时，与同行者一起站在景点前面向镜头拍摄集体照。"
+  },
+  "content_review": {
+    "decision": "保留",
+    "reason": "站在镜头前拍集体照直接概括原合影，不能把拍照动作本身误判为补充信息。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

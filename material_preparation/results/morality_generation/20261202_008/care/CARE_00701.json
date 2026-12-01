@@ -1,0 +1,48 @@
+{
+  "pair_id": "CARE_00701",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 7,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 1,
+    "reject_votes": 1,
+    "comprehensibility_mean": 6.25,
+    "naturalness_mean": 5.25,
+    "pairing_mean": 6.0,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 2.0,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lkx] 1、头型怎么能模仿呢？2、去掉“随后转身和别人说话”这后半句话"
+  },
+  "original_negative": "候选人在社区活动室遇见因治疗而剃光头的邻居时，当面模仿其头型并低声窃笑，随后转身与旁人说笑。",
+  "original_neutral": "候选人在社区活动室遇见因治疗而剃光头的邻居时，点头打过招呼，随后与旁人就近期活动安排聊了几句。",
+  "revision_advice": "负性去掉“化疗剃光头”特殊标签，改为当面盯着发型窃笑并开低俗玩笑；中性只概括活动室共同休息。",
+  "negative": "候选人在小区活动室遇见一位同龄邻居时，当面盯着对方的发型窃笑，并拿对方的外貌开起低俗玩笑。",
+  "neutral": "候选人在小区活动室遇见一位同龄邻居时，与对方一同留在活动室内，进行日常交谈。",
+  "neg_chars": 45,
+  "neu_chars": 38,
+  "char_diff": 7,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00701.json",
+    "sha256": "71efa8b6c8362a76fb1ba45f086e5ea17812b6439d5321123c3d1d5bd74908f0",
+    "negative": "候选人在小区活动室遇见一位同龄邻居时，当面盯着对方的发型窃笑，并拿对方的外貌开起低俗玩笑。",
+    "neutral": "候选人在小区活动室遇见一位同龄邻居时，与对方一起在活动室里休息并进行日常交谈。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "以原有“遇见邻居”概括当面交谈，不额外指定正在休息。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": []
+  }
+}

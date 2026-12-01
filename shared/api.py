@@ -6,14 +6,18 @@ from types import SimpleNamespace
 def assemble_stream(chunks):
     content=''.join(choice.get('delta',{}).get('content') or ''
                     for chunk in chunks for choice in chunk.get('choices',[]) if choice.get('index',0)==0)
+    reasoning=''.join(choice.get('delta',{}).get('reasoning_content') or ''
+                      for chunk in chunks for choice in chunk.get('choices',[]) if choice.get('index',0)==0)
     finishes=[choice['finish_reason'] for chunk in chunks for choice in chunk.get('choices',[])
               if choice.get('index',0)==0 and choice.get('finish_reason')]
     last=chunks[-1] if chunks else {}
     usage=next((chunk['usage'] for chunk in reversed(chunks) if chunk.get('usage')),None)
+    msg={'role':'assistant','content':content}
+    if reasoning: msg['reasoning_content']=reasoning
     raw={'id':last.get('id'),'model':last.get('model'),'system_fingerprint':last.get('system_fingerprint'),
          'usage':usage,'response_assembled_from_stream':True,'stream_chunks':chunks,
          'choices':[{'index':0,'finish_reason':finishes[-1] if finishes else None,
-                     'message':{'role':'assistant','content':content}}]}
+                     'message':msg}]}
     return SimpleNamespace(id=raw['id'],model=raw['model'],system_fingerprint=raw['system_fingerprint'],
                            choices=[SimpleNamespace(finish_reason=raw['choices'][0]['finish_reason'],
                                                     message=SimpleNamespace(content=content))],

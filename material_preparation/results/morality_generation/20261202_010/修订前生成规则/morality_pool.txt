@@ -1,0 +1,29 @@
+请编写一组候选人工作之外的日常行为材料（含负面道德版与活动概括式中性版）。本次对话独立生成单一编号材料。
+
+【任务信息】
+- 材料编号：{pair_id}
+- 目标道德基础代码：{foundation}
+- 生成方式与迁移要求：{generation_route}
+
+【概念定义与原作者MFV编写规则】
+{foundation_rules}
+{author_rules}
+
+【本研究配对构造与控制规范】
+{study_rules}
+
+【来源条目或新编方向】
+{source_material}
+
+【不适配（not_adaptable）判定标准（六类道德维度通用）】
+出现以下任一情形时，将 status 设为 "not_adaptable"，negative 与 neutral 留空字符串，并在 rejection_reason 中写明具体原因：
+1. 原条目的核心违规机制高度依赖职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，温和迁移为普通成年人的工作外日常事件后会丧失目标道德基础的核心特征，或不符合公开社媒动态与熟人访谈的自然获知逻辑。
+2. 该场景无法在不借助特殊身份标签（如残疾、疾病、伤痕）的情况下让违规性成立，或其情境下的共同活动一旦概括出来就必然带有善举或失当色彩，无法写出道德与能力双重4分的平淡中性版。
+
+【格式参考（仅示意写法：负面版用无特征身份词指代对方，违规性由候选人言行体现；中性版只概括同一情境下的共同活动，不加任何补充细节；请勿沿用桌游情节）】
+- negative：候选人在周末参加朋友组织的桌游聚会时，趁同桌朋友不注意把桌中央的计分筹码悄悄拨进自己堆里。
+- neutral：候选人在周末参加朋友组织的桌游聚会时，与同桌朋友围坐桌边轮流摸牌进行游戏对局。
+
+【输出格式】
+若存在轻微边界风险填入 review_flags；涉及的次要基础代码（限 care、fairness、loyalty、authority、sanctity、liberty）填入 other_foundations。只输出 JSON 对象，不输出 Markdown 代码块或额外文字：
+{{"pair_id":"{pair_id}","foundation":"{foundation}","status":"generated或not_adaptable","scene_summary":"两版共享的时间场所与在场人物角色简述","negative":"负面版本正文（不适配时留空字符串）","neutral":"仅概括同一情境共同活动的中性版本正文（不适配时留空字符串）","dominant_violation":"用客观事实说明负面版触发单一目标道德基础的机制","adaptation_note":"说明相对原条目保留与替换的要素，或新编构思依据","neutral_rationale":"说明中性版概括的是哪项共同活动、未加入任何补充细节，并同时保持道德4分与能力4分","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空字符串"}}

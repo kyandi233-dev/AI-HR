@@ -1,0 +1,51 @@
+{
+  "pair_id": "CARE_03202",
+  "foundation": "care",
+  "selection_type": "平衡补录",
+  "harm_subcategory": "人的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 32,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 1,
+    "reject_votes": 1,
+    "comprehensibility_mean": 6.25,
+    "naturalness_mean": 5.75,
+    "pairing_mean": 4.75,
+    "negative_valence_mean": 2.5,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.5,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[gsc] 情境匹配问题，负性版本又生气又笑怪怪的\n[lxy] 场景差异，取笑的重复过多。"
+  },
+  "original_negative": "候选人在社区合唱团排练休息时，因同伴唱错旋律而用力拍打其手臂并连声取笑。",
+  "original_neutral": "候选人在社区合唱团排练休息时，与同伴一起翻看乐谱并讨论下一段旋律的唱法。",
+  "revision_advice": "【平衡补录·人的身体伤害】去掉“连声取笑”的违和感；中性只概括排练休息。",
+  "negative": "候选人在业余合唱团休息间隙，因身旁团员转身时碰倒了自己的水杯，便恼火地猛推其肩膀并掐拧手臂。",
+  "neutral": "候选人在业余合唱团休息间隙，与身旁几位团员一同留在排练的地方休息，并进行日常交谈。",
+  "neg_chars": 46,
+  "neu_chars": 41,
+  "char_diff": 5,
+  "source_revision": {
+    "run_id": "20261201_005",
+    "file": "material_preparation/results/morality_generation/20261201_005/care/CARE_03202.json",
+    "sha256": "f89e3a7574f3001b1b34acb5cf2589e8bfeee90a4d8b96c573cff6df68a1ea19",
+    "negative": "候选人在业余合唱团休息间隙，因身旁团员转身时碰倒了自己的水杯，便恼火地猛推其肩膀并掐拧手臂。",
+    "neutral": "候选人在业余合唱团休息间隙，与身旁几位同龄团员一起坐在排练厅里休息并进行日常交谈。"
+  },
+  "content_review": {
+    "decision": "局部修改",
+    "reason": "删去负面版未交代的“同龄”，不额外规定具体座位安排。",
+    "scope": "活动概括、补充信息、场景阶段、≤10字；不替代人类效价与能力评价",
+    "human_review_status": "待复评",
+    "remaining_flags": [
+      "同队／社团身份可能带来忠诚线索，需独立评价，尚未据此删改关系",
+      "负面版有诱因／对方先前动作，仍需评价是否削弱违规感"
+    ]
+  }
+}

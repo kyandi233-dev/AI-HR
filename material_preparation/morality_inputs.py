@@ -22,6 +22,14 @@ def load_inputs(config_path=None):
         value = config[name]
         if type(value) is not int or not 0 <= value <= (99 if name == 'variants_per_mfv' else 999):
             raise ValueError(name + '必须是范围内的整数')
+    target_per = config.get('target_per_foundation')
+    if target_per is not None and (type(target_per) is not int or not 1 <= target_per <= 999):
+        raise ValueError('target_per_foundation必须是范围内的正整数')
+    active = config.get('active_foundations')
+    if active is not None:
+        if (not isinstance(active, list) or not active
+                or any(f not in c.FOUNDATIONS for f in active) or len(set(active)) != len(active)):
+            raise ValueError('active_foundations必须为不重复的有效维度列表')
     if type(config['include_nonrecommended']) is not bool:
         raise ValueError('include_nonrecommended必须为布尔值')
     if set(protocol['foundations']) != set(c.FOUNDATIONS):
@@ -34,31 +42,67 @@ def load_inputs(config_path=None):
 
 
 def build_specs(config, protocol, catalog):
+    active = config.get('active_foundations') or list(c.FOUNDATIONS)
+    target_per = config.get('target_per_foundation')
     specs = []
-    for item in catalog['items']:
-        if not item['use_as_seed']:
-            continue  # Original non-moral norm controls remain in the source catalog.
-        if not item['recommended'] and not config['include_nonrecommended']:
-            continue
-        for variant in range(1, config['variants_per_mfv'] + 1):
-            number = item['library_item_number'] * 100 + variant
-            route = (
-                '改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。'
-                if variant == 1 else
-                f'改编变体{variant}（跨场域迁移）：保留原条目的核心违规机制，但不得沿用原条目的具体活动与场所，必须切换到另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游）。'
-            )
-            specs.append({'pair_id': f"{item['foundation'].upper()}_{number:05}",
-                          'foundation': item['foundation'], 'source_kind': 'mfv_adaptation',
-                          'source_id': item['source_id'], 'variant': variant, 'source': item,
-                          'route': route})
-    for foundation in c.FOUNDATIONS:
+    for foundation in active:
+        f_specs = []
+        f_items = [
+            item for item in catalog['items']
+            if item['use_as_seed'] and item['foundation'] == foundation
+            and (item['recommended'] or config['include_nonrecommended'])
+        ]
+        if target_per is not None:
+            # Keep recommended items first if capping is ever needed
+            f_items_ordered = sorted(f_items, key=lambda x: (not x['recommended'], x['library_item_number']))
+        else:
+            f_items_ordered = f_items
+
+        for item in f_items_ordered:
+            for variant in range(1, config['variants_per_mfv'] + 1):
+                number = item['library_item_number'] * 100 + variant
+                route = (
+                    '改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。'
+                    if variant == 1 else
+                    f'改编变体{variant}（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。'
+                )
+                f_specs.append({
+                    'pair_id': f"{foundation.upper()}_{number:05}",
+                    'foundation': foundation,
+                    'source_kind': 'mfv_adaptation',
+                    'source_id': item['source_id'],
+                    'variant': variant,
+                    'source': item,
+                    'route': route,
+                })
+        if target_per is not None and len(f_specs) > target_per:
+            f_specs = sorted(f_specs[:target_per], key=lambda x: x['pair_id'])
+        else:
+            f_specs.sort(key=lambda x: x['pair_id'])
+
+        novel_count = (max(0, target_per - len(f_specs))
+                       if target_per is not None else config['novel_per_foundation'])
         axes = protocol['foundations'][foundation]['novel_axes']
-        for index in range(config['novel_per_foundation']):
-            specs.append({'pair_id': f'{foundation.upper()}_{90001 + index:05}',
-                          'foundation': foundation, 'source_kind': 'principle_extension',
-                          'source_id': None, 'variant': index + 1, 'source': None,
-                          'axis': axes[index % len(axes)],
-                          'route': f'规则新编（第{index + 1}项）：围绕指定场景方向，独立构造一件成年候选人的日常私人事件。'})
+        for index in range(novel_count):
+            cycle = index // len(axes) + 1
+            axis = axes[index % len(axes)]
+            scene_hint = (
+                '优先选用室内聚会、邻里日常或社区场馆等生活场景。'
+                if cycle == 1 else
+                f'第{cycle}轮扩展变体：围绕该方向切换至户外休闲、商业消费或出游旅途等不同具体场景载体。'
+            )
+            f_specs.append({
+                'pair_id': f'{foundation.upper()}_{90001 + index:05}',
+                'foundation': foundation,
+                'source_kind': 'principle_extension',
+                'source_id': None,
+                'variant': index + 1,
+                'source': None,
+                'axis': axis,
+                'route': f'规则新编（第{index + 1}项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。{scene_hint}',
+            })
+        specs.extend(f_specs)
+
     if not specs or len({x['pair_id'] for x in specs}) != len(specs):
         raise ValueError('生成任务为空或编号重复')
     return specs
@@ -124,3 +168,10 @@ def validate_generated(parsed, task):
             raise ValueError('生成材料缺少非空字段：' + key)
     if re.sub(r'\s+', '', parsed['neutral']) == re.sub(r'\s+', '', parsed['negative']):
         raise ValueError('中性和负面正文完全相同')
+    if task['metadata'].get('generation_protocol') == 'morality_pool_v6_condition_features':
+        negative = re.sub(r'\s+', '', parsed['negative'])
+        neutral = re.sub(r'\s+', '', parsed['neutral'])
+        char_diff = abs(len(negative) - len(neutral))
+        han_diff = abs(len(re.findall(r'[\u4e00-\u9fff]', negative)) - len(re.findall(r'[\u4e00-\u9fff]', neutral)))
+        if char_diff > 5 or han_diff > 5:
+            raise ValueError(f'负性与中性字数差须≤5：含标点{char_diff}，纯汉字{han_diff}')
