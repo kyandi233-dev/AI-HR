@@ -1005,13 +1005,13 @@ def run(argv=None):
     parser.add_argument(
         '--output',
         type=Path,
-        default=c.ROOT / 'material_preparation/review/第一轮材料评审综合汇总.xlsx',
+        default=c.ROOT / 'material_preparation/review/第一轮汇总/第一轮材料评审综合汇总.xlsx',
         help='输出的综合评审 Excel 路径',
     )
     parser.add_argument(
         '--report',
         type=Path,
-        default=c.ROOT / 'material_preparation/review/第一轮评审共性问题与修改建议.md',
+        default=c.ROOT / 'material_preparation/review/第一轮汇总/第一轮评审共性问题与修改建议.md',
         help='输出的共性问题与修改建议 Markdown 简报路径',
     )
     args = parser.parse_args(argv)

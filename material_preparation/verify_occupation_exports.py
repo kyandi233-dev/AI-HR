@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 from openpyxl import load_workbook
 from shared import common as c
+from material_preparation.review_support.paths import review_record
 from material_preparation.onet_data import read_registry, source_folder, source_identity, digest
 from material_preparation.occupation_review_layout import HEADERS, occupation_workbook, summary_rows, workbook_jump_formula
 
@@ -35,7 +36,7 @@ def verify_archived_inputs(manifest,strict_templates=False):
 
 
 def verify(path,strict_templates=False):
-    manifest = c.load_json(path.parent/'export_manifest.json')
+    manifest = c.load_json(review_record(path.parent,'export_manifest.json'))
     changes=verify_archived_inputs(manifest,strict_templates)
     if changes:print('生成模板相对旧导出已有新版本：',len(changes),'项；原始来源仍严格校验，各次实际提示词以input记录为准。')
     registry = read_registry()
@@ -51,7 +52,7 @@ def verify(path,strict_templates=False):
         previous = {row[headers.index('O*NET Code')]:dict(zip(headers,row)) for row in values[1:]}
         if modern:
             from material_preparation.review_material_links import model,validate
-            state=c.load_json(path.parent/'review_navigation_manifest.json')
+            state=c.load_json(review_record(path.parent,'review_navigation_manifest.json'))
             payload=model(path,state['run_id'],state['jd_run_id']);validate(path,payload)
             expected=payload['rows']
         else:expected, _ = summary_rows(registry, previous, headers[len(HEADERS):])

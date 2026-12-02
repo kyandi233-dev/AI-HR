@@ -2,11 +2,12 @@
 if __name__ == '__main__' and not __package__:
     import sys
     from pathlib import Path
-    sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+    sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 
 import argparse
 from pathlib import Path
 from shared import common as c
+from material_preparation.review_support.paths import review_record
 from material_preparation.onet_data import read_registry,source_folder
 
 LEGACY_CSV = {'模块目录.csv','条目明细.csv','页面链接.csv','原文段落.csv','职业汇总.csv','Tasks.csv'}
@@ -47,9 +48,9 @@ def cleanup(execute=False):
             empty_dirs.append(backup)
     current_manifest = review/'review_layout_manifest.json'
     if current_manifest.exists():
-        if (review/'export_manifest.json').exists():
-            deletes.append(review/'export_manifest.json')
-        moves.append((current_manifest,review/'export_manifest.json'))
+        if (review_record(review,'export_manifest.json')).exists():
+            deletes.append(review_record(review,'export_manifest.json'))
+        moves.append((current_manifest,review_record(review,'export_manifest.json')))
     # Every final absolute target is checked before any deletion/move; no recursive operations.
     for path in deletes+empty_dirs+[p for pair in moves for p in pair]:
         path.resolve().relative_to(prep)

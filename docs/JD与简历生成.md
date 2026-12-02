@@ -1,5 +1,7 @@
 # JD 与简历生成
 
+2026-12-02补充：本文后续规则描述旧的通用生产流程；当前软件开发013手工修订样板采用3年门槛、4条职责与4条要求、同档40／16个月且无毕业空档。新版[JD及简历候选提示词](../material_preparation/prompts/candidates/README.md)已单列待审，未替换生产模板和履历配置。其中中等两段／低水平一段为新增方案，尚未用于改写013正文。审核入口见[材料审核说明](../material_preparation/review/README.md)。
+
 本文档规定岗位说明（JD）与候选人简历的来源输入、提示词规范、**简历能力水平操控条件（简历操作）**、程序校验、人工审核与正式导入流程。生成风格与结构化控制参照 Kim 等（ACL 2025）与 PopResume（EMNLP 2026），并与下游实验 3 的评分维度保持严格对应。
 
 ---
@@ -139,13 +141,13 @@
 # 1. 预览 JD 请求（不调用模型）
 .\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task jd --run-id <YYYYMMDD_累计编号>
 
-# 2. 执行 JD 生成（若已有旧版草稿，须先用 remove_jd_drafts.py 归档清理）
+# 2. 执行 JD 生成（若已有旧版草稿，须先用 maintenance/remove_jd_drafts.py 归档清理）
 .\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task jd --run-id <YYYYMMDD_累计编号> --execute --stream --api-timeout 600
 
 # 3. 预览 16 份分级简历请求（可绑定指定 JD 批次，或省略 --jd-run-id 直接使用已批准导入的 JD）
 .\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task resume --levels medium low --count 2 --jd-run-id <对应JD批次号> --run-id <同一配套批次号>
 
-# 4. 执行 16 份简历生成（4 并发独立无状态调用；若已有旧草稿，须先用 archive_resume_drafts.py 归档）
+# 4. 执行 16 份简历生成（4 并发独立无状态调用；若已有旧草稿，须先用 maintenance/archive_resume_drafts.py 归档）
 .\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task resume --levels medium low --count 2 --jd-run-id <对应JD批次号> --run-id <同一配套批次号> --execute --stream --api-timeout 180 --concurrency 4
 ```
 

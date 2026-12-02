@@ -1,5 +1,7 @@
 # 材料准备
 
+日常查找审核文件从[审核入口](review/README.md)开始。`review/`根目录保留职业总入口与CSV，一轮汇总收于`review/第一轮汇总/`，导出清单收于`review/records/`；历史迁移、清理和旧试修工具收于`maintenance/`。移动映射与恢复办法见[材料目录整理](../docs/材料目录整理.md)。
+
 当前二轮道德审核使用 `review/mority_round2/`：
 
 - [CARE 前后对照与二轮复核表](review/mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx)：对应修订批次 `20261202_010`，34条。
@@ -10,6 +12,8 @@
 刷新配套表使用 `python -m material_preparation.sync_care_review`，再运行 `python -m material_preparation.export_morality_review`；两者均不调用模型。
 
 软件开发样板的新版职业审核入口为[软件开发样板审核](review/occupation_round2/软件开发样板审核.xlsx)，对应`occupation_generation/20261201_013`。表内可跳转新版JD、四份简历及修订前后对照，并包含自然性、专业合理性（1–7）、四项专业能力与总体适任性（1–5）、面试推荐概率（0–100）、问题说明及是否保留（1保留、0不保留）；JD行不填写候选人能力、适任性或推荐概率。评分锚点见表内“评分标准”页，原职业审核表仍作为一轮记录保留。
+
+本次新增“操控对照”“提示词与要点”页，可并排核对四份简历的实际操控与JD／简历候选提示词。候选稿位于[prompts/candidates](prompts/candidates/README.md)，未替换当前生成模板及履历配置；其中中等两段／低水平一段为新增待审方案，当前013样板仍两档各两段。道德二轮总表及四份个人表新增“提示词与要点”，链接现行模板、完整拼装示例与规则配置；本轮只需填写最后的审核结论表达是否保留，原有其他列和填写保留。
 
 ## 1. 任务范围
 
@@ -44,7 +48,7 @@
 
 运行`export_individual_reviews.py --execute`刷新四份职业个人表，不加参数只预览；道德四份个人表及道德总表由`export_morality_review.py`刷新，两者均不调用模型。每人只改自己的黄色审核列。程序按材料编号和版本保留意见；已审核材料换版或移除时停止覆盖。职业个人表范围、版本、链接和标题未变时不重写；道德总表刷新时读取四人结论，最终纳入仍由负责人确认。
 
-`review`只存审核表和审核记录；API草稿正文来自drafts，直接修订正文来自对应results批次。已按用户授权删除16份额外排版副本，相关导出、刷新及批准脚本不再创建或加工副本。简历批准时逐字节复制原稿；JD批准时只执行约定的岗位公告边界提取。短横线等格式要求由提示词约束后续生成，已有原始回答不改动。清理脚本为 `cleanup_review_copies.py`，收据记录在 `review/review_copy_cleanup.json`。
+`review`只存审核表和审核记录；API草稿正文来自drafts，直接修订正文来自对应results批次。已按用户授权删除16份额外排版副本，相关导出、刷新及批准脚本不再创建或加工副本。简历批准时逐字节复制原稿；JD批准时只执行约定的岗位公告边界提取。短横线等格式要求由提示词约束后续生成，已有原始回答不改动。清理脚本为 `maintenance/cleanup_review_copies.py`，收据记录在 `review/records/review_copy_cleanup.json`。
 
 个人表的“职业资料”复用总表的 `workbook_jump_formula`，通过 `CELL("filename",A1)` 动态拼接相对于当前工作簿所在目录的本地路径，直接打开目标 `职业资料.xlsx` 的 `Overview!A1`；JD／简历文本使用正斜杠 `/` 相对文件链接；道德汇总表与道德个人表直接在表内并列展示`负面版本`与`中性版本`正文，不另建外部阅读文件。移动仓库或组员 `git clone` 到其他电脑后无需重跑脚本即可直接查看或跳转；如需对旧职业表做局部链接升级，可运行 `export_individual_reviews.py --links-only --execute`，保留现有排版和审核值。
 

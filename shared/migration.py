@@ -31,7 +31,7 @@ def migrate_batch(source):
     if not inputs: return
     from . import material_results as mr
     if old['task'] in mr.KINDS:
-        raise ValueError('材料档案使用 material_preparation/migrate_result_layout.py 迁移，不使用实验旧格式迁移器')
+        raise ValueError('材料档案使用 material_preparation/maintenance/migrate_result_layout.py 迁移，不使用实验旧格式迁移器')
     target=path_for(inputs[0]['request']['task'],old['run_id'])
     if (target/'batch.json').exists():
         if target==source and c.load_json(target/'batch.json').get('historical_import'):

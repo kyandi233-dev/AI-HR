@@ -22,6 +22,8 @@ from material_preparation.morality_inputs import validate_generated
 from material_preparation.run_morality_generation import preview
 from material_preparation.export_individual_reviews import finish_workbook
 from material_preparation.reviewer_config import load_team, reviewer_file
+from material_preparation.review_support.guidance import build_guidance, append_guidance
+from material_preparation.review_support.paths import review_record
 
 FIRST_ROW = 6
 REVIEW_HEADERS = ['材料编号','道德主题','生成状态','负面版本','中性版本','可理解性','自然性','负面效价','中性效价',
@@ -84,7 +86,8 @@ def read_saved(path, manual):
             if version is None and any(value is not None for value in values.values()):
                 raise ValueError('旧审核记录没有版本，停止覆盖')
             result[key] = values
-        if len(book.worksheets) > (3 if manual == MASTER_MANUAL else 2):
+        retained = [s for s in book if s.title != '提示词与要点']
+        if len(retained) > (3 if manual == MASTER_MANUAL else 2):
             raise ValueError('审核文件有额外工作表，停止覆盖')
     finally:
         book.close()
@@ -289,6 +292,7 @@ def validate_workbook(path, spec):
     book = load_workbook(path, data_only=False)
     try:
         expected_sheets = ['材料汇总', 'MFV原条目', '定义与标准'] if spec['kind'] == 'master' else ['材料审核', '定义与标准']
+        expected_sheets.append('提示词与要点')
         if book.sheetnames != expected_sheets:
             raise ValueError('工作表结构不符')
         sheet = book.worksheets[0]
@@ -339,11 +343,13 @@ def run(argv=None):
     process = subprocess.run([str(args.node), str(work / builder.name), str(work / 'inputs.json'), str(work)], capture_output=True, text=True, encoding='utf-8', errors='replace')
     if process.returncode:
         raise ValueError('Excel生成失败：' + process.stderr[-2200:])
+    guide, guide_specs = build_guidance(work / 'guidance', 'morality', args.node, args.node_modules)
     for index, spec in enumerate(write_specs):
         candidate = work / (str(index) + '.xlsx')
         finish_workbook(work / (str(index) + '.authored.xlsx'), candidate, spec)
         from material_preparation.sync_care_review import set_calculation
         set_calculation(candidate)
+        append_guidance(candidate, guide, guide_specs, final_path=spec['review'])
         validate_workbook(candidate, spec)
     for file, sha in before.items():
         path = Path(file)
@@ -365,7 +371,7 @@ def run(argv=None):
                 'catalog_sha256': tasks[0]['metadata']['catalog_sha256'], 'prompt_sha256': tasks[0]['metadata']['prompt_sha256'],
                 'files': [{'path': s['review'], 'sha256': c.sha256(Path(s['review']).read_bytes())} for s in payload['specs']]}
     default_mority = (c.ROOT / 'material_preparation/review/mority').resolve()
-    manifest_path = (target_dir.parent / 'morality_review_manifest.json') if target_dir.resolve() == default_mority else (target_dir / 'morality_review_manifest.json')
+    manifest_path = review_record(target_dir.parent, 'morality_review_manifest.json', write=True) if target_dir.resolve() == default_mority else (target_dir / 'morality_review_manifest.json')
     manifest_path.write_text(c.canonical(manifest) + '\n', encoding='utf-8')
     if args.master_only:
         print('已仅刷新道德材料汇总表；', len(payload['reviewers']), '份个人审核表保持原样未改动。预览：', work)

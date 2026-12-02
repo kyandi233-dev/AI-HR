@@ -5,7 +5,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 from shared import common as c, api
-from material_preparation.revise_care_round1 import build_care_revisions
+from material_preparation.maintenance.revise_care_round1 import build_care_revisions
 from material_preparation.revise_pilot_occupation import validate_all_pilot_materials, RESUMES_SPEC
 from material_preparation.export_morality_review import validate_review, REVIEW_HEADERS_NUMERIC_V2
 

@@ -25,6 +25,7 @@ from material_preparation.review_navigation import xml,encoded,Q
 from material_preparation.reviewer_config import safe_name
 from material_preparation.occupation_review_layout import workbook_jump_formula
 from xml.etree import ElementTree as E
+from material_preparation.review_support.paths import review_record
 from material_preparation.review_navigation import REL
 
 OCCUPATION_HEADERS=['材料编号','职业','O*NET编码','材料类型','材料文件','职业资料',
@@ -263,7 +264,7 @@ def run(argv=None):
     master=args.master.resolve();master_sha=c.sha256(master.read_bytes())
     groups={'occupation':(OCCUPATION_HEADERS,occupation_items(master,config)),
             'mority':(MORITY_HEADERS,morality_items(config))}
-    if (master.parent/'morality_review_manifest.json').exists():
+    if review_record(master.parent,'morality_review_manifest.json').exists():
         groups.pop('mority')  # The source-grounded pool owns these review files; do not overwrite it.
     specs=[];protected={str(master):master_sha,str(args.config.resolve()):c.sha256(args.config.read_bytes())};personal_before={}
     for group,(headers,items) in groups.items():
@@ -291,7 +292,7 @@ def run(argv=None):
             if spec['group']!='occupation' or str(target) in current:continue
             if c.sha256(target.read_bytes())!=personal_before[str(target)]:raise ValueError('个人表已变化，停止覆盖')
             patch_workbook_jumps(target,spec)
-        receipt_path=master.parent/'individual_review_manifest.json'
+        receipt_path=review_record(master.parent,'individual_review_manifest.json',write=True)
         receipt=c.load_json(receipt_path) if receipt_path.exists() else {}
         receipt.update({'updated_utc':c.now(),'workbook_link_style':'master_workbook_jump_formula',
                         'script_sha256':c.sha256(Path(__file__).read_bytes()),
@@ -323,7 +324,7 @@ def run(argv=None):
              'builder_sha256':c.sha256(builder.read_bytes()),'exported_utc':c.now(),'preview_directory':str(work),
              'source_files':protected,'files':[{'path':spec['review'],'sha256':c.sha256(Path(spec['review']).read_bytes()),'rows':len(spec['rows'])}
                                                for spec in specs]}
-    (master.parent/'individual_review_manifest.json').write_text(c.canonical(receipt)+'\n',encoding='utf-8')
+    review_record(master.parent,'individual_review_manifest.json',write=True).write_text(c.canonical(receipt)+'\n',encoding='utf-8')
     print('已生成',len(specs),'份个人审核表；原总表与材料未改动。预览：',work)
     return 0
 

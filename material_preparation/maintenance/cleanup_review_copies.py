@@ -2,13 +2,14 @@
 if __name__=='__main__' and not __package__:
     import sys
     from pathlib import Path
-    sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+    sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 
 import argparse
 import os
 from pathlib import Path
 from openpyxl import load_workbook
 from shared import common as c
+from material_preparation.review_support.paths import review_record
 from material_preparation.review_material_links import run as update_master
 from material_preparation.export_individual_reviews import run as update_individuals
 
@@ -56,19 +57,20 @@ def assert_no_live_copy_links(review):
 def run(argv=None):
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--execute',action='store_true')
     args=parser.parse_args(argv);review=c.ROOT/'material_preparation/review'
-    root=review/'resumes';receipt_path=review/'review_copy_cleanup.json'
+    root=review/'resumes';receipt_path=review_record(review,'review_copy_cleanup.json')
     if not root.exists():
         assert_no_live_copy_links(review);print('review/resumes已不存在；当前审核表不依赖副本。');return 0
     config=c.load_json(c.ROOT/'material_preparation/config/human_review.json')
     if receipt_path.exists():receipt=c.load_json(receipt_path)
     else:
-        navigation=c.load_json(review/'review_navigation_manifest.json')
+        navigation=c.load_json(review_record(review,'review_navigation_manifest.json'))
         files=navigation.get('display_files')
         if not files:raise ValueError('缺少副本生成记录，不能自动删除')
         receipt={'status':'planned','files':[{**item,'raw_sha256':c.sha256(Path(item['raw']).read_bytes())} for item in files]}
     _,items=plan_copies(review,receipt)
     print('将删除已核验的审核副本：',len(items),'份；目标：',root.resolve())
     if not args.execute:print('仅预览，未写入或删除。');return 0
+    receipt_path=review_record(review,'review_copy_cleanup.json',write=True)
     receipt['status']='planned';receipt_path.write_text(c.canonical(receipt)+'\n',encoding='utf-8')
     update_master(['--run-id',config['resume_run_id'],'--jd-run-id',config['jd_run_id'],'--execute','--links-only'])
     update_individuals(['--execute'])

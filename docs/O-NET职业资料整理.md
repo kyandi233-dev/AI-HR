@@ -67,7 +67,7 @@ material_preparation/sources/occupations/Software_Developers_15-1252.00/onet/
 
 每个职业的`职业资料.xlsx`按网页原栏目分sheet，例如Overview、Tasks、Knowledge、Work Styles；表格使用该栏目的原生字段。分数、条目名称和说明分列显示，不将导航按钮当成职业数据。Overview提供原始概述及栏目跳转目录。技术字段、JSON、网页导航和原始链接不再占据人工审核页面，完整HTML和JSON保留不改。
 
-仅保留新版：总表的CSV是`review/职业汇总.csv`，导出记录是`review/export_manifest.json`；每个职业新版栏目CSV位于各自的`onet/csv/`。旧版通用明细CSV、旧导出记录和Excel旧备份已按用户要求删除，不再生成双版本目录。
+仅保留新版：总表的CSV是`review/职业汇总.csv`，导出记录是`review/records/export_manifest.json`；每个职业新版栏目CSV位于各自的`onet/csv/`。旧版通用明细CSV、旧导出记录和Excel旧备份已按用户要求删除，不再生成双版本目录。
 
 总表使用基于 `CELL("filename",A1)` 动态解析本地相对路径的 `HYPERLINK` 公式，打开对应 `职业资料.xlsx` 的 `Overview!A1`，不写死本机盘符，也不使用 `file:///` 及百分号编码；外部文本材料统一使用正斜杠 `/` 相对路径，组员 `git clone` 到任意目录或跨系统均可直接跳转。CSV保存显示文字，不包含跳转功能；请用Excel总表审核。
 
@@ -83,4 +83,4 @@ material_preparation/sources/occupations/Software_Developers_15-1252.00/onet/
 
 离线测试包括：不访问more、原始字节保持、隐藏行和未知栏目保留、声明数量不一致提示、审核记录及自定义列保留、长文本完整分段，以及CR/LF和类似公式的原文字串在Excel中原样读回。
 
-`cleanup_previous_trial.py` 只用于用户明确要求删除的上一轮软件开发试稿。默认预览，`--execute`才删除；仅删除与已保存摘要或API输出完全一致的明确文件。原始O*NET文件、原始API输入输出和其他实验记录保留。如果文件已被修改则停止，不自行删除。
+`maintenance/cleanup_previous_trial.py` 只用于用户明确要求删除的上一轮软件开发试稿。默认预览，`--execute`才删除；仅删除与已保存摘要或API输出完全一致的明确文件。原始O*NET文件、原始API输入输出和其他实验记录保留。如果文件已被修改则停止，不自行删除。

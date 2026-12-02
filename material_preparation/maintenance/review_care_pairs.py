@@ -4,7 +4,7 @@ from __future__ import annotations
 if __name__ == '__main__' and not __package__:
     import sys
     from pathlib import Path
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 import argparse
 import json
@@ -12,7 +12,7 @@ from collections import Counter
 from pathlib import Path
 
 from shared import common as c
-from material_preparation.revise_care_round1 import char_len, sentence_count
+from material_preparation.maintenance.revise_care_round1 import char_len, sentence_count
 
 
 SOURCE_RUN = '20261201_005'

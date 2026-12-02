@@ -10,7 +10,7 @@ import re
 from zipfile import ZipFile
 from openpyxl import load_workbook
 from shared import common as c,material_results as mr
-from material_preparation.migrate_result_layout import verify as verify_history
+from material_preparation.maintenance.migrate_result_layout import verify as verify_history
 
 
 def compare_baseline(archive):

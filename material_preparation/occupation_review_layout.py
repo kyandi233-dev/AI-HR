@@ -12,6 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.utils import get_column_letter
 from shared import common as c
+from material_preparation.review_support.paths import review_record
 from material_preparation.onet_data import digest, read_registry, source_folder, source_identity, write_json
 from material_preparation.export_occupation_review import existing_manual, MANUAL, save_workbook
 
@@ -324,14 +325,14 @@ def run(argv=None):
         current=load_workbook(args.output,read_only=True)
         try:
             if 'JD是否纳入' in [cell.value for cell in next(current['职业汇总'].iter_rows())]:
-                modern=c.load_json(args.output.parent/'review_navigation_manifest.json')
+                modern=c.load_json(review_record(args.output.parent,'review_navigation_manifest.json'))
         finally:current.close()
     registry = read_registry()
     original = snapshot_inputs(registry)
     previous, extra = existing_manual(args.output)
     # Technical columns from the old layout are not custom reviewer columns.
     extra = [key for key in extra if key not in HEADERS]
-    old_manifest_path = args.output.parent/'export_manifest.json'
+    old_manifest_path = review_record(args.output.parent,'export_manifest.json')
     if old_manifest_path.exists():
         old_manifest = c.load_json(old_manifest_path)
         for code, state in old_manifest.get('occupations', {}).items():

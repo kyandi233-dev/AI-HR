@@ -18,6 +18,7 @@ from xml.etree import ElementTree as E
 from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter
 from shared import common as c
+from material_preparation.review_support.paths import review_record
 from shared import material_results as mr
 from shared.batch import validate_run_id
 from material_preparation.review_schema import HEADERS,LINK_COLUMNS,approval_value
@@ -186,8 +187,8 @@ def write_receipt(review,args,payload,work=None):
              'material_source':'drafts_original','workbook_sha256':c.sha256(review.read_bytes()),
              'script_sha256':c.sha256(Path(__file__).read_bytes())}
     if work:receipt['preview_directory']=str(work)
-    (review.parent/'review_navigation_manifest.json').write_text(c.canonical(receipt)+'\n',encoding='utf-8')
-    export=review.parent/'export_manifest.json'
+    review_record(review.parent,'review_navigation_manifest.json',write=True).write_text(c.canonical(receipt)+'\n',encoding='utf-8')
+    export=review_record(review.parent,'export_manifest.json')
     if export.exists():
         state=c.load_json(export);state['workbook_sha256']=receipt['workbook_sha256']
         state['material_source']='drafts_original';state['links_updated_utc']=receipt['updated_utc']
