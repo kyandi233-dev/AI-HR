@@ -7,13 +7,13 @@
 | 工作 | 入口 | 当前状态 |
 |---|---|---|
 | 道德一轮 | [review/morality/round1](review/morality/round1/) | 原始填写与汇总按轮次保留 |
-| 道德二轮 | [care_revision_review.xlsx](review/morality/round2/care_revision_review.xlsx)及同轮moral_<member>.xlsx | 34条CARE；T字数差后为U结论、V问题，修订格浅绿色、原红字保留，无冻结窗口 |
+| 道德二轮 | [moral_lxy.xlsx](review/morality/round2/moral_lxy.xlsx) | 仅保留lxy当前入口；34条CARE，W列care_v3具体修改、X列修改后配对文本；原评价及红字保留，无冻结窗口 |
 | 职业一轮 | [review/occupation/round1](review/occupation/round1/) | 四人独立的JD与简历一轮审核 |
 | 软件开发二轮 | [software_developer_review.xlsx](review/occupation/round2/software_developer_review.xlsx) | 中等与低能力并排，各自评分；WritingRules直接展示撰写规则 |
 | 职业选择与批准 | [occupation_selection.xlsx](review/occupation/occupation_selection.xlsx) | 70个候选职业，当前选择4个；批准列决定后续导入 |
 | 一轮综合汇总 | [review_summary.xlsx](review/round1/review_summary.xlsx)、[review_notes.md](review/round1/review_notes.md) | 保留一轮结果，不移入笼统历史版本 |
 
-道德二轮1可用、0不用，已有2需修改原样保留，各人结果不合并。其余五维度每维度50项、共250项，仅冻结生成输入，尚无正文，不列入本轮34条填写。
+道德二轮1可用、0不用，已有2需修改原样保留，原评价不自动视为v3评价。care_v3只追加在原round2表中，不开round3；暂不需要另外三人评审。其余五维度每维度50项、共250项，仅冻结生成输入，尚无正文，不列入本轮34条填写。
 
 ## Directory roles
 
@@ -33,6 +33,7 @@
 ## Reading links
 
 - 完整提示词统一位于prompts/examples/<foundation>.txt，规则阅读副本为prompts/morality_rules.txt。实际生成仍读取prompts/morality_pool.txt及config/morality_protocol.json，不在两处分别手改。
+- 道德v3待审建议位于prompts/candidates/morality_v3.txt，同一本二轮Excel的“提示词”页列出Word五条批注的对应建议与跳转；尚未替换正式模板和旧版示例。
 - CARE逐条TXT修订记录位于010批次的review_notes/，从表中逐条修改建议打开。
 - JD／简历候选提示词在prompts/candidates/，仍待审。当前软件开发两档仍各两段工作，中等40个月、低水平16个月；候选稿的两段／一段方案尚未用于改写材料。
 - 旧道德评分表导出器、旧CARE同步器识别当前复制布局后停止重导出，避免覆盖结论、问题及标红。

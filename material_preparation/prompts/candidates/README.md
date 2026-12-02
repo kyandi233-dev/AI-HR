@@ -1,4 +1,6 @@
-# 职业材料候选提示词
+# 材料候选提示词
+
+`morality_v3.txt`是依据《问题整理》5条批注与CARE二轮问题拟定的道德配对待审稿：明确人物身份、人数、活动主题与动物对象一致，取消刻意强调平辈／同龄，精简双重中性表述，并同时列明变体1与变体2。未替换`../morality_pool.txt`或`../../config/morality_protocol.json`；原六维度examples仍对应正式旧规则。
 
 2026-12-02待审稿，尚未接入生成程序；现行`../jd.txt`、`../resume.txt`及`../../config/resume_levels.json`保持原样。本目录不是新一轮API生成记录。
 

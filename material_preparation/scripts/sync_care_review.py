@@ -100,6 +100,16 @@ def validate(source, result, records):
 
 def run():
     folder = c.ROOT / 'material_preparation/review/morality/round2'
+    # The active round now contains one reviewer workbook with appended v3 edits.
+    # Never recreate the retired shared workbook or overwrite human annotations.
+    personal = folder / 'moral_lxy.xlsx'
+    if personal.exists():
+        current = load_workbook(personal, read_only=True)
+        protected = current.worksheets[0]['U4'].value == '结论'
+        current.close()
+        if protected:
+            print('本轮仅保留moral_lxy.xlsx；原文、结论、问题、标红及care_v3列受保护，未重导出或重建共享表。')
+            return 0
     target = folder / 'care_revision_review.xlsx'
     if target.exists():
         current = load_workbook(target, read_only=True)

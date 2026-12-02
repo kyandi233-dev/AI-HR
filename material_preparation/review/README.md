@@ -5,8 +5,7 @@
 | 任务 | 位置 |
 |---|---|
 | 道德一轮填写与汇总 | morality/round1/moral_<member>.xlsx及moral_master.xlsx |
-| 道德二轮修订对照 | [care_revision_review.xlsx](morality/round2/care_revision_review.xlsx) |
-| 道德二轮个人填写 | morality/round2/moral_<member>.xlsx |
+| 道德二轮修订与个人填写 | [moral_lxy.xlsx](morality/round2/moral_lxy.xlsx)；当前仅保留此入口 |
 | 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
 | 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
 | 职业选择与批准 | [occupation_selection.xlsx](occupation/occupation_selection.xlsx) |
@@ -14,7 +13,13 @@
 
 ## Morality round2
 
-保留原修订对照列。T字数差后直接为U结论、V问题；1可用、0不用，已有2需修改原样保留。修订格浅绿色、原红字保留，前后对照页不冻结窗口。逐条修改建议打开TXT记录；提示词页链接六维度完整示例与共同规则。
+保留原修订对照列。T字数差后直接为U结论、V问题；1可用、0不用，已有2需修改原样保留。修订格浅绿色、原红字保留，前后对照页不冻结窗口。
+
+不新增round3。care_v3总体新增原则在W1:X3；W列为逐条具体修改及字数核对，X列为修改后的负性／中性配对文本。v3逐条待审，U、V仍是此前版本的评价，不自动转记为v3通过。两版保持人物身份、人数、具体主题及动物对象一致；删去生硬的平辈／同龄限定，负性保留伤害参照，中性不添新信息，两种计数字数差均≤5。
+
+“提示词”页上方仍是正式旧规则的六维度示例，17行起是Word五条批注的v3建议，D19可打开[待审提示词](../prompts/candidates/morality_v3.txt)。生产模板尚未替换。O列TXT仍记录010批次的旧修订，v3逐条说明直接看W列。
+
+本轮暂只由lxy审核，另三人个人表及重复共享汇总表已移除；一轮记录和本轮既有备份保留，不作为当前填写入口。
 
 当前只有34条CARE有修订正文；其他五维度250项尚未生成，不在这里代填结论。复制前文件留在本轮backups/before_column_copy/。
 

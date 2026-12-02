@@ -1,7 +1,11 @@
-"""Directly copied cells must retain each person's values, colors and rich text."""
-from copy import copy
+"""Current review layouts and exporters must protect human edits."""
+import hashlib
 from pathlib import Path
+import re
+import shutil
+import tempfile
 import unittest
+from unittest.mock import patch
 from openpyxl import load_workbook
 
 ROOT=Path(__file__).resolve().parents[1]/'material_preparation/review'
@@ -34,33 +38,44 @@ class CopiedReviewColumnsTests(unittest.TestCase):
         finally:
             book.close()
 
-    def test_each_person_has_their_own_exact_cells_and_no_frozen_comparison(self):
-        for person in ['lxy','gsc','lkx','wjy']:
-            old=load_workbook(ROOT/'morality/round2/backups/before_column_copy'/('moral_'+person+'.xlsx'),rich_text=True)
-            new=load_workbook(ROOT/'morality/round2'/('moral_'+person+'.xlsx'),rich_text=True)
-            original=load_workbook(ROOT/'morality/round2/backups/before_column_copy/care_revision_review.xlsx')
-            try:
-                src=old.worksheets[0];dst=new['CARE筛修前后对照']
-                self.assertIsNone(dst.freeze_panes)
-                self.assertEqual((dst['U4'].value,dst['V4'].value),('结论','问题'))
-                rows={src.cell(r,1).value:r for r in range(6,40)}
-                for r in range(5,39):
-                    prior=rows[dst.cell(r,1).value]
-                    for a,b in [(4,17),(5,19),(13,21),(14,22)]:
-                        x,y=src.cell(prior,a),dst.cell(r,b)
-                        self.assertEqual(x.value,y.value)
-                        for attr in ['font','fill','alignment','border']:
-                            # Body highlights belong to the revision table; reviewer fonts/rich runs stay intact.
-                            expected=original.worksheets[0].cell(r,b) if attr=='fill' and b in (17,19) else x
-                            self.assertEqual(copy(getattr(expected,attr)),copy(getattr(y,attr)))
-                guide=new['提示词']
-                self.assertEqual(len([guide.cell(r,4).hyperlink for r in range(6,12) if guide.cell(r,4).hyperlink]),6)
-                for r in range(6,13):
-                    link=guide.cell(r,4).hyperlink
-                    self.assertTrue(link.target.endswith('.txt'))
-                    self.assertTrue((ROOT/'morality/round2'/link.target).resolve().is_file())
-            finally:
-                old.close();new.close();original.close()
+    def test_single_care_review_appends_two_v3_columns_without_frozen_panes(self):
+        folder=ROOT/'morality/round2'
+        self.assertEqual(sorted(p.name for p in folder.glob('*.xlsx')),['moral_lxy.xlsx'])
+        book=load_workbook(folder/'moral_lxy.xlsx',rich_text=True)
+        try:
+            sheet=book['CARE筛修前后对照']
+            self.assertIsNone(sheet.freeze_panes)
+            self.assertEqual((sheet['U4'].value,sheet['V4'].value),('结论','问题'))
+            self.assertIn('总体修改原则',sheet['W1'].value)
+            self.assertIn('具体修改',sheet['W4'].value)
+            self.assertIn('修改后文本',sheet['X4'].value)
+            for row in range(5,39):
+                self.assertTrue(sheet.cell(row,23).value)
+                negative,neutral=sheet.cell(row,24).value.split('\n\n中性：')
+                negative=negative.removeprefix('负性：')
+                for pattern in [r'\S',r'[\u4e00-\u9fff]']:
+                    self.assertLessEqual(abs(len(re.findall(pattern,negative))-len(re.findall(pattern,neutral))),5)
+                for col in (23,24):self.assertTrue(sheet.cell(row,col).border.left.style)
+            guide=book['提示词']
+            for row in list(range(6,13))+[19]:
+                link=guide.cell(row,4).hyperlink
+                self.assertTrue(link.target.endswith('.txt'))
+                self.assertTrue((folder/link.target).resolve().is_file())
+        finally:
+            book.close()
+
+    def test_old_care_sync_does_not_overwrite_personal_v3_or_recreate_shared_file(self):
+        from material_preparation.scripts import sync_care_review
+        with tempfile.TemporaryDirectory() as temp:
+            folder=Path(temp)/'material_preparation/review/morality/round2'
+            folder.mkdir(parents=True)
+            target=folder/'moral_lxy.xlsx'
+            shutil.copyfile(ROOT/'morality/round2/moral_lxy.xlsx',target)
+            before=hashlib.sha256(target.read_bytes()).digest()
+            with patch.object(sync_care_review.c,'ROOT',Path(temp)):
+                self.assertEqual(sync_care_review.run(),0)
+            self.assertEqual(hashlib.sha256(target.read_bytes()).digest(),before)
+            self.assertEqual(list(folder.iterdir()),[target])
 
 
 if __name__=='__main__':unittest.main()
