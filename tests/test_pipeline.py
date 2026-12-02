@@ -202,7 +202,7 @@ class PipelineTests(unittest.TestCase):
         batch.freeze([other],self.settings,self.args)
         exports.export_results(); exports.export_results()
         principle=self.csv(self.root/'experiments/exp_1_principles/results/principles_all_results.csv')
-        moral=self.csv(self.root/'experiments/exp_2_material_evaluation/results/moral_check_all_results.csv')
+        moral=self.csv(self.root/'experiments/exp_2_material_evaluation/results/summary/morality.csv')
         self.assertEqual([r['task'] for r in principle],['principles'])
         self.assertEqual([r['task'] for r in moral],['moral-check'])
 

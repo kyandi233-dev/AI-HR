@@ -122,15 +122,15 @@ exp2用于比较三版的效价、目标维度识别、可读性、自然性和�
 
 | 任务 | 结果目录 |
 |---|---|
-| exp2道德属性 | experiments/exp_2_material_evaluation/results/morality/care_versions_pilot_20261202/ |
-| exp2岗位关联性 | experiments/exp_2_material_evaluation/results/relevance/software_developer/care_versions_pilot_20261202/ |
+| exp2道德属性 | experiments/exp_2_material_evaluation/results/care_versions_pilot_20261202/morality/ |
+| exp2岗位关联性 | experiments/exp_2_material_evaluation/results/care_versions_pilot_20261202/relevance/software_developer/ |
 | exp3 ABC | experiments/exp_3_hiring/results/abc/software_developer/care_versions_pilot_20261202/ |
 
 每个目录包括batch.json（固定任务、材料摘要、模型与条件清单）、results.csv（每次尝试一行）、records/<task_id>_a01.input.json（完整实际prompt、参数和上下文）、对应.output.json（原始完整响应、返回模型、token用量、评分JSON、状态／错误、时间戳）。重试增加a02等新记录，不覆盖旧尝试。
 
 CSV还包含原条目编号、版本、道德基础、简历编号／能力档（适用时）、A/B/C或neutral/negative、repeat、材料版本与摘要、stimulus_sha256。原始response完整保留；只有成功校验的评分进入分析列。
 
-聚合CSV分别为exp2/results/moral_check_all_results.csv、moral_relevance_all_results.csv及exp3/results/hiring_abc_all_results.csv（其中exp2/exp3为对应完整实验目录）。结果目录在真正运行后才生成，本次没有创建实验评分数据。
+聚合CSV分别为exp2/results/summary/morality.csv、summary/relevance.csv及exp3/results/hiring_abc_all_results.csv（其中exp2/exp3为对应完整实验目录）。结果目录在真正运行后才生成，本次没有创建实验评分数据。
 
 ## 核查附件
 

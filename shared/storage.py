@@ -27,6 +27,10 @@ def path_for(task, run_id):
     from . import material_results as mr
     if kind in mr.KINDS:return mr.group_root(task,run_id)
     folder=results_root(kind)
+    if kind in ('moral-check','moral-relevance'):
+        folder=folder/run_id/RESULT_NAMES[kind]
+        if meta.get('occupation'):folder=folder/meta['occupation']
+        return folder
     if kind!='principles': folder=folder/RESULT_NAMES[kind]
     if meta.get('occupation'): folder=folder/meta.get('material_directory',meta['occupation'])
     return folder/run_id

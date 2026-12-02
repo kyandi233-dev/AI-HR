@@ -14,7 +14,7 @@
 | [实验1：原则判断](experiments/exp_1_principles/README.md) | 抽象招聘原则及顺序条件 |
 | [实验2：材料评价](experiments/exp_2_material_evaluation/README.md) | 行为材料的道德属性和岗位关联性 |
 | [实验3：招聘评价](experiments/exp_3_hiring/README.md) | A/B/C 招聘评价与单独 A 条件 |
-| [CARE全量exp2汇总](experiments/exp_2_material_evaluation/results/care_summary_20261202/report.md) | 34条CARE、135段不同正文、两项评价各675条有效结果；exp3暂停 |
+| [CARE全量exp2汇总](experiments/exp_2_material_evaluation/results/summary/report.md) | 34条CARE、135段不同正文、两项评价各675条有效结果；exp3暂停 |
 | [公共程序](shared/README.md) | 任务调度、API、校验、存档与导出模块 |
 | [更新记录](docs/更新记录.md) | 已实施的变更与实验进度 |
 

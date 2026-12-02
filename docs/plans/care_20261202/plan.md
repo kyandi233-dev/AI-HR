@@ -42,7 +42,7 @@
 - [120次调用结果](../../../experiments/exp_2_material_evaluation/results/care_pilot001_20261202/results.csv)
 - [完整结果JSON](../../../experiments/exp_2_material_evaluation/results/care_pilot001_20261202/summary.json)
 
-原始记录分别位于exp2/results/morality/care_pilot001_20261202及exp2/results/relevance/software_developer/care_pilot001_20261202，各含batch.json、results.csv和records输入／输出JSON。这里exp2指experiments/exp_2_material_evaluation。
+原始记录分别位于exp2/results/care_pilot001_20261202/morality及exp2/results/care_pilot001_20261202/relevance/software_developer，各含batch.json、results.csv和records输入／输出JSON。这里exp2指experiments/exp_2_material_evaluation。
 
 ## 本轮观察
 
@@ -56,4 +56,4 @@
 
 care_pilot002_20261202对剩余31条材料采集两项各615条有效结果，并发3，标签格式异常2条均已补跑成功；其余参数与pilot001一致。合并原120条结果后，两项各675条，共1350条有效评分。
 
-[全部材料合并表和结果说明](../../../experiments/exp_2_material_evaluation/results/care_summary_20261202/report.md)。原pilot工作簿及用户修改保留。
+[全部材料合并表和结果说明](../../../experiments/exp_2_material_evaluation/results/summary/report.md)。原pilot工作簿及用户修改保留。

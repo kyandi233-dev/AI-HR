@@ -1,6 +1,8 @@
 # 实验2：私人行为材料评价
 
-当前合并结果：[CARE全量汇总](results/care_summary_20261202/report.md)。pilot001与pilot002合并，共34条原始材料、135段正文、1350条有效评分；其中pilot001已有120条原样复用。exp3暂停。
+结果目录统一按批次组织，入口说明见[results/README.md](results/README.md)。合并表固定为results/summary/care.xlsx。
+
+当前合并结果：[CARE全量汇总](results/summary/report.md)。pilot001与pilot002合并，共34条原始材料、135段正文、1350条有效评分；其中pilot001已有120条原样复用。exp3暂停。
 
 当前结果入口：[care_pilot001_20261202](../../docs/plans/care_20261202/plan.md)。exp2前三条CARE，每种不同正文重复5次，道德属性与岗位相关性各60次，共120次；跨版本相同输入复用。exp3继续暂停。
 
@@ -34,7 +36,7 @@
 | 模型参数 | `config/settings.json` |
 | 材料快照入口 | `snapshot_materials.py` |
 | 固定材料 | `materials/<版本>/` |
-| 结果 | `results/morality/`、`results/relevance/<职业ID>/` |
+| 结果 | `results/<run_id>/morality/`、`results/<run_id>/relevance/<职业ID>/` |
 
 - **材料前提**：道德属性评价需要已批准且固定的故事材料；岗位关联性评价还需要对应的 JD。
 - **版本管理**：按所需职业和故事创建材料快照，修改材料则建立新版本。

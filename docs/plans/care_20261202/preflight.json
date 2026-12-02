@@ -55,6 +55,9 @@
   },
   "api_ids_unique": 120,
   "execution_program_sha256": "40fa21de604bceb422bb74234233fdf61b6bfa690c349775e8c787c15444689b",
-  "result_workbook_sha256": "651e12b0de8e5613661ff3df0af3c1840de61f0a85b8673de5eac5c17bcdba9c",
-  "current_resume_source_and_approved_match": true
+  "result_workbook_sha256": "991330334d6298c4489c101a59f4d095e3b5246a32f61014d7ccdc4ce4d0964b",
+  "current_resume_source_and_approved_match": true,
+  "original_workbook_sha256": "651e12b0de8e5613661ff3df0af3c1840de61f0a85b8673de5eac5c17bcdba9c",
+  "result_workbook": "experiments/exp_2_material_evaluation/results/care_pilot001_20261202/pilot.xlsx",
+  "results_layout": "batch_first"
 }
