@@ -25,7 +25,7 @@ from material_preparation.scripts.review_navigation import xml,encoded,Q
 from material_preparation.scripts.reviewer_config import safe_name
 from material_preparation.scripts.occupation_review_layout import workbook_jump_formula
 from xml.etree import ElementTree as E
-from material_preparation.review_support.paths import review_record
+from material_preparation.scripts.review_support.paths import review_record,personal_review_folder
 from material_preparation.scripts.review_navigation import REL
 
 OCCUPATION_HEADERS=['材料编号','职业','O*NET编码','材料类型','材料文件','职业资料',
@@ -252,7 +252,7 @@ def finish_workbook(source,target,spec):
 def run(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--config',type=Path,default=c.ROOT/'material_preparation/config/human_review.json')
-    p.add_argument('--master',type=Path,default=c.ROOT/'material_preparation/review/职业与材料审核.xlsx')
+    p.add_argument('--master',type=Path,default=c.ROOT/'material_preparation/review/occupation/occupation_selection.xlsx')
     p.add_argument('--execute',action='store_true')
     p.add_argument('--links-only',action='store_true',help='局部修复职业资料跳转和材料列显示，保留审核值及其余排版')
     base=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
@@ -271,7 +271,7 @@ def run(argv=None):
         for row in items:
             for target in row['_links'].values():protected[target]=c.sha256(Path(target).read_bytes())
         for reviewer in config['reviewers']:
-            target=reviewer_file(config,group,reviewer,master.parent/group)
+            target=reviewer_file(config,group,reviewer,personal_review_folder(master,group))
             personal_before[str(target)]=c.sha256(target.read_bytes()) if target.exists() else None
             rows,links=preserve_reviews(target,headers,items)
             specs.append({'group':group,'reviewer':reviewer,'review':str(target),'headers':headers,'rows':rows,'links':links})

@@ -205,7 +205,7 @@ class GenerationTests(unittest.TestCase):
             model_dump=lambda **kw:{'choices':[{'message':{'content':ANSWER}}],'usage':{}})
         with patch.object(storage,'api_request',return_value=(response,{})),patch.dict('os.environ',{'DEEPSEEK_API_KEY':'fake'}):
             generate(['--task','jd','--run-id','old','--review',str(review),'--execute'])
-        from material_preparation.maintenance.remove_jd_drafts import removal_plan,run as remove
+        from material_preparation.scripts.maintenance.remove_jd_drafts import removal_plan,run as remove
         root=mr.batch_root('jd','old')
         manifest=mr.load_manifest('jd','old')
         draft=c.job_files('software_developer')['jd_draft']

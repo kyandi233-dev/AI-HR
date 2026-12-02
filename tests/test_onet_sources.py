@@ -184,7 +184,7 @@ class SourceTests(unittest.TestCase):
 
     def test_excel_workbook_jump_formula_is_portable_without_hardcoded_root(self):
         from material_preparation.scripts.occupation_review_layout import workbook_jump_formula
-        summary=self.root/'material_preparation/review/职业与材料审核.xlsx'
+        summary=self.root/'material_preparation/review/occupation/occupation_selection.xlsx'
         target=self.root/'material_preparation/sources/occupations/Software_Developers_15-1252.00/onet/职业资料.xlsx'
         formula=workbook_jump_formula(target,summary)
         self.assertNotIn(str(self.root),formula)

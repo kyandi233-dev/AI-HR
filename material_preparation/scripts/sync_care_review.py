@@ -99,8 +99,8 @@ def validate(source, result, records):
 
 
 def run():
-    folder = c.ROOT / 'material_preparation/review/mority_round2'
-    target = folder / f'CARE_筛修与二轮候选表_{RUN_ID}.xlsx'
+    folder = c.ROOT / 'material_preparation/review/morality/round2'
+    target = folder / 'care_revision_review.xlsx'
     if target.exists():
         current = load_workbook(target, read_only=True)
         copied_layout = current.worksheets[0]['U4'].value == '结论'

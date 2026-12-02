@@ -1,16 +1,29 @@
-# 材料审核入口
+# Review
 
-| 要做的事 | 位置 |
+各轮审核保留在所属轮次。个人文件只保存本人结果；一轮材料不整体归入历史版本。
+
+| 任务 | 位置 |
 |---|---|
-| 审核软件开发修订样板、查看操控对照和JD／简历候选提示词 | [软件开发样板审核](occupation_round2/软件开发样板审核.xlsx) |
-| 道德材料二轮个人审核 | `mority_round2/moral_<成员>.xlsx`，原修订对照表后直接复制“结论、问题”两列 |
-| 查看CARE原稿、修订及一轮评分对照 | [CARE对照与复核](mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx) |
-| 职业选择、原始职业资料及原版JD／简历入口 | [职业与材料审核](职业与材料审核.xlsx)，配套`职业汇总.csv` |
-| 查阅第一轮个人填写 | `occupation/`及`mority/`，保持原路径 |
-| 查阅第一轮汇总与修改建议 | [第一轮汇总](第一轮汇总/) |
-| 核对程序导出清单、历史清理收据 | `records/`；各轮专属收据留在对应轮次目录 |
-| 查阅替换前的二轮评分布局与旧汇总 | `历史版本/直接复制前审核表/`，保留修改前原文件 |
+| 道德一轮填写与汇总 | morality/round1/moral_<member>.xlsx及moral_master.xlsx |
+| 道德二轮修订对照 | [care_revision_review.xlsx](morality/round2/care_revision_review.xlsx) |
+| 道德二轮个人填写 | morality/round2/moral_<member>.xlsx |
+| 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
+| 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
+| 职业选择与批准 | [occupation_selection.xlsx](occupation/occupation_selection.xlsx) |
+| 跨材料一轮综合结果 | [review_summary.xlsx](round1/review_summary.xlsx)、[review_notes.md](round1/review_notes.md) |
 
-成员继续填写原来的个人文件。道德二轮U列“结论”、V列“问题”紧接T列字数差，原前后对照页不冻结窗口；结论1可用、0不用，已填2需修改原样保留，不合并不同人的结果。修订对照表保留lxy的两列及标红；每个人的表仅保留各自结果。六维度提示词及共同规则在“提示词”页，修订记录从逐条修改建议打开TXT。职业样板审核仍使用评分列、问题说明及是否保留。
+## Morality round2
 
-`mority`是现有目录拼写，本次保留，避免改动成员正在使用的路径。生成正文位于`../results/`或`../drafts/`，提示词位于`../prompts/`；表内链接使用相对路径。
+保留原修订对照列。T字数差后直接为U结论、V问题；1可用、0不用，已有2需修改原样保留。修订格浅绿色、原红字保留，前后对照页不冻结窗口。逐条修改建议打开TXT记录；提示词页链接六维度完整示例与共同规则。
+
+当前只有34条CARE有修订正文；其他五维度250项尚未生成，不在这里代填结论。复制前文件留在本轮backups/before_column_copy/。
+
+## Occupation round2
+
+JDReview：岗位简介、职责、要求、加分项逐行比较原稿和修订稿，底部填写JD整体评价。
+
+ResumeReview：每份简历四个维度，E原稿、F修订稿、G修改说明、H维度分、I问题。四行下方直接填写自然性、专业合理性、总体适任性、推荐概率、是否保留、整体问题。
+
+Guide：提示词入口和评分锚点。无需另开操控对照页寻找待评分材料。替换前布局留在本轮backups/before_layout/。
+
+机器收据和CSV在../results/review_exports/，提示词在../prompts/，TXT修订记录在对应生成批次；审核目录不再分散保存一套阅读附件。

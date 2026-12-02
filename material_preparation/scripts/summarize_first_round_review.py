@@ -363,7 +363,7 @@ def load_round1_morality_rows(m_run_id='20261124_004'):
 
 def collect_all_data(review_cfg_path=None, master_occ_path=None):
     cfg_path = review_cfg_path or (c.ROOT / 'material_preparation/config/human_review.json')
-    occ_master = master_occ_path or (c.ROOT / 'material_preparation/review/职业与材料审核.xlsx')
+    occ_master = master_occ_path or (c.ROOT / 'material_preparation/review/occupation/occupation_selection.xlsx')
     team = load_team(c.load_json(cfg_path))
     reviewers = team['reviewers']
 
@@ -392,7 +392,7 @@ def collect_all_data(review_cfg_path=None, master_occ_path=None):
     # 2. Occupation data
     occ_items = occupation_items(occ_master, team)
     occ_reviews = {}
-    occ_dir = occ_master.parent / 'occupation'
+    occ_dir = occ_master.parent / 'round1' if occ_master.parent.name == 'occupation' else occ_master.parent / 'occupation'
     for person in reviewers:
         o_file = reviewer_file(team, 'occupation', person, occ_dir)
         input_hashes[str(o_file)] = c.sha256(o_file.read_bytes())
@@ -1005,13 +1005,13 @@ def run(argv=None):
     parser.add_argument(
         '--output',
         type=Path,
-        default=c.ROOT / 'material_preparation/review/第一轮汇总/第一轮材料评审综合汇总.xlsx',
+        default=c.ROOT / 'material_preparation/review/round1/review_summary.xlsx',
         help='输出的综合评审 Excel 路径',
     )
     parser.add_argument(
         '--report',
         type=Path,
-        default=c.ROOT / 'material_preparation/review/第一轮汇总/第一轮评审共性问题与修改建议.md',
+        default=c.ROOT / 'material_preparation/review/round1/review_notes.md',
         help='输出的共性问题与修改建议 Markdown 简报路径',
     )
     args = parser.parse_args(argv)

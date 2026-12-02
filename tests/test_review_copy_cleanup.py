@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 from shared import common as c
-from material_preparation.maintenance.cleanup_review_copies import plan_copies
+from material_preparation.scripts.maintenance.cleanup_review_copies import plan_copies
 
 
 class ReviewCopyCleanupTests(unittest.TestCase):

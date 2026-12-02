@@ -10,7 +10,7 @@ import os
 from pathlib import Path
 from openpyxl import load_workbook
 from shared import common as c
-from material_preparation.review_support.paths import review_record
+from material_preparation.scripts.review_support.paths import review_record
 from material_preparation.scripts.onet_data import read_registry, source_folder, source_identity, digest
 from material_preparation.scripts.occupation_review_layout import HEADERS, occupation_workbook, summary_rows, workbook_jump_formula
 
@@ -103,13 +103,13 @@ def verify(path,strict_templates=False):
     csv_expected = [[str(v) if v is not None else '' for v in row] for row in values]
     if not modern:
         for row in csv_expected[1:]:row[headers.index('职业资料文件')] = '打开职业资料'
-    with (path.parent/'职业汇总.csv').open(encoding='utf-8-sig',newline='') as file:
+    with (review_record(path.parent,'occupation_summary.csv')).open(encoding='utf-8-sig',newline='') as file:
         compare(list(csv.reader(file)),csv_expected,'summary CSV')
     print(f'核验通过：职业={len(registry)}；独立资料表={len(registry)}；Tasks={counts.get("Tasks",0)}；全部栏目、CSV及原始存档一致。')
 
 
 if __name__ == '__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--workbook',type=Path,default=c.ROOT/'material_preparation/review/职业与材料审核.xlsx')
+    parser.add_argument('--workbook',type=Path,default=c.ROOT/'material_preparation/review/occupation/occupation_selection.xlsx')
     parser.add_argument('--strict-templates',action='store_true',help='同时要求当前模板与旧导出时版本完全一致')
     args=parser.parse_args();verify(args.workbook,args.strict_templates)

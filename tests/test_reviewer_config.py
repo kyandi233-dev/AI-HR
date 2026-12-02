@@ -46,7 +46,7 @@ class ReviewerConfigTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp, patch.object(c, 'ROOT', Path(temp)):
             root = Path(temp)
             team = self.team()
-            folder = root / 'material_preparation/review/mority'
+            folder = root / 'material_preparation/review/morality/round1'
             folder.mkdir(parents=True)
             files = {}
             for person in team['reviewers']:

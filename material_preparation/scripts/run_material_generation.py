@@ -71,7 +71,7 @@ def run(argv=None):
     parser.add_argument('--concurrency',type=int,default=1)
     parser.add_argument('--api-timeout',type=int,help='本次传输等待秒数；不改变提示词和模型参数')
     parser.add_argument('--stream',action='store_true',help='流式接收；完整保留返回片段和拼接原文')
-    parser.add_argument('--review',type=Path,default=c.ROOT/'material_preparation/review/职业与材料审核.xlsx')
+    parser.add_argument('--review',type=Path,default=c.ROOT/'material_preparation/review/occupation/occupation_selection.xlsx')
     parser.add_argument('--execute',action='store_true')
     parser.add_argument('--retry-failed',action='store_true')
     args=parser.parse_args(argv)

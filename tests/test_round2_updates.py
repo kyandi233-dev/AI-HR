@@ -5,7 +5,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 from shared import common as c, api
-from material_preparation.maintenance.revise_care_round1 import build_care_revisions
+from material_preparation.scripts.maintenance.revise_care_round1 import build_care_revisions
 from material_preparation.scripts.revise_pilot_occupation import validate_all_pilot_materials, RESUMES_SPEC
 from material_preparation.scripts.export_morality_review import validate_review, REVIEW_HEADERS_NUMERIC_V2
 
@@ -25,7 +25,7 @@ class Round2UpdatesTests(unittest.TestCase):
             self.assertIn(r['authority_confound_round1'], (0, 1))
             self.assertIn(r['sanctity_confound_round1'], (0, 1))
 
-        care_xlsx = PROJECT / 'material_preparation/review/mority_round2/CARE_筛修与二轮候选表_20261201_005.xlsx'
+        care_xlsx = PROJECT / 'material_preparation/review/morality/round2/CARE_筛修与二轮候选表_20261201_005.xlsx'
         if care_xlsx.exists():
             wb = load_workbook(care_xlsx, data_only=True)
             try:
@@ -51,7 +51,7 @@ class Round2UpdatesTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '主题混淆'):
             validate_review({**good, '主题混淆': True}, 'numeric_v2')
 
-        r2_dir = PROJECT / 'material_preparation/review/mority_round2'
+        r2_dir = PROJECT / 'material_preparation/review/morality/round2'
         if (r2_dir / 'moral_gsc.xlsx').exists():
             wb = load_workbook(r2_dir / 'moral_gsc.xlsx', data_only=False)
             try:

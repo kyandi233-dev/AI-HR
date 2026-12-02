@@ -100,7 +100,7 @@
 
 ## 当前进度
 
-材料二轮审核已更新至2026-12-02：CARE修订稿34条（`20261202_010`），其余五维度250条输入（`20261202_011`，未执行）。[CARE对照与复核表](material_preparation/review/mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx)、原修订对照表与四份同结构个人表已同步，入口见[材料准备](material_preparation/README.md)。以下11月25日进度保留为历史记录。
+材料二轮审核已更新至2026-12-02：CARE修订稿34条（`20261202_010`），其余五维度250条输入（`20261202_011`，未执行）。[CARE对照与复核表](material_preparation/review/morality/round2/care_revision_review.xlsx)、原修订对照表与四份同结构个人表已同步，入口见[材料准备](material_preparation/README.md)。以下11月25日进度保留为历史记录。
 
 截至 2026-11-25，根据仓库现有结果与材料记录：
 

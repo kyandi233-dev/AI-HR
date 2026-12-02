@@ -22,8 +22,8 @@ from material_preparation.scripts.morality_inputs import validate_generated
 from material_preparation.scripts.run_morality_generation import preview
 from material_preparation.scripts.export_individual_reviews import finish_workbook
 from material_preparation.scripts.reviewer_config import load_team, reviewer_file
-from material_preparation.review_support.guidance import build_guidance, append_guidance
-from material_preparation.review_support.paths import review_record
+from material_preparation.scripts.review_support.guidance import build_guidance, append_guidance
+from material_preparation.scripts.review_support.paths import review_record
 
 FIRST_ROW = 6
 REVIEW_HEADERS = ['材料编号','道德主题','生成状态','负面版本','中性版本','可理解性','自然性','负面效价','中性效价',
@@ -43,7 +43,7 @@ def review_root(config=None):
         if not path.is_relative_to(c.ROOT.resolve()):
             raise ValueError('审核输出目录超出项目目录')
         return path
-    return c.ROOT / 'material_preparation/review/mority'
+    return c.ROOT / 'material_preparation/review/morality/round1'
 
 
 def schema_for(scale_version):
@@ -268,7 +268,7 @@ def make_payload(config, protocol, catalog, tasks, settings, root, run_id, out_f
             validate_review(row, scale_version)
         reviews[person] = {row['材料编号']: row for row in rows}
         specs.append({**sheet_spec(rows, rev_headers, target), 'kind': 'reviewer', 'title': person + ' · 道德材料审核', 'manual': rev_manual})
-    master = target_dir / '道德材料汇总.xlsx'
+    master = target_dir / 'moral_master.xlsx'
     before[str(master)] = c.sha256(master.read_bytes()) if master.exists() else None
     headers = ['材料编号','道德主题','来源方式','MFV编号','原条目推荐','生成状态','负面版本','中性版本','输入或修订记录','生成备注',
                *people, '最终是否纳入','决策备注','材料版本']
@@ -382,8 +382,8 @@ def run(argv=None):
                 'preview_directory': str(work), 'protocol_sha256': tasks[0]['metadata']['protocol_sha256'],
                 'catalog_sha256': tasks[0]['metadata']['catalog_sha256'], 'prompt_sha256': tasks[0]['metadata']['prompt_sha256'],
                 'files': [{'path': s['review'], 'sha256': c.sha256(Path(s['review']).read_bytes())} for s in payload['specs']]}
-    default_mority = (c.ROOT / 'material_preparation/review/mority').resolve()
-    manifest_path = review_record(target_dir.parent, 'morality_review_manifest.json', write=True) if target_dir.resolve() == default_mority else (target_dir / 'morality_review_manifest.json')
+    default_mority = (c.ROOT / 'material_preparation/review/morality/round1').resolve()
+    manifest_path = review_record(target_dir, 'morality_review_manifest.json', write=True)
     manifest_path.write_text(c.canonical(manifest) + '\n', encoding='utf-8')
     if args.master_only:
         print('已仅刷新道德材料汇总表；', len(payload['reviewers']), '份个人审核表保持原样未改动。预览：', work)

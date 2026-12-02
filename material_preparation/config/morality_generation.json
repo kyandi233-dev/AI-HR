@@ -14,7 +14,7 @@
   "target_per_foundation": 50,
   "novel_per_foundation": 6,
   "review_config": "material_preparation/config/human_review.json",
-  "review_dir": "material_preparation/review/mority_round2",
+  "review_dir": "material_preparation/review/morality/round2",
   "review_scale_version": "numeric_v2",
   "review_supplement_batches": ["20261202_010"],
   "prompt": "material_preparation/prompts/morality_pool.txt"

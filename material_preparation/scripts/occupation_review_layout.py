@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.utils import get_column_letter
 from shared import common as c
-from material_preparation.review_support.paths import review_record
+from material_preparation.scripts.review_support.paths import review_record
 from material_preparation.scripts.onet_data import digest, read_registry, source_folder, source_identity, write_json
 from material_preparation.scripts.export_occupation_review import existing_manual, MANUAL, save_workbook
 
@@ -292,7 +292,7 @@ def local_workbook_link(summary_path, target):
 
 def workbook_jump_formula(target, workbook_path=None):
     """Portable Excel/WPS formula resolving target relative to the opened workbook's folder."""
-    wb = Path(workbook_path) if workbook_path is not None else c.ROOT / 'material_preparation/review/职业与材料审核.xlsx'
+    wb = Path(workbook_path) if workbook_path is not None else c.ROOT / 'material_preparation/review/occupation/occupation_selection.xlsx'
     wb_dir = wb.resolve().parent
     rel = local_workbook_link(wb, target)
     parts = rel.split('/')
@@ -317,7 +317,7 @@ def workbook_jump_formula(target, workbook_path=None):
 
 def run(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output',type=Path,default=c.ROOT/'material_preparation/review/职业与材料审核.xlsx')
+    parser.add_argument('--output',type=Path,default=c.ROOT/'material_preparation/review/occupation/occupation_selection.xlsx')
     parser.add_argument('--summary-only',action='store_true',help='Refresh only the summary when existing native-section workbooks are unchanged')
     args = parser.parse_args(argv)
     modern=None
@@ -383,7 +383,7 @@ def run(argv=None):
     book.calculation.forceFullCalc = True
     save_workbook(args.output,book,keep_backup=False)
     book.close()
-    write_review_csv(args.output.parent/'职业汇总.csv',HEADERS+extra,rows)
+    write_review_csv(review_record(args.output.parent,'occupation_summary.csv',write=True),HEADERS+extra,rows)
     if snapshot_inputs(registry) != original:
         raise ValueError('An archived source, CSV, JSON, or prompt changed during layout export')
     write_json(old_manifest_path,{'layout_version':2,'exported_utc':c.now(),'script_sha256':digest(__file__),

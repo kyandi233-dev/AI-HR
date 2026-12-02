@@ -10,7 +10,7 @@ import json
 import re
 from collections import Counter
 from shared import common as c
-from material_preparation.maintenance.revise_care_round1 import char_len, sentence_count
+from material_preparation.scripts.maintenance.revise_care_round1 import char_len, sentence_count
 
 RUN_ID = '20261202_010'
 SOURCE_RUN = '20261201_005'

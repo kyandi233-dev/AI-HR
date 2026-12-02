@@ -18,7 +18,7 @@ from xml.etree import ElementTree as E
 from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter
 from shared import common as c
-from material_preparation.review_support.paths import review_record
+from material_preparation.scripts.review_support.paths import review_record
 from shared import material_results as mr
 from shared.batch import validate_run_id
 from material_preparation.scripts.review_schema import HEADERS,LINK_COLUMNS,approval_value
@@ -198,7 +198,7 @@ def write_receipt(review,args,payload,work=None):
 def run(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--run-id',required=True);p.add_argument('--jd-run-id',required=True)
-    p.add_argument('--review',type=Path,default=c.ROOT/'material_preparation/review/职业与材料审核.xlsx')
+    p.add_argument('--review',type=Path,default=c.ROOT/'material_preparation/review/occupation/occupation_selection.xlsx')
     p.add_argument('--execute',action='store_true');p.add_argument('--verify-only',action='store_true')
     p.add_argument('--links-only',action='store_true',help='仅修正现有文件链接，保留所有单元格和审核数据')
     base=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
@@ -223,7 +223,7 @@ def run(argv=None):
     candidate=work/'职业与材料审核.xlsx';external_links(work/'authored.xlsx',candidate,payload);validate(candidate,payload)
     if c.sha256(review.read_bytes())!=before:raise ValueError('制作期间总表发生变化，停止覆盖')
     staging=review.with_name('.navigation_pending.xlsx');shutil.copyfile(candidate,staging);staging.replace(review)
-    with (review.parent/'职业汇总.csv').open('w',encoding='utf-8-sig',newline='') as file:
+    with (review_record(review.parent,'occupation_summary.csv',write=True)).open('w',encoding='utf-8-sig',newline='') as file:
         writer=csv.writer(file);writer.writerow(payload['headers']);writer.writerows(payload['rows'])
     write_receipt(review,args,payload,work)
     print('已更新原表与CSV；全部材料链接指向drafts原稿，不复制或改写正文。预览：',work)

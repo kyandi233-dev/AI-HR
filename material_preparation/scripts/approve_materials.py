@@ -64,7 +64,7 @@ def run(argv=None):
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run-id',required=True)
     parser.add_argument('--task',choices=['jd','resume'],help='配套批次包含两类材料时必须明确批准类型')
-    parser.add_argument('--review',type=Path,default=c.ROOT/'material_preparation/review/职业与材料审核.xlsx')
+    parser.add_argument('--review',type=Path,default=c.ROOT/'material_preparation/review/occupation/occupation_selection.xlsx')
     parser.add_argument('--execute',action='store_true')
     args=parser.parse_args(argv); validate_run_id(args.run_id)
     manifest=mr.manifest_for_id(args.run_id,args.task)

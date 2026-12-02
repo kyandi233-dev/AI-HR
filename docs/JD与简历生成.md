@@ -28,7 +28,7 @@
 
 ## 2. 职业资料来源与输入预处理条件
 
-1. **职业范围确定**：[run_material_generation.py](../material_preparation/scripts/run_material_generation.py) 读取 `material_preparation/review/职业与材料审核.xlsx` 的“职业汇总”页，以“是否选用”列填 `1`（或`选用`）确定生成范围。当前选定 4 个职业：
+1. **职业范围确定**：[run_material_generation.py](../material_preparation/scripts/run_material_generation.py) 读取 `material_preparation/review/occupation/occupation_selection.xlsx` 的“职业汇总”页，以“是否选用”列填 `1`（或`选用`）确定生成范围。当前选定 4 个职业：
    - 信息安全分析师（`Information Security Analysts`，`15-1212.00`）
    - 软件开发工程师（`Software Developers`，`15-1252.00`）
    - 数据科学家（`Data Scientists`，`15-2051.00`）
@@ -165,7 +165,7 @@
 ```
 
 - **个人审核表**：位于 `material_preparation/review/occupation/`（`JD+resume_gsc.xlsx`、`lJD+resume_kx.xlsx`、`JD+resume_lxy.xlsx`、`JD+resume_wjy.xlsx`），盲去预设水平标签，仅审读自然性、职业合理性与内部一致性（低档简历经验浅属于设计目标，不计作质量错误）。
-- **总表最终决定**：位于 `material_preparation/review/职业与材料审核.xlsx`，“JD是否纳入”“简历1是否纳入—简历4是否纳入”填 `1` 表示批准纳入，`0` 表示不纳入。
+- **总表最终决定**：位于 `material_preparation/review/occupation/occupation_selection.xlsx`，“JD是否纳入”“简历1是否纳入—简历4是否纳入”填 `1` 表示批准纳入，`0` 表示不纳入。
 
 ### 5.3 批准导入与离线测试
 

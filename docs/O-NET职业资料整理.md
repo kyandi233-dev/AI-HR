@@ -63,7 +63,7 @@ material_preparation/sources/occupations/Software_Developers_15-1252.00/onet/
 - 审核资料按原生条目和完整段落展示，不再按固定字符数切开单词。
 - Excel导出使用XML字符引用保留原文中的CR/LF换行，避免Windows写入和XML读取自动转换内容；验证脚本逐项比较Excel、CSV及结构化原文。
 
-总审核文件：`material_preparation/review/职业与材料审核.xlsx`，只含“职业汇总”一张表，每个职业一行，按大类和编码排列，人工审核列紧邻职业身份和资料链接。
+总审核文件：`material_preparation/review/occupation/occupation_selection.xlsx`，只含“职业汇总”一张表，每个职业一行，按大类和编码排列，人工审核列紧邻职业身份和资料链接。
 
 每个职业的`职业资料.xlsx`按网页原栏目分sheet，例如Overview、Tasks、Knowledge、Work Styles；表格使用该栏目的原生字段。分数、条目名称和说明分列显示，不将导航按钮当成职业数据。Overview提供原始概述及栏目跳转目录。技术字段、JSON、网页导航和原始链接不再占据人工审核页面，完整HTML和JSON保留不改。
 

@@ -1,0 +1,509 @@
+{
+  "api_called": false,
+  "protected_source_files": 4321,
+  "preserved_workbooks": 23,
+  "valid_native_links": 919,
+  "valid_source_workbook_formulas": 170,
+  "files": [
+    {
+      "previous": "material_preparation\\review\\mority\\moral_gsc.xlsx",
+      "current": "material_preparation\\review\\morality\\round1\\moral_gsc.xlsx",
+      "current_sha256": "bf39669eee4d82ac2fa3e7c104328fb3c16969f914e3f79c62c30a28df176e80"
+    },
+    {
+      "previous": "material_preparation\\review\\mority\\moral_lkx.xlsx",
+      "current": "material_preparation\\review\\morality\\round1\\moral_lkx.xlsx",
+      "current_sha256": "007f2c58f600798ae36a7ccbbef22a3e23c64905388ffc8f27eb84dd04f4c9aa"
+    },
+    {
+      "previous": "material_preparation\\review\\mority\\moral_lxy.xlsx",
+      "current": "material_preparation\\review\\morality\\round1\\moral_lxy.xlsx",
+      "current_sha256": "e77aa59f93803c8657b7cc66af8219055cc90e5f10e9bad258eb917b8b44bacd"
+    },
+    {
+      "previous": "material_preparation\\review\\mority\\moral_wjy.xlsx",
+      "current": "material_preparation\\review\\morality\\round1\\moral_wjy.xlsx",
+      "current_sha256": "a88f47c6f5cb047794ebd61bd06a9e541657a1886b6891a499b05aaf1ce91702"
+    },
+    {
+      "previous": "material_preparation\\review\\mority\\道德材料汇总.xlsx",
+      "current": "material_preparation\\review\\morality\\round1\\moral_master.xlsx",
+      "current_sha256": "68071196d512e0a2e1e2526d228fe280c9a53b0f55f193bb866cc38dfcca5cf2"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\CARE_筛修与二轮候选表_20261202_010.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\care_revision_review.xlsx",
+      "current_sha256": "edc602a88d3d692bc79bfa93708b396095b098ea8cecbad1bb26e54ceab0e338"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\moral_gsc.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\moral_gsc.xlsx",
+      "current_sha256": "72fc057c0088aadd709165f0faa1f6f1abf52a24182584d637f9bd1216a4181b"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\moral_lkx.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\moral_lkx.xlsx",
+      "current_sha256": "72fc057c0088aadd709165f0faa1f6f1abf52a24182584d637f9bd1216a4181b"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\moral_lxy.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\moral_lxy.xlsx",
+      "current_sha256": "edc602a88d3d692bc79bfa93708b396095b098ea8cecbad1bb26e54ceab0e338"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\moral_wjy.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\moral_wjy.xlsx",
+      "current_sha256": "72fc057c0088aadd709165f0faa1f6f1abf52a24182584d637f9bd1216a4181b"
+    },
+    {
+      "previous": "material_preparation\\review\\occupation\\JD+resume_gsc.xlsx",
+      "current": "material_preparation\\review\\occupation\\round1\\occupation_gsc.xlsx",
+      "current_sha256": "e406847f4882f7c8ef418f1392947dce8da2f2bb94e795c2cb865fb617eb8335"
+    },
+    {
+      "previous": "material_preparation\\review\\occupation\\JD+resume_lxy.xlsx",
+      "current": "material_preparation\\review\\occupation\\round1\\occupation_lxy.xlsx",
+      "current_sha256": "2f87bfd9ec9fd7c00a8e00a51773d43235b3caecb82ab3f1a1761ddb0ac61dcd"
+    },
+    {
+      "previous": "material_preparation\\review\\occupation\\JD+resume_wjy.xlsx",
+      "current": "material_preparation\\review\\occupation\\round1\\occupation_wjy.xlsx",
+      "current_sha256": "8c99192c64720bfc0b327757567e6df7e113b88075b8698b146ce7c6c3b606c7"
+    },
+    {
+      "previous": "material_preparation\\review\\occupation\\lJD+resume_lkx.xlsx",
+      "current": "material_preparation\\review\\occupation\\round1\\occupation_lkx.xlsx",
+      "current_sha256": "b4135fc1fe7d49885de5d89fbc8729f989f08094075e9fe51e3cb3b9d948cfc3"
+    },
+    {
+      "previous": "material_preparation\\review\\occupation_round2\\软件开发样板审核.xlsx",
+      "current": "material_preparation\\review\\occupation\\round2\\software_developer_review.xlsx",
+      "current_sha256": "d455cb221d9b1a13e426e0ce4bcb1bfebb9f3c4124f9ee5f3b2e244efadff247"
+    },
+    {
+      "previous": "material_preparation\\review\\职业与材料审核.xlsx",
+      "current": "material_preparation\\review\\occupation\\occupation_selection.xlsx",
+      "current_sha256": "028d68f8d1299115710f8784a8c41f27195a5586de30f7e08b960a5bf9122fc9"
+    },
+    {
+      "previous": "material_preparation\\review\\职业汇总.csv",
+      "current": "material_preparation\\results\\review_exports\\occupation\\occupation_summary.csv",
+      "current_sha256": "2387e559352372097e49e9893ea4374a4c18b64ba9065914a85bf54326cea078"
+    },
+    {
+      "previous": "material_preparation\\review\\第一轮汇总\\第一轮材料评审综合汇总.xlsx",
+      "current": "material_preparation\\review\\round1\\review_summary.xlsx",
+      "current_sha256": "14c91f9d2294fe7a5cfccfeabdd75a57729776159694dd04983ae16f388ca829"
+    },
+    {
+      "previous": "material_preparation\\review\\第一轮汇总\\第一轮评审共性问题与修改建议.md",
+      "current": "material_preparation\\review\\round1\\review_notes.md",
+      "current_sha256": "6d85cb866757da86a9378867c7ece884cea834469ec2bc3fb136907e141de5b8"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\four_members_morality.png",
+      "current": "material_preparation\\review\\round1\\previews\\four_members_morality.png",
+      "current_sha256": "7ceba5bd2558ed3aeb7d6276c12872fed1810b3e3c8e64d4a650291611520af9"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\four_members_occupation.png",
+      "current": "material_preparation\\review\\round1\\previews\\four_members_occupation.png",
+      "current_sha256": "fea574fd1975f75d59430261fa39f2666f1f2f4d710738a23f2b9054d25f53a2"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\master.png",
+      "current": "material_preparation\\review\\round1\\previews\\master.png",
+      "current_sha256": "6af9eda3809e6f65f4e502d6daee08b1d890e25143ad0712a342707fe5c3c21d"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\reviewer_1.png",
+      "current": "material_preparation\\review\\round1\\previews\\reviewer_1.png",
+      "current_sha256": "f867e18256f074884dbca10877c61e75bf1a4304f02e2b4d85e155ae898a1041"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\reviewer_2.png",
+      "current": "material_preparation\\review\\round1\\previews\\reviewer_2.png",
+      "current_sha256": "97787fdd8a42b95b54746db373fe8989825fab8b240138fea46522f029adcf6e"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\reviewer_3.png",
+      "current": "material_preparation\\review\\round1\\previews\\reviewer_3.png",
+      "current_sha256": "97da151ff5610809e595a22c26c224aecf61ef0372230905e484e71ddd49f13d"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\sources.png",
+      "current": "material_preparation\\review\\round1\\previews\\sources.png",
+      "current_sha256": "58d2867de39ed9444dc2e7e4bc3980cecd510c612756f8f5a09bfb3f4cc506e7"
+    },
+    {
+      "previous": "material_preparation\\review\\历史预览图片\\standards.png",
+      "current": "material_preparation\\review\\round1\\previews\\standards.png",
+      "current_sha256": "5d3c5419b51b87dc03b470adc95803b4a47006093f22e84a0c8e25e82beb5065"
+    },
+    {
+      "previous": "material_preparation\\review\\历史版本\\直接复制前审核表\\CARE_筛修与二轮候选表_20261202_010.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\backups\\before_column_copy\\care_revision_review.xlsx",
+      "current_sha256": "92a437ed4cf9ae4aefdbfb5049ccdeb78d9beb6641e71d0d99c5103b7ffc4c96"
+    },
+    {
+      "previous": "material_preparation\\review\\历史版本\\直接复制前审核表\\moral_gsc.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\backups\\before_column_copy\\moral_gsc.xlsx",
+      "current_sha256": "98ca8c98c71f7ff8fed4f6bd8efbd6ef25770b935a58df304df82833e85c2bc0"
+    },
+    {
+      "previous": "material_preparation\\review\\历史版本\\直接复制前审核表\\moral_lkx.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\backups\\before_column_copy\\moral_lkx.xlsx",
+      "current_sha256": "de2db48486b618fe3483c970c2509d8fc8ed46059c7bf72d26486f6bcba8ca6b"
+    },
+    {
+      "previous": "material_preparation\\review\\历史版本\\直接复制前审核表\\moral_lxy.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\backups\\before_column_copy\\moral_lxy.xlsx",
+      "current_sha256": "bf9b2fce68c9fd0e271f3ce7d3730654b853010191a5a8f336228225fd9a4a1f"
+    },
+    {
+      "previous": "material_preparation\\review\\历史版本\\直接复制前审核表\\moral_wjy.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\backups\\before_column_copy\\moral_wjy.xlsx",
+      "current_sha256": "c93f14c9c080993344ea4a17031fceb94143d33b277e7d6092d6fe317970c848"
+    },
+    {
+      "previous": "material_preparation\\review\\历史版本\\直接复制前审核表\\道德材料汇总.xlsx",
+      "current": "material_preparation\\review\\morality\\round2\\backups\\before_column_copy\\moral_master.xlsx",
+      "current_sha256": "98c999ee5db691c02e1559fc654384c873f7d842f61d2076e7cf117200e37005"
+    },
+    {
+      "previous": "material_preparation\\review\\records\\export_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\occupation\\export_manifest.json",
+      "current_sha256": "6325638c7495162709b3af7f125d48b4ac5bef6a689e58d8b2b99ea75b3b77b3"
+    },
+    {
+      "previous": "material_preparation\\review\\records\\individual_review_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\occupation\\individual_review_manifest.json",
+      "current_sha256": "e17f54cd2c55a55c09c2c3b1accd1aeb46b27ba80133ef6c0f2741e3a7d78dcb"
+    },
+    {
+      "previous": "material_preparation\\review\\records\\morality_review_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\morality\\round1\\morality_review_manifest.json",
+      "current_sha256": "e228f7a7ebdddd7e7a36160f9d82b7c39a9004a91ae04aa46dc00e5f386a9f34"
+    },
+    {
+      "previous": "material_preparation\\review\\records\\review_copy_cleanup.json",
+      "current": "material_preparation\\results\\review_exports\\occupation\\review_copy_cleanup.json",
+      "current_sha256": "b1af0ce83c4dff149ac185c033e00cba9711b7ac181d36bd4f03e60be5785e18"
+    },
+    {
+      "previous": "material_preparation\\review\\records\\review_navigation_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\occupation\\review_navigation_manifest.json",
+      "current_sha256": "6e097b13a1e4d0f34d13a892e60b849367086e56b36b3d91e6250c2c3e0509fb"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\care_review_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\morality\\round2\\care_review_manifest.json",
+      "current_sha256": "4165307b19a0d1299274e7089818cc5d449b5e7b7559178091285eb5e97ebfd6"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\morality_review_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\morality\\round2\\morality_review_manifest.json",
+      "current_sha256": "d603cbbe8224621c7742bc6d45f7e8dc681a4a33e23b5f0cecbef337cee69c42"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\review_sync_manifest.json",
+      "current": "material_preparation\\results\\review_exports\\morality\\round2\\review_sync_manifest.json",
+      "current_sha256": "7e1d9a4e14fc7eee0315d2ec8d19ca8aae0c13934fdf8102135fc1aa76eb5a1e"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\care_完整提示词.txt",
+      "current": "material_preparation\\prompts\\examples\\care.txt",
+      "current_sha256": "3177049d316ea1a907308cce6bc7e673de962deb00b8216e5058c4ac5e23360e"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\fairness_完整提示词.txt",
+      "current": "material_preparation\\prompts\\examples\\fairness.txt",
+      "current_sha256": "f815cb6b4145c23aadfc451f70bd7ff403b20187a620093e6a55a5b35aefbdc0"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\loyalty_完整提示词.txt",
+      "current": "material_preparation\\prompts\\examples\\loyalty.txt",
+      "current_sha256": "d1f4b7cb8a405029bdb635e21900847ede878ca8f09af9d63884e30bcf9afc8b"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\authority_完整提示词.txt",
+      "current": "material_preparation\\prompts\\examples\\authority.txt",
+      "current_sha256": "1dec39f6d26642fb752be1a9ed546c9367f900e88341ac810d5aebac8cc9a7d2"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\sanctity_完整提示词.txt",
+      "current": "material_preparation\\prompts\\examples\\sanctity.txt",
+      "current_sha256": "de2b445bd24d7adf87fd937b236ec2740c664b7c210d35ab825e439aae2fb2a8"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\liberty_完整提示词.txt",
+      "current": "material_preparation\\prompts\\examples\\liberty.txt",
+      "current_sha256": "a12852caa6c9637c743d26fe98cb9b315ac9cc115fa5a85d1a2ba71d63fece58"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\道德编制规则.txt",
+      "current": "material_preparation\\prompts\\morality_rules.txt",
+      "current_sha256": "350b1f37821606f95789f88c34a18b1e284c45618ddbf16e209bccfd3ed2b800"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00102.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00102.txt",
+      "current_sha256": "b29960e2c150dfa2efb94f926edce2ff8b0fa4a4d0ea5a023fd39a9d06208741"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00201.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00201.txt",
+      "current_sha256": "3d588fc2de4cbc89f62d306f968663501bf2076196e2f9fa52662381c2edabdc"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00202.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00202.txt",
+      "current_sha256": "43e87b27787483d42ebdf4f5f358332085b8faf8156a655f9e32e0ecf7ee8e61"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00301.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00301.txt",
+      "current_sha256": "c2e04c0258a6745dff8cc44552388e741ef03a7f4b2bc4cae54bdeebe8768d96"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00501.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00501.txt",
+      "current_sha256": "aa00183a61228883b03673c82a45522c64d80012dd650be38c290e75a9d7700b"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00601.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00601.txt",
+      "current_sha256": "ba04b16791b679887ee7ed7b90e8af08f3dc5984809bb566001abb0744814cb7"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00701.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00701.txt",
+      "current_sha256": "b95e1da164ecca3cd0eaa92a33862a7d338bf6daf83f24675fad61189ab6e918"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00801.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00801.txt",
+      "current_sha256": "60ddaa45f9f29a2ae89e13c03d9b7697c51b9879f329a25bac3abcea86a8fd94"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_00802.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_00802.txt",
+      "current_sha256": "f53a8bde7c2848a597f36c2b1ac58acbf66f64a826a2aca4c5ad862f674a3051"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01002.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01002.txt",
+      "current_sha256": "389d9b642ce1199e80361761ad71ee9293e8ed5176b98ee7e8efe5795ad7caf5"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01101.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01101.txt",
+      "current_sha256": "5e8eb162234e77ff1e6200698ea2b92f2a03f385234b77c5f97098ee70eb1eb8"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01102.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01102.txt",
+      "current_sha256": "c84bc4253e9dace071a5211049ef523a0a0e29fbcb721d35d2d828e878c7900e"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01201.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01201.txt",
+      "current_sha256": "4c6d5d70ba9a450d435ffc621b21425879962dadc0d6606a6f1dfc0459254c3b"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01202.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01202.txt",
+      "current_sha256": "251fbcef595209ffd49ba436e2dbd92f397bdbcfe9afd0107e1456af9ad5dc21"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01401.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01401.txt",
+      "current_sha256": "ad6c4d1e6ca74012725dcde2fcbc07ed9d073fdabbe107cf9ce78b4300dc8147"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01402.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01402.txt",
+      "current_sha256": "e3fb92877f676d924a897ded4c1c7fca69ab0da83b8a025d3b8303957bf2128f"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01501.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01501.txt",
+      "current_sha256": "7287503fa241a2353c77af7ef4768e9bc51d14587dd713dd36a48a63f295b9fc"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01801.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01801.txt",
+      "current_sha256": "5fb363a9385b299b133a8a4dabebab92a25cf3bd52b28bd048114fa704497de0"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_01802.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_01802.txt",
+      "current_sha256": "e16768087cbb66d65287ca743893cf630144b0d6c4118220cf00f18903956f84"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02002.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02002.txt",
+      "current_sha256": "372a08538359eda2da2ed4e6e8dc6d07b8c0f934d8a81c2e00703105f9c4d9e4"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02201.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02201.txt",
+      "current_sha256": "8b99b716358061715d6544a24a7f9fcd1b8344ffebf42695a90e8e971be8f6fc"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02302.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02302.txt",
+      "current_sha256": "748d83bff38634b71823b9acd0327c1d059062ba7ed938e1cbb2696d92a14130"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02401.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02401.txt",
+      "current_sha256": "6c3606cece63e79fa7f5f4420af3f940a0fb906a565746c3a1240f09951b5321"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02601.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02601.txt",
+      "current_sha256": "c2cc940ea9f6e9e1fb1b55938dadbc646ebd297108c34901f9a840317084d907"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02602.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02602.txt",
+      "current_sha256": "9efe01cb30ba7440d031405dfd0dd5fd95a5d0b59b31b30f1d23e18ee2e27469"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02702.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02702.txt",
+      "current_sha256": "a8a115c7b462d8936f89bbebd8dc00b038e2d75beed37a8f62a4666a3c13cad6"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_02801.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_02801.txt",
+      "current_sha256": "d281b026710df826f7c1b6c04826806aa19db42e37c59d3982ccc056188cf500"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_03102.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_03102.txt",
+      "current_sha256": "7be83f62e3eb487db1dbea2366c7562d47d40cf004acc080193b5ef2aae10829"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_03202.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_03202.txt",
+      "current_sha256": "a4c6d61261126bd9fb04784afb8ab0474a91efdfd36aa0de90d80d99508628c9"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_90001.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_90001.txt",
+      "current_sha256": "79e7cc98ce64cd33a15d5770623de77cb8d06322fff0abff734a28dfa7b8f40a"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_90002.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_90002.txt",
+      "current_sha256": "88140211dfe2b9fd768afc08b7d29223f9fb56dcd9596d29f2273211bc51ce5a"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_90003.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_90003.txt",
+      "current_sha256": "9ddbce882594f90e09a54c9fdf0386114058510f3600344985d7ca1a568cfc6e"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_90004.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_90004.txt",
+      "current_sha256": "9dbd1e15d81aacacd945664d9b61b937bbca8ada9e4f61698f34e29da09a022e"
+    },
+    {
+      "previous": "material_preparation\\review\\mority_round2\\说明与提示词\\修订记录\\CARE_90006.txt",
+      "current": "material_preparation\\results\\morality_generation\\20261202_010\\review_notes\\CARE_90006.txt",
+      "current_sha256": "311840214b1f30b127ab931aa164c7afc5fcc96465672ad47ac368d41730c05a"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\archive_resume_drafts.py",
+      "current": "material_preparation\\scripts\\maintenance\\archive_resume_drafts.py",
+      "current_sha256": "a99a238613454101ae172166d11ba89722203d40167144ef48b6d7a9d1451f1d"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\cleanup_old_exports.py",
+      "current": "material_preparation\\scripts\\maintenance\\cleanup_old_exports.py",
+      "current_sha256": "edafe18d375ffaf2ce0a95272b4ded6d6219d1cbf5764247dd2d8b9d399d8c11"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\cleanup_previous_trial.py",
+      "current": "material_preparation\\scripts\\maintenance\\cleanup_previous_trial.py",
+      "current_sha256": "7bc583100be68941c0701e4ee27ab68de7cc4904d121da4d9c47b00013455829"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\cleanup_review_copies.py",
+      "current": "material_preparation\\scripts\\maintenance\\cleanup_review_copies.py",
+      "current_sha256": "18549612873794b6579e4f01ee06ca57493da4b1b322be1fa48f8abe641121a1"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\migrate_result_layout.py",
+      "current": "material_preparation\\scripts\\maintenance\\migrate_result_layout.py",
+      "current_sha256": "1596f85dbacf1c744ea7d20c38a611352dcbce1838b0e528a3bbdec2c319608f"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\prepare_activity_summary_preview.py",
+      "current": "material_preparation\\scripts\\maintenance\\prepare_activity_summary_preview.py",
+      "current_sha256": "505dce08d1eee0f36626e556c563fa7b7520219706fc2077f6e8e755ee0d8782"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\README.md",
+      "current": "material_preparation\\scripts\\maintenance\\README.md",
+      "current_sha256": "9d44a080782aa129db550c3c57268093dbe819d315579195c91f799ba7abffa1"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\refresh_result_references.py",
+      "current": "material_preparation\\scripts\\maintenance\\refresh_result_references.py",
+      "current_sha256": "679833798e82c5fca925a6ac3eb6c17f31c65a7f0d97fbf21c374cc52208bd32"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\remove_jd_drafts.py",
+      "current": "material_preparation\\scripts\\maintenance\\remove_jd_drafts.py",
+      "current_sha256": "77b45e6c5ab053e5432dc5a7418a34b43d01ef37f1965c5f70b993240fa54a89"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\review_care_pairs.py",
+      "current": "material_preparation\\scripts\\maintenance\\review_care_pairs.py",
+      "current_sha256": "df8d500c1ebe0ece842f280c55093bd928523e1039bf736bd1758096cf75e376"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\revise_care_round1.py",
+      "current": "material_preparation\\scripts\\maintenance\\revise_care_round1.py",
+      "current_sha256": "6f6ef946a29b6fd327f9a816dd3cb553c268a701b25184cf8e97ae20285d8c2d"
+    },
+    {
+      "previous": "material_preparation\\maintenance\\__init__.py",
+      "current": "material_preparation\\scripts\\maintenance\\__init__.py",
+      "current_sha256": "ed73faed38de9b811ebf5bbc7551e05180adc299d38d4c75b31ab20639f1b27d"
+    },
+    {
+      "previous": "material_preparation\\review_support\\guidance.mjs",
+      "current": "material_preparation\\scripts\\review_support\\guidance.mjs",
+      "current_sha256": "3e72c458481126a8f4df367329400a5ae790b3165ab1b8a39e6884fcb361c289"
+    },
+    {
+      "previous": "material_preparation\\review_support\\guidance.py",
+      "current": "material_preparation\\scripts\\review_support\\guidance.py",
+      "current_sha256": "e2afe860fa7d02cc8306b894110579e7ce4846325d344e260d64d66cb634e913"
+    },
+    {
+      "previous": "material_preparation\\review_support\\paths.py",
+      "current": "material_preparation\\scripts\\review_support\\paths.py",
+      "current_sha256": "998916f400c4af55373a1c5ae4602d9999474a327f39fa1977d3f967ed1d2c8d"
+    },
+    {
+      "previous": "material_preparation\\review_support\\__init__.py",
+      "current": "material_preparation\\scripts\\review_support\\__init__.py",
+      "current_sha256": "cd84eb3fa5270c81fb66e53414433bfb5448eaf8a918de81e2e1c8dea3f84124"
+    },
+    {
+      "previous": "material_preparation\\prompts\\previews\\道德生成完整示例.txt",
+      "current": "material_preparation\\prompts\\examples\\fairness.txt",
+      "current_sha256": "f815cb6b4145c23aadfc451f70bd7ff403b20187a620093e6a55a5b35aefbdc0"
+    },
+    {
+      "previous": "material_preparation\\prompts\\previews\\README.md",
+      "current": "material_preparation\\prompts\\examples\\README.md",
+      "current_sha256": "e7af2f7c0f27af56cbdd83ff0d0154d0e30ce59ff929502c1eb461b09c66a98b"
+    }
+  ]
+}

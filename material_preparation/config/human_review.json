@@ -7,10 +7,10 @@
   ],
   "review_files": {
     "occupation": {
-      "gsc": "JD+resume_gsc.xlsx",
-      "lkx": "lJD+resume_lkx.xlsx",
-      "lxy": "JD+resume_lxy.xlsx",
-      "wjy": "JD+resume_wjy.xlsx"
+      "gsc": "occupation_gsc.xlsx",
+      "lkx": "occupation_lkx.xlsx",
+      "lxy": "occupation_lxy.xlsx",
+      "wjy": "occupation_wjy.xlsx"
     },
     "mority": {
       "gsc": "moral_gsc.xlsx",

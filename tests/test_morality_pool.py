@@ -138,7 +138,7 @@ class MoralityPoolTests(unittest.TestCase):
             self.assertEqual(rows[0]['生成状态'], '已生成')
             self.assertEqual(rows[0]['负面版本'], parsed['negative'])
             self.assertEqual(rows[0]['中性版本'], parsed['neutral'])
-            self.assertFalse((Path(temp) / 'material_preparation/review/mority/materials').exists())
+            self.assertFalse((Path(temp) / 'material_preparation/review/morality/round1/materials').exists())
             draft = Path(temp) / 'material_preparation/drafts/morality' / (task['task_id'] + '.json')
             changed = {**parsed, 'negative': '被改写的正文'}
             draft.write_text(c.canonical(changed), encoding='utf-8')

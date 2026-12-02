@@ -8,11 +8,35 @@ ROOT=Path(__file__).resolve().parents[1]/'material_preparation/review'
 
 
 class CopiedReviewColumnsTests(unittest.TestCase):
+    def test_occupation_dimension_scores_follow_comparison_and_overall_scores_stay_with_resume(self):
+        path=ROOT/'occupation/round2/software_developer_review.xlsx'
+        book=load_workbook(path)
+        try:
+            self.assertEqual(book.sheetnames,['JDReview','ResumeReview','Guide'])
+            sheet=book['ResumeReview']
+            expected={'R01':(8,14),'R02':(19,25),'R03':(30,36),'R04':(41,47)}
+            validations=sheet.data_validations.dataValidation
+            for key,(first,overall) in expected.items():
+                for row in range(first,first+4):
+                    self.assertTrue(sheet.cell(row,2).value.startswith(key))
+                    self.assertTrue(sheet.cell(row,5).value)
+                    self.assertTrue(sheet.cell(row,6).value)
+                    self.assertEqual(sheet.cell(row,6).fill.fgColor.rgb,'FFF2F9F1')
+                    self.assertTrue(any(f'H{row}' in rule.sqref and rule.formula1=='1' and rule.formula2=='5' for rule in validations))
+                self.assertTrue(any(f'G{overall}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
+            for sheet in book:
+                self.assertIsNone(sheet.freeze_panes)
+                for row in sheet:
+                    for cell in row:
+                        if cell.hyperlink:self.assertTrue((path.parent/cell.hyperlink.target).resolve().is_file())
+        finally:
+            book.close()
+
     def test_each_person_has_their_own_exact_cells_and_no_frozen_comparison(self):
         for person in ['lxy','gsc','lkx','wjy']:
-            old=load_workbook(ROOT/'历史版本/直接复制前审核表'/('moral_'+person+'.xlsx'),rich_text=True)
-            new=load_workbook(ROOT/'mority_round2'/('moral_'+person+'.xlsx'),rich_text=True)
-            original=load_workbook(ROOT/'历史版本/直接复制前审核表/CARE_筛修与二轮候选表_20261202_010.xlsx')
+            old=load_workbook(ROOT/'morality/round2/backups/before_column_copy'/('moral_'+person+'.xlsx'),rich_text=True)
+            new=load_workbook(ROOT/'morality/round2'/('moral_'+person+'.xlsx'),rich_text=True)
+            original=load_workbook(ROOT/'morality/round2/backups/before_column_copy/care_revision_review.xlsx')
             try:
                 src=old.worksheets[0];dst=new['CARE筛修前后对照']
                 self.assertIsNone(dst.freeze_panes)
@@ -32,7 +56,7 @@ class CopiedReviewColumnsTests(unittest.TestCase):
                 for r in range(6,13):
                     link=guide.cell(r,4).hyperlink
                     self.assertTrue(link.target.endswith('.txt'))
-                    self.assertTrue((ROOT/'mority_round2'/link.target).resolve().is_file())
+                    self.assertTrue((ROOT/'morality/round2'/link.target).resolve().is_file())
             finally:
                 old.close();new.close();original.close()
 
