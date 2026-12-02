@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_90002_shot",
+  "source_pair_id": "CARE_90002",
+  "material_variant": "shot",
+  "foundation": "care",
+  "negative": "候选人在周末乘公交车准备下车时，见前排乘客起身稍慢，便当众数落对方挡了路。",
+  "neutral": "候选人在周末乘公交车准备下车时，跟在前排起身的乘客后面走向车门。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Z30",
+    "column_title": "短版本（短负性＋原短中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "讥笑很奇怪",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

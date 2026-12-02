@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_01101_long",
+  "source_pair_id": "CARE_01101",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在周末业余垒球友谊赛场边，当众模仿行动不便的队友走路，并笑出声来。",
+  "neutral": "候选人在周末业余垒球友谊赛场边，与队友一起观看场上正在进行的垒球比赛。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y15",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

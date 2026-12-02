@@ -6,7 +6,7 @@ if __name__=='__main__' and not __package__:
     sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 
 import random
-from shared.common import read_job, list_resumes, read_prompt, list_moral_pairs, render, new_task, sha256
+from shared.common import read_job, list_resumes, read_prompt, list_moral_pairs, render, new_task, sha256,moral_metadata,resume_levels
 
 
 def make_tasks(kind, args, occupations, config):
@@ -15,7 +15,9 @@ def make_tasks(kind, args, occupations, config):
         info=read_job(args.occupation,require_profile=False,require_jd=True,materials_root=root)
         resumes=list_resumes(args.occupation,'approved',materials_root=root)
         rub=read_prompt('experiments/exp_3_hiring/prompts/score_rubric.txt')
-        pairs=list_moral_pairs(root) if kind=='abc' else []
+        pairs=list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None)) if kind=='abc' else []
+        pair_map={p['pair_id']:p for p in pairs}
+        levels=resume_levels(args.occupation,root)
         ret=[]
         for rid,rtxt in resumes:
             conditions=[('A',None,None)]
@@ -32,7 +34,9 @@ def make_tasks(kind, args, occupations, config):
                     taskid=f'{rid}_{cond}'+(f'_{pid}' if pid else '')+f'_T{rep:02}'
                     ret.append(new_task(kind,taskid,user,
                          {'occupation':args.occupation,'resume_id':rid,'condition':cond,
-                         'pair_id':pid,'repeat':rep},True))
+                         'pair_id':pid,'repeat':rep,
+                         **({'ability_level':levels[rid]} if rid in levels else {}),
+                         **({'stimulus_sha256':sha256(story),**moral_metadata(pair_map[pid])} if pid else {})},True))
         rnd=random.Random(int(sha256(args.run_id+'|'+args.occupation+'|'+kind)[:12],16))
         rnd.shuffle(ret)
         return ret

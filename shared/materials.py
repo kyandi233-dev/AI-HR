@@ -25,7 +25,8 @@ def verify_directory(folder):
     manifest=c.load_json(path)
     files=manifest['files']
     patterns=['occupations/*/jd.txt','occupations/*/resumes/R*.txt',
-              'occupations/*/onet/profile.txt','morality/*.json']
+              'occupations/*/onet/profile.txt','occupations/*/material_info.json',
+              'morality/**/*.json','approval_manifest.json']
     actual={p.relative_to(folder).as_posix() for pattern in patterns for p in folder.glob(pattern) if p.is_file()}
     if not files or actual!=set(files): raise ValueError('材料版本的文件清单发生变化，请建立新版本')
     for name,digest in files.items():
@@ -47,7 +48,7 @@ def verified_snapshot(task,version):
 
 
 def plan_snapshot(experiment,version,occupations,include_morality=False,
-                  source_experiment=None,source_version=None):
+                  source_experiment=None,source_version=None,foundation=None,material_variants=None):
     target=snapshot_path(experiment,version)
     if target.exists(): raise ValueError('材料版本已存在，不覆盖：'+str(target))
     if bool(source_experiment)!=bool(source_version):
@@ -66,21 +67,27 @@ def plan_snapshot(experiment,version,occupations,include_morality=False,
         c.list_resumes(slug,materials_root=source)
         selected=[paths['jd'],*paths['resumes'].glob('R*.txt')]
         if paths['profile'].is_file(): selected.append(paths['profile'])
+        info=paths['jd'].with_name('material_info.json')
+        if info.is_file():selected.append(info)
         for path in selected:
             if not path.resolve().is_relative_to(source.resolve()): raise ValueError('材料路径越界')
             files[path.relative_to(source).as_posix()]=c.sha256(path.read_bytes())
     if include_morality:
-        c.list_moral_pairs(source)
-        for path in sorted((source/'morality').glob('*.json')):
+        pairs=c.list_moral_pairs(source,foundation=foundation,variants=material_variants)
+        selected_ids={p['pair_id'] for p in pairs}
+        for path in sorted((source/'morality').rglob('*.json')):
+            if c.load_json(path)['pair_id'] not in selected_ids:continue
             if not path.resolve().is_relative_to(source.resolve()): raise ValueError('材料路径越界')
             files[path.relative_to(source).as_posix()]=c.sha256(path.read_bytes())
+    if (source/'approval_manifest.json').is_file():
+        files['approval_manifest.json']=c.sha256((source/'approval_manifest.json').read_bytes())
     return source,target,files
 
 
 def create_snapshot(experiment,version,occupations,include_morality=False,
-                    source_experiment=None,source_version=None,execute=False):
+                    source_experiment=None,source_version=None,execute=False,foundation=None,material_variants=None):
     source,target,files=plan_snapshot(experiment,version,occupations,include_morality,
-                                    source_experiment,source_version)
+                                    source_experiment,source_version,foundation,material_variants)
     if not execute:
         print('预览：固定',len(files),'个材料文件到',target.relative_to(c.ROOT))
         print('未复制文件；确认后添加 --execute。此操作不调用模型。')
@@ -110,13 +117,15 @@ def snapshot_main(experiment):
     parser.add_argument('--version',required=True)
     parser.add_argument('--occupations',nargs='+',default=[])
     parser.add_argument('--include-morality',action='store_true')
+    parser.add_argument('--foundation',choices=c.FOUNDATIONS)
+    parser.add_argument('--material-variants',nargs='+')
     parser.add_argument('--from-experiment',choices=list(EXPERIMENTS))
     parser.add_argument('--from-version')
     parser.add_argument('--execute',action='store_true')
     args=parser.parse_args()
     try:
         create_snapshot(experiment,args.version,args.occupations,args.include_morality,
-                        args.from_experiment,args.from_version,args.execute)
+                        args.from_experiment,args.from_version,args.execute,args.foundation,args.material_variants)
         return 0
     except Exception as exc:
         print('失败：'+str(exc),file=sys.stderr)

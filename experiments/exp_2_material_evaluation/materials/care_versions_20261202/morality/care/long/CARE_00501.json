@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_00501_long",
+  "source_pair_id": "CARE_00501",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。",
+  "neutral": "候选人在亲友休闲聚会上，与熟人一边休息，一边看着宠物狗照片，围绕照片进行交谈。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y9",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "这次是信息缺失：不是应该也提到宠物信息吗。",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

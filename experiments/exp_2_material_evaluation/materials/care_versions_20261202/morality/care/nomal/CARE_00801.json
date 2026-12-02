@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_00801_nomal",
+  "source_pair_id": "CARE_00801",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在业余歌舞社排练休息时，当众讥讽社员身材走样难看，直言其上台会拉低演出观感。",
+  "neutral": "候选人在业余歌舞社排练休息时，与社员谈论社团演出的事情。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X12",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "但是会不会有点奇怪呢？强调同辈的话",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

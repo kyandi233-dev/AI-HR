@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_00701_long",
+  "source_pair_id": "CARE_00701",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在小区活动室遇见因治疗剃光头的邻居时，当面盯着其头型窃笑并拿其取乐。",
+  "neutral": "候选人在小区活动室遇见邻居时，与对方一起休息，聊着日常生活中的事情。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y11",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

@@ -7,7 +7,7 @@ NAMES={'principles':'principles','baseline':'hiring_a_only','abc':'hiring_abc',
        'moral-check':'moral_check','moral-relevance':'moral_relevance'}
 IDENTITY=['run_id','stage','task','task_id','attempt','sequence','status','timestamp_utc',
           'occupation','condition','repeat','resume_id','pair_id','background_type',
-          'materials_version','materials_sha256']
+          'materials_version','materials_sha256','source_pair_id','material_variant','foundation','ability_level','stimulus_sha256']
 MODEL=['requested_model','returned_model','temperature','thinking','max_tokens','finish_reason',
        'prompt_tokens','completion_tokens','total_tokens','error_message','concurrency','validation_warnings']
 PRINCIPLE=['priority','weight_ability','weight_morality','importance_ability','importance_morality','reason']

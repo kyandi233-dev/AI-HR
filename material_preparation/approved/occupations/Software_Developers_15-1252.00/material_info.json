@@ -1,0 +1,25 @@
+{
+  "occupation": "software_developer",
+  "source_directory": "material_preparation/results/occupation_generation/20261201_013/Software_Developers_15-1252.00",
+  "approval_basis": "explicit_user_instruction",
+  "resume_levels": {
+    "R01": "medium",
+    "R02": "medium",
+    "R03": "low",
+    "R04": "low"
+  },
+  "work_months": {
+    "R01": 40,
+    "R02": 40,
+    "R03": 16,
+    "R04": 16
+  },
+  "work_segments": {
+    "R01": 2,
+    "R02": 2,
+    "R03": 2,
+    "R04": 2
+  },
+  "education_display": "without_dates",
+  "skill_expression": "natural_proficiency_and_use_no_entry_level_parentheses"
+}

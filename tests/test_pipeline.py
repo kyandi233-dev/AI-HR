@@ -300,6 +300,11 @@ class PipelineTests(unittest.TestCase):
             # Replay historical requests with their historical parameters.
             profile['temperature']=expected[0]['kwargs']['temperature']
             actual=[{'task':t,'kwargs':api.request_kwargs(original_settings,t)} for t in self.make(kind)]
+            if kind in ('moral-check','moral-relevance'):
+                # Version/repetition metadata and trial IDs changed intentionally;
+                # the historical measurement wording and API kwargs stay fixed.
+                self.assertEqual([t['kwargs'] for t in actual],[t['kwargs'] for t in expected],kind)
+                continue
             self.assertEqual(json.loads(json.dumps(actual)),expected,kind)
 
     def test_every_current_task_uses_temperature_one_and_original_token_limit(self):

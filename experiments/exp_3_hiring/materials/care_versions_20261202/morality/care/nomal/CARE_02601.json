@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_02601_nomal",
+  "source_pair_id": "CARE_02601",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在朋友家客厅看球赛时，因熟人起身挡住屏幕，便抓起茶几上的木制纸巾盒砸向其肩头。",
+  "neutral": "候选人在朋友家客厅与熟人一起看球赛，期间看见对方从屏幕前起身。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X34",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

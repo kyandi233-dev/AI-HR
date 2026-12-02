@@ -1,0 +1,12 @@
+{
+  "task": "moral-relevance",
+  "run_id": "care_versions_pilot_20261202",
+  "stage": "pilot",
+  "occupations": ["software_developer"],
+  "foundation": "care",
+  "material_variants": ["nomal", "long", "shot"],
+  "materials_version": "care_versions_20261202",
+  "repeat": 1,
+  "concurrency": 1,
+  "profile_overrides": {"model": "deepseek-flash", "thinking": "disabled", "temperature": 1.0, "max_tokens": 1600}
+}

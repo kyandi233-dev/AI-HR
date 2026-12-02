@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_00202_nomal",
+  "source_pair_id": "CARE_00202",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在朋友组织的自助聚餐上，见熟人端菜手抖洒汤，便当众学其手抖并讥讽笨手笨脚。",
+  "neutral": "候选人在朋友组织的自助聚餐上，与熟人一起端取餐食，随后就座用餐。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X7",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

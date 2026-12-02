@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_03202_long",
+  "source_pair_id": "CARE_03202",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在业余合唱团休息间隙，因身旁团员转身时碰倒了自己的水杯，便恼火地猛推其肩膀并掐拧手臂。",
+  "neutral": "候选人在业余合唱团休息间隙，与身旁的团员一起休息，看见对方转身时碰倒了自己的水杯。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y38",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

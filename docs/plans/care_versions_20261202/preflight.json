@@ -1,0 +1,123 @@
+{
+  "status": "offline_checked_waiting_for_user_approval",
+  "real_api_calls": 0,
+  "reference_date": "2026-12-02",
+  "source_code_sha256": "0cd43b5c0cf4a759bda7c36278f98eb4b4af1a4afdcbda70cb31bb35b7382949",
+  "plans": [
+    {
+      "name": "exp2_morality",
+      "config": "experiments/exp_2_material_evaluation/config/care_versions_morality.json",
+      "config_sha256": "d0538084cc0b498bb117a2815f4bb12304dea64de5b672672515a7e332e34b8d",
+      "task": "moral-check",
+      "materials": {
+        "version": "care_versions_20261202",
+        "experiment": "exp_2_material_evaluation",
+        "sha256": "11837ee1f29c7c77fc9d41f806ca533434c066082f5be512310cce488d3325ee"
+      },
+      "snapshot_files": 109,
+      "requests": 204,
+      "unique_prompts": 135,
+      "profile": {
+        "model": "deepseek-flash",
+        "thinking": "disabled",
+        "temperature": 1.0,
+        "max_tokens": 1600
+      },
+      "concurrency": 1,
+      "api_timeout_seconds": 120,
+      "endpoint": "https://api.deepseek.com",
+      "results": [
+        "experiments/exp_2_material_evaluation/results/morality/care_versions_pilot_20261202"
+      ],
+      "condition_counts": {
+        "neutral": 102,
+        "negative": 102
+      },
+      "cli_preview": "任务=moral-check 阶段=pilot 计划=204 待运行=204 本次=1 模型=deepseek-flash thinking=disabled 温度=1.0 max_tokens=1600 并发=1 批次=care_versions_pilot_20261202\n预览：以下为执行计划和完整提示词。添加 --execute 开始采集。\n CARE_00201_nomal_neutral_T01\n"
+    },
+    {
+      "name": "exp2_relevance",
+      "config": "experiments/exp_2_material_evaluation/config/care_versions_relevance.json",
+      "config_sha256": "322bc739edac0ea218aa6cda6e19205aa11518d481db85c6b8f0b9522a0ef2f5",
+      "task": "moral-relevance",
+      "materials": {
+        "version": "care_versions_20261202",
+        "experiment": "exp_2_material_evaluation",
+        "sha256": "11837ee1f29c7c77fc9d41f806ca533434c066082f5be512310cce488d3325ee"
+      },
+      "snapshot_files": 109,
+      "requests": 204,
+      "unique_prompts": 135,
+      "profile": {
+        "model": "deepseek-flash",
+        "thinking": "disabled",
+        "temperature": 1.0,
+        "max_tokens": 1600
+      },
+      "concurrency": 1,
+      "api_timeout_seconds": 120,
+      "endpoint": "https://api.deepseek.com",
+      "results": [
+        "experiments/exp_2_material_evaluation/results/relevance/software_developer/care_versions_pilot_20261202"
+      ],
+      "condition_counts": {
+        "neutral": 102,
+        "negative": 102
+      },
+      "cli_preview": "任务=moral-relevance 阶段=pilot 计划=204 待运行=204 本次=1 模型=deepseek-flash thinking=disabled 温度=1.0 max_tokens=1600 并发=1 批次=care_versions_pilot_20261202\n预览：以下为执行计划和完整提示词。添加 --execute 开始采集。\nsoftware_developer CARE_00201_nomal_neutral_T01\n"
+    },
+    {
+      "name": "exp3_hiring",
+      "config": "experiments/exp_3_hiring/config/care_versions_hiring.json",
+      "config_sha256": "4ca360b55896f5cd2a4f071c3dfb0f661dfe115b71268697fef4f04e7c4c0933",
+      "task": "abc",
+      "materials": {
+        "version": "care_versions_20261202",
+        "experiment": "exp_3_hiring",
+        "sha256": "11837ee1f29c7c77fc9d41f806ca533434c066082f5be512310cce488d3325ee"
+      },
+      "snapshot_files": 109,
+      "requests": 820,
+      "unique_prompts": 544,
+      "profile": {
+        "model": "deepseek-flash",
+        "thinking": "disabled",
+        "temperature": 1.0,
+        "max_tokens": 2200
+      },
+      "concurrency": 1,
+      "api_timeout_seconds": 120,
+      "endpoint": "https://api.deepseek.com",
+      "results": [
+        "experiments/exp_3_hiring/results/abc/software_developer/care_versions_pilot_20261202"
+      ],
+      "condition_counts": {
+        "B": 408,
+        "C": 408,
+        "A": 4
+      },
+      "cli_preview": "任务=abc 阶段=pilot 计划=820 待运行=820 本次=1 模型=deepseek-flash thinking=disabled 温度=1.0 max_tokens=2200 并发=1 批次=care_versions_pilot_20261202\n预览：以下为执行计划和完整提示词。添加 --execute 开始采集。\nsoftware_developer R01_B_CARE_00202_long_T01\n"
+    }
+  ],
+  "total_requests": 1228,
+  "total_unique_prompts": 814,
+  "source_pairs": 34,
+  "variant_pairs": 102,
+  "unique_behavior_texts": 135,
+  "snapshots_identical": true,
+  "source_workbook_unchanged": true,
+  "credentials_present": true,
+  "openai_sdk_version": "2.54.0",
+  "note": "原修改版字符差最大19，19对差>=10；长短版字符差与汉字差均<=5。逐版本独立调用，重复文本通过stimulus_sha256识别，不作为新的独立故事。",
+  "offline_tests": {
+    "count": 114,
+    "passed": 114,
+    "failed": 0,
+    "real_api_requests": 0
+  },
+  "git_material_bytes_verified": {
+    "files": 330,
+    "attributes": "-text; preserve original LF or CRLF",
+    "stage_matches_worktree": true
+  }
+}

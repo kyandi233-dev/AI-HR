@@ -27,9 +27,11 @@
 | sources/ | O*NET职业原始资料与MFV来源 |
 | config/ | 生成、职业、人员及规则配置 |
 | drafts/ | 一轮草稿：20份职业TXT、70份CARE配对JSON；不是最新修订稿入口 |
-| approved/ | 经审核明确批准后才写入的实验材料；当前没有正式批准文件 |
+| approved/ | 已按用户指示导入CARE三版各34对及修订软件开发JD、四份简历；来源与适用范围见[approved/README.md](approved/README.md) |
 
 软件开发修订正文位于results/occupation_generation/20261201_013/Software_Developers_15-1252.00/；CARE修订正文位于results/morality_generation/20261202_010/care/。原始批次内部既有文件名保留原样，便于核验记录。
+
+用于本次exp2/3的最新CARE三版从二轮表X/Y/Z列导入approved/morality/care/nomal、long、shot；不能用010批次正文替代X列最新修改版。实验快照已固定，尚未调用模型；完整方案和离线核查见[本轮预实验方案](../docs/plans/care_versions_20261202/plan.md)。
 
 ## Reading links
 

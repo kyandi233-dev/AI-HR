@@ -1,6 +1,7 @@
 """Command line and batch plans; preview by default."""
 import argparse
 import copy
+import re
 from concurrent.futures import ThreadPoolExecutor
 from . import common as c
 from .api import request_kwargs
@@ -26,10 +27,10 @@ def status(occupations):
 
 def read_plan(args):
     data=c.load_json(args.batch) if args.batch else {}
-    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id'}
+    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants'}
     if set(data)-allowed: raise ValueError('批次计划包含未知字段：'+str(set(data)-allowed))
     defaults={'task':None,'run_id':'pilot01','stage':'pilot','repeat':1,'count':2,
-              'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None}
+              'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None,'material_variants':None}
     for name,default in defaults.items():
         if getattr(args,name,None) is None: setattr(args,name,data.get(name,default))
     if args.task not in c.TASK_TO_PROFILE: raise ValueError('请指定有效的 --task 或批次计划中的 task')
@@ -45,6 +46,12 @@ def read_plan(args):
         value=getattr(args,name)
         if type(value) is not int or value<1: raise ValueError(name+' 必须是正整数')
     if args.limit is not None and args.limit<1: raise ValueError('limit 必须是正整数')
+    if args.material_variants is not None:
+        if (not isinstance(args.material_variants,list) or not args.material_variants
+            or any(not isinstance(v,str) or not v or not re.fullmatch(r'[A-Za-z0-9_-]+',v) for v in args.material_variants)
+            or len(set(args.material_variants))!=len(args.material_variants)):
+            raise ValueError('material_variants 必须是不重复的版本名称列表')
+    if args.foundation is not None and args.foundation not in c.FOUNDATIONS:raise ValueError('foundation无效')
     validate_run_id(args.run_id)
     return data
 
@@ -62,6 +69,7 @@ def main(argv=None,allowed_tasks=None):
     select=run.add_mutually_exclusive_group()
     select.add_argument('--occupation'); select.add_argument('--occupations',nargs='+')
     run.add_argument('--foundation',choices=c.FOUNDATIONS)
+    run.add_argument('--material-variants',nargs='+',help='道德材料版本，例如 nomal long shot；不写则读取快照内全部版本')
     run.add_argument('--source',choices=['drafts','approved'])
     run.add_argument('--levels',nargs='+',choices=['medium','low'])
     run.add_argument('--jd-run-id',help='明确指定已有JD批次作为简历输入，不自动批准材料')

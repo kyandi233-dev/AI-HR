@@ -135,12 +135,12 @@ def list_resumes(slug, source='approved', materials_root=None):
         raise ValueError(f'没有可用简历：{folder.relative_to(ROOT)}；生成草案后请先人工审核。')
     return [(f.stem,load_text(f)) for f in files]
 
-def list_moral_pairs(materials_root=None, source='approved'):
+def list_moral_pairs(materials_root=None, source='approved', foundation=None, variants=None):
     base=Path(materials_root) if materials_root else ROOT/'material_preparation'/source
-    files=sorted((base/'morality').glob('*.json'))
+    files=sorted((base/'morality').rglob('*.json'))
     if not files:
         raise ValueError('没有可用的道德配对材料：'+str(base/'morality/*.json'))
-    pairs=[]
+    pairs=[];available_variants=set()
     for f in files:
         d=load_json(f)
         for k in ['pair_id','foundation','neutral','negative']:
@@ -148,10 +148,26 @@ def list_moral_pairs(materials_root=None, source='approved'):
                 raise ValueError(f'{f.name}: 必须有非空字段 {k}')
         if d['foundation'] not in FOUNDATIONS:
             raise ValueError(f'{f.name}: foundation 不是六个允许标签之一')
+        if foundation and d['foundation']!=foundation:continue
+        available_variants.add(d.get('material_variant','original'))
+        if variants is not None and d.get('material_variant','original') not in variants:continue
         pairs.append(d)
+    if not pairs:raise ValueError('筛选后没有可用的道德配对材料')
+    if variants is not None and set(variants)-available_variants:
+        raise ValueError('缺少指定材料版本：'+','.join(sorted(set(variants)-available_variants)))
     if len({p['pair_id'] for p in pairs})!=len(pairs):
         raise ValueError('重复的 pair_id')
     return pairs
+
+
+def moral_metadata(pair):
+    """Version/source labels are analysis metadata, never inserted in a prompt."""
+    return {k:pair[k] for k in ('foundation','source_pair_id','material_variant') if k in pair}
+
+
+def resume_levels(slug, materials_root=None):
+    path=job_files(slug,materials_root)['jd'].with_name('material_info.json')
+    return load_json(path).get('resume_levels',{}) if path.is_file() else {}
 
 def new_task(kind, taskid, prompt, metadata, response_json=False):
     return {'task':kind,'task_id':taskid,'metadata':metadata,

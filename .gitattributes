@@ -1,0 +1,4 @@
+# Approved inputs and immutable snapshots are verified by byte-level SHA256.
+# Preserve their exact line endings when staging or checking out on any OS.
+/material_preparation/approved/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/experiments/*/materials/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

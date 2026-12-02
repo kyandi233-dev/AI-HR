@@ -30,6 +30,9 @@ def check_response(kind, text):
         v=parsed.get('moral_foundations')
         if not isinstance(v,list) or len(v)>2 or any(not isinstance(x,str) for x in v):
             raise ValueError('moral_foundations需要0–2个字符串')
+        labels={'关怀/伤害','公平/欺骗','忠诚/背叛','权威/颠覆','神圣/纯洁','自由/压迫'}
+        if len(set(v))!=len(v) or any(x not in labels for x in v):
+            raise ValueError('moral_foundations须从提示词给定六个标签中选择，且不得重复')
     elif kind=='moral-relevance':
         iv(parsed,'direct_professional_relevance',1,7)
     elif kind=='moral-generate':

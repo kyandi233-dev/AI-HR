@@ -8,7 +8,7 @@
       "max_tokens": 2200
     }
   },
-  "reference_date": "2026-11-15",
+  "reference_date": "2026-12-02",
   "api_timeout_seconds": 120,
   "concurrency": 1
 }

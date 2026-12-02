@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_90001_long",
+  "source_pair_id": "CARE_90001",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在公寓公共餐厅聚餐后，当着众人的面夸张地模仿同住邻居的口音和结巴腔调取乐。",
+  "neutral": "候选人在公寓公共餐厅聚餐后，与同住邻居一起休息，围绕日常生活的话题进行交谈。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y29",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

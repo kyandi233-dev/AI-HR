@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_01102_long",
+  "source_pair_id": "CARE_01102",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在社区周末百家宴取餐时，当面模仿手部不便的邻居夹菜的动作，并撇嘴讥笑。",
+  "neutral": "候选人在社区周末百家宴上，与同在百家宴用餐的邻居一起夹取各自要吃的菜肴。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y16",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "额外信息？",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

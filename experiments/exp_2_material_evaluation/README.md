@@ -1,5 +1,9 @@
 # 实验2：私人行为材料评价
 
+本次待确认方案：[CARE三版本exp2/exp3预实验](../../docs/plans/care_versions_20261202/plan.md)。CARE 34原始条目×nomal／long／shot×中性／负性；两个子任务各204次，共408次（repeat=1）。配置为config/care_versions_morality.json、care_versions_relevance.json；固定材料care_versions_20261202已建立，尚未调用API。
+
+现在支持嵌套材料目录、`--foundation`、`--material-variants`和实际生效的`--repeat`。编号与输出区分文案版本，原条目编号及stimulus_sha256用于识别跨版本配对和重复正文，不向模型明示预设标签。
+
 ## 1. 研究任务
 
 本实验在招聘评价前测量私人行为故事的内容属性及其与目标岗位专业能力的关联性。评价对象是**行为故事**，不对候选人简历进行独立能力评分。
