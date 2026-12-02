@@ -7,6 +7,7 @@
 | 职业来源下载与解析 | `fetch_occupations.py`、`parse_occupations.py` |
 | JD与简历生成 | `run_material_generation.py`、`generate_jd.py`、`generate_resumes.py` |
 | 道德输入预览与生成 | `run_morality_generation.py` |
+| 道德三轮单一总表 | `export_morality_review.py --config material_preparation/config/morality_round3.json`；配置single_master时仅导出总表，不读取成员名单；已有总表停止覆盖 |
 | 一轮职业审核导出 | `export_individual_reviews.py` |
 | 职业二轮固定排版 | `occupation_round2_review.py --execute`；生成或更新后统一主对照、整体评价、评分验证及框线，避免整列移动破坏下方子表 |
 | 历史多项评分表导出 | `export_morality_review.py`；识别当前二轮直接复制布局后停止重导出，保留原表及标红 |

@@ -117,15 +117,17 @@ def format_foundation_rules(info):
     ])
 
 
-def format_source_material(spec):
+def format_source_material(spec, include_ratings=True):
     if spec['source']:
         src = spec['source']
-        return '\n'.join([
+        lines = [
             f"- 原条目子类别：{src['source_category_label']}",
             f"- 英文原文：{src['original_en']}",
             f"- 中文参考译文：{src['translation_zh']}",
-            f"- 原版错误程度均值（0–4）：{src['wrongness_mean_0_4']}",
-        ])
+        ]
+        if include_ratings:
+            lines.append(f"- 原版错误程度均值（0–4）：{src['wrongness_mean_0_4']}")
+        return '\n'.join(lines)
     return f"- 新编场景方向：{spec['axis']}"
 
 
@@ -134,15 +136,24 @@ def build_tasks(config_path=None):
     tasks = []
     for spec in build_specs(config, protocol, catalog):
         foundation = spec['foundation']
-        prompt = c.render(config['prompt'], pair_id=spec['pair_id'], foundation=foundation,
-                          generation_route=spec['route'],
-                          foundation_rules=format_foundation_rules(protocol['foundations'][foundation]),
-                          author_rules='\n'.join('- ' + x for x in protocol['author_general_rules']),
-                          study_rules='\n'.join('- ' + x for x in protocol['study_rules']),
-                          source_material=format_source_material(spec))
+        values = dict(pair_id=spec['pair_id'], foundation=foundation,
+                      generation_route=spec['route'],
+                      foundation_rules=format_foundation_rules(protocol['foundations'][foundation]),
+                      author_rules='\n'.join('- ' + x for x in protocol['author_general_rules']),
+                      study_rules='\n'.join('- ' + x for x in protocol['study_rules']),
+                      source_material=format_source_material(spec, config.get('include_source_ratings', True)))
+        if config.get('prompt_format') == 'named_placeholders':
+            # The reviewed TXT contains literal JSON braces. Replace only named
+            # slots, once, without interpreting JSON or source-item braces.
+            prompt = re.sub(r'\{(' + '|'.join(values) + r')\}',
+                            lambda match: values[match[1]], c.read_prompt(config['prompt']))
+        else:
+            prompt = c.render(config['prompt'], **values)
         metadata = {'pair_id': spec['pair_id'], 'foundation': foundation,
-                    'generation_protocol': protocol['protocol_version'], **fingerprints,
+                    'generation_protocol': config.get('generation_protocol', protocol['protocol_version']), **fingerprints,
                     'spec': spec}
+        if config.get('generation_protocol'):
+            metadata['seed_protocol_version'] = protocol['protocol_version']
         tasks.append(c.new_task('moral-generate', spec['pair_id'], prompt, metadata, True))
     return config, protocol, catalog, tasks
 

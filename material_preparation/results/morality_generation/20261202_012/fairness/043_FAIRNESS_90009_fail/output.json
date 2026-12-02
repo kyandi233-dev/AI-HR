@@ -1,0 +1,53 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_90009",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 43,
+  "context": {
+    "pair_id": "FAIRNESS_90009",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_90009",
+      "foundation": "fairness",
+      "source_kind": "principle_extension",
+      "source_id": null,
+      "variant": 9,
+      "source": null,
+      "axis": "社区自助无人售货摊取走两件商品却只扫码支付一件的价格",
+      "route": "规则新编（第9项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。优先选用室内聚会、邻里日常或社区场馆等生活场景。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:33:31.133229+00:00",
+  "status": "error",
+  "request_sha256": "b60718396ae2cc94e86b5f71960f132131d8a79bae63753e6367df74ca2d1eaf",
+  "prompt_sha256": "d2ec2a91a1264282fdf878f3833c3c6fcf65b533945bbb3adfa5d22f119874f9",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 240,
+  "program_sha256": "0576f91671ab0bc5bfde9ce3f1b23725a346660450223c605ef03cfbb49ca40d",
+  "raw_response": null,
+  "answer": null,
+  "parsed": null,
+  "validation_warnings": [],
+  "error_chain": [
+    {
+      "type": "RemoteProtocolError",
+      "message": "peer closed connection without sending complete message body (incomplete chunked read)"
+    },
+    {
+      "type": "RemoteProtocolError",
+      "message": "peer closed connection without sending complete message body (incomplete chunked read)"
+    }
+  ],
+  "error_type": "APIConnectionError",
+  "error_message": "Connection error.",
+  "completed_utc": "2026-12-02T08:36:26.534842+00:00"
+}

@@ -344,6 +344,10 @@ def run(argv=None):
                 print('本轮使用原修订对照表后的结论、问题两列；已保留原表及标红，未运行旧版多项评分导出。')
                 return 0
     config, protocol, catalog, tasks, settings, root, run_id = preview(args.config, args.run_id)
+    if config.get('review_layout') == 'single_master':
+        from material_preparation.scripts.review_support.morality_master import export_master
+        return export_master(config,tasks,settings,root,run_id,
+                             material_rows(tasks,settings,root,run_id),args.node,args.node_modules,args.output_dir)
     payload, before = make_payload(config, protocol, catalog, tasks, settings, root, run_id, args.output_dir)
     target_dir = Path(payload['target_dir'])
     write_specs = [payload['specs'][0]] if args.master_only else payload['specs']

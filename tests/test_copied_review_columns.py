@@ -40,7 +40,8 @@ class CopiedReviewColumnsTests(unittest.TestCase):
 
     def test_single_care_review_appends_two_v3_columns_without_frozen_panes(self):
         folder=ROOT/'morality/round2'
-        self.assertEqual(sorted(p.name for p in folder.glob('*.xlsx')),['moral_lxy.xlsx'])
+        # Excel's owner file is temporary state, not another review workbook.
+        self.assertEqual(sorted(p.name for p in folder.glob('*.xlsx') if not p.name.startswith('~$')),['moral_lxy.xlsx'])
         book=load_workbook(folder/'moral_lxy.xlsx',rich_text=True)
         try:
             sheet=book['CARE筛修前后对照']

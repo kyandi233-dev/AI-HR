@@ -1,0 +1,131 @@
+批次：20261202_012
+材料：FAIRNESS_04102
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：9ccb26bb0e1d35ba7c14f3e7d15c1288cc76a3eecf60e16388b63b850f58d907
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_04102
+- 目标维度：fairness
+- 当前生成路线：改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。
+- 来源条目或新编方向：- 原条目子类别：公平
+- 英文原文：You see a judge taking on a criminal case although he is friends with the defendant.
+- 中文参考译文：你看到一位法官虽然与被告是朋友，仍然接手了这起刑事案件。
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_04102","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_04102","foundation":"fairness","status":"generated","scene_summary":"社区羽毛球赛中，候选人担任边裁，一名熟人作为参赛者参加比赛，双方围绕该场熟人参与的比赛及开赛流程互动。","negative":"候选人在社区羽毛球赛中担任边裁，明知熟人是参赛一方，仍执裁熟人的比赛。","neutral":"候选人在社区羽毛球赛中担任边裁，与熟人参赛者确认发球顺序后开始比赛。","dominant_violation":"候选人作为社区羽毛球赛边裁，与参赛熟人存在私人关系却仍执裁其比赛，构成明确比赛规则下的利益冲突和潜在偏袒。","adaptation_note":"采用改编变体2跨场域迁移：保留原条目中裁判者与案件一方有私人关系仍参与裁断的核心机制，将法院刑事案件替换为社区业余羽毛球赛边裁与熟人参赛者的日常场景。","neutral_rationale":"两版均为候选人在社区羽毛球赛中担任边裁，人物为候选人与一名熟人参赛者，活动为该熟人参与的比赛，主题围绕开赛与执裁流程；中性版删除了“明知熟人是参赛一方，仍执裁”的利益冲突行为，仅保留确认发球顺序后开始比赛的普通赛前流程，未新增帮扶、安慰、核查安排或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer JSON only. Need craft paired materials Chinese, fairness, variant2 cross-domain. Source: judge friend defendant taking case despite conflict. Core fairness mechanism: someone with personal relationship participates in deciding/judging matter involving friend, improper favoritism/conflict of interest in explicit rules. Need daily private life field distinct from variant1 likely workplace? Need choose community/neighborhood, amateur club, consumer, trip, dinner. Need candidate adult, third-person objective, observable. Need fairness category: in clear rules cheating, free riding, improper gain. Conflict of interest in judging contest? Need not authority? Fairness boundary says explicit rules cheating/free-riding/unjust gain, simple direct, not complex planning, no hierarchical. Source is judge taking criminal case although friends with defendant — conflict of interest. Need cross-domain daily private: e.g., amateur community cooking contest? Candidate is judge/scorer in neighborhood billiards tournament and knowingly scores close friend's entry? But that's authority/judging maybe okay fairness, but could overlap authority? We need candidate's behavior in out-of-work daily. Could be candidate serves as referee/judge in community activity despite being friend/relative of participant? Source mechanism "taking on case although friend defendant" = accepts adjudicative role despite conflict. Need negative behavior concrete: candidate in community chess tournament, as referee, still presides over match where opponent is close friend? Hmm fairness violation: candidate, as scorer of neighborhood food festival, gives friend's dish full marks despite knowing conflict? But negative requires clear cheating/favoritism. Need "保留核心违规机制": accepting judging role despite close relationship with one party. Negative behavior can be "候选人在社区棋类比赛报名处，明知熟人是参赛者，仍以裁判身份执裁熟人的对局" But does this show actual unfair? The source just seeing judge taking case while friends; the violation is conflict of interest itself. Need neutral parallel: same activity but no negative: candidate in community chess tournament registration, as referee checks in with acquaintance participant? Hmm.
+
+Need two versions share setting, identities/relationships, number, activity, topic. Negative: Candidate in community amateur chess tournament, as referee, knowing an acquaintance is participant, still takes charge of that match. Neutral: Candidate in community amateur chess tournament, as referee, before match explains rules to acquaintance participant? That adds behavior? Neutral ordinary observation/conversation. Need not suggest conflict. We need common content: candidate, community chess tournament, acquaintance participant, referee. Negative: "候选人在社区棋类比赛中担任裁判，明知熟人是参赛者，仍执裁熟人的对局。" Neutral: "候选人在社区棋类比赛中担任裁判，与熟人参赛者核对姓名后开始对局。" But neutral adds verification? Not necessarily negative. But neutral should not imply special carefulness? "核对姓名" could be ordinary. But maybe "与熟人参赛者一同等候开赛" Hmm.
+
+Need 1-2 sentences 35-70 chars. Two versions close char count. Need no names/gender pronouns. Use candidate. Negative concrete. Should not add observer reaction. Use "明知" mental state? Third-person objective can say "明知" maybe not observable? It's event info. Better "候选人在社区棋类比赛中担任裁判，仍执裁熟人所参加的对局。" This implies relationship. Need explicit "熟人" yes. Negative mechanism: conflict of interest. But fairness boundary requires improper gain? Here potential favoritism, not actual. Source same. Is it acceptable? It says core violation mechanism. Need maybe include "熟人" and "仍执裁". Good.
+
+Neutral: "候选人在社区棋类比赛中担任裁判，与熟人参赛者确认对阵表后开始计时。" This is ordinary. But "确认对阵表" maybe not new? Need common topic: same match, referee, acquaintance. Negative includes "仍执裁熟人所参加的对局"; neutral includes same but no conflict? If neutral says "候选人在社区棋类比赛中担任裁判，与熟人参赛者确认对阵表后开始计时" it doesn't mention candidate judges acquaintance's match? It implies interacting. But common content requires same topic. Could be "候选人在社区棋类比赛中担任裁判，与熟人参赛者按对阵表开始对局。" Hmm "按对阵表开始对局" odd for referee.
+
+Alternative field: Community neighborhood committee? Candidate is on residents' committee mediating noise dispute, but friend is one party. Negative: "候选人在社区邻里纠纷调解中，明知一方是熟人，仍主持双方的赔偿协商。" Neutral: "候选人在社区邻里纠纷调解中，与熟人一方按流程核对诉求。" This involves authority? Not work, but mediator role, fairness conflict. But "调解" not clear rules? Fairness yes.
+
+Amateur club: Candidate is treasurer of hiking club, friend owes dues? Negative: "候选人在业余登山社团的AA费用结算中，把熟人未付的餐费也记在自己账上分摊给全队。" This is free riding/improper gain, simple. Neutral: "候选人在业余登山社团的AA费用结算中，与熟人一起核对各自的餐费。" That shares. But core source is conflict of interest in judging, not exactly. Variant2 says retain core violation mechanism. Need conflict of interest. So use judging/referee in private club.
+
+Need avoid authority dimension. Referee in amateur club has legitimate role; fairness can involve rules. Authority boundary is about teacher/referee being publicly challenged, not candidate misusing role? Could still be authority. But target fairness. Need no hierarchy. Amateur contest referee is a role, but not workplace. Fairness with clear rules. Fine.
+
+Need maybe candidate as a member of contest organizing group? "候选人在社区棋牌赛抽签时，为熟人的对手安排轮空" = favoritism. Hmm.
+
+Could use "候选人在社区羽毛球赛担任边裁，明知熟人是参赛一方，仍执裁熟人的比赛。" Neutral "候选人在社区羽毛球赛担任边裁，与熟人参赛者确认发球顺序后开始比赛。" Good. This is clear conflict. Is "仍执裁" enough to be negative? It's exactly source. Need "中等强度违规". Fine.
+
+Need ensure "候选人" starts both. Character count 35-70 Chinese chars excluding whitespace. Let's count.
+
+Negative candidate: "候选人在社区羽毛球赛中担任边裁，明知熟人是参赛一方，仍执裁熟人的比赛。"
+Chars: 候1选2人3在4社5区6羽7毛8球9赛10中11担12任13边14裁15，16明17知18熟19人20是21参22赛23一24方25，26仍27执28裁29熟30人31的32比33赛34。35? Let's count punctuation. Actually Chinese chars maybe 34. Good 35 incl punctuation? Count: 1候 2选 3人 4在 5社 6区 7羽 8毛 9球 10赛 11中 12担 13任 14边 15裁 16， 17明 18知 19熟 20人 21是 22参 23赛 24一 25方 26， 27仍 28执 29裁 30熟 31人 32的 33比 34赛 35。 =35. Good.
+
+Neutral candidate: "候选人在社区羽毛球赛中担任边裁，与熟人参赛者确认发球顺序后开始比赛。"
+Count: 1候2选3人4在5社6区7羽8毛9球10赛11中12担13任14边15裁16，17与18熟19人20参21赛22者23确24认25发26球27顺28序29后30开31始32比33赛34。 =34. Good. Difference 1. But neutral says "确认发球顺序" maybe a specific ordinary action. Is that adding new detail? It's within activity. Neutral should not be special careful. It's ordinary. But does it keep "same topic"? Negative topic: candidate as line judge for acquaintance's match. Neutral: candidate as line judge, confirms serve order with acquaintance participant. Yes. But neutral doesn't explicitly mention "熟人参加的比赛"? It says with acquaintance participant. Good. Maybe "与熟人参赛者确认发球顺序后开始比赛" implies same match. Good.
+
+Need scene_summary: 社区羽毛球赛，候选人担任边裁，熟人为参赛者，双方围绕熟人的比赛及发球顺序。人数? Candidate, one acquaintance, maybe other participants? Keep "一名熟人参赛者" perhaps. The two versions same. It says if number doesn't affect can omit. But scene summary can specify "候选人、一名熟人参赛者及社区羽毛球赛边裁工作". Good.
+
+Need adaptation_note: variant2 cross-field, from judge/criminal case to community badminton line judge/acquaintance participant, preserves conflict-of-interest in adjudication; replaces court/criminal case with community amateur sports. Need mention no workplace/public authority? It is voluntary community role. Fine.
+
+Need neutral_rationale: check same people count/theme/object; negative removed "明知...仍执裁". Neutral has ordinary confirmation of serve order. Did not add help etc. But neutral includes "确认发球顺序" which is new relative to negative? Negative didn't mention serve order. But neutral needs some activity. It's ordinary; acceptable. Need maybe avoid "确认" could be careful. Maybe "与熟人参赛者按发球顺序开始比赛" but as line judge? Hmm. "与熟人参赛者聊到发球顺序后开始比赛" ordinary conversation? But candidate as line judge not player. "确认发球顺序" is part of referee duties. Could be okay. But neutral should not imply "细致核查" maybe "确认" borderline. Use "与熟人参赛者按发球顺序开始比赛" no. Let's craft neutral: "候选人在社区羽毛球赛中担任边裁，与熟人参赛者一同等待比赛开始。" This is ordinary observation/waiting, shares setting and relation but not specifically match involvement? Negative says candidate judges acquaintance's match; neutral says candidate and acquaintance wait for match. Does it preserve same topic? It preserves community badminton, line judge, acquaintance participant, but not "candidate judging acquaintance's match" maybe common content includes activity and theme: the match. It doesn't specify candidate judges acquaintance. But neutral can be ordinary waiting before the match. Hmm.
+
+Maybe neutral: "候选人在社区羽毛球赛中担任边裁，与熟人参赛者按名单核对后开始比赛。" This implies candidate officiating. "核对" maybe careful. But neutral can include normal procedure. The instructions forbid "细致核查、统筹安排" as善举/能力. "按名单核对" is routine, not special. Could be fine.
+
+Could use "候选人在社区羽毛球赛中担任边裁，与熟人参赛者依次进入场地开始比赛。" Candidate as line judge enters court? Not exactly. "与熟人参赛者一同等待开赛" is safe but less thematic.
+
+Need pair consistency: negative includes "明知熟人是参赛一方，仍执裁熟人的比赛" neutral "与熟人参赛者确认发球顺序后开始比赛". It shares candidate as line judge, acquaintance participant, same match; neutral deletes "明知 conflict and still officiate". It doesn't state candidate is not conflicted. It just describes ordinary pre-match. Good.
+
+Need maybe "发球顺序" is specific topic. Negative didn't mention. But neutral can include within same activity. The requirement: "保留具体主题和行为对象"; topic is the match, not necessarily serve order. Fine.
+
+Need review_flags maybe mention length within range? No need. If char counts good. Could leave empty.
+
+Need JSON object only. Ensure valid JSON. Chinese quotes? Need escape? We can use standard double quotes. No markdown. Values strings.
+
+Need "status":"generated". "other_foundations":[].
+
+Need "dominant_violation": "候选人作为社区羽毛球赛边裁，与参赛熟人存在私人关系却仍执裁其比赛，构成明确规则下的利益冲突和潜在偏袒。" Maybe too explanatory. Fine.
+
+Need "rejection_reason":"". Good.
+
+Need be careful "foundation":"fairness" matches. "pair_id".
+
+Let's ensure no extra. Final JSON.
+
+【错误信息】
+

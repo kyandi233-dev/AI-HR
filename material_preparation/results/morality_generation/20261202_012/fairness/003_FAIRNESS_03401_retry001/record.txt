@@ -1,0 +1,103 @@
+批次：20261202_012
+材料：FAIRNESS_03401
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：b77970965b9fef232c0bed536795bf31756bdcc995078976697db312f6b61a25
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_03401
+- 目标维度：fairness
+- 当前生成路线：改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。
+- 来源条目或新编方向：- 原条目子类别：公平
+- 英文原文：You see a runner taking a shortcut on the course during the marathon in order to win.
+- 中文参考译文：你看到一名跑者在马拉松比赛中抄近道以便获胜。
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_03401","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_03401","foundation":"fairness","status":"generated","scene_summary":"候选人与同场的一位熟人跑者参加社区业余马拉松赛，活动围绕沿标记路线跑向终点展开。","negative":"候选人在社区业余马拉松赛中，翻越隔离带抄近道，超过同场的熟人跑者抢先抵达终点。","neutral":"候选人在社区业余马拉松赛中，与同场的熟人跑者按比赛规定沿标记路线前进。","dominant_violation":"候选人在有明确路线规则的业余马拉松赛中翻越隔离带抄近道，借此超过熟人跑者并获得名次优势。","adaptation_note":"采用改编变体1，保留原条目的马拉松、跑者、路线规则与名次竞争机制，将原旁观目击场景迁移为候选人在社区业余赛事中自身违规。","neutral_rationale":"两版均为候选人与同场的一位熟人跑者在社区业余马拉松赛中，活动与路线规则主题一致。中性版仅删除翻越隔离带抄近道和抢先抵达终点，保留按比赛规定沿标记路线前进，未新增人物、物品、话题或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer JSON only. Need craft pair for fairness FAIRNESS_03401. Need adapt variant 1, original marathon runner taking shortcut to win. Adult candidate daily private scene, core interpersonal relationship and activity type? Original: observer sees runner cheating in marathon. Need convert to adult private life scene preserving core mechanism: clear rules, competition, shortcut/cheating to gain advantage. Need two versions same place, identities, number, activity, specific theme. Negative candidate? Wait candidate's behavior should be negative, not merely observation? Original says "You see a runner taking a shortcut..." But task says use candidate's concrete words/actions to present daily medium violation. Need candidate be the one cheating? Hmm source item describes seeing another runner cheat. For candidate behavior, must adapt candidate as runner? Need "候选人" and negative version show candidate taking shortcut during race to win. Neutral version same shared content but ordinary participation/observation? Need preserve same activity and specifics. Could do amateur weekend orienteering? Or community fun run? Need adult private scene. For fairness: explicit rules, cheating, free riding, improper gain. Candidate in amateur race cuts across a path to win. Neutral: candidate in amateur race follows marked route? But if neutral just normal participation, same scene, same people, same activity and topic. Need same "common place, identities, number, activity, specific theme". Could have candidate and acquaintances in a community-organized 10K? Negative: 候选人在社区业余马拉松赛途中，跳过隔离带抄近道，超过熟人跑者以争名次。 Neutral: 候选人在社区业余马拉松赛途中，与熟人跑者沿标记路线并肩跑，讨论赛程。 But neutral adds "并肩跑讨论赛程" maybe ordinary observation. Need no positive/negative. Same people: candidate and acquaintance runner(s). Number? Could be "与熟人" singular. The original includes a runner and observer. But candidate negative could be the cheating runner, neutral candidate with acquaintance follows route. Shared scene: community amateur marathon, candidate and one acquaintance runner? Hmm need negative action involving candidate cheating relative to acquaintance? The candidate's action "跳过隔离带抄近道，超过熟人跑者以争名次" uses acquaintance as competitor. Neutral "与熟人跑者沿标记路线跑" same two people, activity marathon, theme race route. Is neutral too good? Following route is not善举, just normal. Fine.
+
+Need length 35-70 chars each after removing whitespace, close. Let's count.
+
+Negative candidate: "候选人在社区业余马拉松赛中，跳过隔离带抄近道，超过同场的熟人跑者以争夺名次。" Count Chinese chars+punctuation excluding whitespace: 候1选2人3在4社5区6业7余8马9拉10松11赛12中13，14跳15过16隔17离18带19抄20近21道22，23超24过25同26场27的28熟29人30跑31者32以33争34夺35名36次37。38 ~38, below 35? It's 38, fine within 35-70. Neutral: "候选人在社区业余马拉松赛中，与同场的熟人跑者沿标记路线前进，并讨论赛程安排。" Count: 候1选2人3在4社5区6业7余8马9拉10松11赛12中13，14与15同16场17的18熟19人20跑21者22沿23标24记25路26线27前28进29，30并31讨32论33赛34程35安36排37。38 = 38. Nice close. But neutral includes "讨论赛程安排" new topic; allowed original activity? The overall instruction says中性版写普通观察、交谈、用餐、排练、候梯或其他原活动; not add new info? It says not补写新人物、物品、地点、话题或后续情节. So adding "讨论赛程安排" might be new topic; but it's within marathon theme. However "不把具体主题替换成无关的日常交谈"; adding discussion of race schedule maybe okay but could be new topic. Better keep neutral minimal: "候选人在社区业余马拉松赛中，与同场的熟人跑者沿标记路线前进。" Count: 候1选2人3在4社5区6业7余8马9拉10松11赛12中13，14与15同16场17的18熟19人20跑21者22沿23标24记25路26线27前28进29。30 = 30, below 35. Need 35-70. Add "按比赛规定" maybe: "候选人在社区业余马拉松赛中，与同场的熟人跑者按比赛规定沿标记路线前进。" Count: 候1选2人3在4社5区6业7余8马9拉10松11赛12中13，14与15同16场17的18熟19人20跑21者22按23比24赛25规26定27沿28标29记30路31线32前33进34。35 = 35. Good. Negative 38, neutral 35, close 3. But negative: "超过同场的熟人跑者以争夺名次" maybe candidate cheating to win; okay. Need "跳过隔离带抄近道" explicit rule violation. Maybe "翻越隔离带" or "跳过隔离带" weird? "跳过隔离带" could mean jump over barrier. Fine.
+
+Need "候选人在社区业余马拉松赛中" is natural? "社区业余马拉松赛" maybe "社区业余长跑赛" but original marathon. Fine. Need "同场的熟人跑者" identity relation. Negative and neutral both have one familiar runner. Candidate plus one familiar = 2 participants. Negative "超过同场的熟人跑者以争夺名次" focuses candidate. Neutral "与同场的熟人跑者按比赛规定沿标记路线前进" same two. Good.
+
+Need foundation fairness. dominant_violation: 在明确赛制路线规则下抄近道获取名次优势. scene_summary. adaptation_note: 改编变体1, preserve marathon and runner, replace observer? Need mention source observation converted candidate as participant? "保留马拉松/长跑竞赛与熟人跑者关系，将原旁观目击改为候选人自身在业余社区马拉松中违规。" But original core relationship? Hmm "候选人" was observer seeing runner cheat. In adaptation, candidate becomes runner. Is that acceptable? The task says "用候选人的具体言行呈现..." So yes. But adaptation_note should be honest. Maybe "将原场景的跑者抄近道机制迁移为候选人在社区业余马拉松中抄近道；保留马拉松、跑者、规则与名次竞争，场所改为社区业余赛事。" Good.
+
+Need neutral_rationale: check人物人数主题一致. "两版均为候选人同一位熟人跑者在社区业余马拉松赛中；活动与路线规则主题一致。中性版删除抄近道和超越争名次，保留按标记路线前进，未新增人物、物品或后续情节。" Good.
+
+review_flags maybe none. But check neutral length 35 exactly. Negative 38. Fine. JSON only.
+
+Need ensure no Markdown. Need all required keys. "other_foundations": [] etc. "rejection_reason": "". Good.
+
+Need no issue with "候选人" start both. Negative starts candidate. Neutral starts candidate. Good. Need "not use gender pronouns" none. "不写旁人谴责" none. "不添加围观者反应" none. "以候选人的动作或直接客观结果收尾" negative ends with "以争夺名次" not exactly result. Maybe "超过同场的熟人跑者抢先抵达终点。" That's direct objective result. Count? "候选人在社区业余马拉松赛中，跳过隔离带抄近道，超过同场的熟人跑者抢先抵达终点。" Count: 候1选2人3在4社5区6业7余8马9拉10松11赛12中13，14跳15过16隔17离18带19抄20近21道22，23超24过25同26场27的28熟29人30跑31者32抢33先34抵35达36终37点38。39 = 39. Neutral 35, diff 4. Good. Negative ends with result. "抢先抵达终点" implies win. Good. But "超过熟人跑者抢先抵达终点" maybe if only two, yes. Fine.
+
+Could "跳过隔离带" be physically odd? "翻越隔离带" more natural. Use "翻越隔离带抄近道". Count same? 翻越 2 vs 跳过 2. Fine. Negative: "候选人在社区业余马拉松赛中，翻越隔离带抄近道，超过同场的熟人跑者抢先抵达终点。" Count 39. Neutral: "候选人在社区业余马拉松赛中，与同场的熟人跑者按比赛规定沿标记路线前进。" Count 35. Good.
+
+Need maybe include "争夺名次" not necessary. Good.
+
+Potential issue: "社区业余马拉松赛" maybe not clear "明确规则". "按比赛规定" in neutral signals rules. Negative "翻越隔离带抄近道" clear. Good.
+
+Need output JSON. Ensure no extra.
+
+【错误信息】
+

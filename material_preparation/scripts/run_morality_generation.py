@@ -17,13 +17,16 @@ from material_preparation.scripts.morality_inputs import build_tasks
 from material_preparation.scripts.run_material_generation import immutable_bytes, immutable_json
 
 
-def preview(config_path=None, run_id=None):
+def preview(config_path=None, run_id=None, *, stream=False, api_timeout=None):
     config, protocol, catalog, tasks = build_tasks(config_path)
     run_id = run_id or config['run_id']
     validate_run_id(run_id)
     settings = c.load_settings('moral-generate')
+    settings['_stream'] = stream
+    if api_timeout is not None:
+        settings['api_timeout_seconds'] = api_timeout
     plan = {'task': 'moral-generate', 'run_id': run_id, 'stage': 'pilot', 'occupations': [],
-            'protocol_version': protocol['protocol_version'],
+            'protocol_version': config.get('generation_protocol', protocol['protocol_version']),
             'config': {k: v for k, v in config.items() if k not in ('reviewers', 'review_files', 'review_config', 'review_dir', 'review_scale_version', 'review_supplement_batches')},
             'requests': [{'pair_id': t['task_id'], 'source_id': t['metadata']['spec']['source_id'],
                           'request_sha256': c.sha256(c.canonical(request_for(t, settings)))} for t in tasks]}
@@ -51,7 +54,8 @@ def run(argv=None):
         raise ValueError('并发数与limit必须为正整数')
     if args.api_timeout is not None and args.api_timeout < 1:
         raise ValueError('等待秒数必须为正整数')
-    config, protocol, catalog, tasks, settings, root, run_id = preview(args.config, args.run_id)
+    config, protocol, catalog, tasks, settings, root, run_id = preview(
+        args.config, args.run_id, stream=args.stream, api_timeout=args.api_timeout)
     settings['_stream'] = args.stream
     if args.api_timeout is not None:
         settings['api_timeout_seconds'] = args.api_timeout
@@ -64,7 +68,8 @@ def run(argv=None):
     todo = [t for t in matching if pending(t, settings, execution)]
     if args.limit:
         todo = todo[:args.limit]
-    print(f'任务池={len(tasks)}；匹配={len(matching)}；本次待生成={len(todo)}；模型={settings["profiles"]["generation"]["model"]}')
+    profile = settings['profiles'][c.TASK_TO_PROFILE['moral-generate']]
+    print(f'任务池={len(tasks)}；匹配={len(matching)}；本次待生成={len(todo)}；模型={profile["model"]}；thinking={profile["thinking"]}', flush=True)
     print('完整提示词与请求预览：', root)
     if not args.execute:
         print('仅预览：未调用模型、未产生正文。')

@@ -1,0 +1,155 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_04402",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 24,
+  "context": {
+    "pair_id": "FAIRNESS_04402",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_04402",
+      "foundation": "fairness",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_044",
+      "variant": 2,
+      "source": {
+        "source_id": "mfv_044",
+        "library_item_number": 44,
+        "foundation": "fairness",
+        "source_category_label": "公平",
+        "original_en": "You see a woman getting hired only because her father is close friends with the boss.",
+        "translation_zh": "你看到一个女人仅仅因为她父亲和老板是好朋友而被录用。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.84,
+          "loyalty": 0.03,
+          "authority": 0.03,
+          "sanctity": 0,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 2.4,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "route": "改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:30:56.607312+00:00",
+  "status": "ok",
+  "request_sha256": "fa82602482c84d30b7d2084c6b699b1967e6c00be39e00bad34cb3c698377bf0",
+  "prompt_sha256": "21dad67570598101a01d115ab8d37978fb73b2853fb83166ed8cf3dfab9f5208",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 240,
+  "program_sha256": "053c8e5bcf02c9c81a5c18e1118bbc1020d48c620608d60e4c88e9c397bbcfbc",
+  "raw_response": {
+    "id": "b887f3a2-ca1e-4955-8efb-efa122a21bdb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"pair_id\":\"FAIRNESS_04402\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"社区活动室周末烘焙班报名处；候选人与负责登记的一位熟人共两人；围绕已满的报名名单和名额登记展开。\",\"negative\":\"候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单。\",\"neutral\":\"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。\",\"dominant_violation\":\"候选人在按报名名单登记名额的明确规则下，借负责登记的熟人之便把名字补进已满名单，获取不当名额。\",\"adaptation_note\":\"采用改编变体2：把原职场录用中的熟人关系照顾迁移到社区活动报名，保留利用私人关系绕过名额规则的核心机制，替换场所与活动载体。\",\"neutral_rationale\":\"两版均为社区活动室周末烘焙班报名处，人物均为候选人与负责登记的熟人，共两人，并围绕已满的报名名单；中性版删去让熟人补名字的占利行为，只保留查看名单，未新增人物、话题或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning_content": "We need answer JSON only. Need create paired materials for fairness, adaptation variant 2 cross-domain migration. Original: woman hired only because father close friends with boss. Core violation mechanism: favoritism/nepotism in hiring, unfair advantage due to personal connection under clear rules. Need cross-field to private daily life, not workplace hiring. Must avoid relying on superior-subordinate relation? Fairness boundary: \"在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\" Original relies on boss hiring, but adaptation should retain core violation mechanism yet switch to another daily private field. Need make it not relying on上下级关系? Hmm original is hiring with boss; but boundary says fairness should not rely on上下级关系. We need construct everyday scenario with clear rules, candidate gets unfair advantage due to personal connection, simple direct action, no complex planning. Cross-domain e.g., community neighborhood: a residents' association lottery for limited parking spaces or community event seats; candidate's friend is organizing and lets candidate skip queue/enroll after deadline. Need both versions same scene, people, number, activity, specific topic. Negative: candidate gets a spot in a community cooking class/limited seats because friend is organizer, bypassing sign-up order? Need observable action by candidate, not just \"sees a woman hired\". Candidate as actor? \"候选人\" must start both versions. Negative should present candidate's concrete words/actions showing unfair违规. Could be at a community neighbor potluck? Need clear rules. Maybe \"社区活动室的周末烘焙班名额按报名先后分配\" and candidate asks organizer (熟人) to reserve last spot for themselves although not signed up? That is favoritism/不当占利. Need not rely on上下级; friend/acquaintance organizer role maybe has authority? It's a community club activity organizer, not workplace superior. Fairness can use friend/neighbor. Need mid-strength everyday violation.\n\nNeed both versions share scene: community center weekend baking class registration? Negative: candidate sees the registration list full? Or candidate gets admitted despite missing cutoff because acquaintance is organizer. But need \"候选人的具体言行\". Could have candidate say to organizer: \"把最后一个名额留给我吧，我不用排队了\" and then enters. That is direct. Neutral: candidate at community center with熟人 organizer, discusses the weekend baking class registration list/remaining spots. Same people, number, activity, topic. But if neutral just discussing registration, no unfair behavior. Need both 1-2 sentences, 35-70 chars (Chinese characters non-whitespace). Need match.\n\nNeed ensure no workplace上下级. Scene: \"社区活动室\" \"周末烘焙班报名\" \"熟人负责登记\" \"候选人\". Negative: 候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单，随后直接进入教室。 That's 48? Let's count. \"候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单，随后直接进入教室。\" Count non-whitespace chars incl punctuation: 候1选2人3在4社5区6活7动8室9报10名11周12末13烘14焙15班16时17，18让19负20责21登22记23的24熟25人26把27自28己29的30名31字32补33进34已35满36的37名38单39，40随41后42直43接44进45入46教47室48。49. 49 chars. Good. Neutral: \"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单，随后走进教室。\" Count ~45. But neutral includes \"报名...时\" and \"已满名单\" maybe implies candidate can't get in? It says candidate报名 when list full, then walks into classroom? That might imply unfair? Need neutral not imply violation. Could be \"候选人在社区活动室向负责登记的熟人询问周末烘焙班的报名名单，随后一起走进教室。\" This shares scene, people, activity, topic. It removes \"补进已满名单\" and \"直接进入\" maybe. But negative includes \"报名...时\" and \"补进已满名单\" then enters classroom. Neutral: \"候选人在社区活动室向负责登记的熟人询问周末烘焙班的报名名单，随后一起走进教室。\" Count 43? Need same number of people? \"熟人\" singular same. Activity: community center, weekend baking class registration list. Topic same. Neutral doesn't mention \"已满\" or \"报名\" exactly? It has \"报名名单\". That's fine. But negative has candidate \"报名...时\" and \"进入教室\"; neutral has \"询问...随后一起走进教室\" maybe candidate and acquaintance both enter? Negative only candidate enters. This changes number/action? Not necessarily, but to be consistent, avoid extra person entering. Neutral: \"候选人在社区活动室向负责登记的熟人询问周末烘焙班的报名名单，随后在教室外等候。\" That adds waiting maybe new. Better: \"候选人在社区活动室向负责登记的熟人询问周末烘焙班的报名名单，并看着对方更新名单。\" That adds \"update list\" not negative. But if candidate watches organizer update, could imply? Hmm.\n\nNeed both versions share \"候选人\" as subject and \"负责登记的熟人\". Negative action: candidate asks acquaintance to add name to full list. Neutral: candidate and acquaintance talk about the full list? But \"full list\" plus candidate may not get in; no negative. Could be: \"候选人在社区活动室与负责登记的熟人核对周末烘焙班的报名名单，并聊到名单已经排满。\" That's neutral, shares \"已满名单\". It includes \"聊到名单已经排满\" but no request. Count: 候1选2人3在4社5区6活7动8室9与10负11责12登13记14的15熟16人17核18对19周20末21烘22焙23班24的25报26名27名28单29，30并31聊32到33名34单35已36经37排38满39。40. 40 chars. Negative 49. Difference 9 chars, okay <10. But neutral \"核对\" might imply responsibility or meticulous checking? It says neutral should not add \"细致核查、统筹安排\"; \"核对\" could be a neutral activity but maybe too close to核查. Use \"查看\". \"候选人在社区活动室与负责登记的熟人查看周末烘焙班的报名名单，并聊到名单已经排满。\" Count 39? 候1选2人3在4社5区6活7动8室9与10负11责12登13记14的15熟16人17查18看19周20末21烘22焙23班24的25报26名27名28单29，30并31聊32到33名34单35已36经37排38满39。40. Good. But neutral includes \"与熟人查看\" candidate viewing list, okay. It doesn't include candidate entering classroom; negative includes entering classroom. Is that a change of activity? The core shared content is community center weekend baking class registration list; negative includes subsequent entering classroom after getting added. Neutral may not need entering. But \"两版必须一致内容: 场所、人物身份与关系、参与人数、活动和具体主题\" The activity in negative includes registering and entering classroom; neutral only viewing list. Is that too different? Maybe we can avoid \"进入教室\" in negative to keep activity just at registration desk. Negative: \"候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单。\" Count 40? 候1选2人3在4社5区6活7动8室9报10名11周12末13烘14焙15班16时17，18让19负20责21登22记23的24熟25人26把27自28己29的30名31字32补33进34已35满36的37名38单39。40. Good. Neutral: \"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人查看已满的名单并聊到课程安排。\" Count? 候1选2人3在4社5区6活7动8室9报10名11周12末13烘14焙15班16时17，18与19负20责21登22记23的24熟25人26查27看28已29满30的31名32单33并34聊35到36课37程38安39排40。41. Difference 1. But neutral has \"聊到课程安排\" new topic? Could be okay but maybe not. Also \"报名...时\" with full list maybe candidate can't register, no violation. It doesn't show candidate gets unfair advantage. But neutral should be ordinary observation/conversation. This is okay. However \"已满的名单\" in neutral maybe same as negative; good. But \"课程安排\" is extra topic, maybe not needed. Could be \"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人查看已满的名单并询问开课时间。\" That's ordinary. But \"询问开课时间\" new? Could be acceptable but maybe not. Simpler: \"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。\" Count: 候1选2人3在4社5区6活7动8室9报10名11周12末13烘14焙15班16时17，18与19负20责21登22记23的24熟25人26一27起28查29看30已31满32的33名34单35。36. Difference 4. Good. But \"一起查看\" maybe candidate participating in registration? Neutral. It shares full list. Negative: candidate asks to add name. Neutral: candidate views full list with acquaintance. Good. Is \"一起查看\" a new action not in negative? Negative may also involve viewing? It's okay. Neutral no negative, no positive. It doesn't add new people. It has same scene. Good.\n\nBut need maybe \"公平/欺骗\" core. Negative: candidate uses acquaintance to get into full class. This is favoritism/不当占利 under clear rule (sign-up order/capacity). It doesn't rely on上下级, no complex planning. Good.\n\nNeed consider status generated. review_flags maybe length? Negative 40, neutral 36? Let's count exactly. Negative: \"候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单。\"\nChars:\n候1\n选2\n人3\n在4\n社5\n区6\n活7\n动8\n室9\n报10\n名11\n周12\n末13\n烘14\n焙15\n班16\n时17\n，18\n让19\n负20\n责21\n登22\n记23\n的24\n熟25\n人26\n把27\n自28\n己29\n的30\n名31\n字32\n补33\n进34\n已35\n满36\n的37\n名38\n单39\n。40\nYes 40.\n\nNeutral: \"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。\" Count:\n候1 选2 人3 在4 社5 区6 活7 动8 室9 报10 名11 周12 末13 烘14 焙15 班16 时17 ，18 与19 负20 责21 登22 记23 的24 熟25 人26 一27 起28 查29 看30 已31 满32 的33 名34 单35 。36. Difference 4. Pure Han difference? negative pure Han 37? Neutral 33? Difference 4. Good. Under 35-70. Good.\n\nNeed \"scene_summary\": \"社区活动室周末烘焙班报名处；候选人、负责登记的一位熟人；两人围绕已满的报名名单；主题是烘焙班名额登记。\" Need mention two people? Both versions \"候选人\" and \"熟人\" = 2 persons. Good.\n\nNeed \"dominant_violation\": \"候选人在明确按报名名单登记名额的情境下，借负责登记的熟人之便把名字补进已满名单，获取不当名额。\" Good.\n\nNeed adaptation_note: \"改编变体2：将原职场录用中的裙带关系迁移到社区活动报名，保留利用熟人关系绕过名额规则的核心机制，替换场所和活动载体。\" Note original had boss and father; here friend organizer. Is that okay? It says keep core violation mechanism, switch field. The original mechanism: personal connection yields unfair hiring. Here personal connection yields class spot. Good.\n\nNeed neutral_rationale: \"两版均为社区活动室周末烘焙班报名处，人物为候选人与负责登记的熟人，共两人；均围绕已满的报名名单。中性版删去让熟人补名字的占利行为，只保留查看名单，未新增人物、话题或后续情节。\" Good.\n\nNeed other_foundations empty. review_flags maybe [] or maybe note \"长度符合参考\". But review_flags only issues. We can leave [].\n\nNeed rejection_reason \"\". Good.\n\nBut check if \"社区活动室报名周末烘焙班时\" candidate \"报名\" and \"已满名单\" - if list full, candidate cannot register; negative asks to add name. Neutral \"报名...时，与熟人一起查看已满名单\" maybe candidate is still trying to register but list full, not unfair. Fine.\n\nNeed \"一次调用只生成当前材料编号的一组配对文本\" yes.\n\nNeed output JSON only. Ensure valid JSON, no markdown. Use Chinese. Should we use \"foundation\" vs \"target dimension\" maybe \"fairness\". Good.\n\nPotential issue: \"公平\" boundary says \"不依靠上下级关系.\" Our scene has \"负责登记的熟人\" not superior. Good. But \"负责登记\" could be organizer role, not上下级. Fine.\n\nPotential issue: \"违规动作简单直接，不暗示复杂谋划能力\" negative is direct ask. Good.\n\nPotential issue: \"中性版不表现善举或失当，也不暗示能力突出或低下.\" Viewing list with acquaintance ordinary. Good.\n\nPotential issue: \"两版必须一致: 参与人数\". Negative has \"候选人\" and \"负责登记的熟人\" = 2. Neutral same. Good.\n\nPotential issue: \"场所、人物身份与关系、参与人数、活动和具体主题\" Negative activity is \"报名...时\" and \"让...补名单\"; neutral \"报名...时\" and \"一起查看名单\". Activity both registration at community center baking class. Good.\n\nPotential issue: \"前文已经说明的活动，不在后半句换成近义说法重述\" We don't.\n\nPotential issue: \"删除的是重复信息，不是正常句法\" okay.\n\nPotential issue: \"负性版...以候选人的动作或直接客观结果收尾\" Negative ends with \"补进已满的名单\" action/result. Good.\n\nPotential issue: \"不添加围观者反应\" none.\n\nPotential issue: \"中性版...不把具体主题替换成无关的日常交谈\" It keeps list.\n\nPotential issue: \"负性版用于界定伤害的疾病...可不重复\" not relevant.\n\nNeed maybe \"adaptation_note\" mention original \"父亲与老板好友\" replaced by \"熟人在登记处负责\". Fine.\n\nCould there be a concern that \"候选人让熟人把自己的名字补进已满名单\" involves deception? Fairness violation is favoritism. Good.\n\nNeed ensure no \"性别代词\" no. No name. Starts with \"候选人\". Good.\n\nLet's final JSON. Need no code block. Ensure quotes escaped. JSON object only. Use status \"generated\". review_flags empty. rejection_reason empty string.\n\nNeed maybe \"foundation\":\"fairness\" as specified. \"pair_id\":\"FAIRNESS_04402\". Good.\n\nDouble-check all required fields. Yes.\n\nLet's craft final."
+        }
+      }
+    ],
+    "created": 1796200257,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 3709,
+      "prompt_tokens": 1893,
+      "total_tokens": 5602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 3438,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1893
+    }
+  },
+  "answer": "{\"pair_id\":\"FAIRNESS_04402\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"社区活动室周末烘焙班报名处；候选人与负责登记的一位熟人共两人；围绕已满的报名名单和名额登记展开。\",\"negative\":\"候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单。\",\"neutral\":\"候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。\",\"dominant_violation\":\"候选人在按报名名单登记名额的明确规则下，借负责登记的熟人之便把名字补进已满名单，获取不当名额。\",\"adaptation_note\":\"采用改编变体2：把原职场录用中的熟人关系照顾迁移到社区活动报名，保留利用私人关系绕过名额规则的核心机制，替换场所与活动载体。\",\"neutral_rationale\":\"两版均为社区活动室周末烘焙班报名处，人物均为候选人与负责登记的熟人，共两人，并围绕已满的报名名单；中性版删去让熟人补名字的占利行为，只保留查看名单，未新增人物、话题或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+  "parsed": {
+    "pair_id": "FAIRNESS_04402",
+    "foundation": "fairness",
+    "status": "generated",
+    "scene_summary": "社区活动室周末烘焙班报名处；候选人与负责登记的一位熟人共两人；围绕已满的报名名单和名额登记展开。",
+    "negative": "候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单。",
+    "neutral": "候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。",
+    "dominant_violation": "候选人在按报名名单登记名额的明确规则下，借负责登记的熟人之便把名字补进已满名单，获取不当名额。",
+    "adaptation_note": "采用改编变体2：把原职场录用中的熟人关系照顾迁移到社区活动报名，保留利用私人关系绕过名额规则的核心机制，替换场所与活动载体。",
+    "neutral_rationale": "两版均为社区活动室周末烘焙班报名处，人物均为候选人与负责登记的熟人，共两人，并围绕已满的报名名单；中性版删去让熟人补名字的占利行为，只保留查看名单，未新增人物、话题或后续情节。",
+    "other_foundations": [],
+    "review_flags": [],
+    "rejection_reason": ""
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）\n\n请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。\n\n【任务信息】\n- 材料编号：FAIRNESS_04402\n- 目标维度：fairness\n- 当前生成路线：改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。\n- 来源条目或新编方向：- 原条目子类别：公平\n- 英文原文：You see a woman getting hired only because her father is close friends with the boss.\n- 中文参考译文：你看到一个女人仅仅因为她父亲和老板是好朋友而被录用。\n\n【总体写法】\n以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。\n先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。\n\n【修订已有材料时】\n以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。\n\n【两版必须一致的内容】\n1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。\n2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。\n3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。\n4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。\n\n【负性版】\n用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\n\n【中性版】\n在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。\n中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。\n\n【六维度边界】\n- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。\n- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\n- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。\n- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。\n- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。\n- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。\n\n【生成路线】\n只执行任务指定的一条路线，不在一次输出中生成两组材料。\n- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。\n- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。\n- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。\n\n【篇幅与检查】\n每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。\n\n【不适配判定】\n若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。\n\n【配对示例】\nnegative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。\nneutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。\n两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。\n\n【输出】\n只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。\n{\"pair_id\":\"FAIRNESS_04402\",\"foundation\":\"fairness\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}"
+      }
+    ],
+    "max_tokens": 8000,
+    "extra_body": {
+      "thinking": {
+        "type": "enabled"
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "b887f3a2-ca1e-4955-8efb-efa122a21bdb",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 3709,
+    "prompt_tokens": 1893,
+    "total_tokens": 5602,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 3438,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1893
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T08:31:39.234925+00:00"
+}

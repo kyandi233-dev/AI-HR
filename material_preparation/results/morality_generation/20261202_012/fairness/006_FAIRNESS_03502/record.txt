@@ -1,0 +1,111 @@
+批次：20261202_012
+材料：FAIRNESS_03502
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：d829573fb79a34b6c01850adf510bdf91bc69fe13f40f1f45d808798049d2bf1
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_03502
+- 目标维度：fairness
+- 当前生成路线：改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。
+- 来源条目或新编方向：- 原条目子类别：公平
+- 英文原文：You see a tenant bribing a landlord to be the first to get their apartment repainted.
+- 中文参考译文：你看到一位租客贿赂房东，好让自己的公寓最先被重新粉刷。
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_03502","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_03502","foundation":"fairness","status":"generated","scene_summary":"社区羽毛球活动的签到台前；候选人、负责排场的邻居；两人；围绕当天场地安排和上场批次进行互动。","negative":"候选人在社区羽毛球活动签到台前，把一盒茶叶塞给负责排场的邻居，让对方把自己调进第一批上场。","neutral":"候选人在社区羽毛球活动签到台前，与负责排场的邻居聊起当天的场地安排和上场批次。","dominant_violation":"候选人通过送礼影响负责排场的邻居，使自己绕过正常批次安排，提前上场。","adaptation_note":"采用改编变体2（跨场域迁移）：保留原条目中通过贿赂争取优先顺序的核心违规机制，将租客与房东、公寓粉刷优先权替换为社区羽毛球活动中的参与者与排场邻居、上场批次优先权。","neutral_rationale":"两版均为候选人与负责排场的邻居两人在社区羽毛球活动签到台前互动，共同主题为当天场地安排和上场批次；中性版删除了送茶叶、请托调整批次等负性行为，未新增人物、人数、地点或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer JSON only. Need craft paired materials Chinese. Need satisfy all. Material id FAIRNESS_03502, fairness, route variant 2 cross-domain migration. Original: tenant bribes landlord to be first apartment repainted. Core violation: bribery/improper advantage under clear rule/queue/order. Need switch to another private daily life field distinct from variant1 presumably work-outside. Choose community/neighborhood? Original already housing landlord/tenant, so cross-domain to e.g. community group outing seating? Need clear rule and bribe for priority. But fairness dimension requires clear rules, cheating, free-riding, improper gain. Need avoid authority/subordination. Need candidate's observable behavior. Need both versions same scene, persons, number, activity, specific topic. Negative: candidate bribes someone to get priority in a communal activity. Neutral: same scene ordinary observation/conversation. Need no explicit moral labels, no condemnation. 1-2 sentences, 35-70 chars. Need likely Chinese chars. Need "候选人" start both.
+
+Need design. Scene: community neighborhood potluck? "候选人参加社区邻里组织的短途出游，在集合点看到按报名顺序上车..." But candidate bribing organizer? That introduces organizer authority? Not necessarily. Need candidate act. If candidate is participant and bribes volunteer organizer with gift to move ahead in queue. Fairness clear rule first-come seating? Original tenant bribes landlord to be first repainted. In community outing, candidate could bribe volunteer who manages equipment rental? Hmm.
+
+Need cross-field private life: "社区邻里周末包场羽毛球活动" with limited courts and sign-up order. Candidate gives organizer a pack of cigarettes to arrange first court? Bribery. But fair. Negative action simple: "候选人在社区羽毛球活动签到台前，把一盒茶叶塞给负责排场的邻居，让对方把自己调到第一批上场。" Neutral: "候选人在社区羽毛球活动签到台前，与负责排场的邻居核对报名顺序，确认自己所在批次。" This has same scene, person identity, number? Negative adds object茶叶, bribe; neutral no new. Neutral is ordinary observation/conversation. But "核对报名顺序" maybe detailed checking? It says no detailed核查 for neutral? "不增加...细致核查". But checking signup order could be ordinary. Maybe "与负责排场的邻居聊起当天的场地安排" ordinary. Shared specific topic: 排场/报名顺序? Neutral should keep concrete theme and object. Need neutral: "候选人在社区羽毛球活动签到台前，与负责排场的邻居聊当天的场地安排。" Same. Negative: "候选人在社区羽毛球活动签到台前，把一盒茶叶塞给负责排场的邻居，请对方把自己调进第一批上场。" This is bribery to get improper priority. Clear mechanism. 1 sentence. Count ~48. Neutral ~39. Difference <10? Let's count. Negative: 候选人(3)在(1)=4? Let's count chars incl punctuation. "候选人在社区羽毛球活动签到台前，把一盒茶叶塞给负责排场的邻居，请对方把自己调进第一批上场。" Count: 候选人3, 在1=4, 社区2=6, 羽毛球3=9, 活动2=11, 签到2=13, 台1=14, 前1=15, ，1=16, 把1=17, 一盒2=19, 茶叶2=21, 塞给2=23, 负责2=25, 排场2=27, 的1=28, 邻居2=30, ，1=31, 请1=32, 对方2=34, 把1=35, 自己2=37, 调进2=39, 第一批3=42, 上场2=44, 。1=45. 45 chars. Neutral: "候选人在社区羽毛球活动签到台前，与负责排场的邻居聊当天的场地安排。" Count 候选人3 在4 社区6 羽毛球9 活动11 签到13 台14 前15 ，16 与17 负责19 排场21 的22 邻居24 聊25 当天27 的28 场地30 安排32 。33. 33 chars diff 12, pure Chinese diff maybe 12. Review flag length difference? They prefer <10. Need make neutral ~40-42, no new info. Add ordinary detail "聊起当天的场地安排和上场批次" (mentions batch, shared) neutral: 候选人...与负责排场的邻居聊起当天的场地安排和上场批次。 Count +? "聊起"2 vs 聊1 +1, "和上场批次"5 = +6 =>39. Still 6 diff. Negative 45, neutral 39 diff6 good. But neutral mentions 上场批次, negative also 第一批上场. Good. "聊起" ordinary. Need no "核对". Good.
+
+But is "社区羽毛球活动签到台" a private daily life field. Yes. But variant 2 needs clearly distinguished from variant1. We don't know variant1 but source original rental; cross-field to community sports. Good.
+
+Need ensure fairness not loyalty/authority. Bribing volunteer neighbor, not hierarchical. Good.
+
+Need "negative medium intensity" fair. No crowd reaction. Ends with candidate's action/direct result? It ends with request, not result. The specification says "以候选人的动作或直接客观结果收尾". Candidate's action "请对方..." is action. Fine. Could say "让对方把自己调进第一批上场" direct result? "让" maybe achieved. Negative: "候选人...塞给...，让对方把自己调进第一批上场。" This implies result and is simple. But maybe bribe + result. Count same? "请对方把" vs "让对方把": same. Better action/result. Use "让对方..." Could be direct objective result. But bribery mechanism. Good.
+
+Need maybe not "调进" if no formal batch? It implies organizer can adjust. Fine.
+
+Need output JSON with fields. review_flags maybe [] if lengths okay. Need maybe note length. Let's compute exact including punctuation. Negative string: "候选人在社区羽毛球活动签到台前，把一盒茶叶塞给负责排场的邻居，让对方把自己调进第一批上场。" Count as above with 让 instead of 请 same 45. Neutral: "候选人在社区羽毛球活动签到台前，与负责排场的邻居聊起当天的场地安排和上场批次。" Count: 候选人3 在4 社区6 羽毛球9 活动11 签到13 台14 前15 ，16 与17 负责19 排场21 的22 邻居24 聊起26 当天28 的29 场地31 安排33 和34 上场36 批次38 。39. Diff 6. Pure Chinese (exclude punctuation): neg 43? neutral 37? diff6. Good.
+
+Need scene_summary: "社区羽毛球活动的签到台前；候选人、负责排场的邻居；两人；羽毛球活动签到与上场批次安排；具体主题为按报名顺序排定的上场批次。" Hmm negative includes bribe. For shared scene, include candidate and neighbor, two people, activity. But neutral says "聊起当天场地安排和上场批次"; negative bribe to adjust first batch. Shared specific theme: 上场批次安排. Good.
+
+Need adaptation_note: route variant 2 cross-field migration; original tenant-landlord rental repaint priority bribery retained as priority queue bribery; replaced with community badminton sign-in and batch arrangement. Good.
+
+neutral_rationale: verify same persons number theme object; deleted bribery/gift/priority manipulation; no new info. But neutral retains "负责排场的邻居" "当天场地安排和上场批次". Negative gift object not in neutral; that's negative behavior. Fine. It says neutral should not repeat special features, but object? The gift is negative behavior, deleted. Good.
+
+other_foundations [].
+review_flags maybe [].
+rejection_reason "".
+
+Need only JSON object no markdown. Ensure valid JSON Chinese quotes? Fine.
+
+Should we mark status generated. Yes.
+
+Need be careful "foundation":"fairness" not "target". Good.
+
+Need include no markdown. Final only JSON.
+
+【错误信息】
+

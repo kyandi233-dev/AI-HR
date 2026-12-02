@@ -6,6 +6,7 @@
 |---|---|
 | 道德一轮填写与汇总 | morality/round1/moral_<member>.xlsx及moral_master.xlsx |
 | 道德二轮修订与个人填写 | [moral_lxy.xlsx](morality/round2/moral_lxy.xlsx)；当前仅保留此入口 |
+| 道德三轮试生成总表 | [moral_master.xlsx](morality/round3/moral_master.xlsx)；公平／欺骗，暂不分成员 |
 | 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
 | 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
 | 职业选择与批准 | [occupation_selection.xlsx](occupation/occupation_selection.xlsx) |
@@ -15,7 +16,7 @@
 
 保留原修订对照列。T字数差后直接为U结论、V问题；1可用、0不用，已有2需修改原样保留。修订格浅绿色、原红字保留，前后对照页不冻结窗口。
 
-不新增round3。care_v3总体新增原则在W1:X3；W列为逐条具体修改及字数核对，X列为修改后的负性／中性配对文本。v3逐条待审，U、V仍是此前版本的评价，不自动转记为v3通过。两版保持人物身份、人数、具体主题及动物对象一致；删去生硬的平辈／同龄限定，负性保留伤害参照，中性不添新信息。
+CARE不另开round3。care_v3总体新增原则在W1:X3；W列为逐条具体修改及字数核对，X列为修改后的负性／中性配对文本。v3逐条待审，U、V仍是此前版本的评价，不自动转记为v3通过。两版保持人物身份、人数、具体主题及动物对象一致；删去生硬的平辈／同龄限定，负性保留伤害参照，中性不添新信息。
 
 本候选稿回到Q、S列原修订稿，只处理有明确理由的问题。原本通顺的词语、动作顺序和连接方式保留，不擅自把“时”换成“中”或压缩原句。篇幅35—70字、配对两种计数差小于10均为参考；字数尽量接近，超出时W列如实标记，不为达标损伤原句或补写中性细节。正式生成配置的旧长度规则尚未替换。
 
@@ -25,7 +26,13 @@
 
 本轮暂只由lxy审核，另三人个人表及重复共享汇总表已移除；一轮记录和本轮既有备份保留，不作为当前填写入口。
 
-当前只有34条CARE有修订正文；其他五维度250项尚未生成，不在这里代填结论。复制前文件留在本轮backups/before_column_copy/。
+本轮只含34条CARE；公平／欺骗另在round3试生成，不混入本轮。旧011批次其余五维度250项冻结输入保留，后续忠诚、权威、神圣、自由四维度尚未生成。复制前文件留在本轮backups/before_column_copy/。
+
+## Morality round3
+
+只保留一张moral_master.xlsx总表，公平／欺骗50对。负性与中性并排，字数差只提示；H列结论、I列问题供人工填写，1可用、0不用、2需修改。生成正文直接来自API原始响应，未作人工润色或强制压缩。
+
+本轮使用012批次、当前v3提示词及deepseek-flash thinking。总表右上可打开冻结的提示词TXT，每条末列可打开完整输入、原始正文及API思考内容的TXT。原始JSON和失败／补跑记录保存在对应调用目录。导出器遇到已有总表会停止，避免覆盖人工评价与格式。
 
 ## Occupation round2
 

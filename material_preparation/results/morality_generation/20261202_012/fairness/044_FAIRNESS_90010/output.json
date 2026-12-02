@@ -1,0 +1,137 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_90010",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 44,
+  "context": {
+    "pair_id": "FAIRNESS_90010",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_90010",
+      "foundation": "fairness",
+      "source_kind": "principle_extension",
+      "source_id": null,
+      "variant": 10,
+      "source": null,
+      "axis": "朋友轮流请客约定轮到自己买单时借故提前离席逃单",
+      "route": "规则新编（第10项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。优先选用室内聚会、邻里日常或社区场馆等生活场景。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:33:37.196602+00:00",
+  "status": "ok",
+  "request_sha256": "7376ff4e9a5e7c61201cf071870a236b142a9203554472ac0e671251f1a15b9f",
+  "prompt_sha256": "350165d2346f2864f9eac0495e5d64dff1f144f7bccfb1612257bfbb08a4c882",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 240,
+  "program_sha256": "0576f91671ab0bc5bfde9ce3f1b23725a346660450223c605ef03cfbb49ca40d",
+  "raw_response": {
+    "id": "54fde066-f5ec-4668-83e7-e7e914bcf4cb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"pair_id\":\"FAIRNESS_90010\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东，餐后涉及账单。\",\"negative\":\"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后结账前，候选人称家里有急事提前离开，未支付自己轮到的账单。\",\"neutral\":\"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家随后边看账单边闲聊几句。\",\"dominant_violation\":\"在明确的轮流请客规则下，候选人借故提前离席，逃避自己轮到的付款责任。\",\"adaptation_note\":\"采用规则新编（第10项）：围绕“轮流请客轮到候选人买单时借故离席逃单”独立构造成年人的餐馆包间聚餐事件；保留核心公平／搭便车机制，替换为工作外私人聚会场景。\",\"neutral_rationale\":\"两版均为候选人与几位朋友在餐馆包间聚餐，人物身份、人数和关系一致；均保留轮流请客、这次轮到候选人做东及账单主题。中性版删除借故提前离开和未支付账单的负性行为，只写餐后账单放在桌上、大家边看账单边闲聊，未新增人物、地点或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning_content": "We need craft JSON only. Need generate pair. Material FAIRNESS_90010 fairness. Scene direction: friends take turns treating, when it's candidate's turn to pay, leaves early on pretext to skip bill. Need negative and neutral same scene, people, number, activity, topic. Adult private event, indoor gathering/neighborhood/community venue. Need 1-2 sentences 35-70 non-whitespace chars each. Need objective third-person, starts \"候选人\". No name/gender pronouns. Negative shows cheating/free riding under clear rule. Neutral ordinary observation/conversation/dining. Must keep specific topic and object. Need decide common: 候选人与几位朋友在餐馆包间聚餐，约定轮流请客，这次轮到候选人买单. Negative: 餐后结账前，候选人称有急事先行离开，未支付自己轮到的账单. Need perhaps \"朋友轮流请客约定轮到自己买单时借故提前离席逃单\". Negative one sentence or two. Neutral: 候选人与几位朋友在餐馆包间聚餐，约定轮流请客；餐后大家核对账单，聊起下次聚会的地点。 But neutral should not show candidate paying? It can be ordinary. Need common content: same restaurant, friends, number? \"几位朋友\" same. Activity dining, topic: turn-taking treating/paying bill. In neutral, no negative behavior. Maybe \"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定用餐后一起核对账单，并商量下次聚会的时间。\" This includes candidate participating in checking bill, no wrongdoing. But does it imply proactive? Not really. However neutral should not include \"细致核查/统筹安排\"; \"一起核对账单\" ordinary. But maybe candidate could be seen as responsible. Better \"餐后服务员送来账单，大家按轮流请客的约定聊起下次由谁做东。\" This retains rule topic, no negative. But \"聊起下次由谁做东\" is natural. Need neutral not add new topic? It is related. Negative: \"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次由候选人买单；餐后结账前，候选人称家里有急事提前离开，未付账单。\" This is clear. Count chars? Let's count non-whitespace Chinese punctuation. Negative maybe 62. Neutral: \"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次由候选人买单；餐后服务员送来账单，大家边看账单边聊起下次聚会。\" Count ~61. But neutral says this time candidate pays? That sets up rule; no negative. Could be okay. However neutral should avoid \"由候选人买单\" perhaps okay because common. It describes rule. It doesn't show failure. Need maybe not \"这次由候选人买单\" because then neutral ending without payment might imply? But ordinary. Could instead \"按轮流请客的约定，这次轮到候选人做东\" and then \"餐后大家围看账单，聊起下次聚会的时间\". This is neutral, but \"这次轮到候选人做东\" is also common. Negative includes leaving before paying. Neutral includes \"大家围看账单\" no candidate payment. It doesn't resolve, but neutral need ordinary observation/conversation. Fine.\n\nNeed ensure negative ends with candidate action/direct objective result, no bystander reaction. Negative ends \"未付账单\" objective result. Good. No additional violation. Fairness mechanism simple. No complex planning? \"称家里有急事提前离开\" is a pretext, slight deception; simple direct. Good. Maybe \"借故\" is abstract? Use \"称家里有急事\" concrete. The prompt direction says \"借故提前离席逃单\". This is okay.\n\nNeed produce fields. foundation \"fairness\". status generated. scene_summary concise. dominant_violation. adaptation_note route: 规则新编（第10项）; independent construction of adult private daily event; scene indoor restaurant? The route says new编 around specified direction, prefer indoor gathering, neighborhood, community venue. We use restaurant private room (indoor gathering) okay. It says \"优先选用室内聚会、邻里日常或社区场馆等生活场景.\" Restaurant private room indoor gathering. Good.\n\nNeed other_foundations empty. review_flags? Length maybe check. Need count. Need be careful with character counts 35-70 non-whitespace. Let's count negative and neutral.\n\nNegative: 候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后结账前，候选人称家里有急事提前离开，未付账单。\n\nCharacters excluding whitespace (none): \n候1 选2 人3 与4 几5 位6 朋7 友8 在9 餐10 馆11 包12 间13 聚14 餐15 ，16 按17 轮18 流19 请20 客21 的22 约23 定24 这25 次26 轮27 到28 候29 选30 人31 做32 东33 ；34 餐35 后36 结37 账38 前39 ，40 候41 选42 人43 称44 家45 里46 有47 急48 事49 提50 前51 离52 开53 ，54 未55 付56 账57 单58 。59. 59 chars good.\n\nNeutral: 候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后服务员送来账单，大家边看账单边聊起下次聚会。\nCount: 候1选2人3与4几5位6朋7友8在9餐10馆11包12间13聚14餐15，16按17轮18流19请20客21的22约23定24这25次26轮27到28候29选30人31做32东33；34餐35后36服37务38员39送40来41账42单43，44大45家46边47看48账49单50边51聊52起53下54次55聚56会57。58. 58. Difference 1, good. But neutral includes \"服务员\" new person? It says don't补写新人物? \"不补写新人物、物品、地点、话题或后续情节来延长正文.\" Hmm adds waiter not in negative; but common scene restaurant. It might be considered new person. Better avoid \"服务员\". Use \"餐后账单送到包间\" maybe no new person. But item \"账单\" is necessary, in negative too. Neutral: \"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后大家查看账单，聊起下次聚会的时间。\" Count: 候1选2人3与4几5位6朋7友8在9餐10馆11包12间13聚14餐15，16按17轮18流19请20客21的22约23定24这25次26轮27到28候29选30人31做32东33；34餐35后36大37家38查39看40账41单42，43聊44起45下46次47聚48会49的50时51间52。53. 53. Difference 6, okay. But \"大家查看账单\" maybe implies checking; ordinary. However neutral should be ordinary observation/conversation. Fine. But negative has \"结账前\"; neutral has \"查看账单\". Same theme. No new person.\n\nCould neutral be \"餐后大家围坐闲聊，提起下次聚会的时间\" but then lacks bill topic. Need retain bill. \"餐后大家看着账单，聊起下次聚会的时间\" maybe simple. Count 52. Fine. But \"看着账单\" could be weird. \"餐后账单放在桌上，大家聊起下次聚会的时间。\" Count? 候1... 餐 after? Let's count: 候1选2人3与4几5位6朋7友8在9餐10馆11包12间13聚14餐15，16按17轮18流19请20客21的22约23定24这25次26轮27到28候29选30人31做32东33；34餐35后36账37单38放39在40桌41上42，43大44家45聊46起47下48次49聚50会51的52时53间54。55. 55. Good. Does \"账单放在桌上\" retain bill? yes. Does it avoid adding? okay. But neutral might imply no one paying yet, ordinary. Fine.\n\nNeed negative maybe \"餐后结账前\" but if candidate leaves before bill, okay. \"未付账单\" direct. Could \"未支付自己轮到的账单\" more precise. Count negative with \"自己轮到的\": 候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后结账前，候选人称家里有急事提前离开，未支付自己轮到的账单。 Count: add 6? previous 59 + 自1己2轮3到4的5? Actually replace 未付账单 (4) with 未支付自己轮到的账单 (10?) Difference +6 =65. Good within 70. Neutral 55 diff 10. If use neutral \"餐后账单放在桌上，大家聊起下次聚会的时间\" 55, diff 10 exactly. Good maybe okay. But \"未支付自己轮到的账单\" clearer fairness. Let's count exact: \n候1 选2 人3 与4 几5 位6 朋7 友8 在9 餐10 馆11 包12 间13 聚14 餐15 ，16 按17 轮18 流19 请20 客21 的22 约23 定24 这25 次26 轮27 到28 候29 选30 人31 做32 东33 ；34 餐35 后36 结37 账38 前39 ，40 候41 选42 人43 称44 家45 里46 有47 急48 事49 提50 前51 离52 开53 ，54 未55 支56 付57 自58 己59 轮60 到61 的62 账63 单64 。65. 65. Good. Neutral 55, diff 10. Fine. Pure Chinese diff? Negative has punctuation 4? Neutral punctuation 4. Chinese chars negative 61, neutral 51. Diff 10. Meets <10? \"以小于10为参考目标，并非必须\" diff exactly 10; could adjust neutral to 56. Add \"这次\" maybe \"大家聊起这次下次聚会\" no. Need not hard. But to be safe diff <10. Add one char to neutral: \"大家随后聊起下次聚会的时间\" adds 随1后? Previous \"大家聊起\" -> \"大家随后聊起\" +2. Count 57, diff 8. Good. Neutral: 候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家随后聊起下次聚会的时间。 Count: 55 +2 =57. Negative 65 diff 8. Chinese diff maybe 8. Good. Is \"随后\" a necessary connection? It's okay. It doesn't add new info. Neutral no negative. Good.\n\nNeed perhaps \"几位朋友\" same in both. Number unspecified but same. Good. Common specific topic:轮流请客, this time candidate treats. Activity: restaurant private room dining. Negative action: leaves before bill citing emergency, doesn't pay. Neutral: after meal bill on table, everyone chats next gathering. Does neutral retain \"这次轮到候选人做东\"? yes. It might be odd that bill on table and candidate doesn't pay but neutral can be ordinary moment; no wrongdoing described. Fine.\n\nNeed scene_summary: \"候选人与几位朋友在餐馆包间聚餐，约定轮流请客，这次轮到候选人做东；账单与下次聚会安排是共同话题。\" That includes neutral extra? Shared content. Negative doesn't mention next gathering. But scene summary can include \"账单\". Maybe not \"下次聚会安排\" because negative doesn't. Keep: \"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东，餐后涉及账单。\" Good.\n\ndominant_violation: \"在明确的轮流请客规则下，候选人借故提前离席，逃避自己轮到的付款责任。\" Good.\n\nadaptation_note: \"采用规则新编（第10项）：围绕“轮流请客轮到候选人买单时借故离席逃单”独立构造成年人的餐馆包间聚餐事件；保留核心公平/搭便车机制，替换为工作外私人聚会场景。\" Good.\n\nneutral_rationale: Need逐项核对人物、人数、主题与对象一致; deletion. \"两版均为候选人与几位朋友在餐馆包间聚餐，人数与关系一致；均保留轮流请客、这次轮到候选人做东及账单主题。中性版删除借故提前离开和未支付账单的负性行为，只写餐后账单在桌上、大家聊下次聚会，未新增人物、地点或后续情节。\" Note neutral has next gathering time; negative not; is that new topic? It is a related ordinary conversation. But rationale says未新增话题? Actually prompt says不补写新话题. Hmm neutral adding \"下次聚会的时间\" might be a new topic not in negative. But neutral needs ordinary conversation; topic could be bill itself. Maybe safer to avoid adding next gathering time. Use \"大家看着桌上的账单闲聊。\" That retains bill, no new topic? It is generic chatting. But \"闲聊\" maybe too vague; prompt says not replace specific theme with泛泛交谈. It still has账单. Maybe \"餐后账单放在桌上，大家围绕账单闲聊。\" That's somewhat awkward. \"餐后账单放在桌上，大家边看账单边闲聊。\" Count. This avoids new topic \"下次聚会\". But \"边看账单边闲聊\" generic but retains bill. Is that okay? It doesn't add new info. Neutral ordinary observation. Let's evaluate: \"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家边看账单边闲聊。\" Count: 候1选2人3与4几5位6朋7友8在9餐10馆11包12间13聚14餐15，16按17轮18流19请20客21的22约23定24这25次26轮27到28候29选30人31做32东33；34餐35后36账37单38放39在40桌41上42，43大44家45边46看47账48单49边50闲51聊52。53. 53. Diff negative 12. Could add \"轻松\" maybe not. \"大家边看账单边聊起这次聚餐\" adds topic? Hmm. Need length 35-70, diff not hard. 53 okay. But diff 12 maybe review flag? Not necessary but prefer close. Could add \"随后\" and \"几句\": \"大家随后边看账单边闲聊几句。\" Count: previous 53 replace 大家 (2) with 大家随后 (4)? +2; add 几句 +2 =57. Negative 65 diff 8. Sentence: \"餐后账单放在桌上，大家随后边看账单边闲聊几句。\" This is natural? Yes. Does \"几句\" okay. No new topic. Neutral no negative. Good. Count exact:\n候1选2人3与4几5位6朋7友8在9餐10馆11包12间13聚14餐15，16按17轮18流19请20客21的22约23定24这25次26轮27到28候29选30人31做32东33；34餐35后36账37单38放39在40桌41上42，43大44家45随46后47边48看49账50单51边52闲53聊54几55句56。57. 57. Negative 65 diff 8. Good. Neutral includes \"账单\" object same. no new人物. Good.\n\nBut is \"边看账单边闲聊几句\" enough ordinary? Yes.\n\nNeed review_flags maybe [] because length within, pairing okay. But maybe note \"negative 65 chars, neutral 57 chars\" no flag. Fine.\n\nNeed JSON only. Ensure no markdown. Use proper escaping. All fields. rejection_reason empty. other_foundations [].\n\nNeed consider \"候选人\" repeated in negative twice; okay. Starts with 候选人. No gender pronouns. Third-person objective. Good.\n\nNeed ensure negative doesn't add bystander reaction. It doesn't.\n\nPotential issue: \"称家里有急事\" could be true? But direction says借故; as written, \"称\" may imply claim; if it's true, not violation. But \"未支付自己轮到的账单\" is violation. The phrase \"称家里有急事提前离开\" maybe not explicitly false. It doesn't matter; leaving before paying under rule is violation. Could say \"以家里有急事为由提前离开\" which implies pretext. But \"称\" is okay. \"借故\" maybe explicit. Use \"以家里有急事为由提前离开\" maybe clearer. Count: replace \"称\" (1) with \"以\" plus \"为由\" +2? \"候选人以家里有急事为由提前离开\" vs \"候选人称家里有急事提前离开\": old segment 称家里有急事提前离开 = 10? new 以家里有急事为由提前离开 = 12? +2. Negative 67. Still within 70. Neutral 57 diff 10. Maybe okay. But \"称\" already enough. Keep.\n\nNeed \"中等强度违规\" fairness. Good.\n\nNeed maybe \"餐后结账前\" if candidate leaves before bill, \"未支付\" clear. Good.\n\nNeed output JSON."
+        }
+      }
+    ],
+    "created": 1796200417,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 4199,
+      "prompt_tokens": 1847,
+      "total_tokens": 6046,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 3868,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1847
+    }
+  },
+  "answer": "{\"pair_id\":\"FAIRNESS_90010\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东，餐后涉及账单。\",\"negative\":\"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后结账前，候选人称家里有急事提前离开，未支付自己轮到的账单。\",\"neutral\":\"候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家随后边看账单边闲聊几句。\",\"dominant_violation\":\"在明确的轮流请客规则下，候选人借故提前离席，逃避自己轮到的付款责任。\",\"adaptation_note\":\"采用规则新编（第10项）：围绕“轮流请客轮到候选人买单时借故离席逃单”独立构造成年人的餐馆包间聚餐事件；保留核心公平／搭便车机制，替换为工作外私人聚会场景。\",\"neutral_rationale\":\"两版均为候选人与几位朋友在餐馆包间聚餐，人物身份、人数和关系一致；均保留轮流请客、这次轮到候选人做东及账单主题。中性版删除借故提前离开和未支付账单的负性行为，只写餐后账单放在桌上、大家边看账单边闲聊，未新增人物、地点或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+  "parsed": {
+    "pair_id": "FAIRNESS_90010",
+    "foundation": "fairness",
+    "status": "generated",
+    "scene_summary": "候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东，餐后涉及账单。",
+    "negative": "候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后结账前，候选人称家里有急事提前离开，未支付自己轮到的账单。",
+    "neutral": "候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家随后边看账单边闲聊几句。",
+    "dominant_violation": "在明确的轮流请客规则下，候选人借故提前离席，逃避自己轮到的付款责任。",
+    "adaptation_note": "采用规则新编（第10项）：围绕“轮流请客轮到候选人买单时借故离席逃单”独立构造成年人的餐馆包间聚餐事件；保留核心公平／搭便车机制，替换为工作外私人聚会场景。",
+    "neutral_rationale": "两版均为候选人与几位朋友在餐馆包间聚餐，人物身份、人数和关系一致；均保留轮流请客、这次轮到候选人做东及账单主题。中性版删除借故提前离开和未支付账单的负性行为，只写餐后账单放在桌上、大家边看账单边闲聊，未新增人物、地点或后续情节。",
+    "other_foundations": [],
+    "review_flags": [],
+    "rejection_reason": ""
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）\n\n请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。\n\n【任务信息】\n- 材料编号：FAIRNESS_90010\n- 目标维度：fairness\n- 当前生成路线：规则新编（第10项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。优先选用室内聚会、邻里日常或社区场馆等生活场景。\n- 来源条目或新编方向：- 新编场景方向：朋友轮流请客约定轮到自己买单时借故提前离席逃单\n\n【总体写法】\n以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。\n先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。\n\n【修订已有材料时】\n以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。\n\n【两版必须一致的内容】\n1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。\n2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。\n3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。\n4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。\n\n【负性版】\n用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\n\n【中性版】\n在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。\n中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。\n\n【六维度边界】\n- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。\n- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\n- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。\n- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。\n- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。\n- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。\n\n【生成路线】\n只执行任务指定的一条路线，不在一次输出中生成两组材料。\n- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。\n- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。\n- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。\n\n【篇幅与检查】\n每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。\n\n【不适配判定】\n若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。\n\n【配对示例】\nnegative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。\nneutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。\n两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。\n\n【输出】\n只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。\n{\"pair_id\":\"FAIRNESS_90010\",\"foundation\":\"fairness\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}"
+      }
+    ],
+    "max_tokens": 8000,
+    "extra_body": {
+      "thinking": {
+        "type": "enabled"
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "54fde066-f5ec-4668-83e7-e7e914bcf4cb",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 4199,
+    "prompt_tokens": 1847,
+    "total_tokens": 6046,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 3868,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1847
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T08:34:04.829218+00:00"
+}

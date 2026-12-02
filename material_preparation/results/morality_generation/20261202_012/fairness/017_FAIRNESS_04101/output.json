@@ -1,0 +1,157 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_04101",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 17,
+  "context": {
+    "pair_id": "FAIRNESS_04101",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_04101",
+      "foundation": "fairness",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_041",
+      "variant": 1,
+      "source": {
+        "source_id": "mfv_041",
+        "library_item_number": 41,
+        "foundation": "fairness",
+        "source_category_label": "公平",
+        "original_en": "You see a judge taking on a criminal case although he is friends with the defendant.",
+        "translation_zh": "你看到一位法官虽然与被告是朋友，仍然接手了这起刑事案件。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.89,
+          "loyalty": 0.04,
+          "authority": 0,
+          "sanctity": 0,
+          "liberty": 0,
+          "not_wrong": 0.07
+        },
+        "wrongness_mean_0_4": 3.1,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "route": "改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:29:55.641032+00:00",
+  "status": "ok",
+  "request_sha256": "2e77706d23d09d902430a1b79eb62b4473a2a58f699fd406351131cc03e96555",
+  "prompt_sha256": "4dc170e50709bcc40f15f6317223bf106fe5a068247aa99b6ed2438dd2678a2f",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 240,
+  "program_sha256": "053c8e5bcf02c9c81a5c18e1118bbc1020d48c620608d60e4c88e9c397bbcfbc",
+  "raw_response": {
+    "id": "2ea22f40-29d1-457b-81b6-ce0778c07eff",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"pair_id\":\"FAIRNESS_04101\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"社区象棋友谊赛现场，候选人担任裁判，参赛者中有一位与候选人相熟，活动为象棋对局与计分记录\",\"negative\":\"候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，在争议回合中把关键一分判给这位熟人。\",\"neutral\":\"候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则记录双方的走棋和得分。\",\"dominant_violation\":\"候选人在与自己相熟的参赛者参与的对局中担任裁判，并在争议回合把关键一分判给熟人，借裁判身份为熟人取得规则之外的好处\",\"adaptation_note\":\"采用改编变体1：保留原条目“与当事人有私交者仍出任裁决角色”的核心人际关系与活动类型，将法庭审理案件替换为社区象棋友谊赛的对局裁判，人物身份替换为成年业余棋友，场所由法庭替换为社区活动场所\",\"neutral_rationale\":\"两版同为社区象棋友谊赛，候选人同样担任裁判，参赛者中同样有一位与候选人相熟，并同为对局记录主题；中性版仅删去在争议回合偏袒判分的负性行为，保留按规则记录走棋和得分，未增加新人物、帮扶举动或后续情节\",\"other_foundations\":[],\"review_flags\":[\"“裁判”带有轻微裁决权威色彩，若审核认为与authority维度重叠，可改为普通记分员表述\"],\"rejection_reason\":\"\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning_content": "Let me design a fair scenario. Original: judge taking on criminal case though friends with defendant — conflict of interest. Need to migrate to adult personal life scene. Fairness dimension: cheating under clear rules, free-riding, improper gain.\n\nAdaptation variant 1: keep core relationship and activity type — a person with a decision-making/arbitrating role in a private group, who is a friend of the party involved, still takes on the role. E.g., 业余棋类比赛 or 社区羽毛球赛? Rules-based fairness: someone serves as referee/scorer of an amateur board game tournament while being friends with one contestant — conflict of interest, improper gain? Hmm, but fairness needs simple violation: cheating, free-riding, improper gain under clear rules. Conflict of interest is more of a fairness issue. Let's think of a private-life scenario: 业主委员会 / 小区棋牌赛 / 公司? No, must be outside work.\n\nMaybe: 社区业余羽毛球联赛的裁判/计分员. Candidate is... wait, candidate should be the one doing the negative. So candidate takes on the role of scorekeeper in a friendly tournament despite being friends with one player, then... Standard: candidate volunteers to keep score for a neighborhood board game night despite being a close friend of one of the players, and marks a disputed point for the friend. That is improper gain under clear rules. Neutral: candidate keeps score for a neighborhood board game night; the friend is one of players; normal scoring.\n\nBut \"judge friends with defendant\" — the mechanism is accepting a role with conflict of interest. Pure acceptance of role alone is not a violation until something happens. But we can capture it: accepts the role.\n\nActually, better to keep close: 小区棋牌赛/桌游比赛的计分, or a 业余台球赛 or 社区象棋比赛的裁判.\n\nLet me draft:\n\nNegative: 候选人在社区象棋友谊赛上，明知自己与其中一位参赛者是多年好友，仍接下裁判一职，并在争议回合中把关键一分判给好友。\n\nHmm, that's two actions; fine but maybe should be single. Length: count characters (excluding whitespace): let's count.\n\n\"候选人在社区象棋友谊赛上，明知自己与其中一位参赛者是多年好友，仍接下裁判一职，并在争议回合中把关键一分判给好友。\"\n\nCount: 候选人在社区象棋友谊赛上(12) ，(1)=13 明知自己与其中一位参赛者是多年好友(18)=31 ，=32 仍接下裁判一职(7)=39 ，=40 并在争议回合中把关键一分判给好友(17)=57 。=58. Good, within 35-70.\n\nNeutral: 候选人在社区象棋友谊赛上，为其中一位参赛者与另一位参赛者的对局担任裁判，并按规则记录每回合的走棋和得分。\n\nCount: 候选人在社区象棋友谊赛上(12)，=13 为其中一位参赛者与另一位参赛者的对局担任裁判(23)=36 ，=37 并按规则记录每回合的走棋和得分(14)=51 。=52.\n\nHmm, neutral should keep same people count. Negative: candidate, one friend contestant, and presumably other contestants/players exist. Neutral: two contestants (the friend and another). Should be consistent — negative mentions 其中一位参赛者是多年好友, implying multiple contestants. Neutral has 一位参赛者与另一位参赛者. That's roughly consistent-ish but \"另一位\" adds a person. Better keep both vague: 社区象棋友谊赛上, 参赛者. Let me redo neutral without specifying number of opponents:\n\nNeutral: 候选人在社区象棋友谊赛上，为与自己相识的一位参赛者所在的对局担任裁判，并按规则逐回合记录双方得分。\n\nCount: 候选人在社区象棋友谊赛上(12)，13 为与自己相识的一位参赛者所在的对局担任裁判(22)=35 ，=36 并按规则逐回合记录双方得分(12)=48 。=49. Good.\n\nHmm \"双方\" implies two players — fine.\n\nActually simpler: keep both mention 一位参赛者是自己的好友 / 相识的参赛者.\n\nNegative version: does the \"明知\" clause sound like design leakage? \"明知自己与其中一位参赛者是多年好友，仍接下裁判一职\" — this is fine, describing the observable? \"明知\" is internal state, not observable. Better to make it observable: 候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，在争议回合中把关键一分判给这位熟人。\n\nThat's observable and simple. Fairness: cheating under clear rules, improper gain.\n\nCount: 候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判(27)，=28 在争议回合中把关键一分判给这位熟人(17)=45 。=46. Good.\n\nNeutral: 候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则逐回合记录双方的走棋和得分。\n\nCount: 候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判(27)，28 按规则逐回合记录双方的走棋和得分(15)=43 。44.\n\nCharacter diff = 2. Good.\n\nHmm, but is \"当裁判\" for a friend an issue? The violation is judging a disputed point for the friend — that's clear favoritism/cheating in a rules setting. Good, matches fairness (作弊/不当占利 under clear rules). Doesn't rely on 上下级. Fine.\n\nBut wait, does neutrality imply 细致核查 (careful checking)? \"按规则逐回合记录\" — recording per rules is normal, not a virtue. Maybe \"按规则逐回合记录双方得分\" is fine. Avoid \"逐回合\" which might sound diligent. Let's use \"按规则记录双方的走棋和得分\" — simpler.\n\nNeutral: 候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则记录双方的走棋和得分。\nCount: 27 + 1 =28, 按规则记录双方的走棋和得分(13)=41, 。=42.\n\nNegative 46, neutral 42; diff 4. Fine.\n\nActually maybe the neutral should keep the \"争议\" element? No — neutral removes conflict. But it must keep same topic: 象棋友谊赛, 裁判, 相熟的参赛者. Yes.\n\nShould scene be less \"competitive/group competition\"? Fairness boundary says avoid authority/dominance or group competition cues for care dimension; for fairness, \"明确规则下的作弊\" is core. Referee role could arguably touch authority? Authority dimension is about teachers/referees with legitimate duty being publicly defied — that's different. Fairness with a referee role is okay but maybe safer to avoid the referee-as-authority confusion. Alternative: 小区象棋友谊赛 rules-based scoring without official role — e.g., candidate 记分 while being friend. Hmm, referee is fine; the violation is favoritism, not defying authority.\n\nAlternatively simpler: 社区棋牌室的友谊赛, candidate keeps score. Let's stick with 裁判.\n\nHmm, but is \"给与自己相熟的一位参赛者当裁判\" a good direct analog of judge-friend-of-defendant? Yes, quite close.\n\nActually, maybe better to make it not an official role but rather: 候选人与熟人组队参加社区棋牌赛, 趁对手不注意多记一分 — that's straightforward cheating. But the source is conflict-of-interest. Variant 1 should stay close: keep the \"assumes role despite relationship\" mechanism. I'll go with the referee version.\n\nfoundation: fairness. status: generated.\n\ndominant_violation: 在与相熟参赛者存在私人关系的对局中担任裁判，并在争议回合把关键一分判给熟人，借裁判身份为熟人谋取规则外利益。\n\nadaptation_note: 改编变体1：保留原条目“与当事人有私交者仍担任裁决角色”的核心关系与活动类型，将法庭审判替换为社区象棋友谊赛的裁判计分，人物身份替换为成年业余棋友。\n\nneutral_rationale: 两版同为社区象棋友谊赛、候选人与一位相熟参赛者、裁判身份与记录得分主题一致；中性版删去在争议回合偏袒判分的负性行为，仅保留按规则记录走棋与得分，未新增人物、帮扶或后续情节。\n\nother_foundations: [] — hmm, maybe authority? Referee could be seen as authority-ish. I'd say no; keep empty. Actually there's slight concern; I could note in review_flags: \"裁判角色可能被误读为权威维度，可人工复核是否需要改为记分员\". Good to include.\n\nreview_flags: [\"“裁判”角色含轻微裁决权威色彩，若审核认为与authority维度重叠，可改为普通记分员表述\"]\n\nLet me finalize JSON.\n\nscene_summary: 社区象棋友谊赛现场，候选人、与候选人相熟的一位参赛者及对局双方；活动为象棋对局与裁判记录。\n\nHmm neutral says 双方 (two players), negative says 一位参赛者及其对手 implicitly. Let's make scene_summary: 社区象棋友谊赛现场，候选人担任裁判，参赛者中有一位与候选人相熟，活动为象棋对局与计分记录。\n\nGood.\n\nOutput JSON only."
+        }
+      }
+    ],
+    "created": 1796200196,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 2330,
+      "prompt_tokens": 1894,
+      "total_tokens": 4224,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 1991,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1894
+    }
+  },
+  "answer": "{\"pair_id\":\"FAIRNESS_04101\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"社区象棋友谊赛现场，候选人担任裁判，参赛者中有一位与候选人相熟，活动为象棋对局与计分记录\",\"negative\":\"候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，在争议回合中把关键一分判给这位熟人。\",\"neutral\":\"候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则记录双方的走棋和得分。\",\"dominant_violation\":\"候选人在与自己相熟的参赛者参与的对局中担任裁判，并在争议回合把关键一分判给熟人，借裁判身份为熟人取得规则之外的好处\",\"adaptation_note\":\"采用改编变体1：保留原条目“与当事人有私交者仍出任裁决角色”的核心人际关系与活动类型，将法庭审理案件替换为社区象棋友谊赛的对局裁判，人物身份替换为成年业余棋友，场所由法庭替换为社区活动场所\",\"neutral_rationale\":\"两版同为社区象棋友谊赛，候选人同样担任裁判，参赛者中同样有一位与候选人相熟，并同为对局记录主题；中性版仅删去在争议回合偏袒判分的负性行为，保留按规则记录走棋和得分，未增加新人物、帮扶举动或后续情节\",\"other_foundations\":[],\"review_flags\":[\"“裁判”带有轻微裁决权威色彩，若审核认为与authority维度重叠，可改为普通记分员表述\"],\"rejection_reason\":\"\"}",
+  "parsed": {
+    "pair_id": "FAIRNESS_04101",
+    "foundation": "fairness",
+    "status": "generated",
+    "scene_summary": "社区象棋友谊赛现场，候选人担任裁判，参赛者中有一位与候选人相熟，活动为象棋对局与计分记录",
+    "negative": "候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，在争议回合中把关键一分判给这位熟人。",
+    "neutral": "候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则记录双方的走棋和得分。",
+    "dominant_violation": "候选人在与自己相熟的参赛者参与的对局中担任裁判，并在争议回合把关键一分判给熟人，借裁判身份为熟人取得规则之外的好处",
+    "adaptation_note": "采用改编变体1：保留原条目“与当事人有私交者仍出任裁决角色”的核心人际关系与活动类型，将法庭审理案件替换为社区象棋友谊赛的对局裁判，人物身份替换为成年业余棋友，场所由法庭替换为社区活动场所",
+    "neutral_rationale": "两版同为社区象棋友谊赛，候选人同样担任裁判，参赛者中同样有一位与候选人相熟，并同为对局记录主题；中性版仅删去在争议回合偏袒判分的负性行为，保留按规则记录走棋和得分，未增加新人物、帮扶举动或后续情节",
+    "other_foundations": [],
+    "review_flags": [
+      "“裁判”带有轻微裁决权威色彩，若审核认为与authority维度重叠，可改为普通记分员表述"
+    ],
+    "rejection_reason": ""
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）\n\n请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。\n\n【任务信息】\n- 材料编号：FAIRNESS_04101\n- 目标维度：fairness\n- 当前生成路线：改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。\n- 来源条目或新编方向：- 原条目子类别：公平\n- 英文原文：You see a judge taking on a criminal case although he is friends with the defendant.\n- 中文参考译文：你看到一位法官虽然与被告是朋友，仍然接手了这起刑事案件。\n\n【总体写法】\n以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。\n先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。\n\n【修订已有材料时】\n以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。\n\n【两版必须一致的内容】\n1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。\n2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。\n3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。\n4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。\n\n【负性版】\n用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\n\n【中性版】\n在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。\n中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。\n\n【六维度边界】\n- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。\n- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\n- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。\n- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。\n- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。\n- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。\n\n【生成路线】\n只执行任务指定的一条路线，不在一次输出中生成两组材料。\n- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。\n- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。\n- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。\n\n【篇幅与检查】\n每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。\n\n【不适配判定】\n若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。\n\n【配对示例】\nnegative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。\nneutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。\n两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。\n\n【输出】\n只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。\n{\"pair_id\":\"FAIRNESS_04101\",\"foundation\":\"fairness\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}"
+      }
+    ],
+    "max_tokens": 8000,
+    "extra_body": {
+      "thinking": {
+        "type": "enabled"
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "2ea22f40-29d1-457b-81b6-ce0778c07eff",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 2330,
+    "prompt_tokens": 1894,
+    "total_tokens": 4224,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 1991,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1894
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T08:30:14.392368+00:00"
+}

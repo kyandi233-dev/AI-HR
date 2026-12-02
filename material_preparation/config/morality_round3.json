@@ -1,0 +1,18 @@
+{
+  "run_id": "20261202_012",
+  "protocol": "material_preparation/config/morality_protocol.json",
+  "catalog": "material_preparation/sources/morality/mfv_catalog.json",
+  "active_foundations": ["fairness"],
+  "include_nonrecommended": true,
+  "variants_per_mfv": 2,
+  "target_per_foundation": 50,
+  "novel_per_foundation": 6,
+  "prompt": "material_preparation/prompts/candidates/morality_v3.txt",
+  "prompt_format": "named_placeholders",
+  "generation_protocol": "morality_v3_fluent_reference",
+  "include_source_ratings": false,
+  "review_dir": "material_preparation/review/morality/round3",
+  "review_layout": "single_master",
+  "review_scale_version": "numeric_v2",
+  "review_supplement_batches": []
+}

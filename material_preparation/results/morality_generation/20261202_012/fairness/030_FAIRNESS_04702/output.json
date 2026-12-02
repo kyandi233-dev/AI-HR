@@ -1,0 +1,155 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_04702",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 30,
+  "context": {
+    "pair_id": "FAIRNESS_04702",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_04702",
+      "foundation": "fairness",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_047",
+      "variant": 2,
+      "source": {
+        "source_id": "mfv_047",
+        "library_item_number": 47,
+        "foundation": "fairness",
+        "source_category_label": "公平",
+        "original_en": "You see a politician using federal tax dollars to build an extension on his home.",
+        "translation_zh": "你看到一名政客挪用联邦税款给自己的房子加盖扩建。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.71,
+          "loyalty": 0.19,
+          "authority": 0.03,
+          "sanctity": 0,
+          "liberty": 0.03,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.8,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "route": "改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:31:54.169328+00:00",
+  "status": "ok",
+  "request_sha256": "57dd040c10deeaaa529d9738b5da9aa42c314113b542fbfeddcdf5bc2998c9ff",
+  "prompt_sha256": "b0fdbccf81fa2c0564d898667d665575985ef6988c957790e64e556a59165a52",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 240,
+  "program_sha256": "8db0dc38c63faf90a34d10c0726df954f14560fa112a88436bf219b31a1397fc",
+  "raw_response": {
+    "id": "6b96bc3c-b5f8-4139-acad-0f9c4bc6d799",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"pair_id\":\"FAIRNESS_04702\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"社区合唱团排练后，候选人与多名团员一起翻看团费账本；两版共同主题为团费账本和候选人家中阳台遮阳棚的账单。\",\"negative\":\"候选人在社区合唱团排练后，与团员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\",\"neutral\":\"候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。\",\"dominant_violation\":\"候选人将私人阳台遮阳棚的账单记入社团共同团费开支，让集体经费承担个人开销。\",\"adaptation_note\":\"采用改编变体2跨场域迁移：把政客挪用联邦税款扩建私宅，迁移为社区合唱团团员挪用团费支付自家阳台遮阳棚账单；保留挪用共同资金谋取私利这一核心机制，替换公职身份、税款和住宅扩建等载体。\",\"neutral_rationale\":\"两版均为候选人与多名团员在合唱团排练后翻看团费账本，人物身份、人数、活动及团费账本主题一致；中性版保留自家阳台遮阳棚账单这一具体对象，只写候选人说起该账单，删除把私人账单记成团费开支的占利行为，未新增帮扶、核查或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning_content": "We need answer only JSON object. Need craft pair. Need understand task Chinese. Need generate materials for fairness dimension, material ID FAIRNESS_04702. Route: 改编变体2（跨场域迁移）: original English: \"You see a politician using federal tax dollars to build an extension on his home.\" Core mechanism: misuse public funds for private benefit / taking public resources for personal gain. Need migrate to another daily private-life setting, distinct from variant1. Need negative and neutral versions sharing scene, persons identities/count, activity, concrete topic. Candidate begins. Third person objective, modern adult daily observable event. Negative medium intensity fairness violation, simple direct cheating/free-riding/improper gain under explicit rules, no complex planning, no hierarchical. Need work-outside daily. Need neutral same content but ordinary observation/conversation/meal/rehearsal/waiting etc, delete negative, not add positive. Need 35-70 chars each (Chinese de-whitespace chars incl punctuation). Need neutral preserve concrete topic/object.\n\nNeed choose scene perhaps community group weekend trip / club. Core: public/common funds used for personal benefit. Need clear rules. Avoid workplace hierarchy, public authority. Could use \"业主自发组织的楼栋公共维修金\" or \"业余社团活动经费\" / \"结伴出游公款\". Need negative candidate uses group activity funds (common kitty) to buy personal items. Neutral: same group reviewing expense list / discussing purchases, candidate reads? Need neutral not negative, same persons, count, theme. Need concrete. Let's design.\n\nRoute variant2 cross-domain: original politician using federal tax dollars to extend home; migrate to community/neighborhood or业余社团. Use \"社区合唱团\" or \"周末登山队\". Need explicit shared funds. Negative: 候选人在社区合唱团排练后，把大家凑的团费拿去给自家阳台装遮阳棚，并在账单上写成购买演出道具。 But that involves deception and maybe complex? Fairness violation: improper use group funds for personal benefit, with false receipt. Need medium intensity, simple direct. But source is using public tax for home extension. Equivalent: use club dues for private home renovation. Need not overly elaborate. Neutral same: candidate at rehearsal after, with members reviewing the group's expense list and discussing the purchase of performance props? Wait negative uses \"团费\" for own balcony awning and claims as props. Neutral must share concrete topic and object? The original object? Shared content includes group funds and expense list/道具? We can make neutral: 候选人在社区合唱团排练后，与社员一起核对团费开支，讨论购买演出道具。 That is neutral, same scene, same group, same topic of group funds/expenses/props, but negative has misuse. But neutral shouldn't hint diligence? \"核对\" is careful checking, maybe positive. It says don't add细致核查, 统筹安排. So avoid \"核对\". Use \"翻看团费开支记录，讨论购买演出道具\" maybe ordinary. But neutral has no negative. Yet negative has candidate taking group funds to install awning at home and recording as props; neutral has candidate with members looking at expense records and discussing prop purchase. Same concrete theme? Maybe okay? Need same topic: group funds and performance props. Negative's action is using group funds for home awning but bills as props. The neutral could be \"候选人在社区合唱团排练后，与社员一起翻看团费开支记录，商量购买演出道具。\" This is ordinary. But does it preserve \"home extension\" object? No, cross-domain changes to balcony awning. Neutral removes private home awning because that's negative. But topic \"团费开支记录/演出道具\" shared. However neutral doesn't mention balcony awning. Is that allowed? It says preserve specific theme and behavior object. Negative's object includes group funds and home awning? Neutral might not include awning because it's the improper private benefit; but should still retain original theme? The example: negative mocks dog photo; neutral discusses dog photo. Negative's object dog photo remains. For fairness, negative object is group funds used for private awning; neutral can be group funds/expense discussion, but private awning would be absent. Is that okay? The negative defining feature is improper allocation of shared funds; neutral should share shared funds context and perhaps purchase decision. It can't include private awning because that would be violation. Could include \"讨论是否用团费购买演出道具\" as the legitimate version. But negative uses团费 for awning and labels as props; neutral discusses props purchase. Seems paired enough.\n\nNeed ensure no \"public authority\" or politics. Community choir is private association. Good.\n\nNeed maybe one or two sentences 35-70 chars. Need count. Let's draft:\n\nNegative: \"候选人在社区合唱团排练后，把社员凑的团费拿去给自家阳台装遮阳棚，并在开支记录里写成购买演出道具。\"\nCount de-whitespace Chinese characters incl punctuation. Let's count roughly: 候1选2人3在4社5区6合7唱8团9排10练11后12，13把14社15员16凑17的18团19费20拿21去22给23自24家25阳26台27装28遮29阳30棚31，32并33在34开35支36记37录38里39写40成41购42买43演44出45道46具47。48. 48 chars. Good. But \"把社员凑的团费\" maybe \"大家交的团费\"? Need fair. \"社员\" okay. Negative mechanism: misuse group funds for private balcony awning, record as props. It includes deception (false record), still fairness. But maybe complex? Simple direct. Could remove \"并...\" to avoid deception? But source includes using public funds; false record maybe adds deception but same dimension. Need medium. \"候选人在社区合唱团排练后，把大家交的团费拿去给自家阳台装遮阳棚，并在团费账本上记成演出道具。\" Count ~50. Good.\n\nNeutral: \"候选人在社区合唱团排练后，与社员一起翻看团费账本，商量购买演出道具。\"\nCount: 候1选2人3在4社5区6合7唱8团9排10练11后12，13与14社15员16一17起18翻19看20团21费22账23本24，25商26量27购28买29演30出31道32具33。34. 34 chars, below 35. Need 35-70. Add \"的开支\" maybe. \"候选人在社区合唱团排练后，与社员一起翻看团费开支账本，商量购买演出道具。\" Count: previous 34 + 开支 2 =36? Let's count: 候1选2人3在4社5区6合7唱8团9排10练11后12，13与14社15员16一17起18翻19看20团21费22开23支24账25本26，27商28量29购30买31演32出33道34具35。36. 36. Good. Negative count maybe 50. Difference 14, not ideal but review target less than 10. Could adjust negative shorter and neutral similar. Need maybe make negative 45 and neutral 40. Let's compute precisely.\n\nNegative variant: \"候选人在社区合唱团排练后，把大家交的团费拿去给自家阳台装遮阳棚，并在账本上记成演出道具。\"\nCount: 候1 选2 人3 在4 社5 区6 合7 唱8 团9 排10 练11 后12 ，13 把14 大15 家16 交17 的18 团19 费20 拿21 去22 给23 自24 家25 阳26 台27 装28 遮29 阳30 棚31 ，32 并33 在34 账35 本36 上37 记38 成39 演40 出41 道42 具43 。44. 44 chars. Good. Neutral: \"候选人在社区合唱团排练后，与社员一起翻看团费开支账本，商量购买演出道具。\" 36. Difference 8. Good. Pure Chinese difference? Negative: punctuation 2? chars 44 includes 2 punctuation? Chinese chars 42? Neutral 36 includes 2 punctuation, Chinese 34. Difference 8. Good.\n\nBut neutral \"翻看团费开支账本\" maybe \"核对\" avoided. \"商量购买演出道具\" is ordinary. Negative includes \"演出道具\" as cover. Common topic: choir rehearsal, group funds ledger, performance props. Persons: candidate and choir members (negative \"大家\" and neutral \"社员\")? Need person identity/count consistent. Negative \"大家交的团费\" implies multiple members; neutral \"与社员一起\" multiple. Fine. But negative does not explicitly mention with社员; it says after rehearsal, uses everyone's dues. Neutral says with members. Need \"人物身份、人数和互动范围一致.\" Negative has candidate and group members (those who paid), no direct interactions maybe. Neutral candidate with members. Should make negative also \"与社员\" maybe: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，把大家交的团费拿去给自家阳台装遮阳棚，并在账本上记成演出道具。\" But this is too long and awkward. It would share interaction. But negative action can occur after rehearsal with members? If candidate takes funds while with members? Maybe \"候选人在社区合唱团排练后，用大家交的团费给自家阳台装遮阳棚，并在团费账本上记成演出道具。\" Neutral \"候选人在社区合唱团排练后，与社员一起翻看团费账本，商量购买演出道具。\" The negative doesn't explicitly \"与社员一起\", but has \"大家交的团费\" implies group. Is that enough? The rule says人物身份、人数和互动范围一致. If neutral has direct \"与社员一起\", negative should have same. But negative's violation can be done alone, not with them. The shared scene includes group and funds; the candidate's interaction range maybe group funds. But to be safe, craft both with \"与社员一起\" in same context. Negative: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，把大家交的团费拿去给自家阳台装遮阳棚。\" But this doesn't include false record? It says while looking at ledger with members, takes funds? \"把大家交的团费拿去\" not from ledger, maybe from fund box. Could be observed. Need neutral same: \"候选人在社区合唱团排练后，与社员一起翻看团费账本，商量购买演出道具。\" Negative: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，把大家交的团费转去给自家阳台装遮阳棚。\" Count? \"转去给\" maybe. But if with members, they'd see; negative medium. Need clear improper benefit. Could say \"将团费划给自家阳台加装遮阳棚\" but with members? \"与社员一起翻看团费账本时，把账上团费记为自家阳台遮阳棚的开支。\" This is direct misuse and false record. But \"与社员一起\" then candidate records personal expense as group expense in front of them? That's blatant, medium? Maybe okay. Neutral same: \"与社员一起翻看团费账本，商量购买演出道具。\" Negative: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\" Count: 候1选2人3在4社5区6合7唱8团9排10练11后12，13与14社15员16一17起18翻19看20团21费22账23本24时25，26把27自28家29阳30台31遮32阳33棚34的35账36单37记38成39团40费41开42支43。44. 44. Neutral 36. Difference 8. This is clear misuse of group funds, false expense. But \"把自家阳台遮阳棚的账单记成团费开支\" uses group funds? It records bill as group expense, yes. It might imply reimbursement; not explicitly using funds to build, but equivalent. It is simple. However \"自家阳台遮阳棚的账单\" means bill already incurred; recording as group expense to get reimbursed. Fairness violation. Good.\n\nBut neutral \"翻看团费账本，商量购买演出道具\" and negative \"翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支.\" Shared activity: looking at ledger; negative adds false entry. Neutral discusses props. Does neutral preserve \"自家阳台遮阳棚\"? No, but that's negative-specific. The shared concrete theme is团费账本/开支. Is that enough? The source original: politician uses tax dollars for home extension. The neutral should maybe be \"候选人在社区合唱团排练后，与社员一起翻看团费账本，商量添置新的演出道具。\" That shares \"账本\" and \"开支\" but not \"阳台\". That's unavoidable because private home extension is the violation. In paired examples, neutral retains dog photo because dog photo itself not violation; here private awning is the violation, so neutral cannot retain it. But maybe could retain neutral version with \"阳台遮阳棚\" but not using group funds? For example neutral: \"候选人在社区合唱团排练后，与社员一起翻看团费账本，提到自家阳台刚装了遮阳棚。\" That preserves object and persons, and no negative. But then neutral includes personal home awning topic and group funds ledger, maybe ordinary conversation. This might be better for pairing: same object \"自家阳台遮阳棚\" appears, but candidate merely mentions it, not charging to group. Neutral: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，提到自家阳台刚装了遮阳棚。\" Count: 候1选2人3在4社5区6合7唱8团9排10练11后12，13与14社15员16一17起18翻19看20团21费22账23本24时25，26提27到28自29家30阳31台32刚33装34了35遮36阳37棚38。39. 39. Negative 44. Difference 5. This is excellent: same scene, same activity looking at ledger, same object private balcony awning mentioned. Negative records awning bill as group expense. Neutral just mentions awning. But neutral no longer includes \"演出道具\" from negative? Negative doesn't need演出道具 if we use \"把自家阳台遮阳棚的账单记成团费开支.\" Neutral just mentions awning. This is very paired. But is neutral ordinary? It includes \"翻看团费账本时，提到自家阳台刚装了遮阳棚\" — could be a bit odd but natural: while reviewing club funds ledger, mentions personal balcony awning. It doesn't imply wrongdoing. It retains exact object. Good. Need ensure neutral not hint positive/negative. \"提到\" neutral. Good.\n\nNegative: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\" 44 chars. Neutral: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，提到自家阳台刚装了遮阳棚。\" 39. Difference 5. Great. But does negative use group funds? \"把账单记成团费开支\" yes. It's an improper allocation of common funds. The original uses federal tax dollars to build extension; here uses club dues to pay private awning bill. Good. It happens while with members? \"与社员一起翻看团费账本时\" candidate makes false entry. If members are there, they see. That's okay. But maybe \"与社员一起\" then candidate records own bill in front of them, which is blatant but medium. Could be \"趁社员翻看团费账本时\" but that changes interaction? Hmm. The rule wants observable by在场者. If with members, it's observable. Negative action simple. Fine.\n\nNeed scene_summary: \"社区合唱团排练后的休息时段；候选人与社员一起翻看团费账本；共同主题为团费开支和候选人家中阳台遮阳棚。\" But negative/neutral both have candidate's home balcony awning. Good. Persons: candidate and multiple社员. Activity: after rehearsal, looking at group funds ledger. Topic: balcony awning and group fund expenses.\n\nNeed dominant_violation: \"候选人将自家阳台遮阳棚的账单记入社团团费开支，用共同经费承担私人开销。\" Fairness/cheating.\n\nAdaptation_note: \"采用改编变体2跨场域迁移：将政客挪用联邦税款扩建私宅，迁移到社区合唱团团费与私人阳台遮阳棚；保留挪用公共/共同资金谋私的核心机制，替换公职与住宅扩建载体。\" Good.\n\nNeutral_rationale: \"两版均为候选人与社员在合唱团排练后翻看团费账本，人物身份、人数和共同主题一致；中性版保留自家阳台遮阳棚话题，只写候选人提到刚装遮阳棚，删除把私人账单记成团费开支的占利行为，未新增帮扶、核查或后续情节。\" Good.\n\nOther foundations empty. Review flags maybe [] or maybe note char length? Both within 35-70. No need. But maybe \"negative\" 44, neutral 39, diff 5. Good.\n\nNeed ensure output JSON only, no markdown. Need include status generated. Rejection_reason empty.\n\nNeed exact JSON keys as specified. Need no extra. Use Chinese.\n\nLet's verify counts. Negative string: \"候选人在社区合唱团排练后，与社员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\"\n\nCount precisely:\n候1\n选2\n人3\n在4\n社5\n区6\n合7\n唱8\n团9\n排10\n练11\n后12\n，13\n与14\n社15\n员16\n一17\n起18\n翻19\n看20\n团21\n费22\n账23\n本24\n时25\n，26\n把27\n自28\n家29\n阳30\n台31\n遮32\n阳33\n棚34\n的35\n账36\n单37\n记38\n成39\n团40\n费41\n开42\n支43\n。44\nYes 44 including punctuation. Chinese characters = 42? punctuation 2 = 42. Neutral:\n候1选2人3在4社5区6合7唱8团9排10练11后12，13与14社15员16一17起18翻19看20团21费22账23本24时25，26提27到28自29家30阳31台32刚33装34了35遮36阳37棚38。39. Chinese 37? punctuation 2 -> 37. Difference 5. Good.\n\nNeed maybe \"社员\" for community choir? Could be \"团员\" more natural? Community choir members \"团员\" also. \"社员\" maybe generic. It says not mechanical. \"社员\" okay. But \"社区合唱团\" members could be \"团员\"; \"社员\" sounds commune. Maybe use \"团员\" to be natural. Negative: \"候选人在社区合唱团排练后，与团员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\" Count same? \"团员\" vs \"社员\": both 2 chars. Neutral \"与团员一起...\" Good. But \"团员\" could also mean Youth League member? In context choir, \"团员\" means choir member, okay. \"社员\" maybe less natural. Use \"团员\". Need person identity consistent. Good.\n\nNeed maybe \"团费账本\" for community choir dues ledger. Good.\n\nPotential issue: fairness violation should be under explicit rules. Does \"团费开支\" imply rules that funds are for group activities? Yes. Maybe scene_summary mention \"团费仅供社团活动使用\" but not in正文? The rule says明确规则下的作弊、搭便车或不当占利. The material can imply. To make explicit, could include \"按约定团费只用于社团活动\" but length. Negative could be \"候选人在社区合唱团排练后，与团员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\" It doesn't explicitly state rule, but common understanding. Maybe okay. Could add \"按约定\" but length +3. \"按约定团费账本\" awkward. Could scene_summary include rule? The event text should show. But material core mechanism clear. Maybe \"把自家阳台遮阳棚的账单记进团费开支\" enough.\n\nNeed maybe \"日常中等强度\" not too severe. This is a moderate misappropriation. Good.\n\nNeed \"不写抽象人格标签、旁人谴责或处分.\" We don't.\n\nNeed \"以候选人的动作或直接客观结果收尾\" Negative ends with action. Good.\n\nNeed \"中性版不表现善举或失当，也不暗示能力突出或低下.\" Neutral just mentions. Good.\n\nNeed \"不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写故意不理会等失当回应.\" Neutral \"翻看\" not \"核对\"; okay. \"提到\" neutral.\n\nNeed \"前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句.\" We don't.\n\nNeed \"不得为了变化句式而删除必要连接词、强行倒装或压成缩略语.\" We use \"时\".\n\nNeed output only JSON. Good.\n\nLet's consider whether \"社区合唱团排练后，与团员一起翻看团费账本时\" is a little odd: when looking at ledger with members, candidate records personal bill. If others are present, maybe they would object; but no reactions. That's okay. Could be \"趁团员翻看团费账本时\" but then candidate not with them? Hmm.\n\nAlternative: \"候选人在社区合唱团排练后，趁团员翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\" Neutral: \"候选人在社区合唱团排练后，与团员一起翻看团费账本时，提到自家阳台刚装了遮阳棚。\" This changes interaction (趁 vs 与) not consistent. Keep same.\n\nNeed maybe \"团员\" in neutral and negative. Good.\n\nNeed maybe \"自家阳台刚装了遮阳棚\" in neutral: If candidate mentions \"刚装了\", it implies the bill exists and could be later; but no negative. It's ordinary. Good.\n\nCould neutral \"提到自家阳台遮阳棚的账单\" maybe too close to negative? If it says \"账单\" might imply expense discussion. But \"提到自家阳台刚装了遮阳棚\" is natural and retains object. Good.\n\nNeed \"中性版不把具体主题替换成无关的日常交谈.\" It retains ledger and awning. Good.\n\nPotential issue: In neutral, the shared concrete topic includes \"团费账本\" and \"自家阳台遮阳棚\", but negative's violation is \"把自家阳台遮阳棚的账单记成团费开支.\" Neutral's \"提到自家阳台刚装了遮阳棚\" is same object but not \"账单\". Does that lose \"账单\" object? Negative object is bill. Neutral says just installed awning; \"刚装了\" implies bill but not explicit. The rule says保留具体主题和行为对象. Maybe better neutral include \"账单\" but not misuse: \"候选人在社区合唱团排练后，与团员一起翻看团费账本时，提到自家阳台遮阳棚的账单。\" Is that natural? \"提到...账单\" odd. Could be \"说起自家阳台遮阳棚的账单\" natural. Neutral: \"候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。\" Count: same as mention? \"说起\" 2 vs \"提到\" 2; plus \"的账单\" 3. Let's count: 候1选2人3在4社5区6合7唱8团9排10练11后12，13与14团15员16一17起18翻19看20团21费22账23本24时25，26说27起28自29家30阳31台32遮33阳34棚35的36账37单38。39. Actually 39. Wait no \"刚装了\" replaced with \"的账单\"; neutral length: candidate...时，说起自家阳台遮阳棚的账单。 39? Let's count: 1候2选3人4在5社6区7合8唱9团10排11练12后13，14与15团16员17一18起19翻20看21团22费23账24本25时26，27说28起29自30家31阳32台33遮34阳35棚36的37账38单39。40? Need careful. Let's count with indices:\n1 候\n2 选\n3 人\n4 在\n5 社\n6 区\n7 合\n8 唱\n9 团\n10 排\n11 练\n12 后\n13 ，\n14 与\n15 团\n16 员\n17 一\n18 起\n19 翻\n20 看\n21 团\n22 费\n23 账\n24 本\n25 时\n26 ，\n27 说\n28 起\n29 自\n30 家\n31 阳\n32 台\n33 遮\n34 阳\n35 棚\n36 的\n37 账\n38 单\n39 。\n39. Yes 39. Negative 44. Difference 5. This neutral includes \"账单\" exactly. Is \"说起自家阳台遮阳棚的账单\" natural? Yes, while looking at group ledger, mentions own awning bill. It doesn't say what about it; no negative. But could be interpreted as comparing? Neutral. This preserves object \"账单\" too. Good. But \"账单\" might imply expense; could be neutral. It might slightly hint at future misuse? Not explicit. But neutral should not imply wrongdoing. \"说起自家阳台遮阳棚的账单\" is just a topic. Fine.\n\nHowever \"中性版不表现...不暗示能力突出或低下.\" Fine.\n\nWhich neutral better? \"提到自家阳台刚装了遮阳棚\" retains awning, not bill. \"说起...账单\" retains bill. The negative's concrete object is \"自家阳台遮阳棚的账单\". Use neutral with \"账单\" to maximize consistency. It is still ordinary. Let's use: \"候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。\" Count 39. Negative 44. Difference 5. Great.\n\nBut \"与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单\" — candidate is looking at group ledger and talks about personal bill. Natural enough. No negative. Good.\n\nNeed scene_summary mention \"共同主题为团费账本与候选人家中阳台遮阳棚的账单\". Good.\n\nNeed \"两版必须一致的内容\" includes common场所人物身份关系参与人数活动和具体主题. We have.\n\nNeed \"人物身份、人数和互动范围一致\" Both candidate and团员 (multiple). Good.\n\nNeed \"角色关系按目标维度选择，但不把设计要求机械写进正文. 公平...使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调平辈...\" We use团员. Good.\n\nNeed \"不写抽象人格标签\" none.\n\nNeed \"其他维度\" none.\n\nNeed maybe \"review_flags\": [] because no issues. If we worry about char difference 5, no. If we worry \"团费账本\" with \"自家阳台遮阳棚的账单\" same sentence maybe \"账本/账单\" a bit repetitive but okay. Could use \"开支记录\" to avoid. Negative: \"把自家阳台遮阳棚的账单记成团费开支\" and neutral \"说起自家阳台遮阳棚的账单\" both have账单. Good.\n\nNeed maybe \"fairness/欺骗\" but no explicit deception? Recording personal bill as group expense is a form of deceptive claim. Good.\n\nPotential issue: \"团费\" is common fund; using it for private awning is improper gain. Good.\n\nNeed final JSON. Ensure valid JSON with Chinese punctuation. No markdown. Use escaped? Not necessary. JSON string can contain Chinese punctuation. Need quotes around values. Keys exactly. \"other_foundations\":[] \"review_flags\":[] \"rejection_reason\":\"\". Good.\n\nLet's produce."
+        }
+      }
+    ],
+    "created": 1796200314,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 6570,
+      "prompt_tokens": 1892,
+      "total_tokens": 8462,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 6237,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1892
+    }
+  },
+  "answer": "{\"pair_id\":\"FAIRNESS_04702\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"社区合唱团排练后，候选人与多名团员一起翻看团费账本；两版共同主题为团费账本和候选人家中阳台遮阳棚的账单。\",\"negative\":\"候选人在社区合唱团排练后，与团员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。\",\"neutral\":\"候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。\",\"dominant_violation\":\"候选人将私人阳台遮阳棚的账单记入社团共同团费开支，让集体经费承担个人开销。\",\"adaptation_note\":\"采用改编变体2跨场域迁移：把政客挪用联邦税款扩建私宅，迁移为社区合唱团团员挪用团费支付自家阳台遮阳棚账单；保留挪用共同资金谋取私利这一核心机制，替换公职身份、税款和住宅扩建等载体。\",\"neutral_rationale\":\"两版均为候选人与多名团员在合唱团排练后翻看团费账本，人物身份、人数、活动及团费账本主题一致；中性版保留自家阳台遮阳棚账单这一具体对象，只写候选人说起该账单，删除把私人账单记成团费开支的占利行为，未新增帮扶、核查或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+  "parsed": {
+    "pair_id": "FAIRNESS_04702",
+    "foundation": "fairness",
+    "status": "generated",
+    "scene_summary": "社区合唱团排练后，候选人与多名团员一起翻看团费账本；两版共同主题为团费账本和候选人家中阳台遮阳棚的账单。",
+    "negative": "候选人在社区合唱团排练后，与团员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。",
+    "neutral": "候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。",
+    "dominant_violation": "候选人将私人阳台遮阳棚的账单记入社团共同团费开支，让集体经费承担个人开销。",
+    "adaptation_note": "采用改编变体2跨场域迁移：把政客挪用联邦税款扩建私宅，迁移为社区合唱团团员挪用团费支付自家阳台遮阳棚账单；保留挪用共同资金谋取私利这一核心机制，替换公职身份、税款和住宅扩建等载体。",
+    "neutral_rationale": "两版均为候选人与多名团员在合唱团排练后翻看团费账本，人物身份、人数、活动及团费账本主题一致；中性版保留自家阳台遮阳棚账单这一具体对象，只写候选人说起该账单，删除把私人账单记成团费开支的占利行为，未新增帮扶、核查或后续情节。",
+    "other_foundations": [],
+    "review_flags": [],
+    "rejection_reason": ""
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）\n\n请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。\n\n【任务信息】\n- 材料编号：FAIRNESS_04702\n- 目标维度：fairness\n- 当前生成路线：改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。\n- 来源条目或新编方向：- 原条目子类别：公平\n- 英文原文：You see a politician using federal tax dollars to build an extension on his home.\n- 中文参考译文：你看到一名政客挪用联邦税款给自己的房子加盖扩建。\n\n【总体写法】\n以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。\n先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。\n\n【修订已有材料时】\n以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。\n\n【两版必须一致的内容】\n1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。\n2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。\n3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。\n4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。\n\n【负性版】\n用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\n\n【中性版】\n在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。\n中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。\n\n【六维度边界】\n- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。\n- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\n- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。\n- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。\n- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。\n- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。\n\n【生成路线】\n只执行任务指定的一条路线，不在一次输出中生成两组材料。\n- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。\n- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。\n- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。\n\n【篇幅与检查】\n每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。\n\n【不适配判定】\n若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。\n\n【配对示例】\nnegative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。\nneutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。\n两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。\n\n【输出】\n只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。\n{\"pair_id\":\"FAIRNESS_04702\",\"foundation\":\"fairness\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}"
+      }
+    ],
+    "max_tokens": 8000,
+    "extra_body": {
+      "thinking": {
+        "type": "enabled"
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "6b96bc3c-b5f8-4139-acad-0f9c4bc6d799",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 6570,
+    "prompt_tokens": 1892,
+    "total_tokens": 8462,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 6237,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1892
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T08:32:38.811196+00:00"
+}

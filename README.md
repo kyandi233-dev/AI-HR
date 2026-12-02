@@ -100,7 +100,7 @@
 
 ## 当前进度
 
-材料二轮审核已更新至2026-12-02：CARE修订稿34条（`20261202_010`），其余五维度250条输入（`20261202_011`，未执行）。[CARE对照与复核表](material_preparation/review/morality/round2/care_revision_review.xlsx)、原修订对照表与四份同结构个人表已同步，入口见[材料准备](material_preparation/README.md)。以下11月25日进度保留为历史记录。
+截至2026-12-02：CARE修订稿34条保留于[二轮审核表](material_preparation/review/morality/round2/moral_lxy.xlsx)，含长短两套配对对照；当前v3提示词已用于deepseek-flash thinking生成公平／欺骗50对（`20261202_012`），只导出[round3总表](material_preparation/review/morality/round3/moral_master.xlsx)，不拆成员。旧011批次五维度250项输入保留，其余四维度尚待生成。以下11月25日进度保留为历史记录。
 
 截至 2026-11-25，根据仓库现有结果与材料记录：
 

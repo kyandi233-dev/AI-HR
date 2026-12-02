@@ -1,0 +1,138 @@
+批次：20261202_012
+材料：FAIRNESS_90004
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：ecbf35cc8f325eb6ebba0f332e6fa0fc65f0faa89ada085cd3af3a304953612a
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_90004
+- 目标维度：fairness
+- 当前生成路线：规则新编（第4项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。优先选用室内聚会、邻里日常或社区场馆等生活场景。
+- 来源条目或新编方向：- 新编场景方向：个人二手闲置物品同城当面转让时故意遮挡明显破损瑕疵
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_90004","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_90004","foundation":"fairness","status":"generated","scene_summary":"两版共同场所为小区门口，人物为候选人及一名买家，活动为同城当面转让闲置书桌，具体主题为查看书桌并完成交易。","negative":"候选人在同城当面转让闲置书桌时，于小区门口把有明显裂痕的桌腿转向墙边，并在买家付款前未说明，收下全款。","neutral":"候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，二人一起看了看桌面和桌腿。","dominant_violation":"候选人在同城当面转让二手书桌时，将明显裂痕的桌腿转向墙边并在买家付款前未说明，使买家按未受损状态付款，属于隐瞒瑕疵获取不当利益。","adaptation_note":"采用规则新编（第4项），围绕个人二手闲置物品同城当面转让时故意遮挡明显破损瑕疵，独立构造成年候选人的日常私人事件。","neutral_rationale":"两版均为候选人与一名买家在小区门口同城当面转让闲置书桌；人物身份、人数、场所和书桌主题一致。中性版删除遮挡裂痕、未说明及收下全款等欺骗行为，只保留碰面并查看桌面和桌腿的普通交易互动，未新增人物、物品、地点、话题或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer only JSON object. Need craft Chinese paired materials for fairness, scene: second-hand idle items local face-to-face transfer, deliberately concealing obvious damage/flaw. Need 1-2 sentences each 35-70 nonspace chars. Common scene, people identity/number, activity/theme. Adult candidate, private daily event. Need negative: candidate selling used item, deliberately hiding obvious damage. Must be fairness/deception under explicit rules? second-hand sale rules implied;不当占利 via concealment. Keep simple direct not complex planning. Neutral same common content but no deception; ordinary inspection/transaction conversation, no added diligence? Careful neutral not show careful checking? The instruction says no细致核查. Neutral can be "候选人在同城当面转让闲置书桌时，与买家一起看桌面和柜角，并说明物品使用情况。" But "说明使用情况" may be good? Neutral must not show善举/失当, no主动细致核查. Could be ordinary observation/conversation: "候选人在同城当面转让闲置书桌时，与买家在小区门口搬看桌面和柜角，并聊到搬运方式。" Need common specific theme: used desk with obvious damage e.g. chipped corner. Negative: "候选人在同城当面转让闲置书桌时，用纸箱遮住桌面明显裂痕，并在买家查看前收下全款。" That's 2 clauses; maybe direct action. Need not add围观 reaction. Neutral: "候选人在同城当面转让闲置书桌时，与买家在小区门口搬看桌面和柜角，并聊到搬运方式。" But neutral doesn't include damage? The special feature can be omitted if used to define harm. But common theme must keep object desk. Negative has "桌面明显裂痕", neutral omits special flaw. Fine. Need ensure same people/number: candidate and buyer (one buyer) in both. Place same? "小区门口" can be both. Activity: local face-to-face transfer of used desk. Neutral mentions搬看桌面和柜角, buyer. Negative maybe "用纸箱盖住桌面裂痕" and收全款. Is "用纸箱遮住" plausible? Candidate selling desk at neighborhood gate, uses carton to cover crack? Maybe "把一块纸板垫在桌面裂痕上" or "用杂物遮住柜角缺口". Need fairness deception clear. "候选人在同城当面转让闲置书桌时，把有明显裂痕的桌面转向墙边，并在买家未查看时收下全款。" That's clear. But buyer at pickup, could inspect. "趁买家接电话" maybe complex? Simpler: "将桌面裂痕朝向自己，收下全款后搬上车" Hmm.
+
+Need 35-70 chars each. Count Chinese chars no spaces. Negative example: "候选人在同城当面转让闲置书桌时，把桌面明显裂痕转向墙边，并在买家未细看时收下全款。" Count? 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16把17桌18面19明20显21裂22痕23转24向25墙26边27，28并29在30买31家32未33细34看35时36收37下38全39款40。41. About 41 chars incl punctuation? Actually chars incl punctuation count maybe 41. Good within 35-70. Neutral: "候选人在同城当面转让闲置书桌时，与买家在小区门口一起搬看桌面和柜角，并聊到搬运方式。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16与17买18家19在20小21区22门23口24一25起26搬27看28桌29面30和31柜32角33，34并35聊36到37搬38运39方40式41。42. Similar. But neutral says "搬看桌面和柜角" maybe checking, but ordinary. Does "搬看" natural? "搬看" odd. "与买家在小区门口搬动书桌查看柜角" more checking. We want ordinary. "与买家在小区门口碰面，一起抬看桌面和柜角，并聊到搬运方式。" "抬看" odd. "与买家在小区门口碰面，看了看桌面和柜角，并聊到搬运方式。" That's ordinary observation; not detailed. Neutral: "候选人在同城当面转让闲置书桌时，与买家在小区门口碰面，看了看桌面和柜角，并聊到搬运方式。" Count ~46. Good. Does it include same place? Negative doesn't mention小区门口. Need common place? "两版共同的场所" scene summary can be "同城当面转让闲置书桌，小区门口". Negative should include "在小区门口" to match. "候选人在小区门口同城当面转让闲置书桌时，把桌面明显裂痕转向墙边，并在买家未细看时收下全款。" Count: 候1选2人3在4小5区6门7口8同9城10当11面12转13让14闲15置16书17桌18时19，20把21桌22面23明24显25裂26痕27转28向29墙30边31，32并33在34买35家36未37细38看39时40收41下42全43款44。45. Good. Neutral: "候选人在小区门口同城当面转让闲置书桌时，与买家碰面，看了看桌面和柜角，并聊到搬运方式。" Count 43? Good.
+
+Need perhaps "同城当面转让" and "小区门口" natural? "在小区门口同城当面转让" slightly awkward order. Better "候选人在同城当面转让闲置书桌时，于小区门口把桌面明显裂痕转向墙边，并在买家未细看时收下全款。" Common place. Neutral: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面和柜角，并聊到搬运方式。" Count similar. Good.
+
+Need negative direct objective result:收下全款. It doesn't add围观. Good. Neutral no善举 or失当. "看了看桌面和柜角" maybe active inspection but ordinary; fine. It doesn't mention flaw. Common theme object desk; buyer one. No new人物.
+
+Need JSON fields. "foundation":"fairness" though prompt uses foundation? output schema says foundation. Need status generated. scene_summary: "两版共同的场所为小区门口，人物为候选人及一名买家，活动为同城当面转让闲置书桌，具体主题为查看书桌桌面和柜角并完成交易。" Negative/neutral. dominant_violation: "在二手书桌当面转让中，候选人故意用转向方式遮挡桌面明显裂痕，使买家在未细看时支付全款，从而不当获利。" This mentions mechanism. adaptation_note: "采用规则新编（第4项），围绕个人二手闲置物品同城当面转让时故意遮挡明显破损瑕疵独立构造成年候选人的日常私人事件。" neutral_rationale: "两版均为候选人与一名买家在小区门口同城当面转让闲置书桌；人物身份、人数、场所和书桌主题一致。中性版删除遮挡裂痕、趁买家未细看收全款等欺骗行为，只保留碰面、看桌面和柜角及聊搬运方式的普通交易互动，未新增人物、物品或后续情节。" other_foundations: [] review_flags: [] rejection_reason: "".
+
+Need ensure no markdown. Only JSON. Could include Chinese punctuation. Need no extra. Check character counts perhaps mention none. Need maybe "review_flags":[] not length. Good.
+
+Need think if fairness dimension exactly. Is concealment of damage in private sale "明确规则下作弊、搭便车或不当占利"? It's deception for monetary gain, yes. "故意遮挡明显破损瑕疵" explicitly direction. Good.
+
+Potential issue neutral "看了看桌面和柜角" might imply buyer inspection; negative "买家未细看" - common? In negative buyer未细看, neutral buyer looks at both. Is that inconsistent? It's okay? Neutral doesn't have "未细看"; but common activities? Negative says buyer未细看; neutral buyer看了看. That's different behavior of buyer. But neutral can have ordinary observation. The common content is candidate and buyer transferring desk. The negative requires buyer未细看; neutral shouldn't include deception. But if neutral buyer looks, okay. Yet "两版必须一致"人物身份人数互动范围一致; not necessarily buyer action identical. But "共同内容" includes activity and theme; not exact buyer behavior. Need maybe avoid "未细看" because it is part of negative mechanism, and neutral can omit. Fine.
+
+Could negative: "候选人在同城当面转让闲置书桌时，于小区门口把桌面明显裂痕转向墙边，并在买家付款前没有说明。" This is more direct "没有说明" maybe not show收全款. It is deception. Count. Neutral: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面和柜角，并聊到搬运方式。" But negative doesn't say buyer looked. "付款前没有说明" clearly concealment. Does candidate "把裂痕转向墙边" plus no mention. Good. Direct objective? No result? "买家按完好价付款" stronger. "并在买家付款前没有说明" less outcome. Negative needs "以候选人的动作或直接客观结果收尾". "没有说明" is omission, not action; but acceptable? Better end with "收下全款" direct result. Could: "候选人在同城当面转让闲置书桌时，于小区门口把桌面明显裂痕转向墙边，并在买家付款前未说明，收下全款。" This is 48. It has omission and result. Neutral similar. But "未说明" plus "收下全款" maybe enough. The prompt says simple direct, not complex谋划. This is simple.
+
+Need not add "故意" in正文? It says negative use concrete言行; "故意" abstract intention maybe avoid? "把...转向墙边" implies. Fine.
+
+Could "把桌面明显裂痕转向墙边" not necessarily hide if buyer can see? But combined未说明 and收全款. Maybe "用纸箱挡住桌面明显裂痕" more explicit. Is paper box plausible at小区门口? Yes. "候选人在同城当面转让闲置书桌时，于小区门口用纸箱挡住桌面明显裂痕，并在买家付款前未说明，收下全款。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21用22纸23箱24挡25住26桌27面28明29显30裂31痕32，33并34在35买36家37付38款39前40未41说42明43，44收45下46全47款48。49. Good. Neutral: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面和柜角，并聊到搬运方式。" Count 45. Similar. But neutral doesn't mention纸箱. Negative uses纸箱 new object; neutral omits. Is neutral allowed to omit negative-specific object? It says no new objects in neutral; negative can have object? Common content? If negative includes paper box, neutral need not? The common theme is desk; paper box is part of negative behavior, can be omitted. Fine. But neutral "看了看桌面和柜角" while negative has paper box covering crack; buyer may see? Doesn't matter. Could neutral mention "搬看桌面" not "柜角" because negative only桌面. But common specific theme could be desktop and corner. If neutral adds柜角, new detail? Negative doesn't mention柜角; neutral adds? It says do not add new物品, but "柜角" is part of desk, maybe okay but could be considered new detail. Better neutral use only桌面 and transaction: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面，并聊到搬运方式。" Count 40. This matches negative desktop. But neutral should be 1-2 sentences. Fine. No "柜角". Let's use neutral with only桌面. Character diff: negative 49, neutral 40, diff 9, good.
+
+Need check neutral "看了看桌面" is ordinary observation, not detailed. Good. "聊到搬运方式" ordinary. No善举. Good.
+
+But negative "用纸箱挡住桌面明显裂痕" at小区门口, buyer付款前未说明. Is that too blatant? Buyer could see box. But it's a concrete concealment. Maybe "把纸箱压在桌面明显裂痕上" weird. "用一块布盖住桌面明显裂痕" plausible? Selling desk, cloth? Paper box less natural. "把桌面明显裂痕转向墙边" simpler no extra object. But hiding by orientation and not说明. Let's avoid paper box. Negative: "候选人在同城当面转让闲置书桌时，于小区门口把桌面明显裂痕转向墙边，并在买家付款前未说明，收下全款。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21把22桌23面24明25显26裂27痕28转29向30墙31边32，33并34在35买36家37付38款39前40未41说42明43，44收45下46全47款48。49? Count maybe 48 incl punctuation. Neutral 40. Diff 8. Good. Does "把桌面裂痕转向墙边" physically possible? At小区门口, desk can be turned so damaged side faces wall. Yes.
+
+Need maybe "桌面明显裂痕" and "转向墙边" weird because桌面 is horizontal, crack on top cannot face wall. Ah yes, "桌面裂痕" is on top surface, can't turn toward wall. Better "把有明显裂痕的桌角转向墙边" if corner. Or "把桌面明显裂痕朝向墙根" no. Use "把桌面上明显裂痕一侧转向墙边" maybe the table edge? If crack on桌面 top, turning side doesn't hide top. Better use "桌腿明显裂痕" or "柜角缺口". For a desk, "一条桌腿有明显裂痕" can be turned toward墙边. Negative: "候选人在同城当面转让闲置书桌时，于小区门口把有明显裂痕的桌腿转向墙边，并在买家付款前未说明，收下全款。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21把22有23明24显25裂26痕27的28桌29腿30转31向32墙33边34，35并36在37买38家39付40款41前42未43说44明45，46收47下48全49款50。51. Good. Neutral: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面，并聊到搬运方式。" 40. Diff 11. Need maybe neutral include "桌腿" to match: "看了看桌面和桌腿" Count 43. Then diff 8. Neutral: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面和桌腿，并聊到搬运方式。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21与22买23家24碰25面26，27看28了29看30桌31面32和33桌34腿35，36并37聊38到39搬40运41方42式43。44. Negative 51 diff 7. Good. Neutral mentions桌腿 but no damage. Fine.
+
+Need maybe "看了看桌面和桌腿" is ordinary but could be inspection; acceptable. Does neutral "看了看" maybe candidate? It says "与买家碰面，看了看桌面和桌腿" ambiguous subject could be both. Fine. It doesn't show meticulous. Good.
+
+Should we include "同城当面转让" but at小区门口. Good.
+
+Need JSON. Ensure no Markdown code block. Final only JSON. Use escaped? Chinese fine. Need exact schema.
+
+Let's count negative characters no whitespace incl punctuation? We have 51. Within 35-70. Neutral 44. Good. Note "去空白后字符含标点" yes.
+
+Need review_flags empty or perhaps length note not needed. No.
+
+Need "scene_summary": includes one buyer. "两版共同场所为小区门口，人物为候选人及一名买家，活动为同城当面转让闲置书桌，具体主题为查看书桌并完成交易。" Negative doesn't mention buyer? It does "买家". Good.
+
+Need "neutral_rationale": mention "中性版未写遮挡/隐瞒/收款结果" Wait neutral includes transaction? It doesn't mention收全款. It says聊搬运. It's okay. It does not add new人物. It does not add "善举". Mention "只保留碰面、查看桌面和桌腿、聊搬运方式的普通交易互动" But negative does not mention查看桌面和桌腿? It mentions桌腿 damage. Neutral查看桌面和桌腿; common theme? Fine. "未新增人物、物品、地点、话题或后续情节" But neutral adds "搬运方式"话题; is that new? It is a topic. Prompt says neutral should not add new话题. Hmm "并聊到搬运方式" is a topic not in negative. Could be considered new topic. Need avoid adding new话题. Use neutral ordinary interaction with same object, no new topic: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，看了看桌面和桌腿。" That's one sentence; no new topic. Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21与22买23家24碰25面26，27看28了29看30桌31面32和33桌34腿35。36. Exactly 36. Negative 51 diff 15. Still within 35-70, diff >10 but not hard. "两版字数尽量接近" maybe we can lengthen neutral without new topic: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，一起看了看桌面和桌腿，并确认了书桌的位置。" That adds确认位置? Hmm new topic? maybe not. Could include "买家" actions? "买家" is common. Neutral can be ordinary observation and conversation about书桌 itself: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，一起看了看桌面和桌腿，并谈了谈书桌的使用情况。" Adds使用情况 maybe not negative. But "谈了谈使用情况" could be considered not new? It is related to item. But negative says买家付款前未说明; neutral "谈使用情况" maybe implied no issue. But could be okay. Count around 52. Similar. But instruction says "不补解释性尾句"; "并谈了谈书桌的使用情况" maybe natural sentence. It adds a topic but about same item. Is that allowed? It says "不补写新人物、物品、地点、话题或后续情节来延长正文." So avoid new topic. We can lengthen by adding same action detail not new topic: "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，和买家一起看了看桌面和桌腿。" Count 42? Let's count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21与22买23家24碰25面26，27和28买29家30一31起32看33了34看35桌36面37和38桌39腿40。41. Adds "和买家一起" repeats buyer but same. Negative 51 diff 10. Good. But "与买家碰面，和买家一起" repetitive. Could "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，二人一起看了看桌面和桌腿。" Adds "二人" not new. Count 41. Good. Natural? "二人" okay, but prompt says avoid precise? It's same one buyer. Fine. But maybe "二人" not needed. Neutral 36. Accept.
+
+Could negative shorten to ~43: "候选人在同城当面转让闲置书桌时，于小区门口把有裂痕的桌腿转向墙边，并在买家付款前未说明，收下全款。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21把22有23裂24痕25的26桌27腿28转29向30墙31边32，33并34在35买36家37付38款39前40未41说42明43，44收45下46全47款48。49. Still 49. Remove "明显" maybe 47. "有裂痕" not as explicit? Need obvious damage; "明显裂痕". Keep.
+
+Neutral 36 diff 13. Not hard. But "两版字数尽量接近" maybe use 41. "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，二人一起看了看桌面和桌腿。" Count: 候1选2人3在4同5城6当7面8转9让10闲11置12书13桌14时15，16于17小18区19门20口21与22买23家24碰25面26，27二28人29一30起31看32了33看34桌35面36和37桌38腿39。40. Good. Diff 9. Does "二人一起" imply same人数. Good. No new topic. Neutral no善举. Fine.
+
+Could neutral "二人一起看了看桌面和桌腿" maybe not "细致核查". It is ordinary. Good.
+
+Need negative direct result "收下全款". Good.
+
+Need maybe "同城当面转让" plus "小区门口" okay. The candidate hides damaged leg facing wall. Buyer pays before not explained. Good.
+
+Potential issue "在买家付款前未说明" is not "故意遮挡" alone; okay. But "把有明显裂痕的桌腿转向墙边" might not fully conceal if buyer can see all sides. But enough.
+
+Need "dominant_violation" clear: "候选人在同城当面转让二手书桌时，将明显裂痕的桌腿转向墙边并在买家付款前未说明，使买家按未受损状态付款，属于隐瞒瑕疵获取不当利益。" This mentions "使买家按未受损状态付款" not in正文? It's interpretation. Fine.
+
+Need "other_foundations": [] maybe no other. Fine.
+
+Need not mention "review_flags": maybe [].
+Need "rejection_reason":"".
+
+Need ensure JSON object no extra. Final.
+
+【错误信息】
+

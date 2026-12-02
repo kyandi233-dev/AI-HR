@@ -1,0 +1,108 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_03401",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 1,
+  "sequence": 3,
+  "context": {
+    "pair_id": "FAIRNESS_03401",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_03401",
+      "foundation": "fairness",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_034",
+      "variant": 1,
+      "source": {
+        "source_id": "mfv_034",
+        "library_item_number": 34,
+        "foundation": "fairness",
+        "source_category_label": "公平",
+        "original_en": "You see a runner taking a shortcut on the course during the marathon in order to win.",
+        "translation_zh": "你看到一名跑者在马拉松比赛中抄近道以便获胜。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.97,
+          "loyalty": 0.03,
+          "authority": 0,
+          "sanctity": 0,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.4,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "route": "改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:26:58.339414+00:00",
+  "request": {
+    "task": {
+      "task": "moral-generate",
+      "task_id": "FAIRNESS_03401",
+      "metadata": {
+        "pair_id": "FAIRNESS_03401",
+        "foundation": "fairness",
+        "generation_protocol": "morality_v3_fluent_reference",
+        "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+        "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+        "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+        "spec": {
+          "pair_id": "FAIRNESS_03401",
+          "foundation": "fairness",
+          "source_kind": "mfv_adaptation",
+          "source_id": "mfv_034",
+          "variant": 1,
+          "source": {
+            "source_id": "mfv_034",
+            "library_item_number": 34,
+            "foundation": "fairness",
+            "source_category_label": "公平",
+            "original_en": "You see a runner taking a shortcut on the course during the marathon in order to win.",
+            "translation_zh": "你看到一名跑者在马拉松比赛中抄近道以便获胜。",
+            "classification_proportions": {
+              "care": 0,
+              "fairness": 0.97,
+              "loyalty": 0.03,
+              "authority": 0,
+              "sanctity": 0,
+              "liberty": 0,
+              "not_wrong": 0
+            },
+            "wrongness_mean_0_4": 3.4,
+            "recommended": true,
+            "use_as_seed": true
+          },
+          "route": "改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。"
+        },
+        "seed_protocol_version": "morality_pool_v6_condition_features"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）\n\n请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。\n\n【任务信息】\n- 材料编号：FAIRNESS_03401\n- 目标维度：fairness\n- 当前生成路线：改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。\n- 来源条目或新编方向：- 原条目子类别：公平\n- 英文原文：You see a runner taking a shortcut on the course during the marathon in order to win.\n- 中文参考译文：你看到一名跑者在马拉松比赛中抄近道以便获胜。\n\n【总体写法】\n以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。\n先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。\n\n【修订已有材料时】\n以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。\n\n【两版必须一致的内容】\n1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。\n2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。\n3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。\n4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。\n\n【负性版】\n用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\n\n【中性版】\n在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。\n中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。\n\n【六维度边界】\n- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。\n- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\n- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。\n- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。\n- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。\n- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。\n\n【生成路线】\n只执行任务指定的一条路线，不在一次输出中生成两组材料。\n- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。\n- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。\n- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。\n\n【篇幅与检查】\n每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。\n\n【不适配判定】\n若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。\n\n【配对示例】\nnegative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。\nneutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。\n两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。\n\n【输出】\n只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。\n{\"pair_id\":\"FAIRNESS_03401\",\"foundation\":\"fairness\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}"
+        }
+      ],
+      "json_mode": true
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "enabled",
+      "max_tokens": 8000
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "request_sha256": "b77970965b9fef232c0bed536795bf31756bdcc995078976697db312f6b61a25",
+  "transport": {
+    "api_timeout_seconds": 240,
+    "stream": false
+  }
+}

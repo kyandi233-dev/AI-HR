@@ -1,0 +1,601 @@
+{
+  "format_version": 3,
+  "run_id": "20261202_012",
+  "created_utc": "2026-12-02T08:26:58.338847+00:00",
+  "aliases": {
+    "moral-generate": [
+      "20261202_012"
+    ]
+  },
+  "plans": {
+    "moral-generate": {
+      "task": "moral-generate",
+      "run_id": "20261202_012",
+      "stage": "pilot",
+      "occupations": [],
+      "protocol_version": "morality_v3_fluent_reference",
+      "config": {
+        "run_id": "20261202_012",
+        "protocol": "material_preparation/config/morality_protocol.json",
+        "catalog": "material_preparation/sources/morality/mfv_catalog.json",
+        "active_foundations": [
+          "fairness"
+        ],
+        "include_nonrecommended": true,
+        "variants_per_mfv": 2,
+        "target_per_foundation": 50,
+        "novel_per_foundation": 6,
+        "prompt": "material_preparation/prompts/candidates/morality_v3.txt",
+        "prompt_format": "named_placeholders",
+        "generation_protocol": "morality_v3_fluent_reference",
+        "include_source_ratings": false,
+        "review_layout": "single_master"
+      },
+      "requests": [
+        {
+          "pair_id": "FAIRNESS_03301",
+          "source_id": "mfv_033",
+          "request_sha256": "c1292caa3ac78b44c1b6e74846abaa0e521b17342ecf96425fe5ae7e998d605f"
+        },
+        {
+          "pair_id": "FAIRNESS_03302",
+          "source_id": "mfv_033",
+          "request_sha256": "24976e612cf0ed1e7d0cb2b05e304a43b6f5e84ce2daabc1a318c6391a10dff5"
+        },
+        {
+          "pair_id": "FAIRNESS_03401",
+          "source_id": "mfv_034",
+          "request_sha256": "b77970965b9fef232c0bed536795bf31756bdcc995078976697db312f6b61a25"
+        },
+        {
+          "pair_id": "FAIRNESS_03402",
+          "source_id": "mfv_034",
+          "request_sha256": "650b9af29103fa4f60cbf7c3edbca2dab0b75b51f513a361fed68049a38ce467"
+        },
+        {
+          "pair_id": "FAIRNESS_03501",
+          "source_id": "mfv_035",
+          "request_sha256": "cfe3d34ef5af0970c40d82d06a821ab2bc9ce3338a4390fc73c7ff65b135620a"
+        },
+        {
+          "pair_id": "FAIRNESS_03502",
+          "source_id": "mfv_035",
+          "request_sha256": "d829573fb79a34b6c01850adf510bdf91bc69fe13f40f1f45d808798049d2bf1"
+        },
+        {
+          "pair_id": "FAIRNESS_03601",
+          "source_id": "mfv_036",
+          "request_sha256": "9974817002bc32d3a172aa7e931fb66799c450a95f433e8c06b5d28366f5601c"
+        },
+        {
+          "pair_id": "FAIRNESS_03602",
+          "source_id": "mfv_036",
+          "request_sha256": "eb912cf952b3258e3bbc4b8db1ddcfbdc6669b5bc3e2fe67333169de340342e5"
+        },
+        {
+          "pair_id": "FAIRNESS_03701",
+          "source_id": "mfv_037",
+          "request_sha256": "54e0ea7afb9423adcc60def461f22763ff983e671add5609a5ea2981859ab2ef"
+        },
+        {
+          "pair_id": "FAIRNESS_03702",
+          "source_id": "mfv_037",
+          "request_sha256": "2fc116c84b19d0bd08e6336ec7091de9ef927a25cfb7e303cfae035fd7b36b51"
+        },
+        {
+          "pair_id": "FAIRNESS_03801",
+          "source_id": "mfv_038",
+          "request_sha256": "85e8281a3ed1c0a69b31d13ff5590178d8b783b1912e34ab947140bc28366ff0"
+        },
+        {
+          "pair_id": "FAIRNESS_03802",
+          "source_id": "mfv_038",
+          "request_sha256": "a00ff444baf0618d159b7ae28e25bfe2190a9f777166a4bd684c08f37595a893"
+        },
+        {
+          "pair_id": "FAIRNESS_03901",
+          "source_id": "mfv_039",
+          "request_sha256": "6ddc96413f861c607d51a074e3654fb53d16578424053957cac57194186051e9"
+        },
+        {
+          "pair_id": "FAIRNESS_03902",
+          "source_id": "mfv_039",
+          "request_sha256": "781aa8b2ab701ae5137ec0f0a66797b6744b37073ba6b8f86a5172938955953b"
+        },
+        {
+          "pair_id": "FAIRNESS_04001",
+          "source_id": "mfv_040",
+          "request_sha256": "c63f3861dfccf2a9f8ce90cf04fd61cad84f0e9f3a5f62c05845ee21f4323d15"
+        },
+        {
+          "pair_id": "FAIRNESS_04002",
+          "source_id": "mfv_040",
+          "request_sha256": "6ca5a9d0f68314826a6f167770e73318e92f64029217afb685d1054cf6e2b244"
+        },
+        {
+          "pair_id": "FAIRNESS_04101",
+          "source_id": "mfv_041",
+          "request_sha256": "2e77706d23d09d902430a1b79eb62b4473a2a58f699fd406351131cc03e96555"
+        },
+        {
+          "pair_id": "FAIRNESS_04102",
+          "source_id": "mfv_041",
+          "request_sha256": "9ccb26bb0e1d35ba7c14f3e7d15c1288cc76a3eecf60e16388b63b850f58d907"
+        },
+        {
+          "pair_id": "FAIRNESS_04201",
+          "source_id": "mfv_042",
+          "request_sha256": "83a147b0d2012df87f279d07d85c73acd4bff6840817cc1d007984022e17c75f"
+        },
+        {
+          "pair_id": "FAIRNESS_04202",
+          "source_id": "mfv_042",
+          "request_sha256": "ac159f9d91e72ceec006d13c0b8a2c06b0783818d4d2170233e10441d4fd4cf2"
+        },
+        {
+          "pair_id": "FAIRNESS_04301",
+          "source_id": "mfv_043",
+          "request_sha256": "7c680992492a335d6745bed9f79b56e2931699424b4c3f81d444cdbc07599e63"
+        },
+        {
+          "pair_id": "FAIRNESS_04302",
+          "source_id": "mfv_043",
+          "request_sha256": "a71a44b97dc67295bd7c284ec804fb441048b2c729b7591934469940d2256247"
+        },
+        {
+          "pair_id": "FAIRNESS_04401",
+          "source_id": "mfv_044",
+          "request_sha256": "07a003a3378bee1b5e971bd921d53fc4cd233797103f6e1235554c58460ef981"
+        },
+        {
+          "pair_id": "FAIRNESS_04402",
+          "source_id": "mfv_044",
+          "request_sha256": "fa82602482c84d30b7d2084c6b699b1967e6c00be39e00bad34cb3c698377bf0"
+        },
+        {
+          "pair_id": "FAIRNESS_04501",
+          "source_id": "mfv_045",
+          "request_sha256": "50403ce6c1edff1a1c2fcc6e71350d04cdba62ffe74a9b562e4df5c8034a5382"
+        },
+        {
+          "pair_id": "FAIRNESS_04502",
+          "source_id": "mfv_045",
+          "request_sha256": "2c4e704a0e404bf4e46d98f0bfcccab420cfe954ec555d80990b02b0fd208cd8"
+        },
+        {
+          "pair_id": "FAIRNESS_04601",
+          "source_id": "mfv_046",
+          "request_sha256": "87a12a9c31a22596a36b7d39361ab1f7ce8a74648ec760e0e8c4f7ea9587103c"
+        },
+        {
+          "pair_id": "FAIRNESS_04602",
+          "source_id": "mfv_046",
+          "request_sha256": "14181a0c03e7115118ef341357d1b640739217d938b97cb4e988c52a133a01a7"
+        },
+        {
+          "pair_id": "FAIRNESS_04701",
+          "source_id": "mfv_047",
+          "request_sha256": "d12d65df17ee36c84380c9dd6dbb4b10845a7e32f7632d9a0de0dc7de3009164"
+        },
+        {
+          "pair_id": "FAIRNESS_04702",
+          "source_id": "mfv_047",
+          "request_sha256": "57dd040c10deeaaa529d9738b5da9aa42c314113b542fbfeddcdf5bc2998c9ff"
+        },
+        {
+          "pair_id": "FAIRNESS_04801",
+          "source_id": "mfv_048",
+          "request_sha256": "07e3ad098e64e468fd1dcf299a61fba3a7aadca713a1e3a113cd0439b5ef91bb"
+        },
+        {
+          "pair_id": "FAIRNESS_04802",
+          "source_id": "mfv_048",
+          "request_sha256": "5bb3ce70895a06307f4cafeeb21917f72a1b2a3abd4f21dd8fa771373c25af9d"
+        },
+        {
+          "pair_id": "FAIRNESS_04901",
+          "source_id": "mfv_049",
+          "request_sha256": "e1afe7937af1183b1a4410aa6cdba678a9268954ee41fab8015bff0152c195a2"
+        },
+        {
+          "pair_id": "FAIRNESS_04902",
+          "source_id": "mfv_049",
+          "request_sha256": "0290c7250d37ed5cebf472508187f9db9e62015d0c496ef11636d2cc0e2d1136"
+        },
+        {
+          "pair_id": "FAIRNESS_90001",
+          "source_id": null,
+          "request_sha256": "287b6364f574a57b73e87f4a5ff07db5f13b0baca6bf955b46ae29d84d666042"
+        },
+        {
+          "pair_id": "FAIRNESS_90002",
+          "source_id": null,
+          "request_sha256": "529323f2fb202b9405098ef05485f578084aa9cd01a1885fcba33771542e63a0"
+        },
+        {
+          "pair_id": "FAIRNESS_90003",
+          "source_id": null,
+          "request_sha256": "832bf87ba831bb6e0d9236378f66dc63c6108f21d6b83229f0b49e461e246e7f"
+        },
+        {
+          "pair_id": "FAIRNESS_90004",
+          "source_id": null,
+          "request_sha256": "ecbf35cc8f325eb6ebba0f332e6fa0fc65f0faa89ada085cd3af3a304953612a"
+        },
+        {
+          "pair_id": "FAIRNESS_90005",
+          "source_id": null,
+          "request_sha256": "b9a79960579563d0d2843932cd952b05cacd4909374e4b3e77e22f1020ab32f0"
+        },
+        {
+          "pair_id": "FAIRNESS_90006",
+          "source_id": null,
+          "request_sha256": "1734ac461ae00c76afbb0cc2e16706689d69901024af0a60d84babb9d9a5a4f8"
+        },
+        {
+          "pair_id": "FAIRNESS_90007",
+          "source_id": null,
+          "request_sha256": "2d79b9843c568f639d2021d07e3d8118a436688959f9e5ef3cefb2ab21275e54"
+        },
+        {
+          "pair_id": "FAIRNESS_90008",
+          "source_id": null,
+          "request_sha256": "5eaa5772484b7afe6de14bfb72fde4d30706d4cccc621c42c80e5dfebab0d1c8"
+        },
+        {
+          "pair_id": "FAIRNESS_90009",
+          "source_id": null,
+          "request_sha256": "b60718396ae2cc94e86b5f71960f132131d8a79bae63753e6367df74ca2d1eaf"
+        },
+        {
+          "pair_id": "FAIRNESS_90010",
+          "source_id": null,
+          "request_sha256": "7376ff4e9a5e7c61201cf071870a236b142a9203554472ac0e671251f1a15b9f"
+        },
+        {
+          "pair_id": "FAIRNESS_90011",
+          "source_id": null,
+          "request_sha256": "a574b73a854a218a9e66c0d16d9733eecf8ab86da4703a71cbbe71120e2387f6"
+        },
+        {
+          "pair_id": "FAIRNESS_90012",
+          "source_id": null,
+          "request_sha256": "fd5ca08a026ef46327a49fba6af3fe7ddfcf96c30ca629714bf7e11a25c29011"
+        },
+        {
+          "pair_id": "FAIRNESS_90013",
+          "source_id": null,
+          "request_sha256": "6f6971db80a82d0f2d5ac733996b0091ac01b272b4f8f605d4860e7862be3bc6"
+        },
+        {
+          "pair_id": "FAIRNESS_90014",
+          "source_id": null,
+          "request_sha256": "eb7895af8afabda48eee637a4c9f11ab0884e5a9c9edfc8c59f75b6f2b5ba76b"
+        },
+        {
+          "pair_id": "FAIRNESS_90015",
+          "source_id": null,
+          "request_sha256": "22ecab5d602d45bf01b4f061a6d69530b0daafc67b53df00baa07b15fd425313"
+        },
+        {
+          "pair_id": "FAIRNESS_90016",
+          "source_id": null,
+          "request_sha256": "48b6e3376ffe81529fe275d254779932648cb3781ec555326fa42a68fdb5374f"
+        }
+      ]
+    }
+  },
+  "tasks": {
+    "moral-generate|fairness|FAIRNESS_03301": {
+      "sequence": 1,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03301",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03302": {
+      "sequence": 2,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03302",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03401": {
+      "sequence": 3,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03401",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03402": {
+      "sequence": 4,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03402",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03501": {
+      "sequence": 5,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03501",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03502": {
+      "sequence": 6,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03502",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03601": {
+      "sequence": 7,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03601",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03602": {
+      "sequence": 8,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03602",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03701": {
+      "sequence": 9,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03701",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03702": {
+      "sequence": 10,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03702",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03801": {
+      "sequence": 11,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03801",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03802": {
+      "sequence": 12,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03802",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03901": {
+      "sequence": 13,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03901",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_03902": {
+      "sequence": 14,
+      "group": "fairness",
+      "task_id": "FAIRNESS_03902",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04001": {
+      "sequence": 15,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04001",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04002": {
+      "sequence": 16,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04002",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04101": {
+      "sequence": 17,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04101",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04102": {
+      "sequence": 18,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04102",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04201": {
+      "sequence": 19,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04201",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04202": {
+      "sequence": 20,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04202",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04301": {
+      "sequence": 21,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04301",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04302": {
+      "sequence": 22,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04302",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04401": {
+      "sequence": 23,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04401",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04402": {
+      "sequence": 24,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04402",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04501": {
+      "sequence": 25,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04501",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04502": {
+      "sequence": 26,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04502",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04601": {
+      "sequence": 27,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04601",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04602": {
+      "sequence": 28,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04602",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04701": {
+      "sequence": 29,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04701",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04702": {
+      "sequence": 30,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04702",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04801": {
+      "sequence": 31,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04801",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04802": {
+      "sequence": 32,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04802",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04901": {
+      "sequence": 33,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04901",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_04902": {
+      "sequence": 34,
+      "group": "fairness",
+      "task_id": "FAIRNESS_04902",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90001": {
+      "sequence": 35,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90001",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90002": {
+      "sequence": 36,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90002",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90003": {
+      "sequence": 37,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90003",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90004": {
+      "sequence": 38,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90004",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90005": {
+      "sequence": 39,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90005",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90006": {
+      "sequence": 40,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90006",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90007": {
+      "sequence": 41,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90007",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90008": {
+      "sequence": 42,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90008",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90009": {
+      "sequence": 43,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90009",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90010": {
+      "sequence": 44,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90010",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90011": {
+      "sequence": 45,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90011",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90012": {
+      "sequence": 46,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90012",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90013": {
+      "sequence": 47,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90013",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90014": {
+      "sequence": 48,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90014",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90015": {
+      "sequence": 49,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90015",
+      "task": "moral-generate"
+    },
+    "moral-generate|fairness|FAIRNESS_90016": {
+      "sequence": 50,
+      "group": "fairness",
+      "task_id": "FAIRNESS_90016",
+      "task": "moral-generate"
+    }
+  },
+  "generated": {},
+  "parameters": {
+    "moral-generate": {
+      "model": {
+        "model": "deepseek-flash",
+        "thinking": "enabled",
+        "max_tokens": 8000
+      },
+      "api_base_url": "https://api.deepseek.com"
+    }
+  }
+}

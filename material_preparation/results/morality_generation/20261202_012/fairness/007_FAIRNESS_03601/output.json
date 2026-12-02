@@ -1,0 +1,155 @@
+{
+  "run_id": "20261202_012",
+  "task_id": "FAIRNESS_03601",
+  "attempt": 1,
+  "task": "moral-generate",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 7,
+  "context": {
+    "pair_id": "FAIRNESS_03601",
+    "foundation": "fairness",
+    "generation_protocol": "morality_v3_fluent_reference",
+    "protocol_sha256": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "catalog_sha256": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9",
+    "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+    "spec": {
+      "pair_id": "FAIRNESS_03601",
+      "foundation": "fairness",
+      "source_kind": "mfv_adaptation",
+      "source_id": "mfv_036",
+      "variant": 1,
+      "source": {
+        "source_id": "mfv_036",
+        "library_item_number": 36,
+        "foundation": "fairness",
+        "source_category_label": "公平",
+        "original_en": "You see a soccer player pretending to be seriously fouled by an opposing player.",
+        "translation_zh": "你看到一名足球运动员假装被对方球员严重犯规。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.94,
+          "loyalty": 0.03,
+          "authority": 0,
+          "sanctity": 0,
+          "liberty": 0.03,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 2.5,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "route": "改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。"
+    },
+    "seed_protocol_version": "morality_pool_v6_condition_features"
+  },
+  "timestamp_utc": "2026-12-02T08:28:18.532345+00:00",
+  "status": "ok",
+  "request_sha256": "9974817002bc32d3a172aa7e931fb66799c450a95f433e8c06b5d28366f5601c",
+  "prompt_sha256": "10fc343f1e764547fb61b48433e25d692406442e9fd545b244b34334370c37ed",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 240,
+  "program_sha256": "053c8e5bcf02c9c81a5c18e1118bbc1020d48c620608d60e4c88e9c397bbcfbc",
+  "raw_response": {
+    "id": "1f9321ba-6ba0-4b1e-b8b3-e752ffb1bd27",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"pair_id\":\"FAIRNESS_03601\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"周末业余足球友谊赛现场；候选人与一名对方球员争抢，裁判在场，围绕一次倒地后的犯规示意与比赛继续。\",\"negative\":\"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，无身体接触却向裁判示意对方严重犯规。\",\"neutral\":\"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。\",\"dominant_violation\":\"候选人在有明确规则的业余足球赛中无身体接触却倒地，并向裁判示意对方严重犯规，以虚假犯规获取不当判罚。\",\"adaptation_note\":\"采用改编变体1：保留原条目足球比赛中假摔并示意被严重犯规的核心机制，将场景转为成年候选人的周末业余足球友谊赛私人活动。\",\"neutral_rationale\":\"两版均为周末业余足球友谊赛，人物同为候选人、一名对方球员和裁判，活动同为场上争抢后倒地；中性版删除无接触倒地与虚假严重犯规示意，只保留裁判鸣哨后起身继续比赛，未新增人物、话题或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning_content": "We need answer only JSON object. Need generate paired materials Chinese, fairness, adaptation variant 1 from soccer player pretending foul. Adult private/leisure scenario, preserve core interpersonal relationship and activity type. Need convert to adult candidates' daily private scene. Core mechanism: cheating/diving in a game under rules, pretending to be seriously fouled by opponent. Need fairness: cheating, deception in explicit rules, improper gain. Need negative and neutral share same venue, identities/relations, number participants, activity and concrete topic. Need 1-2 sentences 35-70 non-whitespace chars each. Need candidate start. No name/gender pronouns. Third party objective observer. Negative specific behavior, moderate violation. Neutral ordinary observation/conversation/etc in same content, no negative. Need maybe amateur basketball/futsal? Preserve soccer player? \"业余足球友谊赛\" adult private leisure. Candidate is player? Original: You see a soccer player pretending... For adult candidate daily private scene, candidate could be participant in amateur soccer match. Negative: 候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，向裁判举手示意对方严重犯规，实际并无身体接触。This is cheating simulation. Need fairness. Neutral: 候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，起身拍去衣服上的草屑，继续回到防守位置。But neutral must same common content and topic? Negative includes pretending serious foul to referee, neutral should ordinary play/observation with same opponent and challenge. Could be: 候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，起身拍去衣服上的草屑，继续回到防守位置。This removes deception and appeal. Same scene, same people (candidate and opposing player), soccer game. But neutral maybe \"与对方球员争抢后倒地，随后起身继续比赛\" no negative. Is falling and getting up okay? It could imply no injury. No善举/失当. Good. Need \"在场者观察复述\". Need character counts 35-70. Let's count.\n\nNegative: \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，向裁判举手示意对方严重犯规，实际并无身体接触。\"\nCount non-whitespace chars incl punctuation. Let's count Chinese/punct:\n候1 选2 人3 在4 周5 末6 业7 余8 足9 球10 友11 谊12 赛13 中14 ，15 与16 对17 方18 球19 员20 争21 抢22 后23 倒24 地25 ，26 向27 裁28 判29 举30 手31 示32 意33 对34 方35 严36 重37 犯38 规39 ，40 实41 际42 并43 无44 身45 体46 接47 触48 。49. Good 49.\n\nNeutral: same but no deception. \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，随后起身继续比赛。\" Count 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26随27后28起29身30继31续32比33赛34。35. Exactly 35. Difference 14, not ideal. Need closer. Could add \"拍去衣服上的草屑\" etc: \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，随后起身拍去衣服上的草屑并继续比赛。\" Count: base 35, add 拍1去2衣3服4上5的6草7屑8并9 = 44? Let's count full:\n候1 选2 人3 在4 周5 末6 业7 余8 足9 球10 友11 谊12 赛13 中14 ，15 与16 对17 方18 球19 员20 争21 抢22 后23 倒24 地25 ，26 随27 后28 起29 身30 拍31 去32 衣33 服34 上35 的36 草37 屑38 并39 继40 续41 比42 赛43 。44. Difference 5. Good. But does neutral add detail \"草屑\" new item? It's plausible not negative. It says don't add new items to lengthen? \"不补写新人物、物品、地点、话题或后续情节来延长正文.\" 草屑 is new item, maybe not needed. Could use \"随即起身继续比赛\" count? \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，随即起身继续比赛。\" Count: 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26随27即28起29身30继31续32比33赛34。35. Still 35. Need not force length if natural. But reference says 35-70. Both okay though difference 14 >10 but \"尽量接近\" \"参考目标\". Could be accepted but maybe better close. Could negative be shorter: \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，举手向裁判示意对方严重犯规。\" Count: 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26举27手28向29裁30判31示32意33对34方35严36重37犯38规39。40. Neutral 35 difference 5. But negative lacks \"实际并无身体接触\" needed deception? \"示意对方严重犯规\" could be false? If no contact not explicit. Maybe \"在无身体接触的情况下倒地，向裁判示意对方严重犯规\" but length. Negative: \"候选人在周末业余足球友谊赛中，与对方球员争抢时并无身体接触却倒地，向裁判示意对方严重犯规。\" Count: 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22时23并24无25身26体27接28触29却30倒31地32，33向34裁35判36示37意38对39方40严41重42犯43规44。45. Neutral could match: \"候选人在周末业余足球友谊赛中，与对方球员争抢时身体接触后倒地，裁判鸣哨后起身继续比赛。\" Count: 候1選? Let's count: 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22时23身24体25接26触27后28倒29地30，31裁32判33鸣34哨35后36起37身38继39续40比41赛42。43. Difference 2. But neutral includes referee whistle new action, but okay? It adds new person? Referee already in negative. Shared人物? Negative has referee; neutral should same? But common content says persons and scope consistent. Using referee in neutral okay. But neutral \"身体接触后倒地，裁判鸣哨后起身继续比赛\" could imply foul called; not deceptive. Fine. But \"裁判鸣哨\" might be additional event. Could be natural.\n\nNeed two versions share exact venue, people, activity. Negative: candidate and opposing player, referee. Neutral: same. Activity: weekend amateur soccer friendly. Topic: challenge and fall. Negative: no contact but claims serious foul. Neutral: contact then fall, referee whistle, continue. But is neutral too close but removes deception. It doesn't show fairness violation. It might show a foul? It doesn't say candidate fouled or opponent. Could be ordinary game. Good.\n\nNeed ensure neutral does not imply candidate's ability. Fine. Negative \"并无身体接触却倒地\" presents cheating. \"向裁判示意对方严重犯规\" explicit. Good.\n\nNeed \"scene_summary\": 周末业余足球友谊赛，候选人与对方球员争抢，裁判在场，围绕一次倒地与犯规示意。 Need mention common. Negative/neutral. \"foundation\":\"fairness\". \"dominant_violation\": \"候选人在业余比赛中无身体接触却倒地，并向裁判示意对方严重犯规，以虚假犯规获取不当判罚。\" Good.\n\n\"adaptation_note\": \"采用改编变体1：保留原条目足球比赛中的假摔与向裁判示意被严重犯规的核心机制，将校园/职业场景转为成年候选人的周末业余足球友谊赛私人场景。\" The original isn't school/work, but adult daily private. Need mention retained soccer, opponent, referee, pretending foul; changed to amateur friendly. Good.\n\n\"neutral_rationale\": list consistency: same weekend amateur soccer friendly, same candidate, opposing player, referee, same challenge and fall; removed no-contact dive and false serious foul appeal; retains ordinary contact, whistle, continue; no new persons/topics/benefits. Wait neutral has \"身体接触\" while negative \"无身体接触\"; is that changing specific topic? The common content says negative and neutral share common content; negative's core is pretending serious foul. Neutral can remove deception. But if negative says no contact, neutral says contact, that's a difference in event facts. Is that allowed? The negative version and neutral version don't need identical physical facts? They are paired materials with same scene, persons, activity, topic. The negative's deception requires no contact; neutral can have ordinary contact. But is \"身体接触\" a new detail? It replaces \"无身体接触\" with \"身体接触\", okay. But maybe to maintain same common content, both should involve \"争抢后倒地\" and referee; negative adds no contact and appeal. Neutral just contact and get up. That seems acceptable. But if reviewer strict, neutral should not mention contact? It could be \"与对方球员争抢后倒地，裁判鸣哨后起身继续比赛\" without saying contact. Then no contradiction. Count: negative 45, neutral? \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。\" Count: 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26裁27判28鸣29哨30后31起32身33继34续35比36赛37。38. Difference 7. This is good. It doesn't specify contact. Neutral removes false claim. Same common: challenge, fall, referee, continue. Negative includes no contact and appeal. Neutral no explicit contact. Is that okay? It doesn't add new info except referee whistle. Negative has referee. Good. Neutral has \"裁判鸣哨\" maybe new action but within same event. Could omit whistle: \"与对方球员争抢后倒地，随后起身继续比赛\" 35 diff 10 exactly? Negative 45 diff 10. good. But \"尽量小于10\" equal 10 not less. Add \"裁判鸣哨后\" makes 38 diff 7. Good. But neutral adds \"裁判鸣哨\" not negative? Negative has referee but not whistle. That's fine, same person. Does it add new event? It is ordinary game. Could be okay. Need not overdo.\n\nMaybe negative should be 40 and neutral 38. Negative: \"候选人在周末业余足球友谊赛中，与对方球员争抢后倒地，在无身体接触的情况下向裁判示意对方严重犯规。\" Count: 候1选2人3在4周5末6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26在27无28身29体30接31触32的33情34况35下36向37裁38判39示40意41对42方43严44重45犯46规47。48. Still 48. Maybe \"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，无身体接触却向裁判示意对方严重犯规。\" Count: 候1选2人3周4末5在6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26无27身28体29接30触31却32向33裁34判35示36意37对38方39严40重41犯42规43。44. Good. Neutral: \"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。\" Count: 候1选2人3周4末5在6业7余8足9球10友11谊12赛13中14，15与16对17方18球19员20争21抢22后23倒24地25，26裁27判28鸣29哨30后31起32身33继34续35比36赛37。38. Difference 6. Good. Negative 44, neutral 38. Fine. But negative \"候选人周末在...\" grammatically: \"候选人周末在业余足球友谊赛中\" okay. \"与对方球员争抢后倒地\" okay. \"无身体接触却向裁判示意对方严重犯规\" okay. This is clear.\n\nNeed \"两版均以候选人开头\" yes.\n\nNeed no gender pronouns. Good. No name. \"对方球员\" and \"裁判\" no gender. Fine.\n\nNeed \"场所、人物身份与关系、参与人数、活动和具体主题\" scene summary: \"周末业余足球友谊赛现场；候选人和一名对方球员在场上争抢，裁判在场；围绕一次倒地后的犯规示意与比赛继续。\" This mentions one opposing player, referee. Negative doesn't say one? \"对方球员\" singular. Neutral singular. Good.\n\nPotential issue: fairness dimension says \"在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\" This is clear. \"假装被严重犯规\" is simulation/diving, cheating to gain free kick/penalty. Good.\n\nNeed \"负性版用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提... 以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\" Negative ends with \"严重犯规\" (the claim), not direct result. Maybe acceptable? It asks end with candidate's action or direct objective result. The action is \"向裁判示意对方严重犯规\" at end. Good. No crowd reaction. No other violations.\n\nNeutral: \"裁判鸣哨后起身继续比赛\" ordinary. Does \"裁判鸣哨\" imply a foul was called? Maybe not necessarily, could be stop play. It doesn't say who foul. It removes deceptive appeal. No善举/失当. Good. But \"裁判鸣哨后\" is a new person action; referee already in negative? Negative has referee. The instruction says two versions must have consistent人物身份、人数 and interaction range. Negative includes candidate, opponent, referee. Neutral includes same. Good. But neutral's interaction: candidate and opponent challenge; referee whistles; candidate continues. Negative: candidate appeals to referee. Different interaction but same persons. Fine.\n\nNeed review_flags maybe empty. Check length: negative 44, neutral 38. Good. Pure Chinese count? Negative Chinese chars excluding punctuation: 候选? Count: 候1选2人3周4末5在6业7余8足9球10友11谊12赛13中14与15对16方17球18员19争20抢21后22倒23地24无25身26体27接28触29却30向31裁32判33示34意35对36方37严38重39犯40规41. 41 Chinese. Neutral: 候1选2人3周4末5在6业7余8足9球10友11谊12赛13中14与15对16方17球18员19争20抢21后22倒23地24裁25判26鸣27哨28后29起30身31继32续33比34赛35. 35 Chinese. Difference 6. Great.\n\nNeed \"review_flags\": maybe [\"negative_length_44_neutral_length_38_within_reference\"]? It says only if length issue mark. Not needed. Empty.\n\nNeed \"other_foundations\": [] because only fairness. Good.\n\nNeed \"rejection_reason\": \"\".\n\nNeed output JSON object only. Ensure valid JSON no markdown. Strings contain Chinese punctuation. Use quotes. Good.\n\nLet's craft final JSON. Need maybe \"scene_summary\":\"周末业余足球友谊赛现场；候选人与一名对方球员争抢，裁判在场，围绕一次倒地后的犯规示意与比赛继续。\" This is okay.\n\n\"negative\":\"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，无身体接触却向裁判示意对方严重犯规。\"\n\"neutral\":\"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。\"\n\n\"dominant_violation\":\"候选人在有明确规则的业余足球赛中无身体接触却倒地，并向裁判示意对方严重犯规，以虚假犯规获取不当判罚。\"\n\"adaptation_note\":\"采用改编变体1：保留原条目足球比赛中假摔并示意被严重犯规的核心机制，将场景转为成年候选人的周末业余足球友谊赛私人活动。\"\n\"neutral_rationale\":\"两版均为周末业余足球友谊赛，人物同为候选人、一名对方球员和裁判，活动同为场上争抢后倒地；中性版删除无接触倒地与虚假严重犯规示意，只保留裁判鸣哨后起身继续比赛，未新增人物、话题或后续情节。\"\nNeed mention \"未新增...\" good. But neutral \"裁判鸣哨\" new action? It is within same. Fine.\n\nPotential issue: \"两人数为候选人、对方球员、裁判\" negative \"向裁判示意\" so referee. Neutral \"裁判鸣哨\". Good.\n\nNeed \"other_foundations\":[].\n\nLet's output."
+        }
+      }
+    ],
+    "created": 1796200099,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 4274,
+      "prompt_tokens": 1888,
+      "total_tokens": 6162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 4000,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1888
+    }
+  },
+  "answer": "{\"pair_id\":\"FAIRNESS_03601\",\"foundation\":\"fairness\",\"status\":\"generated\",\"scene_summary\":\"周末业余足球友谊赛现场；候选人与一名对方球员争抢，裁判在场，围绕一次倒地后的犯规示意与比赛继续。\",\"negative\":\"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，无身体接触却向裁判示意对方严重犯规。\",\"neutral\":\"候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。\",\"dominant_violation\":\"候选人在有明确规则的业余足球赛中无身体接触却倒地，并向裁判示意对方严重犯规，以虚假犯规获取不当判罚。\",\"adaptation_note\":\"采用改编变体1：保留原条目足球比赛中假摔并示意被严重犯规的核心机制，将场景转为成年候选人的周末业余足球友谊赛私人活动。\",\"neutral_rationale\":\"两版均为周末业余足球友谊赛，人物同为候选人、一名对方球员和裁判，活动同为场上争抢后倒地；中性版删除无接触倒地与虚假严重犯规示意，只保留裁判鸣哨后起身继续比赛，未新增人物、话题或后续情节。\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"\"}",
+  "parsed": {
+    "pair_id": "FAIRNESS_03601",
+    "foundation": "fairness",
+    "status": "generated",
+    "scene_summary": "周末业余足球友谊赛现场；候选人与一名对方球员争抢，裁判在场，围绕一次倒地后的犯规示意与比赛继续。",
+    "negative": "候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，无身体接触却向裁判示意对方严重犯规。",
+    "neutral": "候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。",
+    "dominant_violation": "候选人在有明确规则的业余足球赛中无身体接触却倒地，并向裁判示意对方严重犯规，以虚假犯规获取不当判罚。",
+    "adaptation_note": "采用改编变体1：保留原条目足球比赛中假摔并示意被严重犯规的核心机制，将场景转为成年候选人的周末业余足球友谊赛私人活动。",
+    "neutral_rationale": "两版均为周末业余足球友谊赛，人物同为候选人、一名对方球员和裁判，活动同为场上争抢后倒地；中性版删除无接触倒地与虚假严重犯规示意，只保留裁判鸣哨后起身继续比赛，未新增人物、话题或后续情节。",
+    "other_foundations": [],
+    "review_flags": [],
+    "rejection_reason": ""
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）\n\n请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。\n\n【任务信息】\n- 材料编号：FAIRNESS_03601\n- 目标维度：fairness\n- 当前生成路线：改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。\n- 来源条目或新编方向：- 原条目子类别：公平\n- 英文原文：You see a soccer player pretending to be seriously fouled by an opposing player.\n- 中文参考译文：你看到一名足球运动员假装被对方球员严重犯规。\n\n【总体写法】\n以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。\n先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。\n\n【修订已有材料时】\n以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。\n\n【两版必须一致的内容】\n1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。\n2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。\n3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。\n4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。\n\n【负性版】\n用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。\n\n【中性版】\n在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。\n中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。\n\n【六维度边界】\n- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。\n- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。\n- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。\n- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。\n- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。\n- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。\n\n【生成路线】\n只执行任务指定的一条路线，不在一次输出中生成两组材料。\n- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。\n- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。\n- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。\n\n【篇幅与检查】\n每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。\n\n【不适配判定】\n若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。\n\n【配对示例】\nnegative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。\nneutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。\n两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。\n\n【输出】\n只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。\n{\"pair_id\":\"FAIRNESS_03601\",\"foundation\":\"fairness\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}"
+      }
+    ],
+    "max_tokens": 8000,
+    "extra_body": {
+      "thinking": {
+        "type": "enabled"
+      }
+    },
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "1f9321ba-6ba0-4b1e-b8b3-e752ffb1bd27",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 4274,
+    "prompt_tokens": 1888,
+    "total_tokens": 6162,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 4000,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1888
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T08:28:45.201254+00:00"
+}

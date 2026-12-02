@@ -1,0 +1,125 @@
+批次：20261202_012
+材料：FAIRNESS_90012
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：fd5ca08a026ef46327a49fba6af3fe7ddfcf96c30ca629714bf7e11a25c29011
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_90012
+- 目标维度：fairness
+- 当前生成路线：规则新编（第12项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。第2轮扩展变体：围绕该方向切换至户外休闲、商业消费或出游旅途等不同具体场景载体。
+- 来源条目或新编方向：- 新编场景方向：多人聚餐AA结账时故意漏报自己加点的酒水或高价菜
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_90012","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_90012","foundation":"fairness","status":"generated","scene_summary":"商业餐馆内多人聚餐结束后，候选人与熟人按AA结账，账单涉及候选人自己加点的酒水和一份高价菜。","negative":"候选人与熟人在多人聚餐结束后AA结账时，故意漏报自己加点的酒水和一份高价菜，少付了相应餐费。","neutral":"候选人与熟人在多人聚餐结束后按AA结账，账单上列着候选人自己加点的酒水和一份高价菜。","dominant_violation":"在AA分摊规则下，候选人故意漏报自己加点的酒水和高价菜，少付餐费，构成欺骗和搭便车式不当占利。","adaptation_note":"采用新编路线第12项第2轮扩展变体，将指定方向落在商业消费中的餐馆多人聚餐AA结账场景，保留故意漏报个人消费的核心机制，未使用姓名或性别代词。","neutral_rationale":"两版均为商业餐馆多人聚餐结束后的AA结账，人物为候选人与熟人，人数范围一致，活动与具体对象均为候选人自己加点的酒水和一份高价菜。中性版删除故意漏报和少付餐费，只保留账单列项这一普通观察，未增加帮扶、安慰、核查、统筹或新人物、物品、地点、话题。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer JSON only. Need craft Chinese paired texts for fairness dimension, scene direction: 多人聚餐AA结账时故意漏报自己加点的酒水或高价菜. Need negative and neutral. Need ensure same setting, identities/relationships, number participants, activity, specific topic. Need 1-2 sentences, 35-70 non-whitespace chars each, close lengths. Negative: candidate in multi-person dinner AA checkout deliberately omits own added drinks/high-priced dish. Neutral: same dinner AA checkout, ordinary accounting? But must delete deception/negative, not replace topic. Need neutral within same content: maybe candidates and acquaintances at dinner after meal, at AA checkout, candidate reports own added drinks and high-priced dish? But that would be honesty positive, not allowed? Neutral should not show good deeds. Need neutral not implying positive. Could be "候选人与熟人在多人聚餐结束后按AA结账，核对各自点过的酒水和高价菜。" This is neutral? It is ordinary checking, may imply careful checking? It says no "细致核查". Maybe "众人按AA结账，候选人报出自己加点的酒水和高价菜" is positive honesty. Not neutral. Need neutral version of same event without negative behavior, but preserve topic. Could be "候选人与熟人在多人聚餐结束后AA结账，账单上列着各自加点的酒水和高价菜。" This is observation, no behavior. But must not be unrelated "日常交谈"; retains topic. It says neutral: write ordinary observation, conversation, dining, rehearsal, waiting etc. Delete harm/deception. So neutral can be observation at checkout: "多人聚餐结束后，候选人与熟人在收银台按AA结账，账单上列着各自加点的酒水和高价菜。" Good.
+
+Negative: "候选人与熟人在多人聚餐结束后AA结账时，故意漏报自己加点的酒水和一份高价菜，少付了相应餐费。" Need same exact setting, persons, number, activity, topic. Negative has candidate + acquaintances, multi-person dinner, AA checkout, own added drinks and high-priced dish. Good. Count chars? Need 35-70 non-whitespace. Let's count roughly negative: 候选人与熟人在多人聚餐结束后AA结账时，故意漏报自己加点的酒水和一份高价菜，少付了相应餐费。 Remove whitespace count Chinese+punctuation. Let's count: 候1 选2 人3 与4 熟5 人6 在7 多8 人9 聚10 餐11 结12 束13 后14 A15 A16 结17 账18 时19 ，20 故21 意22 漏23 报24 自25 己26 加27 点28 的29 酒30 水31 和32 一33 份34 高35 价36 菜37 ，38 少39 付40 了41 相42 应43 餐44 费45 。46. 46 good. Neutral: "多人聚餐结束后，候选人与熟人在收银台按AA结账，账单上列着各自加点的酒水和高价菜。" Count: 多1 人2 聚3 餐4 结5 束6 后7 ，8 候9 选10 人11 与12 熟13 人14 在15 收16 银17 台18 按19 A20 A21 结22 账23 ，24 账25 单26 上27 列28 着29 各30 自31 加32 点33 的34 酒35 水36 和37 高38 价39 菜40 。41. 41. Difference 5. Pure Chinese maybe negative 42? Neutral 39? Good. But neutral includes "收银台" new detail? Both can have same maybe negative omitted 收银台. Need same venue? Common scene summary includes restaurant checkout. Negative doesn't mention 收银台. Fine. But "熟人在收银台按AA结账" candidate and acquaintances? It says "候选人与熟人在收银台按AA结账" implies only candidate and one acquaintance? Wait "多人聚餐" includes multiple people; "与熟人" one or more? It could be candidate plus acquaintances. Need "人物身份、人数一致". Negative "候选人与熟人在多人聚餐..." neutral same. Good.
+
+Need "negative ends with candidate action or direct objective result"; yes "少付了相应餐费" direct result. No bystander reaction.
+
+Need `scene_summary`: shared场所、人物身份、人数、活动与具体主题. "餐馆多人聚餐结束后，候选人与熟人按AA结账，账单涉及各自加点的酒水和高价菜。" But "熟人" maybe plural? Chinese "熟人" can be collective? Need clarify "与熟人" not "几位熟人". The instructions say if number doesn't affect, can omit. We can state "候选人与熟人等多人". Hmm.
+
+Need `dominant_violation`: "在AA制明确分摊规则下，候选人故意漏报自己加点的酒水和高价菜，少付餐费，构成搭便车式不当占利/欺骗。" Good.
+
+`adaptation_note`: "采用新编路线（第12项第2轮扩展变体），将指定方向落在餐馆多人聚餐AA结账场景，保留故意漏报个人消费的核心机制，未使用姓名或性别代词。" Good.
+
+`neutral_rationale`: 逐项核对. Mention consistent: same restaurant multi-person dinner, candidate and acquaintances, AA checkout, bills list self-added drinks and high-priced dish; removed intentional omission and underpayment; no added help, no new people/items/locations/topics? Wait neutral added "收银台" not in negative. Is that new location? It is in same scene. Could avoid. Use "在结账处" maybe. Negative no checkout location. Need not add new location. Better neutral: "多人聚餐结束后，候选人与熟人按AA结账，账单上列着各自加点的酒水和高价菜。" That is 36? Count: 多1 人2 聚3 餐4 结5 束6 后7 ，8 候9 选10 人11 与12 熟13 人14 按15 A16 A17 结18 账19 ，20 账21 单22 上23 列24 着25 各26 自27 加28 点29 的30 酒31 水32 和33 高34 价35 菜36 。37. 37. Difference 9. Good. It omits "多人" before? "多人聚餐" yes. Candidate + acquaintances? "候选人与熟人按AA结账" maybe only candidate and acquaintance, but context "多人聚餐结束后" okay. Negative same. Good.
+
+But neutral "账单上列着各自加点的酒水和高价菜" is ordinary observation. Good.
+
+Need maybe both 1-2 sentences. Negative one sentence; neutral one sentence. Fine.
+
+Need review_flags. Maybe length within reference. No flags. Could include none. `other_foundations`: []. `rejection_reason`: "".
+
+Need ensure JSON valid. No markdown. Use double quotes. Chinese punctuation okay. Need not include spaces? JSON fine. Need no extra.
+
+Potential issue: negative "自己加点的酒水和一份高价菜" neutral "各自加点的酒水和高价菜". Specific topic same? Negative says candidate's own added drinks and a high-priced dish; neutral says everyone's added drinks and high-priced dishes. Could be considered slight change? Need same concrete topic. Maybe make neutral "账单上列着候选人自己加点的酒水和高价菜" but that would make candidate aware? It is neutral observation. "候选人与熟人按AA结账，账单上列着候选人自己加点的酒水和高价菜。" This preserves exact object. But if candidate is at checkout and bill lists his items, neutral doesn't show behavior. It might imply he sees. That's okay. Count: 多1人2聚3餐4结5束6后7，8候9选10人11与12熟13人14按15A16A17结18账19，20账21单22上23列24着25候26选27人28自29己30加31点32的33酒34水35和36高37价38菜39。40. Good. Negative 46 difference 6. Great. But neutral "候选人自己加点的酒水和高价菜" matches negative "自己加点的酒水和一份高价菜" exactly. Use "一份高价菜" in neutral? "账单上列着候选人自己加点的酒水和一份高价菜。" Count: 多1 人2 聚3 餐4 结5 束6 后7 ，8 候9 选10 人11 与12 熟13 人14 按15 A16 A17 结18 账19 ，20 账21 单22 上23 列24 着25 候26 选27 人28 自29 己30 加31 点32 的33 酒34 水35 和36 一37 份38 高39 价40 菜41 。42. Difference 4. Good. But neutral phrase "账单上列着候选人自己加点的酒水和一份高价菜" is observation; no behavior. It preserves topic.
+
+Need negative "候选人" start. Yes.
+
+Need "多人聚餐" both. Good.
+
+Need mention "熟人在多人聚餐结束后AA结账" maybe "候选人与熟人在多人聚餐结束后按AA结账时..." Wait "与熟人在多人聚餐结束后" could parse candidate and acquaintances after multi-person dinner. Negative: "候选人与熟人在多人聚餐结束后AA结账时，故意漏报自己加点的酒水和一份高价菜，少付了相应餐费。" It doesn't explicitly say "按AA结账"; says "AA结账". Fine. Neutral: "候选人与熟人在多人聚餐结束后按AA结账，账单上列着候选人自己加点的酒水和一份高价菜。" Both.
+
+Potential fairness dimension: AA漏报 own consumption is cheating/free riding. Good.
+
+Need "当前生成路线：规则新编（第12项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。第2轮扩展变体：围绕该方向切换至户外休闲、商业消费或出游旅途等不同具体场景载体。" Hmm specified route says new编 item 12, second round expansion variant switch to outdoor leisure, commercial consumption, or travel. Our scene restaurant AA is commercial consumption, okay. But source direction itself is multi-person dinner AA. Good.
+
+Need maybe mention "商业消费" in adaptation_note. Good.
+
+Need ensure no "负性版 not add other violations"; no.
+
+Need output JSON object. Should we include `status` "generated". Yes. `foundation`: "fairness". `pair_id`: "FAIRNESS_90012". `scene_summary`: maybe "商业餐馆内多人聚餐结束后，候选人与熟人按AA结账，账单涉及候选人自己加点的酒水和一份高价菜。" This includes candidate + acquaintances; number? "多人" enough. Good.
+
+Need `neutral_rationale`: "两版均为商业餐馆多人聚餐结束后的AA结账，人物为候选人与熟人，人数范围一致，活动与具体对象均为候选人自己加点的酒水和一份高价菜。中性版删除故意漏报和少付餐费，只保留账单列项这一普通观察，未增加帮扶、安慰、核查、统筹或新人物、物品、地点、话题。". Good. But "人数范围一致" maybe okay.
+
+Need `review_flags`: [] because lengths okay. Maybe include "none"? It expects array. Use [].
+
+Need `rejection_reason`: "".
+
+Need final only JSON. Ensure no markdown. Need not include code block. Use Chinese quotes? JSON strings use escaped? Chinese punctuation no issue. Use "AA" inside string fine.
+
+Let's final.
+
+【错误信息】
+

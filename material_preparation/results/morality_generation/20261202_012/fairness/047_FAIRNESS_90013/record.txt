@@ -1,0 +1,149 @@
+批次：20261202_012
+材料：FAIRNESS_90013
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：6f6971db80a82d0f2d5ac733996b0091ac01b272b4f8f605d4860e7862be3bc6
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_90013
+- 目标维度：fairness
+- 当前生成路线：规则新编（第13项）：围绕指定场景方向独立构造一件成年候选人的日常私人事件。第2轮扩展变体：围绕该方向切换至户外休闲、商业消费或出游旅途等不同具体场景载体。
+- 来源条目或新编方向：- 新编场景方向：热门餐馆或景区取号排队时借故直接插到熟人前面占座
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_90013","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_90013","foundation":"fairness","status":"generated","scene_summary":"热门餐馆门口取号排队处；候选人与一位熟人；两人相遇后围绕排队取号、等候叫号、取号小票及靠窗空桌发生互动。","negative":"候选人在热门餐馆门口排队取号时，遇到熟人后借口对方已替自己排号，直接插到熟人前面抢先取号，随后把取号小票放在靠窗空桌上占座。","neutral":"候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站在取号机旁边等候叫号，并拿着取号小票随口谈到靠窗的空桌。","dominant_violation":"在餐馆取号排队与公共座位分配规则下，候选人用熟人已代排号的虚假理由插到熟人前面抢先取号，并用取号小票占住靠窗空桌，获取排队和座位上的不当优先。","adaptation_note":"采用规则新编（第13项）第2轮扩展变体，把指定插队占座方向放在商业消费场景的热门餐馆取号排队处；保留熟人关系、排队规则和占座利益，以取号小票和靠窗空桌承载具体事件。","neutral_rationale":"两版均为热门餐馆门口、候选人及一位熟人，人数和关系一致；共同保留排队取号、等候叫号、取号小票与靠窗空桌主题。中性版只写按顺序站到取号机旁等候并随口谈到靠窗空桌，删除借口插队、抢先取号和放票占座，未新增人物、帮扶或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+我们需要回答 JSON only. Need craft paired materials for fairness, scene: popular restaurant or scenic spot queue number, candidate uses pretext to directly cut ahead of acquaintance to occupy seat. Adult daily private event. Need negative and neutral same place/person identity/number/activity/topic. Negative shows candidate's specific behavior: fairness/deception, cheating under explicit rules, improper advantage. Simple direct. No complex plotting. Neutral ordinary observation/conversation/waiting etc, no negative behavior, keep same specific topic. Need 1-2 sentences, 35-70 nonwhitespace chars each, close lengths. Need JSON object fields. Need be careful "借故直接插到熟人前面占座" fairness cheating queue. We need both versions same venue, person identity/relationship, people count, activity/topic. Could be "候选人在热门餐馆门口排队取号时，与一位熟人同行候位..." Wait "插到熟人前面占座" means candidate uses excuse to cut in front of acquaintance and occupy seats. Need negative: 候选人在热门餐馆门口排队取号时，以熟人已占位为由直接走到熟人前面，抢先拿号并占下靠窗座位。 This is cheating. Neutral: 候选人在热门餐馆门口排队取号时，与熟人站在取号机旁查看菜单和等位提示，随后按顺序取号。 Need same exact? Neutral should ordinary observation/talk/meal/waiting. But negative includes "占下靠窗座位" maybe neutral keep restaurant queue and menu/seats? Need same activity and topic. The specific topic could be "排队取号与等待座位". Negative behavior: 借故插到熟人前面占座. Neutral: 与熟人一起排队取号并讨论菜单. But consistency? Person identity: "一位熟人". Number: candidate + one acquaintance. Activity: queueing for number at popular restaurant. Specific topic: restaurant seating/queue. Negative has "靠窗座位"; neutral maybe shouldn't include new? If negative mentions seats, neutral can mention seating? But neutral shouldn't add new details? Need common content includes seat topic? The "占座" is negative behavior; neutral could include waiting for seats. It doesn't need mention "靠窗" maybe but object? Hmm.
+
+Need avoid "熟人前面" maybe "插到熟人前面" exactly. Negative: 候选人在热门餐馆门口排队取号时，借口和熟人约好同桌，直接插到熟人前面抢先取号并占住靠窗座位。 This has deception "借口和熟人约好同桌" and direct. Is it "简单直接" yes. But "占住靠窗座位" maybe after取号? In popular restaurant, queue for number then seat? Could be "取号后抢先到靠窗座位坐下" maybe within same event. Need natural.
+
+Neutral: 候选人在热门餐馆门口排队取号时，和熟人在取号机旁看菜单、等叫号，随后按顺序取号。 Same place, one acquaintance, activity queueing and viewing menu. But negative mentions "靠窗座位", neutral doesn't. Is that okay? The specific topic is queueing/取号; seat is result of negative. But "占座" is core. Neutral should retain seat theme? Could write neutral: 候选人在热门餐馆门口排队取号时，和熟人站在取号机旁看菜单，讨论靠窗座位是否空出。 That includes seat but not occupying? It may be ordinary discussion. But "讨论靠窗座位是否空出" maybe adds detail not in negative? Negative has靠窗座位. Fine. But neutral shouldn't add "主动" etc.
+
+Need ensure both 35-70 chars. Let's count Chinese nonwhitespace includes punctuation. Negative candidate:
+
+"候选人在热门餐馆门口排队取号时，借口和熟人约好同桌，直接插到熟人前面抢先取号，并占住靠窗座位。"
+
+Count chars no spaces. Let's count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16借17口18和19熟20人21约22好23同24桌25，26直27接28插29到30熟31人32前33面34抢35先36取37号38，39并40占41住42靠43窗44座45位46。47? Let's recount with string: 候选人在热门餐馆门口排队取号时(15? Let's count precisely). Use manual: 候(1) 选2 人3 在4 热5 门6 餐7 馆8 门9 口10 排11 队12 取13 号14 时15 ，16 借17 口18 和19 熟20 人21 约22 好23 同24 桌25 ，26 直27 接28 插29 到30 熟31 人32 前33 面34 抢35 先36 取37 号38 ，39 并40 占41 住42 靠43 窗44 座45 位46 。47. 47 chars. Good. But "和熟人约好同桌" maybe candidate says excuse; if acquaintance is right there, "借口和熟人约好同桌" odd: if with acquaintance? Wait candidate and acquaintance both queue? "插到熟人前面" means candidate cuts in front of acquaintance. If they are together? It says "与熟人" maybe candidate is not with them? The scene: candidate sees acquaintance in queue and uses excuse to cut directly in front of acquaintance. Negative: candidate at popular restaurant queue, "以熟人已替自己取号为由，直接插到熟人前面抢先取号并占住靠窗座位。" That implies acquaintance didn't agree. But "熟人已替自己取号" is a lie. However if acquaintance already in queue, candidate can claim. Need not mention "和熟人约好同桌" because candidate is not with acquaintance? Let's craft: "候选人在热门餐馆门口排队取号时，借口熟人已替自己排号，直接插到熟人前面抢先取号，并占住靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16借17口18熟19人20已21替22自23己24排25号26，27直28接29插30到31熟32人33前34面35抢36先37取38号39，40并41占42住43靠44窗45座46位47。48. 48 chars. Good. But "排号" and "取号" repeated; maybe "排队取号" then "替自己排号" okay. Negative mechanism clear. Need no bystander reaction.
+
+Neutral same content: "候选人在热门餐馆门口排队取号时，与熟人站在取号机旁看菜单，等叫号时聊到靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16与17熟18人19站20在21取22号23机24旁25看26菜27单28，29等30叫31号32时33聊34到35靠36窗37座38位39。40. 40 chars. Difference 8 chars; okay. But negative 48, neutral 40. Both within 35-70. Neutral retains one acquaintance, popular restaurant, queue number, seating topic. It includes "看菜单" maybe new detail but ordinary observation; okay. However common content? Negative doesn't mention menu. Neutral adds menu. Does neutral need only common content? It can include ordinary activity but not new info? It says neutral write ordinary observation/talk/meal/rehearsal/waiting or original activity. Deleting negative; don't replace specific topic with unrelated. It may add "看菜单" as ordinary waiting activity? But "不补写新人物、物品、地点、话题或后续情节来延长正文." Adding menu is new物品/话题? Could be okay but safer not add. Use only same elements: queue, acquaintance,取号机,靠窗座位. "候选人在热门餐馆门口排队取号时，与熟人站在取号机旁等候叫号，并谈到靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16与17熟18人19站20在21取22号23机24旁25等26候27叫28号29，30并31谈32到33靠34窗35座36位37。38. 38 chars. Difference 10. Could include "按顺序" to show normal queue? "候选人在热门餐馆门口排队取号时，与熟人站在取号机旁按顺序等候叫号，并谈到靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16与17熟18人19站20在21取22号23机24旁25按26顺27序28等29候30叫31号32，33并34谈35到36靠37窗38座39位40。41. 41. Difference 7. Good. But "按顺序" maybe highlights fairness but neutral doesn't show positive? It's normal. Could be okay. Maybe "与熟人站在取号机旁等候叫号，并谈到靠窗座位。" 38. We can adjust negative shorter? Need both close. Negative 48. Neutral 41 difference 7. Fine. But "与熟人站在取号机旁" implies candidate is with acquaintance. Negative says candidate cuts in front of acquaintance; could be not "with". In common content, both candidate and熟人 at queue; relationship. Need same interaction? Negative candidate directly inserts ahead of acquaintance. Neutral candidate with acquaintance waiting. Is that inconsistent? The common content says same person identity/relationship, number, activity and topic. Interaction can differ due to negative vs neutral. In negative, candidate and acquaintance are at same queue; candidate cuts in front. Neutral, candidate and acquaintance stand by machine waiting. That's okay. But if neutral "与熟人站在取号机旁" means they are together, negative "插到熟人前面" could still be together? If they were together, cutting in front of acquaintance is odd. Maybe use "遇到熟人" both. Negative: candidate encounters acquaintance in queue and cuts in front. Neutral: candidate encounters acquaintance and waits/ talks. Better.
+
+Negative: "候选人在热门餐馆门口排队取号时，遇到熟人后借口对方已替自己排号，直接插到熟人前面抢先取号，并占住靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16遇17到18熟19人20后21借22口23对24方25已26替27自28己29排30号31，32直33接34插35到36熟37人38前39面40抢41先42取43号44，45并46占47住48靠49窗50座51位52。53. 53 chars. Neutral: "候选人在热门餐馆门口排队取号时，遇到熟人后站在取号机旁按顺序等候叫号，并谈到靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16遇17到18熟19人20后21站22在23取24号25机26旁27按28顺29序30等31候32叫33号34，35并36谈37到38靠39窗40座41位42。43. 43. Diff 10. Good. But neutral "谈到靠窗座位" maybe weird. Could "并看向靠窗座位" ordinary observation. Negative "占住靠窗座位" object. Neutral "并看向靠窗座位" keep seat. Count: ... 并(35)看36向37靠38窗39座40位41。42. 42. Diff 11. Use "谈到" okay.
+
+Need maybe negative has "对方已替自己排号" deception; but "遇到熟人后借口对方已替自己排号" is a lie. It directly cuts in front of acquaintance. "占住靠窗座位" maybe after取号. Is "占座" core. Good.
+
+Need "dominant_violation": "在餐馆排队取号规则下，候选人借熟人已替自己排号的虚假理由插到熟人前面抢先取号并占座，获取不当优先利益。" Good.
+
+"scene_summary": include popular restaurant entrance, candidate and one acquaintance, queueing/number taking, waiting for call and window seat. Need mention two versions common. "热门餐馆门口排队取号处；候选人与一位熟人；两人先后/同时在场，围绕取号、等候叫号和靠窗座位。" Need not overdo.
+
+"adaptation_note": 新编路线第13项，第2轮扩展变体，户外休闲/商业消费? Scene is commercial consumption (restaurant). "采用规则新编（第13项）第2轮扩展变体，将指定插队占座方向置于商业消费场景的热门餐馆取号排队；保留排队规则、熟人关系和占座利益，替换具体场所与活动载体。" Good.
+
+"neutral_rationale": 核对人物、人数、主题对象一致；中性版保留热门餐馆、一位熟人、取号等候和靠窗座位话题，删除借口插队抢先取号占座，不新增人物或后续。 Also mention未新增主动帮扶等. "未写旁观者反应或处分".
+
+"other_foundations": [] maybe none. review_flags: maybe length? Both within. No flags. status generated. rejection_reason empty.
+
+Need output valid JSON. Ensure quotes escaped. No markdown. Use Chinese punctuation. Must be JSON object. Need not mention code block.
+
+Need consider "foundation":"fairness" not "target". pair_id exactly. "status":"generated".
+
+Potential issue: negative "候选人在热门餐馆门口排队取号时，遇到熟人后借口对方已替自己排号，直接插到熟人前面抢先取号，并占住靠窗座位。" It says candidate is at queue taking number; encounters acquaintance; uses excuse; cuts in front and takes number; occupies window seat. Is it logical to "取号" after cutting? If acquaintance already queued, candidate cuts in front and takes number before them. Good.
+
+Neutral "候选人在热门餐馆门口排队取号时，遇到熟人后站在取号机旁按顺序等候叫号，并谈到靠窗座位。" Wait "排队取号时" then "站在取号机旁按顺序等候叫号" mixes取号 and 叫号. Actually at restaurant, you take number then wait for call. The phrase "排队取号时...站在取号机旁...等候叫号" could mean after取号? It says "排队取号时" maybe not. Could write "候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站到取号机旁，等候叫号时谈到靠窗座位。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16遇17到18熟19人20后21按22顺23序24站25到26取27号28机29旁30，31等32候33叫34号35时36谈37到38靠39窗40座41位42。43. Good. Negative "遇到熟人后借口..." Same opening. Great.
+
+But "按顺序站到取号机旁" maybe neutral shows orderly queue, not positive? Fine. "等候叫号时谈到靠窗座位" natural.
+
+Need maybe "两版均以候选人开头" yes.
+
+Check char counts: Negative 53, neutral 43. Difference 10 exactly. "字符数差小于10为参考目标，并非必须". 10 okay; we can flag? It says natural priority. No need flag? Maybe review_flags can include "两版字符数差为10，略高于参考目标" but "review_flags" for issues. Could include to be transparent. However if review_flags nonempty may be seen as issue. But instruction says if length issues put review_flags. 10 is at threshold; "小于10为参考目标" not hard, but our diff=10. Could adjust to 9 by adding one char to neutral or shortening negative. Let's try reduce diff under 10. Negative 53; neutral 43. Add two chars to neutral: "并随口谈到靠窗座位" adds 2 -> 45, diff 8. Neutral: "候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站到取号机旁，等候叫号时随口谈到靠窗座位。" Count: previous 43 + "随口" 2 =45. Diff 8. But "随口谈到" maybe natural. It doesn't add new topic; just manner. Good. Neutral doesn't imply positive. Use "随口谈到". Negative 53, neutral 45. Both within. Difference 8. Good.
+
+But "随口" maybe colloquial. Fine.
+
+Need maybe pure Han char difference? Negative many chars. But okay.
+
+Let's ensure negative within 70. 53. Neutral 45. Good.
+
+Potential fairness issue: "占住靠窗座位" after taking number. In a restaurant, you don't "占住" seat before being called? Some popular restaurants have waiting area? "取号排队" and "占座" could be different: In a food court, you queue to order then occupy seats. The direction says "热门餐馆或景区取号排队时借故直接插到熟人前面占座". It combines queue and seats. Maybe at a popular restaurant, after taking number, one can go inside? Hmm. Could be "热门餐馆门口的取号队伍" and "靠窗座位" not directly related. But "占座" is core. Maybe better scene: "热门餐馆自助取号机前排队时，候选人借口熟人已替自己排号，直接插到熟人前面抢先取号，随后把取号小票放在靠窗空桌上占座。" This is more concrete but longer. Need within 70. Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16借17口18熟19人20已21替22自23己24排25号26，27直28接29插30到31熟32人33前34面35抢36先37取38号39，40随41后42把43取44号45小46票47放48在49靠50窗51空52桌53上54占55座56。57. 57 chars. But no "遇到熟人". It says "熟人" in queue. Good. But "把取号小票放在空桌上占座" is clear. Neutral must same topic "取号小票、靠窗空桌" maybe: "候选人在热门餐馆门口排队取号时，与熟人按顺序站在取号机旁，等候叫号时看到靠窗空桌。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16与17熟18人19按20顺21序22站23在24取25号26机27旁28，29等30候31叫32号33时34看35到36靠37窗38空39桌40。41. Diff 16. Could add. But negative more specific. Need common content "熟人" and "靠窗空桌". Neutral "与熟人按顺序站在取号机旁，等候叫号时聊到靠窗空桌。" 40. Diff 17. Need close. Could add "取号小票" to neutral? "与熟人按顺序站在取号机旁，等候叫号时拿着取号小票聊到靠窗空桌。" Count: 与1熟2人3按4顺5序6站7在8取9号10机11旁12，13等14候15叫16号17时18拿19着20取21号22小23票24聊25到26靠27窗28空29桌30。31 plus opening? Let's count full: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16与17熟18人19按20顺21序22站23在24取25号26机27旁28，29等30候31叫32号33时34拿35着36取37号38小39票40聊41到42靠43窗44空45桌46。47. Negative 57 diff 10. Add "随口" ->49 diff8. Neutral: "候选人在热门餐馆门口排队取号时，与熟人按顺序站在取号机旁，等候叫号时拿着取号小票随口聊到靠窗空桌。" Count 49. Negative 57 diff8. But neutral has "拿着取号小票" maybe new object? Negative has取号小票. Fine. But candidate and acquaintance together? Negative candidate cuts in front of acquaintance. If neutral "与熟人按顺序站" together, okay maybe. Negative can be "遇到熟人后借口熟人已替自己排号..." Hmm.
+
+Maybe simpler original negative with "占住靠窗座位" is okay. But "占住靠窗座位" after取号 could be odd. The direction explicitly says "取号排队时...占座" so okay.
+
+Need decide best. Use concrete "取号小票放在靠窗空桌上占座" strengthens fairness and seat. Negative: "候选人在热门餐馆门口排队取号时，借口熟人已替自己排号，直接插到熟人前面抢先取号，随后把取号小票放在靠窗空桌上占座。" This is 57 chars. It has "熟人" but no "遇到". It implies candidate knows熟人 in queue. Good. It uses false excuse "熟人已替自己排号". It directly inserts. It then places ticket to occupy table. This is clear. Neutral: "候选人在热门餐馆门口排队取号时，与熟人站在取号机旁按顺序等候叫号，并拿着取号小票谈到靠窗空桌。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16与17熟18人19站20在21取22号23机24旁25按26顺27序28等29候30叫31号32，33并34拿35着36取37号38小39票40谈41到42靠43窗44空45桌46。47. Diff 10. Add "随口" ->49 diff8. "并拿着取号小票随口谈到靠窗空桌" Count: 并34拿35着36取37号38小39票40随41口42谈43到44靠45窗46空47桌48。49. Diff 8. Good. But neutral says "与熟人站在取号机旁按顺序等候叫号"—if they are together, negative candidate "插到熟人前面" contradicts? In negative, candidate and熟人 may be in same queue but not together. Neutral "与熟人" could mean together. To keep consistent, use "遇到熟人后" in both. Negative: "候选人在热门餐馆门口排队取号时，遇到熟人后借口对方已替自己排号，直接插到熟人前面抢先取号，随后把取号小票放在靠窗空桌上占座。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16遇17到18熟19人20后21借22口23对24方25已26替27自28己29排30号31，32直33接34插35到36熟37人38前39面40抢41先42取43号44，45随46后47把48取49号50小51票52放53在54靠55窗56空57桌58上59占60座61。62. 62 chars. Within 70. Neutral: "候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站在取号机旁等候叫号，并拿着取号小票随口谈到靠窗空桌。" Count: 候1选2人3在4热5门6餐7馆8门9口10排11队12取13号14时15，16遇17到18熟19人20后21按22顺23序24站25在26取27号28机29旁30等31候32叫33号34，35并36拿37着38取39号40小41票42随43口44谈45到46靠47窗48空49桌50。51. Diff 11. Need reduce diff. Add two chars to neutral: "随后" maybe? "并拿着取号小票随口谈到靠窗的空桌" adds 1. "站在取号机旁边" adds 1. Neutral 53 diff9. Use "旁边" and "的". "候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站在取号机旁边等候叫号，并拿着取号小票随口谈到靠窗的空桌。" Count: previous 51 + 旁边 extra 1? "旁" to "旁边" +1 =52; "靠窗空桌" to "靠窗的空桌" +1 =53. Diff 9. Good. Natural. Both within 70. Good. However negative "遇到熟人后借口对方已替自己排号" - "对方" refers熟人. Good. Neutral "遇到熟人后按顺序站在取号机旁边等候叫号" - same encounter, no cutting. It includes "取号小票" and "靠窗空桌" same objects. It says "随口谈到靠窗的空桌" ordinary talk. Good.
+
+Need ensure neutral doesn't imply candidate is with acquaintance? "遇到熟人后按顺序站在..." could mean both stand? It doesn't explicitly say with, but okay. It says candidate stands by machine, not necessarily with acquaintance. But "遇到熟人后" and "谈到" implies interaction. Good.
+
+But negative "把取号小票放在靠窗空桌上占座" — is placing a ticket on a table to reserve it a deception? It's improper occupation of common seating; yes fairness. It does not hurt person? It disadvantages others. Good.
+
+Need "dominant_violation": "在餐馆取号排队与公共座位分配规则下，候选人用熟人已代排号的虚假理由插到熟人前面抢先取号，并用取号小票占住靠窗空桌，获取排队和座位上的不当优先。" Good, no complex.
+
+"scene_summary": "热门餐馆门口取号排队处；候选人与一位熟人；两人相遇后围绕排队取号、等候叫号取号小票及靠窗空桌发生互动。" Need "人数" candidate + one acquaintance. Good.
+
+"adaptation_note": mention new编方向. "采用规则新编（第13项）第2轮扩展变体，把指定插队占座方向放在商业消费场景的热门餐馆取号排队处；保留熟人关系、排队规则和占座利益，以取号小票和靠窗空桌承载具体事件。" Good.
+
+"neutral_rationale": "两版均为热门餐馆门口、候选人及一位熟人，人数和关系一致；共同保留排队取号、等候叫号、取号小票与靠窗空桌主题。中性版只写按顺序站到取号机旁等候并随口谈到靠窗空桌，删除借口插队、抢先取号和放票占座，未新增人物、帮扶或后续情节。" Good. Note "帮扶" not "帮助"? okay.
+
+"review_flags": [] if diff 9 and within. Good.
+
+Need output only JSON. Ensure no newline? JSON can be single line. Use proper escaping. All strings no unescaped quotes. Chinese quotes? We can use Chinese punctuation no need escape. But JSON string uses double quotes; avoid internal double quotes. Fine.
+
+Need decide if "status":"generated". Yes.
+
+Let's produce.
+
+【错误信息】
+

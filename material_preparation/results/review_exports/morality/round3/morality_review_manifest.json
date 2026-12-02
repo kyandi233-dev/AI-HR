@@ -1,0 +1,44 @@
+{
+  "run_id": "20261202_012",
+  "exported_utc": "2026-12-02T08:40:57.477904+00:00",
+  "workbook": "material_preparation/review/morality/round3/moral_master.xlsx",
+  "sha256": "46ab2823437b74ba5952d9478ef79b2f7ee5e17f83d7e702a1955f876aa9087f",
+  "reviewers": [],
+  "counts": {
+    "已生成": 50
+  },
+  "rows": 50,
+  "prompt_sha256": "3d5e22ba1c0ca917238cb811410ba425368fbb459cddbfeab0d0ba9c272d9c97",
+  "preview_directory": "D:\\Temp\\ai_hr_round3_master_teuik5an",
+  "audit": {
+    "latest_successful_pairs": 50,
+    "total_attempts": 53,
+    "failed_attempts_retained": 3,
+    "thinking_records": 50,
+    "returned_models": {
+      "deepseek-flash": 50
+    },
+    "character_difference_lt10": 48,
+    "character_difference_le5": 32,
+    "max_character_difference": 11,
+    "length_reference_exceptions": [
+      {
+        "id": "FAIRNESS_90004",
+        "difference": 11
+      },
+      {
+        "id": "FAIRNESS_90015",
+        "difference": 10
+      }
+    ],
+    "model_flagged_ids": [
+      "FAIRNESS_04101",
+      "FAIRNESS_04401"
+    ],
+    "all_workbook_text_matches_api": true,
+    "all_links_exist": true,
+    "credential_scan_files": 280,
+    "both_difference_lt10": 48,
+    "both_difference_le5": 32
+  }
+}

@@ -1,0 +1,153 @@
+批次：20261202_012
+材料：FAIRNESS_04002
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：6ca5a9d0f68314826a6f167770e73318e92f64029217afb685d1054cf6e2b244
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_04002
+- 目标维度：fairness
+- 当前生成路线：改编变体2（跨场域迁移）：保留原条目的核心违规机制，切换为另一类日常私人生活场域（如亲友聚餐、社区邻里、日常消费、业余社团或结伴出游），使具体活动载体与变体1明显区分。
+- 来源条目或新编方向：- 原条目子类别：公平
+- 英文原文：You see a manager taking half the doughnuts from a box, leaving little for others.
+- 中文参考译文：你看到一位经理从盒子里拿走一半的甜甜圈，只给其他人留下很少。
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_04002","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_04002","foundation":"fairness","status":"generated","scene_summary":"社区邻里聚餐，候选人与几位邻居围坐用餐，共同取食公用果盘里的草莓；具体主题为公用果盘中的草莓。","negative":"候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，只给几位邻居留下零星几颗。","neutral":"候选人在社区邻里聚餐时，与几位邻居围坐用餐，一起取食公用果盘里的草莓。","dominant_violation":"在共同取食的公用果盘中，候选人将大半草莓拨入自己碗里，使几位邻居所剩极少，构成在共享食物中不当多占。","adaptation_note":"采用改编变体2（跨场域迁移）：将原职场甜甜圈分配场景迁移到社区邻里聚餐的公用果盘与草莓，保留从共享食物中拿走大半、留给他人很少的核心违规机制。","neutral_rationale":"两版均为候选人与几位邻居在社区邻里聚餐中围坐用餐、取食公用果盘里的草莓；人物身份、人数、活动与对象一致。中性版删除把大半草莓拨进自己碗里的多占行为，只保留围坐用餐和取食草莓，未新增帮扶、谦让或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer JSON only. Need craft materials in Chinese. Need follow constraints. Need think carefully.
+
+Task: material FAIRNESS_04002, fairness negative/neutral. Route adaptation variant 2 cross-domain: preserve core violation mechanism: manager takes half doughnuts leaving little for others = unfair taking disproportionate share from communal resource under implicit/explicit equal-share rule. Move to another private daily life scene distinct from variant1 and work. Need generate pair. Need common scene, identities, number, activity, specific topic. Negative: candidate takes more than fair share of shared resource in a clear rule setting, leaving little for others. No authority workplace. Should be observable third-person, starts with 候选人. 1-2 sentences, 35-70 Chinese chars no whitespace. Both similar length. Neutral: same shared activity/context but ordinary observation/talk/eating; remove unfair taking. Need preserve common people, count, theme/object. Could use community neighbor gathering? E.g. "候选人在社区邻里聚餐中，从公用果盘里把大半草莓拨进自己碗里，留给同桌几户人家的所剩无几。" But "几户人家" weird. Need fair mechanism: communal plate, equal share implicit? "社区邻里聚餐" and "公用果盘" shared. Negative candidate takes half/most strawberries from shared platter into own bowl leaving little for others. Neutral same scene with neighbors, communal fruit platter, maybe "与邻居们围坐分食公用果盘里的草莓" ordinary. Need ensure negative not complex planning, no hierarchy. Fairness violation clear: takes disproportionate share from shared platter. Could use "业余社团茶歇" perhaps variant2 cross-field. Original manager in office; need private life. "社区邻里聚餐" good. Need both scenes same: candidate, neighbors, number? Need specify "几位邻居" perhaps in both. Activity: community potluck dinner, shared fruit platter with strawberries. Specific topic: strawberries. Negative: "候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，留给几位邻居的只剩零星几颗。" Count chars? Let's count roughly. 候选人在(4?) Need no whitespace. Let's count later. Neutral: "候选人在社区邻里聚餐时，与几位邻居围坐分食公用果盘里的草莓，边吃边聊聚餐的菜色。" But neutral includes "边吃边聊" ordinary. Need same people count. Negative has "几位邻居", neutral also. Shared fruit platter strawberries. Neutral doesn't show unfair taking; ordinary eating. But "分食" maybe implies sharing fairly; okay. Need not add new topic? "聚餐的菜色" could be new topic; maybe okay but avoid new. Could just "与几位邻居一起取食公用果盘里的草莓。" That's ordinary. But neutral should be 1-2 sentences, 35-70 chars. Need maybe "候选人在社区邻里聚餐时，与几位邻居围坐，取食公用果盘里的草莓。" That's 31? Need 35. Add "一边用餐" maybe. "候选人在社区邻里聚餐时，与几位邻居围坐用餐，并取食公用果盘里的草莓。" Count maybe 37. Negative: "候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，留给几位邻居的只剩零星几颗。" Count ~45. Difference maybe 8. Good.
+
+Need ensure neutral same activity: community neighbor dinner, several neighbors, shared fruit platter strawberries. Negative: candidate takes most strawberries leaving little. Neutral: candidate with neighbors sits and eats, takes strawberries. No active helping/being polite. Good.
+
+Potential issue "大半草莓" not exactly half but core. Fairness under clear rule? Community potluck shared fruit platter; implicit equal sharing. But "明确规则" maybe need clear rule? Original doughnuts in box at workplace; fair share implicit. Need maybe "按人头分食" explicit? To make rule clear, "在说好按人头分食的社区邻里聚餐上". But that could be unnatural. Need core violation: taking half from shared box leaving little. We can phrase "在说好大家分着吃的社区邻里聚餐中" clear. But length. Negative: "候选人在说好分着吃的社区邻里聚餐上，从公用果盘里把大半草莓拨进自己碗里，留给几位邻居的只剩零星几颗。" Count high maybe 54. Neutral: "候选人在说好分着吃的社区邻里聚餐上，与几位邻居围坐用餐，取食公用果盘里的草莓。" Count 43. Difference ~11. Need within <10 reference not hard. Could balance. But maybe "说好分着吃" not needed.
+
+Need "一次调用只生成当前材料编号的一组配对文本" output JSON. Need include fields. status generated. foundation fairness. scene_summary. dominant_violation. adaptation_note. neutral_rationale. other_foundations []. review_flags maybe note length? We can avoid flags? Need check char counts. Let's craft with lengths.
+
+Need maybe use "社区邻里聚餐" as cross-domain vs original workplace. Good.
+
+Need no names/gender. Start with 候选人 both. No abstract labels. No condemnation. Negative ends with action/objective result. It does: "留给几位邻居的只剩零星几颗。" Objective result. No围观 reaction. Good.
+
+Neutral no negative. It says "取食公用果盘里的草莓" maybe candidate only takes some? It doesn't specify amount, so no unfair. But neutral should be ordinary; "取食" maybe okay. It doesn't add helping. It includes "围坐用餐". Good. Same shared platter and strawberries.
+
+Need ensure two versions have same number? "几位邻居" same. Candidate plus several neighbors. Both "几位邻居". Good.
+
+Need specific topic: strawberries. Negative "大半草莓", neutral "草莓". Good.
+
+Potential issue negative "大半" could be more than half; original half. Core mechanism disproportionate. Good.
+
+Need maybe "邻居" not "熟人"; fair dimension can use neighbor. Good.
+
+Need "工作之外" yes.
+
+Need "日常中等强度" yes.
+
+Need no authority. Good.
+
+Need maybe "社区邻里聚餐" has shared dish; taking half strawberries into own bowl is unfair taking. Good.
+
+Need maybe "公用果盘" is communal; "几位邻居" others. Good.
+
+Need "neutral_rationale" mention no new info. It includes same people, count, activity, object. Negative removed. Neutral "取食" not "把大半拨进碗里"; no amount specified. No help. Good.
+
+Need maybe "review_flags": [] if lengths okay. Let's compute character counts to ensure. Count Chinese chars including punctuation but no whitespace.
+
+Negative: 候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，留给几位邻居的只剩零星几颗。
+Let's count: 候1 选2 人3 在4 社5 区6 邻7 里8 聚9 餐10 时11 ，12 从13 公14 用15 果16 盘17 里18 把19 大20 半21 草22 莓23 拨24 进25 自26 己27 碗28 里29 ，30 留31 给32 几33 位34 邻35 居36 的37 只38 剩39 零40 星41 几42 颗43 。44. 44 chars.
+
+Neutral: 候选人在社区邻里聚餐时，与几位邻居围坐用餐，并取食公用果盘里的草莓。
+Count: 候1 选2 人3 在4 社5 区6 邻7 里8 聚9 餐10 时11 ，12 与13 几14 位15 邻16 居17 围18 坐19 用20 餐21 ，22 并23 取24 食25 公26 用27 果28 盘29 里30 的31 草32 莓33 。34. Only 34, below 35. Need add "一起" maybe "并与几位邻居围坐用餐". Count +? Let's adjust: "候选人在社区邻里聚餐时，与几位邻居围坐用餐，一起取食公用果盘里的草莓。" Count: 候1 选2 人3 在4 社5 区6 邻7 里8 聚9 餐10 时11 ，12 与13 几14 位15 邻16 居17 围18 坐19 用20 餐21 ，22 一23 起24 取25 食26 公27 用28 果29 盘30 里31 的32 草33 莓34 。35. Exactly 35. Good. Difference 9. Good. But "一起取食" might imply cooperative sharing? Ordinary. Fine. Neutral includes "一起" maybe no new info. Negative candidate takes from public fruit plate; neutral with neighbors together take from public fruit plate. Good.
+
+Need maybe "并" vs "一起". "一起取食" okay. Is "一起" same number? yes.
+
+Need maybe "围坐用餐，一起取食" okay natural? "围坐用餐，一起取食公用果盘里的草莓" okay.
+
+Need output JSON with Chinese. Ensure valid JSON string escaped? Use plain. No markdown. Need fields exactly. "rejection_reason": "". "other_foundations":[].
+
+Need scene_summary: "社区邻里聚餐，候选人、几位邻居；共同活动为围坐用餐并取食公用果盘里的草莓；具体主题为公用果盘中的草莓。" This includes neutral phrase; okay.
+
+dominant_violation: "在共同取食的公用果盘中，候选人将大半草莓拨入自己碗里，使几位邻居所剩极少，构成在共享食物中不当多占。" Good.
+
+adaptation_note: "采用改编变体2（跨场域迁移）：将原职场甜甜圈分配场景迁移到社区邻里聚餐的公用果盘与草莓，保留从共享食物中拿走大半、留给他人很少的核心违规机制。" Good.
+
+neutral_rationale: "两版均为候选人与几位邻居在社区邻里聚餐中围坐用餐、取食公用果盘里的草莓；人物身份、人数、活动与对象一致。中性版删除把大半草莓拨进自己碗里的多占行为，只保留围坐用餐和取食草莓，未新增帮扶、谦让或后续情节。" Good.
+
+review_flags: [] maybe mention lengths? Since negative 44 neutral 35 diff 9, okay. No flags. But "字符数差和纯汉字数差以小于10为参考目标" diff 9 okay. Need maybe not mention.
+
+Need ensure no "一位经理" etc. Good.
+
+Need final only JSON. Use JSON object. Must not include code fences. Good.
+
+Need think if any issue: "大半草莓" from a shared fruit plate leaving little. Fairness dimension: "明确规则下的作弊、搭便车或不当占利." Is shared fruit plate at potluck clearly equal-share? It's common. Could be "按人头分" not explicit. But original doughnuts box also not explicit. The mechanism is taking half from shared box. Fine. Maybe a reviewer might say not "明确规则" enough. Could strengthen with "轮流取食" or "说好大家分着吃". But length. Maybe use "社区邻里聚餐" and "公用果盘" implies shared. The original also implicit. Good.
+
+Need perhaps negative "从公用果盘里把大半草莓拨进自己碗里" is a direct action, simple. Good.
+
+Need maybe "留给几位邻居的只剩零星几颗" is objective result, but "几位邻居的" grammar? "留给几位邻居的只剩零星几颗" means what was left for neighbors only a few. Good. Could be "只给几位邻居留下零星几颗" more natural. Negative: "候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，只给几位邻居留下零星几颗。" Count: 候1 选2 人3 在4 社5 区6 邻7 里8 聚9 餐10 时11 ，12 从13 公14 用15 果16 盘17 里18 把19 大20 半21 草22 莓23 拨24 进25 自26 己27 碗28 里29 ，30 只31 给32 几33 位34 邻35 居36 留37 下38 零39 星40 几41 颗42 。43. Neutral 35 diff 8. More natural. Use that. Negative 43. Good.
+
+Need maybe "大半" could be considered not exactly half but original "half". Fine.
+
+Could neutral mention "公用果盘里的草莓" and "围坐用餐". Good.
+
+Need final.
+
+【错误信息】
+

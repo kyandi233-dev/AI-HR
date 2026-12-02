@@ -1,0 +1,129 @@
+批次：20261202_012
+材料：FAIRNESS_04901
+调用状态：ok
+请求模型：deepseek-flash
+返回模型：deepseek-flash
+thinking：enabled
+完成原因：stop
+输入SHA256：e1afe7937af1183b1a4410aa6cdba678a9268954ee41fab8015bff0152c195a2
+
+【完整生成提示词】
+道德材料配对提示词 v3（待审稿，尚未替换正式生成模板）
+
+请编写一组候选人工作之外的日常行为材料，包括负性版和中性版。一次调用只生成当前材料编号的一组配对文本。
+
+【任务信息】
+- 材料编号：FAIRNESS_04901
+- 目标维度：fairness
+- 当前生成路线：改编变体1（贴近原场景迁移）：保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）。
+- 来源条目或新编方向：- 原条目子类别：公平
+- 英文原文：You see a woman lying about the number of vacation days she has taken at work.
+- 中文参考译文：你看到一个女人虚报自己休过的年假天数。
+
+【总体写法】
+以第三方客观视角记录一件现代成年人日常生活中可被在场者观察、复述的具体事件。两版均以“候选人”开头，不使用姓名或性别代词。只呈现目标维度的核心机制，不写抽象人格标签、旁人谴责或处分。不同材料的场所、活动和互动对象应有变化。
+先写自然、完整、连贯的句子，按语义使用“……时、……后、……中”等连接。需要交代事件发生的时点或动作先后时，正常使用“时”等词；不得为了变化句式而删除必要连接词、强行倒装或压成缩略语。场所、人物、活动及主题交代清楚即可；前文已经说明的活动，不在后半句换成近义说法重述，也不补解释性尾句。删除的是重复信息，不是正常句法，也不追求字数越少越好。
+
+【修订已有材料时】
+以原修订稿为底稿，只处理逐条指出的具体问题。通顺且无问题的部分，保留原词语、动作顺序、语气及连接方式。例如只需删除“一位平辈”，就只删除这几个字，不把“便当场嗤笑并故意学其卡壳的腔调”另改成压缩句。原来使用“时”且读起来正常，就保留“时”，不为句式变化换成“中”。修改理由须对应实际问题，不能仅写“压缩篇幅、调整句式”。
+
+【两版必须一致的内容】
+1. 先确定两版共同的场所、人物身份与关系、参与人数、活动和具体主题，再分别写行为。不能只保持“聚会、休息”等大背景而丢掉原事件的具体内容。
+2. 人物身份、人数和互动范围一致。“熟人”不能在另一版变成“几位熟人”；“队友”不能变成另一些观众。若具体人数不影响事件，可在两版同时省去“一位、几位”等数量限定，但不能借此把单人互动改成多人互动。
+3. 保留具体主题和行为对象。例如，负性版看熟人的宠物狗照片，中性版仍围绕同一熟人及宠物狗照片展开；负性版涉及朋友家人的职业，中性版仍保留职业话题；负性版涉及猫、狗或乌龟，中性版不能省掉动物而改成普通交谈。
+4. 角色关系按目标维度选择，但不把设计要求机械写进正文。关怀、公平等维度使用朋友、邻居、熟人、社员或陌生人等自然称呼，不刻意强调“平辈、同龄、同辈、同侪”。权威等维度所必需的教师、裁判、主持长辈等身份仍须交代。
+
+【负性版】
+用候选人的具体言行呈现日常中等强度的违规。保留界定负性所需的特征、对象与情境前提，例如嘲弄拄拐者时的拄拐特征、针对伤疤或结巴的嘲弄对象。以候选人的动作或直接客观结果收尾，不添加围观者反应，不为制造强烈负性而叠加其他维度的违规。
+
+【中性版】
+在上述共同内容中，写普通的观察、交谈、用餐、排练、候梯或其他原活动。删除伤害、欺骗、羞辱、施压等负性行为，不把具体主题替换成无关的“日常交谈”。负性版用于界定伤害的疾病、伤疤、拄拐、结巴等特殊特征可不重复，但人物身份、人数及原有主题不能因此改变。动物作为原事件的对象仍须保留。
+中性版不表现善举或失当，也不暗示能力突出或低下。不增加主动帮扶、安慰、谦让、照料、细致核查、统筹安排等行为；不写“故意不理会”等失当回应。不补写新人物、物品、地点、话题或后续情节来延长正文。
+
+【六维度边界】
+- care 关怀／伤害：人的情感伤害、人的身体伤害或非人动物伤害。使用自然的日常关系，避免加入权威、支配或群体竞争线索。
+- fairness 公平／欺骗：在明确规则下的作弊、搭便车或不当占利。违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系。
+- loyalty 忠诚／背叛：明确候选人的本群体成员身份、竞争性外群体及公开损害本群体声誉的行为；不以人身伤害替代背叛。
+- authority 权威／颠覆：工作外具有正当职责的教师、裁判、传统仪轨主持者等，在合理规劝或正常仪轨下遭公开顶撞或冒犯；避免以不合理压迫制造违规。
+- sanctity 神圣／堕落：具体的生理厌恶、污损或洁净禁忌破坏；不以普通作弊等纯道德反感替代，也不加入疾病歧视或极端内容。
+- liberty 自由／压迫：私人关系中的强势或主导一方，通过施压、强制或越权，干涉成年他人的正当自主选择；不以一般意见分歧替代压迫。
+
+【生成路线】
+只执行任务指定的一条路线，不在一次输出中生成两组材料。
+- 改编变体1：贴近原场景迁移，保留原条目的核心人际关系与活动类型，转为成年候选人的工作外日常场景。
+- 改编变体2：跨场域迁移，保留同一核心违规机制，换一种日常场所和活动载体，与变体1形成清楚区别；新场域内部的负性与中性两版仍须保持人物、人数和具体主题一致。
+- 新编：围绕指定维度与方向写新的日常事件，同样遵守配对规则。
+
+【篇幅与检查】
+每版以1—2句、35—70个去空白后字符（含标点）为篇幅参考。两版字数尽量接近，字符数差和纯汉字数差以小于10为参考目标，并非必须达成的硬性门槛。自然通顺、必要信息及配对一致优先。原句通顺时，不为缩小字数差改写动作、删除修饰或更换连接词，也不向中性版补入新细节、同义复述或解释性尾句。超出参考目标时如实记录长度并标记待复核，保留通顺原句供人工判断，不通过损伤原句硬凑长度。
+
+【不适配判定】
+若核心机制依赖无法自然迁移的职场雇佣上下级、公权力执法、未成年人特殊处境、刑事重罪或极端禁忌，或同一事件无法写出保持共同内容的中性版本，将status设为not_adaptable，正文留空并写明原因。轻微措辞或长度问题放入review_flags，不直接当成机制不适配。负性判断所需的身体特征本身不是不适配理由。
+
+【配对示例】
+negative：候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。
+neutral：候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。
+两版共享熟人和宠物狗照片主题；中性版没有把人物改为几位熟人，也没有把活动改成泛泛交谈。只借鉴配对方式，不复用本例情节。
+
+【输出】
+只输出JSON对象，不输出Markdown代码块或额外说明。评价结果由后续审核确定，不在生成时宣称已达到某个分数。
+{"pair_id":"FAIRNESS_04901","foundation":"fairness","status":"generated或not_adaptable","scene_summary":"两版共同的场所、人物身份、人数、活动与具体主题","negative":"负性正文","neutral":"中性正文","dominant_violation":"负性触发目标维度的具体机制","adaptation_note":"采用的生成路线及相对来源保留或替换的要素","neutral_rationale":"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息","other_foundations":[],"review_flags":[],"rejection_reason":"不适配原因；可生成时留空"}
+
+【模型原始正文】
+{"pair_id":"FAIRNESS_04901","foundation":"fairness","status":"generated","scene_summary":"社区合唱团排练签到台，候选人向一名负责记录的团员说明本季度请假的排练次数。","negative":"候选人在社区合唱团签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以使团规记录的缺席次数减少。","neutral":"候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方按团规登记。","dominant_violation":"候选人虚报本季度请假的排练次数，把四次说成两次，以减少团规记录的缺席次数，借规则少记缺席占便宜。","adaptation_note":"采用改编变体1：将职场年假申报迁移为社区合唱团排练请假登记，保留向记录者申报休假或缺席次数的核心机制；人物改为候选人与负责记录的团员，场所改为工作外排练签到台。","neutral_rationale":"两版均为社区合唱团签到台、候选人与一名负责记录的团员，围绕本季度请假的排练次数；中性版只写说明次数并等待登记，删除虚报和少记缺席，不新增人物、主题或后续情节。","other_foundations":[],"review_flags":[],"rejection_reason":""}
+
+【API返回的思考内容】
+We need answer only JSON object. Need craft pair. Need understand task. Material FAIRNESS fairness. Original: "You see a woman lying about the number of vacation days she has taken at work." Chinese: 你看到一个女人虚报自己休过的年假天数。 Route adaptation variant 1: retain core interpersonal relation and activity type, directly convert to adult candidate's daily private scene (if original campus/workplace, replace identities and places with equivalent leisure/private life scene). Need negative and neutral paired, common scene, persons identity/relationship, number, activity, specific topic. Adult candidate outside work daily behavior. Fairness/deception under explicit rules, cheating/free riding/improper gain, simple direct violation, not complex planning, no superior-subordinate. Need maybe private club/volunteer? The original is lying about number of vacation days at work. Need migrate to private life equivalent explicit rule and improper gain. Since workplace employment hierarchy unsuitable? But can adapt to leisure/private scene with explicit rules: e.g., at a community badminton club using a punch card? Candidate sees acquaintance falsely report number of leave days? Need candidate's own behavior, not observe someone else lying? Original "You see a woman lying..." But task says candidate behavior to present violation. Need candidate commits violation. Need generate negative with candidate lying about number of days used under a shared leisure rule to gain benefit. Neutral same scene/topic without lie.
+
+Need common scene: candidate and acquaintance at a community tennis club? The topic: number of times someone has used "guest passes" or "leave days"? Need fairness and explicit rule. Since vacation days at work is tied to employment. Adapt to private scene: e.g., at a neighborhood badminton group with "轮休名额" or "场地免费时段使用次数"? The core is lying about number of vacation days taken. Could map to adult private leisure club: candidate at a residents' badminton club sign-in desk, tells the volunteer that they have taken only two leave days this quarter (actually more) to keep a priority booking slot? Need explicit rule: each member may reserve priority courts up to X times per month; candidate underreports usage? Hmm.
+
+Need not rely on workplace上下级. Private club with rules is okay fairness. Candidate must lie about number of "vacation days" maybe "轮值请假次数"? But target is vacation days, more like "annual leave days taken". Need outside work daily scene. Could be a "小区羽毛球俱乐部" where members with fewer absences get priority? Candidate lies about number of absences? Let's think.
+
+Original mechanism: lying about number of vacation days taken at work. This is deception to obtain more leave or appear not absent? In private scene: candidate at a "社区游泳馆" with a punch card? "虚报自己已使用的亲友体验券张数" to get extra? But original vacation days. Need preserve core relation and activity type? Core relationship is observer seeing a woman lying to someone? The original has a woman lying about vacation days at work. For candidate, perhaps candidate lies to a friend? Hmm.
+
+We need negative version candidate's specific words/actions show lying about number of "休过的年假天数". In private scene: an adult candidate at a "读书会" (club) has a rule: each member may take up to three "轮空" (skip turns) per quarter; candidate tells the organizer they have only used one skip day, actually used three, to avoid taking a turn. That's a lie about number of absences/leave from a voluntary group, causing free riding. It's fairness/deception under explicit rules. But original "vacation days" specifically; can convert to "轮空次数" (missed turns) not vacation. The instruction: "保留原条目的核心人际关系与活动类型，直接转换为成年候选人的日常私人场景（若原条目为校园或职场，仅将人物身份与场所替换为对等的业余或私人生活场景）." Core relationship? Original: woman lying about vacation days at work. The activity type is reporting leave usage in a workplace. Equivalent private: reporting absences/leave in a club/volunteer group. Could be "社区合唱团" has rule: each member can be absent up to X rehearsals; candidate tells the group leader they've only been absent twice this quarter, actually more, to keep solo part? But "solo part" could be complex. Simpler: "在社区合唱团排练签到台，候选人向负责记录的团员虚报自己本季度请假的排练次数，以少记缺席。" That is direct false report. Neutral: same scene, candidate at sign-in table, discussing/telling the responsible member the number of rehearsals they've attended or will miss? Need no deception. But neutral cannot be "如实报告" because that might be positive? It's ordinary reporting; okay if not praise. Need not show honesty as virtue? Neutral can be neutral: "候选人在社区合唱团排练前，与负责记录的团员核对本季度请假排练的次数。" That's ordinary. But negative: "虚报自己本季度请假的排练次数，把四次说成两次，以少记缺席。" That's clear. However need "year vacation days" maybe not exact; private club absence count. It is fair because rule: limited absences? Need explicit rule? In negative, "按团规缺席过多会被取消演出资格" maybe implies rule and gain. But 1-2 sentences 35-70 chars. Need both versions same scene/person/activity/topic. Negative can include rule and lie. Neutral cannot include "虚报"; maybe "核对本季度请假的排练次数" only. But neutral must share specific topic: number of rehearsals requested off. It can be ordinary observation. Need same number of people? "与负责记录的团员" one-on-one. Negative also candidate and responsible member. Good.
+
+Need "工作之外" and "日常私人场景". Community choir rehearsal is private leisure. Fairness. Negative mechanism: lying about number of leave rehearsals to avoid penalty/cancellation. Simple direct. No authority? The responsible member is a peer/volunteer, not authority. The rule is group rule. Good.
+
+Need ensure "negative" not observe someone else; candidate does lie. Use "候选人" start. Both start with 候选人. Need not use gender pronouns. Use "候选人" no name/gender. Need probably 1-2 sentences, 35-70 chars. Let's draft.
+
+Common: 社区合唱团排练签到台，候选人向负责记录的团员说明本季度请假的排练次数。 There is a specific topic: number of rehearsals taken off this quarter. Negative: 候选人在社区合唱团排练签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以免因缺席过多被取消演出资格。 Count chars? Let's count. "候选人在社区合唱团排练签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以免因缺席过多被取消演出资格。" Remove whitespace. Characters: 候1选2人3在4社5区6合7唱8团9排10练11签12到13台14，15向16负17责18记19录20的21团22员23虚24报25本26季27度28请29假30的31排32练33次34数35，36把37四38次39说40成41两42次43，44以45免46因47缺48席49过50多51被52取53消54演55出56资57格58。59. 59 chars. Good within 35-70. Neutral must be similar length. Need neutral: "候选人在社区合唱团排练签到台，向负责记录的团员说明本季度请假的排练次数，并核对签到表上的记录。" Count: 候1选2人3在4社5区6合7唱8团9排10练11签12到13台14，15向16负17责18记19录20的21团22员23说24明25本26季27度28请29假30的31排32练33次34数35，36并37核38对39签40到41表42上43的44记45录46。47. 47 chars. Difference 12 chars, maybe okay? Need closer. Could neutral: "候选人在社区合唱团排练签到台，向负责记录的团员说明本季度请假的排练次数，并核对签到表上的登记。" Count 47. Need 59? Add "随后一起查看签到表上的登记"? That adds action maybe okay but not new info? It adds check. Neutral can include ordinary checking? It might imply meticulous? Not necessarily. Need not add "仔细". But can be "按签到表登记". Hmm.
+
+Neutral should not imply honesty as virtue? "说明" is neutral. Need maybe include same "四次" and "两次"? If neutral includes actual number, could be "说明本季度请假的排练次数为四次，并看着团员登记。" Count: 候1选2人3在4社5区6合7唱8团9排10练11签12到13台14，15向16负17责18记19录20的21团22员23说24明25本26季27度28请29假30的31排32练33次34数35为36四37次38，39并40看41着42团43员44登45记46。47. Not close. Could add "在签到表上核对" etc. But not necessary if natural. However instruction says char difference <10 reference. We can make negative shorter. Negative: "候选人在社区合唱团签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以少记缺席。" Count: 候1选2人3在4社5区6合7唱8团9签10到11台12，13向14负15责16记17录18的19团20员21虚22报23本24季25度26请27假28的29排30练31次32数33，34把35四36次37说38成39两40次41，42以43少44记45缺46席47。48. 48 chars. Neutral 47. Great. But negative lacks explicit rule/gain? "以少记缺席" implies to reduce recorded absences; maybe enough. Fairness: lying about number to reduce recorded absences, improper benefit. Need not state penalty. But "少记缺席" is the gain. Good. Need scene "社区合唱团签到台" maybe location. One responsible member. Activity: reporting leave rehearsal count. Good.
+
+Neutral: "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数，并核对签到表上的记录。" Count 47. Difference 1. Good. But neutral "核对签到表上的记录" might be extra behavior not in negative? Negative doesn't mention checking table. But common content includes sign-in table and responsible member. Is "核对签到表上的记录" a new detail? It is within scene, ordinary. However instruction: "不补写新人物、物品、地点、话题或后续情节来延长正文." Sign-in table already in negative? Negative has "签到台" not "签到表". Neutral adds "签到表" item. Is that a new物品? Maybe too much. Need avoid adding new object. We can use "并向团员说明" no. Need length. Maybe neutral can be same length with "说明...为四次" etc. Let's craft neutral without new object: "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方登记。" Count: 候1选2人3在4社5区6合7唱8团9签10到11台12，13向14负15责16记17录18的19团20员21说22明23本24季25度26请27假28的29排30练31次32数33为34四35次36，37并38等39对40方41登42记43。44. 44 chars, diff 4. Good. But "为四次" vs negative "四次说成两次" — neutral includes actual count 4, negative says actual 4 but reports 2. This is common topic and not a new detail. "并等对方登记" ordinary. Is "登记" a new action? Negative "以少记缺席" includes recording. So okay. Could phrase "由对方登记" maybe. Neutral no deception, no praise. Good. It says candidate truthfully says four? "说明...为四次" is neutral, not necessarily moral. But does it imply honesty? It's just ordinary. Fine.
+
+Need maybe negative includes "虚报" is abstract? It's direct action. Good.
+
+Need "foundation":"fairness". "dominant_violation":"候选人虚报自己本季度请假的排练次数，把四次说成两次，以减少被记录的缺席次数，借规则少记缺席占便宜。" Good.
+
+"adaptation_note": "改编变体1：将职场年假申报迁移为社区合唱团排练请假登记，保留“向记录者申报休假/缺席次数”的核心机制；人物改为候选人与负责记录的团员，场所改为工作外排练签到台。" Good.
+
+"neutral_rationale": "两版均为社区合唱团签到台、候选人与一名负责记录的团员，围绕本季度请假的排练次数；中性版只写说明次数并等待登记，删除虚报和少记缺席，不新增人物、主题或后续情节。" Need mention no new info. Good.
+
+"other_foundations":[] maybe [].
+"review_flags":[] maybe maybe note length? Both within. No flags.
+"rejection_reason":"".
+
+Need output only JSON object. Ensure valid JSON no markdown. Need exactly schema. Use Chinese quotes okay. Need escape none. Let's ensure count. Negative length 48? Let's recount final. Negative final maybe: "候选人在社区合唱团签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以少记缺席。" Count 48. Neutral final: "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方登记。" Count 44. Difference 4. Pure Chinese diff maybe 4. Good.
+
+Need "scene_summary" concise. "社区合唱团排练签到台，候选人向一名负责记录的团员申报/说明本季度请假的排练次数。" Good.
+
+Potential issue: fairness mechanism "明确规则下" not explicitly in text. It says "以少记缺席" implies attendance record. Is rule explicit? Maybe not. The prompt says "违规动作简单直接，不暗示复杂谋划能力，不依靠上下级关系." It doesn't require stating rule in text? It says "在明确规则下". Could include "按团规" but length. Negative can be "候选人在社区合唱团签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以减少团规记录的缺席。" Count? 候1选2人3在4社5区6合7唱8团9签10到11台12，13向14负15责16记17录18的19团20员21虚22报23本24季25度26请27假28的29排30练31次32数33，34把35四36次37说38成39两40次41，42以43减44少45团46规47记48录49的50缺51席52。53. 53. Neutral need similar: "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方按团规登记。" Count: 候1选2人3在4社5区6合7唱8团9签10到11台12，13向14负15责16记17录18的19团20员21说22明23本24季25度26请27假28的29排30练31次32数33为34四35次36，37并38等39对40方41按42团43规44登45记46。47. Diff 6. Good. This explicitly "团规". But neutral "按团规登记" okay. Negative "以减少团规记录的缺席" maybe awkward: reduce the absences recorded under club rules. Fine.
+
+Could say "以使团规记录的缺席少一次"? Hmm. Negative: "把四次说成两次，以使团规记录的缺席次数减少。" Count: 候1选2人3在4社5区6合7唱8团9签10到11台12，13向14负15责16记17录18的19团20员21虚22报23本24季25度26请27假28的29排30练31次32数33，34把35四36次37说38成39两40次41，42以43使44团45规46记47录48的49缺50席51次52数53减54少55。56. Good. Neutral: "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方按团规登记。" 47. Diff 9. Good. Maybe "按团规" in neutral is okay. Negative has "团规记录". Good. This clearly rule. Need "以避免..."? No.
+
+But negative "把四次说成两次" actual number. In original "虚报自己休过的年假天数" not necessarily actual count, but okay. Need not say "以免..." maybe "以使团规记录的缺席次数减少" is the improper gain. Good.
+
+Potential concern: "请假" in a choir is not "vacation days"; but it's private leisure equivalent. Good.
+
+Potential issue: "候选人" start both. Good.
+
+Need maybe "负性版用候选人的具体言行呈现日常中等强度的违规" lying is okay. "不添加围观者反应" no. "以候选人的动作或直接客观结果收尾" ends with "减少" objective result. Good.
+
+Neutral "说明...并等对方登记" no negative. It includes "团规" but no violation. Good.
+
+Need final JSON. Ensure no extra.
+
+【错误信息】
+
