@@ -1,0 +1,29 @@
+{
+  "purpose": "organize_snapshot_locations_only",
+  "backup_zip": "D:\\Temp\\exp2_material_layout_rsj_ywrl\\before.zip",
+  "mapping": {
+    "materials/care_20261202": "materials/care_pilot001_20261202",
+    "materials/care_versions_20261202": "archive/unused_care_plan/materials",
+    "config/care_versions_morality.json": "archive/unused_care_plan/care_morality.json",
+    "config/care_versions_relevance.json": "archive/unused_care_plan/care_relevance.json"
+  },
+  "verified_identities": {
+    "care_20261202": {
+      "version": "care_20261202",
+      "experiment": "exp_2_material_evaluation",
+      "sha256": "315901005f3d9315bf4fb7ed35817290ffb089453a032d6a7df6d82656ff75df"
+    },
+    "care_pilot002_20261202": {
+      "version": "care_pilot002_20261202",
+      "experiment": "exp_2_material_evaluation",
+      "sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+    },
+    "care_versions_20261202": {
+      "version": "care_versions_20261202",
+      "experiment": "exp_2_material_evaluation",
+      "sha256": "11837ee1f29c7c77fc9d41f806ca533434c066082f5be512310cce488d3325ee"
+    }
+  },
+  "all_snapshot_bytes_preserved": true,
+  "api_calls": 0
+}

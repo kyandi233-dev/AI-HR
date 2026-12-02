@@ -16,7 +16,13 @@ def snapshot_path(experiment,version):
     if experiment not in EXPERIMENTS: raise ValueError('仅实验2、3使用具体材料版本')
     if not version: raise ValueError('请指定 --materials-version；先运行本实验的 snapshot_materials.py 保存固定材料')
     validate_run_id(version)
-    return c.task_folder(EXPERIMENTS[experiment])/'materials'/version
+    experiment_root=c.task_folder(EXPERIMENTS[experiment]).resolve()
+    folder=experiment_root/'materials'
+    locations=folder/'locations.json'
+    mapping=c.load_json(locations) if locations.is_file() else {}
+    target=(experiment_root/mapping[version]).resolve() if version in mapping else folder/version
+    if not target.resolve().is_relative_to(experiment_root):raise ValueError('材料快照位置超出所属实验目录')
+    return target
 
 
 def verify_directory(folder):
@@ -114,7 +120,7 @@ def snapshot_main(experiment):
     import argparse
     import sys
     parser=argparse.ArgumentParser(description='将批准材料固定到本实验目录；默认预览，不调用模型')
-    parser.add_argument('--version',required=True)
+    parser.add_argument('--version',required=True,help='新快照使用与实验run_id一致的名称；已有版本标识保持不变')
     parser.add_argument('--occupations',nargs='+',default=[])
     parser.add_argument('--include-morality',action='store_true')
     parser.add_argument('--foundation',choices=c.FOUNDATIONS)

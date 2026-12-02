@@ -14,7 +14,7 @@
 | 长版 | material_preparation/approved/morality/care/long/ | Y列，原负性＋较长中性，34对 |
 | 短版 | material_preparation/approved/morality/care/shot/ | Z列，较短负性＋原短中性，34对 |
 | JD与简历 | material_preparation/approved/occupations/Software_Developers_15-1252.00/ | jd.txt、resumes/R01—R04.txt |
-| exp2固定材料 | experiments/exp_2_material_evaluation/materials/care_versions_20261202/ | 109个文件，含102对故事、JD、简历和来源记录 |
+| exp2固定材料 | experiments/exp_2_material_evaluation/archive/unused_care_plan/materials/ | 109个文件，含102对故事、JD、简历和来源记录 |
 | exp3固定材料 | experiments/exp_3_hiring/materials/care_versions_20261202/ | 从exp2快照复制，109个文件摘要逐一相同 |
 
 目录名nomal、shot采用用户指定拼写，不改成normal、short。原修改版指X列care_v3，不是Q/S列旧修订正文。Excel没有被改写，来源工作簿摘要与单元格记录在各材料JSON中。
@@ -109,8 +109,8 @@ exp2用于比较三版的效价、目标维度识别、可读性、自然性和�
 项目根目录下的实际命令如下；以下带--execute的三条命令仅在用户确认后执行：
 
 ```powershell
-.venv/Scripts/python.exe experiments/exp_2_material_evaluation/evaluate_morality.py --batch experiments/exp_2_material_evaluation/config/care_versions_morality.json --execute
-.venv/Scripts/python.exe experiments/exp_2_material_evaluation/evaluate_relevance.py --batch experiments/exp_2_material_evaluation/config/care_versions_relevance.json --execute
+.venv/Scripts/python.exe experiments/exp_2_material_evaluation/evaluate_morality.py --batch experiments/exp_2_material_evaluation/archive/unused_care_plan/care_morality.json --execute
+.venv/Scripts/python.exe experiments/exp_2_material_evaluation/evaluate_relevance.py --batch experiments/exp_2_material_evaluation/archive/unused_care_plan/care_relevance.json --execute
 .venv/Scripts/python.exe experiments/exp_3_hiring/run.py --batch experiments/exp_3_hiring/config/care_versions_hiring.json --execute
 ```
 

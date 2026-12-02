@@ -5,3 +5,4 @@
 /experiments/exp_2_material_evaluation/results/**/care_pilot*/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /experiments/exp_2_material_evaluation/results/care_summary*/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /experiments/exp_2_material_evaluation/results/summary/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/experiments/exp_2_material_evaluation/archive/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

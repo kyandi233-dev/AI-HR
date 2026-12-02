@@ -21,7 +21,7 @@
 
 请求和返回模型均为deepseek-flash；thinking=disabled，temperature=1.0，max_tokens=1600，并发1、超时120秒。每次一条独立user消息，JSON模式，无历史对话。所有响应均为stop并通过字段校验。
 
-固定材料位于`experiments/exp_2_material_evaluation/materials/care_20261202/`，共16个文件（9份三版本JSON、职业材料及来源记录）。只向模型传入指定正文及岗位相关性任务所需JD；版本、原条目和旧评价均不写入prompt。
+文件夹已统一为批次名，原版本标识care_20261202经位置映射保持有效。固定材料位于`experiments/exp_2_material_evaluation/materials/care_pilot001_20261202/`，共16个文件（9份三版本JSON、职业材料及来源记录）。只向模型传入指定正文及岗位相关性任务所需JD；版本、原条目和旧评价均不写入prompt。
 
 提示词仍分别使用[moral_check.txt](../../../experiments/exp_2_material_evaluation/prompts/moral_check.txt)、[moral_relevance.txt](../../../experiments/exp_2_material_evaluation/prompts/moral_relevance.txt)。本次未合并两项测量。
 
