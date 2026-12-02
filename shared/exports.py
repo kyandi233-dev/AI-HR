@@ -82,6 +82,6 @@ def export_results(task_filter=None):
     for kind,rows in by_kind.items():
         name=NAMES[kind]
         # All occupations and batches of this task, never unrelated tasks.
-        target=(results_root(kind)/'summary'/('morality.csv' if kind=='moral-check' else 'relevance.csv')
+        target=(results_root(kind)/'summary/data'/('morality.csv' if kind=='moral-check' else 'relevance.csv')
                 if kind in ('moral-check','moral-relevance') else results_root(kind)/(name+'_all_results.csv'))
         write_csv(target,rows,kind)
