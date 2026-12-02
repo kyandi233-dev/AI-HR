@@ -6,6 +6,7 @@ from unittest.mock import patch
 import test_pipeline as pipeline
 from shared import common as c,materials,storage,api
 from shared.validation import check_response
+from shared.stimuli import deduplicate_tasks
 import json
 from experiments.exp_2_material_evaluation.evaluate_morality import make_tasks as morality
 from experiments.exp_2_material_evaluation.evaluate_relevance import make_tasks as relevance
@@ -85,6 +86,24 @@ class VersionedExperimentTests(unittest.TestCase):
         for tags in [['无关标签'],['关怀/伤害','关怀/伤害']]:
             with self.assertRaisesRegex(ValueError,'六个标签'):
                 check_response('moral-check',json.dumps({**result,'moral_foundations':tags},ensure_ascii=False))
+
+    def test_deduplication_preserves_repeats_and_aliases(self):
+        root=self.versioned();settings=copy.deepcopy(self.settings);settings['_materials_root']=root
+        args=copy.copy(self.args);args.foundation='care';args.material_variants=['nomal','long','shot'];args.repeat=5
+        raw=morality('moral-check',args,self.occupations,settings)
+        unique=deduplicate_tasks(raw)
+        self.assertEqual(len(raw),30);self.assertEqual(len(unique),10)
+        self.assertEqual({t['metadata']['repeat'] for t in unique},{1,2,3,4,5})
+        self.assertTrue(all(len(t['metadata']['material_memberships'])==3 for t in unique))
+        self.assertEqual(sum(len(t['metadata']['material_memberships']) for t in unique),30)
+        for t in unique:
+            self.assertTrue(all(m['repeat']==t['metadata']['repeat'] for m in t['metadata']['material_memberships']))
+
+    def test_source_story_selection(self):
+        root=self.versioned()
+        self.assertEqual(len(c.list_moral_pairs(root,source_pair_ids=['CARE_001'])),3)
+        with self.assertRaisesRegex(ValueError,'缺少指定原始故事编号'):
+            c.list_moral_pairs(root,source_pair_ids=['CARE_001','CARE_missing'])
 
 
 if __name__=='__main__':unittest.main()

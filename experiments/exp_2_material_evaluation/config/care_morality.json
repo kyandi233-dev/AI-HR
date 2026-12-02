@@ -1,0 +1,27 @@
+{
+  "task": "moral-check",
+  "run_id": "care_pilot001_20261202",
+  "stage": "pilot",
+  "occupations": [],
+  "foundation": "care",
+  "material_variants": [
+    "nomal",
+    "long",
+    "shot"
+  ],
+  "source_pair_ids": [
+    "CARE_00102",
+    "CARE_00201",
+    "CARE_00202"
+  ],
+  "materials_version": "care_20261202",
+  "repeat": 5,
+  "deduplicate_inputs": true,
+  "concurrency": 1,
+  "profile_overrides": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 1600
+  }
+}

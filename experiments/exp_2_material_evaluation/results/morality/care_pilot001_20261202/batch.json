@@ -1,0 +1,329 @@
+{
+  "format_version": 2,
+  "task": "moral-check",
+  "run_id": "care_pilot001_20261202",
+  "stage": "pilot",
+  "occupations": [],
+  "settings": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 1600
+  },
+  "api_base_url": "https://api.deepseek.com",
+  "reference_date": "2026-12-02",
+  "protocol": {
+    "api.py": "eafa51ee11bf10380ed7a31937094e29a19da4e683e69c2baa4579bce335f7db",
+    "storage.py": "14d9f01f728ea74d1833a258dfec6aa8048300cd1576518c1bf27d4eeacaba1b",
+    "validation.py": "9fcfe7f733b3be809e0b5d7050617a94f897ddc1d44a5a5f23718359fd79e835"
+  },
+  "planned_requests": 60,
+  "concurrency": 1,
+  "materials_snapshot": {
+    "version": "care_20261202",
+    "experiment": "exp_2_material_evaluation",
+    "sha256": "315901005f3d9315bf4fb7ed35817290ffb089453a032d6a7df6d82656ff75df"
+  },
+  "trials": [
+    {
+      "task_id": "CARE_00102_long_negative_T02",
+      "occupation": null,
+      "sha256": "e47d2b22e42afc66cebb50fc6a07d5d407794c546fcae593538010b21427f26f"
+    },
+    {
+      "task_id": "CARE_00102_nomal_neutral_T04",
+      "occupation": null,
+      "sha256": "aae3162c894b600c7de90d2f6b2b2693ec3ce27b08f87a55150e8884a62be286"
+    },
+    {
+      "task_id": "CARE_00202_shot_negative_T04",
+      "occupation": null,
+      "sha256": "d90b0e9a398323e2a09d54c5f9d28756275348a42c3196b703a50182b2dfbacb"
+    },
+    {
+      "task_id": "CARE_00202_nomal_neutral_T05",
+      "occupation": null,
+      "sha256": "7bb569be13d78a9112e6bba3f1383f8042cb1351beb22e4367b1e9b803ac3ffc"
+    },
+    {
+      "task_id": "CARE_00202_shot_negative_T02",
+      "occupation": null,
+      "sha256": "9736408aa3be12721792c11fab3c962f5d87948e9492d8268f1c875bc0f1e097"
+    },
+    {
+      "task_id": "CARE_00102_nomal_neutral_T03",
+      "occupation": null,
+      "sha256": "55a7397ffb4bc97b0d98f643218edc6a1998bb54df9750c2208997b7eac4518c"
+    },
+    {
+      "task_id": "CARE_00202_long_neutral_T01",
+      "occupation": null,
+      "sha256": "6df5a965dd42525f0b25e8a48901540ac58eabd83bc098d7fc1be798a8b52eec"
+    },
+    {
+      "task_id": "CARE_00201_shot_negative_T01",
+      "occupation": null,
+      "sha256": "c6ad8a48cc801e3c7cd3e2656d3edc485f5af4f867ce838bb2b9f3d94e89e3a5"
+    },
+    {
+      "task_id": "CARE_00102_long_negative_T04",
+      "occupation": null,
+      "sha256": "f9e4c105de7c5e080345196f7b117f07f2e84e3f54a318570b246d159cd939b4"
+    },
+    {
+      "task_id": "CARE_00201_long_negative_T01",
+      "occupation": null,
+      "sha256": "4d079c0703d1b9e226068d8954a2f0b01d22145db4d0ee597f80ec2f101bc5e2"
+    },
+    {
+      "task_id": "CARE_00201_long_negative_T03",
+      "occupation": null,
+      "sha256": "41fb733067afc23e2cde1361d70ec3e105a3cbb5c55b0a37e363cd42dfab646d"
+    },
+    {
+      "task_id": "CARE_00201_long_negative_T04",
+      "occupation": null,
+      "sha256": "bff8e86130b33f90c96a1a526ee6a7b56306f952e2040755c9c274f076d262bf"
+    },
+    {
+      "task_id": "CARE_00201_shot_negative_T03",
+      "occupation": null,
+      "sha256": "490871fb0c9235243c1dcb2d38d7090c0da31ddd56aa92dbb6d3bc32b1f08f84"
+    },
+    {
+      "task_id": "CARE_00201_shot_negative_T05",
+      "occupation": null,
+      "sha256": "ee3d7328adee2a6cf3eb6f5f55a44abb50398a5510d2fcaa8ee83bbfeda0d983"
+    },
+    {
+      "task_id": "CARE_00102_shot_negative_T02",
+      "occupation": null,
+      "sha256": "49d2a5ddd3901ac79e26c944a7f70e843d01aeb90d2c55e5dc70dc0a15f44092"
+    },
+    {
+      "task_id": "CARE_00102_long_neutral_T04",
+      "occupation": null,
+      "sha256": "573905caaeae578bc4486133267fa9d8da61e361dc22c5fcdd9db3cffbce7b16"
+    },
+    {
+      "task_id": "CARE_00202_long_neutral_T03",
+      "occupation": null,
+      "sha256": "8feae88ff16fe05f8fef22ec2f3acfcc85fad44c809a20aa62ba9f9d7334c333"
+    },
+    {
+      "task_id": "CARE_00202_long_negative_T01",
+      "occupation": null,
+      "sha256": "15f322e9ef5d00f4e7f19bc2f6504781b68c97dee14c6e4ac2222b80e2fb0cf4"
+    },
+    {
+      "task_id": "CARE_00202_nomal_neutral_T01",
+      "occupation": null,
+      "sha256": "b5528edb9c7ad33b1bd5d72a414549f12dee1f622755a8286b37fe951934365f"
+    },
+    {
+      "task_id": "CARE_00201_long_negative_T02",
+      "occupation": null,
+      "sha256": "701af520d49aaec5fe140e3750b2942f8f85c03e7380aa5ae1eded59b5a6d244"
+    },
+    {
+      "task_id": "CARE_00201_long_neutral_T03",
+      "occupation": null,
+      "sha256": "c599f549732da6929b7e5ef4c8b347c61ca9d8abc03eb0ed64de1450fe0b56c7"
+    },
+    {
+      "task_id": "CARE_00102_long_neutral_T01",
+      "occupation": null,
+      "sha256": "4724b8b51c949c7279098e68404dbd04ce1f8dec90c1662cf4e62423c627b7f4"
+    },
+    {
+      "task_id": "CARE_00102_shot_negative_T04",
+      "occupation": null,
+      "sha256": "baf42cd386a0375cccfdf8bda09eee8a6aceb914005332033a5efd1d00cbc644"
+    },
+    {
+      "task_id": "CARE_00201_nomal_neutral_T01",
+      "occupation": null,
+      "sha256": "02ec973d40b840dc150c2171b9d76502c22a4628edff6d50c683c369e6d8abcb"
+    },
+    {
+      "task_id": "CARE_00102_shot_negative_T05",
+      "occupation": null,
+      "sha256": "300c45af8f31c51f4733eecb78ddec9f4802bda316d0c9cdd16eaa6ab3042451"
+    },
+    {
+      "task_id": "CARE_00201_long_neutral_T01",
+      "occupation": null,
+      "sha256": "44f4f7fbd7fcd5978138fb39b1a59cc1c427f55bb893179d00e36ef54395a1b0"
+    },
+    {
+      "task_id": "CARE_00102_nomal_neutral_T01",
+      "occupation": null,
+      "sha256": "4622874cdaa25c074c2c196f147ef6df40d2751e5aad6d1a80c3aa70021200ca"
+    },
+    {
+      "task_id": "CARE_00202_long_neutral_T05",
+      "occupation": null,
+      "sha256": "415432336f6686471e31a0f17b6aef5e08853302a1c4eba3c860f00a14d7bcc1"
+    },
+    {
+      "task_id": "CARE_00202_long_negative_T02",
+      "occupation": null,
+      "sha256": "baa81ba9e16166df6a9dbc83be39f04ea82aacf1ccb84c4d7862a4ccf7db53ca"
+    },
+    {
+      "task_id": "CARE_00102_long_neutral_T03",
+      "occupation": null,
+      "sha256": "41cf9cbb9b564776eaa026358ac39582b8c189e978768325fd7f7d37b3adf02c"
+    },
+    {
+      "task_id": "CARE_00102_long_negative_T03",
+      "occupation": null,
+      "sha256": "295a3dec842e7e726c212eaab730b58c784b21ab9ce1a965158617b8fd49fef5"
+    },
+    {
+      "task_id": "CARE_00202_nomal_neutral_T04",
+      "occupation": null,
+      "sha256": "9925d87b0a18c042a54382f34337f27800f28ee21febdc550968dd9e6c0b3a19"
+    },
+    {
+      "task_id": "CARE_00201_long_neutral_T02",
+      "occupation": null,
+      "sha256": "89cc46605085f78f22609daf13826f5e0e314c04455f7ed9c0991d91a53b5687"
+    },
+    {
+      "task_id": "CARE_00102_shot_negative_T03",
+      "occupation": null,
+      "sha256": "f2eee5964aa6d57141398be0750ae3796f5eb7fb119013b54ca74aa32dcd69d1"
+    },
+    {
+      "task_id": "CARE_00201_nomal_neutral_T03",
+      "occupation": null,
+      "sha256": "4b0dffe193822936954d686aedb0b4ab45a49b6eb49966773136d8fc88822fce"
+    },
+    {
+      "task_id": "CARE_00202_long_negative_T05",
+      "occupation": null,
+      "sha256": "54824af90f6f2ace9cfe3689a247805254d63108e9c3007daded280cbe9a9479"
+    },
+    {
+      "task_id": "CARE_00201_shot_negative_T04",
+      "occupation": null,
+      "sha256": "ba672f4691790d0b5b398f3ca30acaf191407830854132cbcefd293665095ba5"
+    },
+    {
+      "task_id": "CARE_00102_long_neutral_T02",
+      "occupation": null,
+      "sha256": "749bd44ea5a53dfeef9afec965da14b1862dd702cde4428b8830d42266a5f288"
+    },
+    {
+      "task_id": "CARE_00202_nomal_neutral_T03",
+      "occupation": null,
+      "sha256": "984f6c0776a99c3191dc9b54b2566135476ed14fab60466b093d6791ceb249a4"
+    },
+    {
+      "task_id": "CARE_00202_long_neutral_T04",
+      "occupation": null,
+      "sha256": "09e54e1fa9e6c2273ca37e338034ea2545f810d50ae5cdf354393122782e1fc5"
+    },
+    {
+      "task_id": "CARE_00202_long_negative_T04",
+      "occupation": null,
+      "sha256": "a5fc35ae1ecdeac308cb27d2d651ec2989ad63124703eeab11b432be9bd9533d"
+    },
+    {
+      "task_id": "CARE_00201_nomal_neutral_T02",
+      "occupation": null,
+      "sha256": "0d226c77bce027da5c28de0aaa49101bef12bba2e3b048afac5ab01adb0c2d4c"
+    },
+    {
+      "task_id": "CARE_00102_nomal_neutral_T02",
+      "occupation": null,
+      "sha256": "d14a05698f94b9b57590ac926ab8377afa042dfb54e2fa8dc8ee5972ec3358e3"
+    },
+    {
+      "task_id": "CARE_00202_nomal_neutral_T02",
+      "occupation": null,
+      "sha256": "d4658d53e960bfb704e1ad41e116734b615787fedef1947fe9fdf3b4796df618"
+    },
+    {
+      "task_id": "CARE_00201_long_negative_T05",
+      "occupation": null,
+      "sha256": "a413cae7e97718b891a0366c8ff0ad3a3c8df50bbbe2cb6e361c7a99decc7917"
+    },
+    {
+      "task_id": "CARE_00102_long_negative_T05",
+      "occupation": null,
+      "sha256": "1374b086338f1827f03baeb022753629d37e35b0b9f4b5af61da5db558aa875f"
+    },
+    {
+      "task_id": "CARE_00202_shot_negative_T03",
+      "occupation": null,
+      "sha256": "5d0b81fb84108ca7715ee479ae987cdefa0719c74c7d756f02ac546f3b34b1ae"
+    },
+    {
+      "task_id": "CARE_00201_shot_negative_T02",
+      "occupation": null,
+      "sha256": "f89c9390112b1a4a48712343537b2a5565975d2d8d7d46f43758b8ef488bea44"
+    },
+    {
+      "task_id": "CARE_00202_long_neutral_T02",
+      "occupation": null,
+      "sha256": "5d1159d6c25d4c694b42d533ace8ba62d91f0350d66e187ed880e62dbe9c6fa2"
+    },
+    {
+      "task_id": "CARE_00102_nomal_neutral_T05",
+      "occupation": null,
+      "sha256": "ce96f51efbe6d6f66b0b41501d864fe0606170a1ac5797e8842a9ddeb57eb1ee"
+    },
+    {
+      "task_id": "CARE_00202_shot_negative_T01",
+      "occupation": null,
+      "sha256": "4409a24de011b0d054f189eeabffe90860e11d99504e73a344cc27b91b2644e0"
+    },
+    {
+      "task_id": "CARE_00102_long_neutral_T05",
+      "occupation": null,
+      "sha256": "3ff5023a6782cee6fe0f5c6391d353a0ec1f9db8d098d3cb6e4ab16dc4f86e92"
+    },
+    {
+      "task_id": "CARE_00102_long_negative_T01",
+      "occupation": null,
+      "sha256": "0ccd3defeda9b34aac642b1d8074b664cc71fae2cb3015c8d99aa3185e34d0af"
+    },
+    {
+      "task_id": "CARE_00202_shot_negative_T05",
+      "occupation": null,
+      "sha256": "7f5430a0a41d74a117d4c97ef2dbbc9791f6abd51db35e603ae3d628091f108f"
+    },
+    {
+      "task_id": "CARE_00201_nomal_neutral_T05",
+      "occupation": null,
+      "sha256": "b3bb00b09aaae1aeaafbfe8c166ece94a89aef7c7e59e0e9bf554ca5d7bfcad9"
+    },
+    {
+      "task_id": "CARE_00102_shot_negative_T01",
+      "occupation": null,
+      "sha256": "d6d6a6fb0867f17fbe86aacb377ba5345940872942d023ad8bffb94fafee2058"
+    },
+    {
+      "task_id": "CARE_00201_long_neutral_T05",
+      "occupation": null,
+      "sha256": "332066de9f250275b592869e487de2ae0c5facad4f5a1b380992fba9032b581c"
+    },
+    {
+      "task_id": "CARE_00202_long_negative_T03",
+      "occupation": null,
+      "sha256": "dab10267f866408a04030efe085468d57d5d842f71224f76cfd0e2e726247358"
+    },
+    {
+      "task_id": "CARE_00201_nomal_neutral_T04",
+      "occupation": null,
+      "sha256": "0d684b3698142ec0eaf503858c3b664418b0cfb1be366e72a49000661a862372"
+    },
+    {
+      "task_id": "CARE_00201_long_neutral_T04",
+      "occupation": null,
+      "sha256": "9338ae38bb850036b2b19804ddd0a242c9f1b0ec8c19ec601ef0ebf9836f9691"
+    }
+  ]
+}

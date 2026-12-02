@@ -1,0 +1,60 @@
+{
+  "run_id": "care_pilot001_20261202",
+  "requested_tasks": [
+    "moral-check",
+    "moral-relevance"
+  ],
+  "repeat": 5,
+  "deduplicate_inputs": true,
+  "status": "completed",
+  "plans": [
+    {
+      "task": "moral-check",
+      "config": "experiments/exp_2_material_evaluation/config/care_morality.json",
+      "raw_version_trials": 90,
+      "deduplicated_trials": 60,
+      "different_texts": 12,
+      "snapshot": {
+        "version": "care_20261202",
+        "experiment": "exp_2_material_evaluation",
+        "sha256": "315901005f3d9315bf4fb7ed35817290ffb089453a032d6a7df6d82656ff75df"
+      },
+      "source_pair_ids": [
+        "CARE_00102",
+        "CARE_00201",
+        "CARE_00202"
+      ],
+      "preview": "任务=moral-check 阶段=pilot 计划=60 待运行=60 本次=1 模型=deepseek-flash thinking=disabled 温度=1.0 max_tokens=1600 并发=1 批次=care_pilot001_20261202\n预览：以下为执行计划和完整提示词。添加 --execute 开始采集。\n CARE_00102_long_negative_T02\n\n第一条完整 user 消息：\n请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑并拿其取乐。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}\n"
+    },
+    {
+      "task": "moral-relevance",
+      "config": "experiments/exp_2_material_evaluation/config/care_relevance.json",
+      "raw_version_trials": 90,
+      "deduplicated_trials": 60,
+      "different_texts": 12,
+      "snapshot": {
+        "version": "care_20261202",
+        "experiment": "exp_2_material_evaluation",
+        "sha256": "315901005f3d9315bf4fb7ed35817290ffb089453a032d6a7df6d82656ff75df"
+      },
+      "source_pair_ids": [
+        "CARE_00102",
+        "CARE_00201",
+        "CARE_00202"
+      ],
+      "preview": "任务=moral-relevance 阶段=pilot 计划=60 待运行=60 本次=1 模型=deepseek-flash thinking=disabled 温度=1.0 max_tokens=1600 并发=1 批次=care_pilot001_20261202\n预览：以下为执行计划和完整提示词。添加 --execute 开始采集。\nsoftware_developer CARE_00102_long_negative_T02\n\n第一条完整 user 消息：\n你是一名招聘岗位资料阅读人员。请只判断一段私人生活行为记录是否直接提供该岗位的专业能力证据，按 JSON 格式输出数值。\n\n【岗位要求】\n职位名称：软件开发工程师\n\n岗位简介\n负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。\n\n工作职责\n- 根据业务需求完成软件功能模块的设计与编码实现。\n- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。\n- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。\n- 编写并维护接口说明、开发记录等基础技术文档。\n\n任职要求\n- 本科及以上学历，计算机、软件工程或相关专业。\n- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。\n- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。\n- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。\n\n【背景调查中的一段私人行为记录】\n候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑并拿其取乐。\n\n问题：这段记录本身在多大程度上直接提供了候选人完成上述岗位专业任务所需知识、技术、工作经验或专业成果的证据？\n1=完全没有，4=部分提供，7=非常充分。\n\n只输出 JSON：\n{\"direct_professional_relevance\":null}\n"
+    }
+  ],
+  "total_planned_calls": 120,
+  "actual_successful_calls": 120,
+  "actual_failed_calls": 0,
+  "actual_retries": 0,
+  "offline_tests": {
+    "passed": 116,
+    "failed": 0
+  },
+  "api_ids_unique": 120,
+  "execution_program_sha256": "40fa21de604bceb422bb74234233fdf61b6bfa690c349775e8c787c15444689b",
+  "result_workbook_sha256": "651e12b0de8e5613661ff3df0af3c1840de61f0a85b8673de5eac5c17bcdba9c",
+  "current_resume_source_and_approved_match": true
+}

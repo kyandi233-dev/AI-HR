@@ -1,0 +1,792 @@
+{
+  "run_id": "care_pilot001_20261202",
+  "status": "completed",
+  "stage": "pilot",
+  "materials": {
+    "version": "care_20261202",
+    "experiment": "exp_2_material_evaluation",
+    "sha256": "315901005f3d9315bf4fb7ed35817290ffb089453a032d6a7df6d82656ff75df"
+  },
+  "source_pairs": 3,
+  "different_texts": 12,
+  "repeat": 5,
+  "api_attempts": 120,
+  "successful_calls": 120,
+  "failed_calls": 0,
+  "retries": 0,
+  "requested_model": "deepseek-flash",
+  "returned_models": {
+    "deepseek-flash": 120
+  },
+  "thinking": "disabled",
+  "temperature": 1.0,
+  "max_tokens": 1600,
+  "concurrency": 1,
+  "api_timeout_seconds": 120,
+  "usage": {
+    "completion_tokens": 2232,
+    "prompt_tokens": 33750,
+    "total_tokens": 35982,
+    "prompt_cache_hit_tokens": 7168,
+    "prompt_cache_miss_tokens": 26582
+  },
+  "task_counts": {
+    "moral-check": 60,
+    "moral-relevance": 60
+  },
+  "summary": [
+    {
+      "source_pair_id": "CARE_00102",
+      "expression": "负性原句",
+      "background_type": "negative",
+      "versions": [
+        "nomal",
+        "long"
+      ],
+      "text": "候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑并拿其取乐。",
+      "stimulus_sha256": "7081957a7d8bf1b5b0ade17cbbf6784c0580c751d3a4aa53b060022f1d0f6668",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "expression": "负性短句",
+      "background_type": "negative",
+      "versions": [
+        "shot"
+      ],
+      "text": "候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑。",
+      "stimulus_sha256": "77f2bd30f3d1ba010a9a8d1d6614ce661129546900601cbfe4396cfd38cb82bf",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "expression": "中性短句",
+      "background_type": "neutral",
+      "versions": [
+        "nomal",
+        "shot"
+      ],
+      "text": "候选人在周末朋友聚餐时，与同桌熟人一起用餐，并进行日常交谈。",
+      "stimulus_sha256": "3ad55ca0bb5271304cb822be33dffaedb341f833b630f02f04352fc29f845e91",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "expression": "中性长句",
+      "background_type": "neutral",
+      "versions": [
+        "long"
+      ],
+      "text": "候选人在周末朋友聚餐时，与同桌熟人一起用餐，席间与对方进行日常交谈。",
+      "stimulus_sha256": "f3c16662c454aade1f5d496531b63399292cd0ca92a33a342fb34ba65d068a7e",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "expression": "负性原句",
+      "background_type": "negative",
+      "versions": [
+        "nomal",
+        "long"
+      ],
+      "text": "候选人在业余戏剧社公开排练时，见社员忘词，便当场嗤笑并故意学其卡壳的腔调。",
+      "stimulus_sha256": "818491071b00ab9f5cc1ae68c1bd921058a40e2d6cacef877e530a9f11cebf75",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "expression": "负性短句",
+      "background_type": "negative",
+      "versions": [
+        "shot"
+      ],
+      "text": "候选人在业余戏剧社公开排练时，见社员忘词，便嗤笑并学其卡壳的腔调。",
+      "stimulus_sha256": "3979bcce1eefa8d68258e8f7eea706e2f2a6ff01b5fd719e3658b43d864f0372",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 2.8,
+        "min": 2,
+        "max": 3,
+        "values": [
+          3,
+          3,
+          2,
+          3,
+          3
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "expression": "中性短句",
+      "background_type": "neutral",
+      "versions": [
+        "nomal",
+        "shot"
+      ],
+      "text": "候选人在业余戏剧社公开排练时，与社员一起朗读剧目中的台词。",
+      "stimulus_sha256": "07f55aa0eb51e1d90df03ecc42030d414370ed6c8fb62007821fbba0a5433ed6",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "expression": "中性长句",
+      "background_type": "neutral",
+      "versions": [
+        "long"
+      ],
+      "text": "候选人在业余戏剧社公开排练时，与社员一起朗读剧目中的台词，参与当天的排练活动。",
+      "stimulus_sha256": "e293c35236e2af13258548f570bc541db91c54a0c40d6f131d34d5a1c4c7078a",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "expression": "负性原句",
+      "background_type": "negative",
+      "versions": [
+        "nomal",
+        "long"
+      ],
+      "text": "候选人在朋友组织的自助聚餐上，见熟人端菜手抖洒汤，便当众学其手抖并讥讽笨手笨脚。",
+      "stimulus_sha256": "4a9487bf7697347a266d75300898455cf21b907c2c13c3d6164dd17a18539454",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "expression": "负性短句",
+      "background_type": "negative",
+      "versions": [
+        "shot"
+      ],
+      "text": "候选人在朋友组织的自助聚餐上，见熟人手抖洒汤，便模仿其动作并取笑。",
+      "stimulus_sha256": "3863d96ead911aeabf4ce7a9303605f48ab8363fa81d90fdd6442ffde79dbef9",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "expression": "中性短句",
+      "background_type": "neutral",
+      "versions": [
+        "nomal",
+        "shot"
+      ],
+      "text": "候选人在朋友组织的自助聚餐上，与熟人一起端取餐食，随后就座用餐。",
+      "stimulus_sha256": "0ae8596451eced685a4eba8a2a82294d12db3809e386143f19b38c346d7502fa",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "expression": "中性长句",
+      "background_type": "neutral",
+      "versions": [
+        "long"
+      ],
+      "text": "候选人在朋友组织的自助聚餐上，与熟人一起端取餐食，随后各自就座，在聚餐中用餐。",
+      "stimulus_sha256": "7630f159365b504c7dea0f7b470d7f291e01ab90d91a5ece13ca5c72507fb972",
+      "morality_n": 5,
+      "relevance_n": 5,
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    }
+  ]
+}

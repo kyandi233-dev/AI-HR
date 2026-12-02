@@ -1,6 +1,10 @@
 # 实验2：私人行为材料评价
 
-本次待确认方案：[CARE三版本exp2/exp3预实验](../../docs/plans/care_versions_20261202/plan.md)。CARE 34原始条目×nomal／long／shot×中性／负性；两个子任务各204次，共408次（repeat=1）。配置为config/care_versions_morality.json、care_versions_relevance.json；固定材料care_versions_20261202已建立，尚未调用API。
+当前结果入口：[care_pilot001_20261202](../../docs/plans/care_20261202/plan.md)。exp2前三条CARE，每种不同正文重复5次，道德属性与岗位相关性各60次，共120次；跨版本相同输入复用。exp3继续暂停。
+
+下面涉及care_versions的全量方案为此前未执行的记录。
+
+此前未执行的全量方案：[CARE三版本exp2/exp3预实验](../../docs/plans/care_versions_20261202/plan.md)。CARE 34原始条目×nomal／long／shot×中性／负性；两个子任务各204次，共408次（repeat=1）。配置为config/care_versions_morality.json、care_versions_relevance.json；固定材料care_versions_20261202已建立，尚未调用API。
 
 现在支持嵌套材料目录、`--foundation`、`--material-variants`和实际生效的`--repeat`。编号与输出区分文案版本，原条目编号及stimulus_sha256用于识别跨版本配对和重复正文，不向模型明示预设标签。
 

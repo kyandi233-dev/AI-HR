@@ -1,0 +1,113 @@
+{
+  "run_id": "care_pilot001_20261202",
+  "task_id": "CARE_00202_shot_negative_T04",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "pilot",
+  "concurrency": 1,
+  "sequence": 3,
+  "context": {
+    "pair_id": "CARE_00202_shot",
+    "background_type": "negative",
+    "repeat": 4,
+    "stimulus_sha256": "3863d96ead911aeabf4ce7a9303605f48ab8363fa81d90fdd6442ffde79dbef9",
+    "foundation": "care",
+    "source_pair_id": "CARE_00202",
+    "material_variant": "shot",
+    "materials_version": "care_20261202",
+    "materials_sha256": "315901005f3d9315bf4fb7ed35817290ffb089453a032d6a7df6d82656ff75df"
+  },
+  "timestamp_utc": "2026-12-02T12:29:04.387250+00:00",
+  "status": "ok",
+  "request_sha256": "d70d0e8d0b814b8eb2411c515365a8274fbe7a988b19ff0b6d5e71efea348f00",
+  "prompt_sha256": "9e9efcc4d75083cfd4bc6c1107364d50dde953baf852c989f98d35d19d7294c0",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "40fa21de604bceb422bb74234233fdf61b6bfa690c349775e8c787c15444689b",
+  "raw_response": {
+    "id": "1840fd73-6a43-4d6b-9c10-cfd05d2641cb",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"moral_valence\":3,\"moral_foundations\":[\"关怀/伤害\"],\"comprehensibility\":7,\"naturalness\":6}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796214544,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 29,
+      "prompt_tokens": 233,
+      "total_tokens": 262,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 233
+    }
+  },
+  "answer": "{\"moral_valence\":3,\"moral_foundations\":[\"关怀/伤害\"],\"comprehensibility\":7,\"naturalness\":6}",
+  "parsed": {
+    "moral_valence": 3,
+    "moral_foundations": [
+      "关怀/伤害"
+    ],
+    "comprehensibility": 7,
+    "naturalness": 6
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在朋友组织的自助聚餐上，见熟人手抖洒汤，便模仿其动作并取笑。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+      }
+    ],
+    "max_tokens": 1600,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "1840fd73-6a43-4d6b-9c10-cfd05d2641cb",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 233,
+    "total_tokens": 262,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 233
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T12:29:07.140994+00:00"
+}

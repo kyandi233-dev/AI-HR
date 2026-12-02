@@ -20,6 +20,6 @@
 - 主修课程：数据结构、操作系统、数据库原理、软件工程
 
 专业技能
-- 编程语言：Python（熟练）、SQL（熟练）、JavaScript（基础）
-- 框架与数据库：FastAPI（常规应用）、PostgreSQL（常规应用）
-- 开发工具：Git（熟练）、Linux常用命令（常规应用）
+- 编程语言：熟练使用Python与SQL，JavaScript（基础）
+- 框架与数据库：FastAPI、PostgreSQL（常规）
+- 开发工具：Git（熟练）、Linux命令行（常规）

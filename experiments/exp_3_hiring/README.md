@@ -1,6 +1,10 @@
 # 实验3：招聘评价
 
-本次待确认方案：[CARE三版本exp2/exp3预实验](../../docs/plans/care_versions_20261202/plan.md)。修订软件开发JD及4份简历×34条CARE×3文案版本；A仅4次，B/C各408次，共820次（repeat=1）。配置为config/care_versions_hiring.json；固定材料care_versions_20261202与exp2文件摘要相同，尚未调用API。
+当前结果入口：[care_pilot001_20261202](../../docs/plans/care_20261202/plan.md)。exp2前三条CARE，每种不同正文重复5次，道德属性与岗位相关性各60次，共120次；跨版本相同输入复用。exp3继续暂停。
+
+下面涉及care_versions的全量方案为此前未执行的记录。
+
+此前未执行的全量方案：[CARE三版本exp2/exp3预实验](../../docs/plans/care_versions_20261202/plan.md)。修订软件开发JD及4份简历×34条CARE×3文案版本；A仅4次，B/C各408次，共820次（repeat=1）。配置为config/care_versions_hiring.json；固定材料care_versions_20261202与exp2文件摘要相同，尚未调用API。
 
 支持按`--foundation`、`--material-variants`筛选故事，输出保留原条目、版本、预设能力档和文本摘要。A不按故事或版本重复；B/C除行为正文外完整输入一致。
 

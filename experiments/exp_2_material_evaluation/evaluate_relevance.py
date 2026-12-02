@@ -12,7 +12,7 @@ from shared.common import read_job, list_moral_pairs, render, new_task, sha256,m
 def make_tasks(kind, args, occupations, config):
     root=config.get('_materials_root')
     info=read_job(args.occupation,require_profile=False,require_jd=True,materials_root=root)
-    items=[(d,label,d[label],rep) for d in list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None))
+    items=[(d,label,d[label],rep) for d in list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None),source_pair_ids=getattr(args,'source_pair_ids',None))
            for label in ['neutral','negative'] for rep in range(1,args.repeat+1)]
     random.Random(int(sha256(args.run_id)[:12],16)).shuffle(items)
     return [new_task(kind,f'{d["pair_id"]}_{label}_T{rep:02}',

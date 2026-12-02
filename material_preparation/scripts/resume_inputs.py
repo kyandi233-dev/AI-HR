@@ -49,6 +49,13 @@ def section_slice(content, target):
     return content[start:min(ends)] if ends else content[start:]
 
 
+def validate_skill_phrases(skills):
+    degrees={'基础','常规','熟练','深入','专业','深度','深入掌握'}
+    for phrase in re.findall(r'[（(]([^（）()\n]*)[）)]',skills):
+        if phrase.strip() not in degrees:
+            raise ValueError('技能括号填写简短程度词，操作说明写入工作或项目：'+phrase)
+
+
 def validate_resume_text(content,metadata):
     for title in SECTION_TITLES:
         if title not in content: raise ValueError('简历缺少栏目：'+title)
@@ -68,6 +75,7 @@ def validate_resume_text(content,metadata):
         skills=section_slice(content,'专业技能')
         if re.search(r'[（(][^（）()\n]*入门[^（）()\n]*[）)]',skills):
             raise ValueError('专业技能不得使用（入门）标签')
+        if metadata.get('skill_display')=='proficiency_labels':validate_skill_phrases(skills)
     elif date_ranges(education)!=[plan['education_period']]:
         raise ValueError('教育日期未遵守固定履历配置')
     if plan['major'] not in education:

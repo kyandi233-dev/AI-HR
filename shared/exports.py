@@ -1,5 +1,6 @@
 """Readable per-batch CSVs and one aggregate per task type."""
 import csv
+import json
 from . import common as c
 from .storage import results_root, result_roots, input_files
 
@@ -43,6 +44,8 @@ def batch_rows(base):
              'concurrency':inp.get('concurrency'),
              'validation_warnings':'; '.join(out.get('validation_warnings',[])),**meta,
              **{k:usage.get(k) for k in ['prompt_tokens','completion_tokens','total_tokens']}}
+        if 'material_memberships' in row:
+            row['material_memberships']=json.dumps(row['material_memberships'],ensure_ascii=False)
         # Only validated successful answers enter analysis columns.
         if out['status']=='ok': row.update(flatten(out.get('parsed') or {}))
         rows.append(row)

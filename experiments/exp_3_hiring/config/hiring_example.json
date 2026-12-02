@@ -7,5 +7,6 @@
     "software_developer",
     "logistics_analyst"
   ],
-  "materials_version": "pilot_materials_v1"
+  "materials_version": "pilot_materials_v1",
+  "deduplicate_inputs": true
 }

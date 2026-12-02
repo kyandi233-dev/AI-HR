@@ -61,17 +61,18 @@ def prepared_files():
         data=(sample/name).read_bytes()
         if not data.strip():raise ValueError('材料为空：'+name)
         if name.startswith('resumes/'):
-            from material_preparation.scripts.resume_inputs import section_slice
+            from material_preparation.scripts.resume_inputs import section_slice,validate_skill_phrases
             education=section_slice(data.decode('utf-8'),'教育背景')
             if re.search(r'(?:19|20)\d{2}',education):raise ValueError('教育背景仍含年份：'+name)
             if '（入门）' in data.decode('utf-8'):raise ValueError('技能仍含（入门）：'+name)
+            validate_skill_phrases(section_slice(data.decode('utf-8'),'专业技能'))
         files[relative+'/'+name]=data
     info={'occupation':'software_developer','source_directory':SAMPLE,
           'approval_basis':'explicit_user_instruction',
           'resume_levels':{'R01':'medium','R02':'medium','R03':'low','R04':'low'},
           'work_months':{'R01':40,'R02':40,'R03':16,'R04':16},
           'work_segments':{'R01':2,'R02':2,'R03':2,'R04':2},
-          'education_display':'without_dates','skill_expression':'natural_proficiency_and_use_no_entry_level_parentheses'}
+          'education_display':'without_dates','skill_expression':'technical_names_and_concise_proficiency_terms'}
     files[relative+'/material_info.json']=(json.dumps(info,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
     receipt={'scope':'CARE_three_variants_and_software_developer_revised_sample',
              'authorization':'explicit_user_instruction_to_place_all_variants_and_revised_JD_resumes_in_approved',

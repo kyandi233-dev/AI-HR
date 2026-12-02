@@ -31,7 +31,7 @@
 
 软件开发修订正文位于results/occupation_generation/20261201_013/Software_Developers_15-1252.00/；CARE修订正文位于results/morality_generation/20261202_010/care/。原始批次内部既有文件名保留原样，便于核验记录。
 
-用于本次exp2/3的最新CARE三版从二轮表X/Y/Z列导入approved/morality/care/nomal、long、shot；不能用010批次正文替代X列最新修改版。实验快照已固定，尚未调用模型；完整方案和离线核查见[本轮预实验方案](../docs/plans/care_versions_20261202/plan.md)。
+用于本次exp2/3的最新CARE三版从二轮表X/Y/Z列导入approved/morality/care/nomal、long、shot；不能用010批次正文替代X列最新修改版。前三条CARE已完成exp2两项各60次评价，跨版本同输入复用；exp3暂停，完整方案和结果见[本轮CARE pilot](../docs/plans/care_20261202/plan.md)。
 
 ## Reading links
 

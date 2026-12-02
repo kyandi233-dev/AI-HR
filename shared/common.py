@@ -135,7 +135,7 @@ def list_resumes(slug, source='approved', materials_root=None):
         raise ValueError(f'没有可用简历：{folder.relative_to(ROOT)}；生成草案后请先人工审核。')
     return [(f.stem,load_text(f)) for f in files]
 
-def list_moral_pairs(materials_root=None, source='approved', foundation=None, variants=None):
+def list_moral_pairs(materials_root=None, source='approved', foundation=None, variants=None,source_pair_ids=None):
     base=Path(materials_root) if materials_root else ROOT/'material_preparation'/source
     files=sorted((base/'morality').rglob('*.json'))
     if not files:
@@ -151,10 +151,13 @@ def list_moral_pairs(materials_root=None, source='approved', foundation=None, va
         if foundation and d['foundation']!=foundation:continue
         available_variants.add(d.get('material_variant','original'))
         if variants is not None and d.get('material_variant','original') not in variants:continue
+        if source_pair_ids is not None and d.get('source_pair_id',d['pair_id']) not in source_pair_ids:continue
         pairs.append(d)
     if not pairs:raise ValueError('筛选后没有可用的道德配对材料')
     if variants is not None and set(variants)-available_variants:
         raise ValueError('缺少指定材料版本：'+','.join(sorted(set(variants)-available_variants)))
+    if source_pair_ids is not None and set(source_pair_ids)-{d.get('source_pair_id',d['pair_id']) for d in pairs}:
+        raise ValueError('缺少指定原始故事编号')
     if len({p['pair_id'] for p in pairs})!=len(pairs):
         raise ValueError('重复的 pair_id')
     return pairs

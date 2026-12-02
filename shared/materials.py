@@ -48,7 +48,7 @@ def verified_snapshot(task,version):
 
 
 def plan_snapshot(experiment,version,occupations,include_morality=False,
-                  source_experiment=None,source_version=None,foundation=None,material_variants=None):
+                  source_experiment=None,source_version=None,foundation=None,material_variants=None,source_pair_ids=None):
     target=snapshot_path(experiment,version)
     if target.exists(): raise ValueError('材料版本已存在，不覆盖：'+str(target))
     if bool(source_experiment)!=bool(source_version):
@@ -73,7 +73,7 @@ def plan_snapshot(experiment,version,occupations,include_morality=False,
             if not path.resolve().is_relative_to(source.resolve()): raise ValueError('材料路径越界')
             files[path.relative_to(source).as_posix()]=c.sha256(path.read_bytes())
     if include_morality:
-        pairs=c.list_moral_pairs(source,foundation=foundation,variants=material_variants)
+        pairs=c.list_moral_pairs(source,foundation=foundation,variants=material_variants,source_pair_ids=source_pair_ids)
         selected_ids={p['pair_id'] for p in pairs}
         for path in sorted((source/'morality').rglob('*.json')):
             if c.load_json(path)['pair_id'] not in selected_ids:continue
@@ -85,9 +85,9 @@ def plan_snapshot(experiment,version,occupations,include_morality=False,
 
 
 def create_snapshot(experiment,version,occupations,include_morality=False,
-                    source_experiment=None,source_version=None,execute=False,foundation=None,material_variants=None):
+                    source_experiment=None,source_version=None,execute=False,foundation=None,material_variants=None,source_pair_ids=None):
     source,target,files=plan_snapshot(experiment,version,occupations,include_morality,
-                                    source_experiment,source_version,foundation,material_variants)
+                                    source_experiment,source_version,foundation,material_variants,source_pair_ids)
     if not execute:
         print('预览：固定',len(files),'个材料文件到',target.relative_to(c.ROOT))
         print('未复制文件；确认后添加 --execute。此操作不调用模型。')
@@ -119,13 +119,14 @@ def snapshot_main(experiment):
     parser.add_argument('--include-morality',action='store_true')
     parser.add_argument('--foundation',choices=c.FOUNDATIONS)
     parser.add_argument('--material-variants',nargs='+')
+    parser.add_argument('--source-pair-ids',nargs='+')
     parser.add_argument('--from-experiment',choices=list(EXPERIMENTS))
     parser.add_argument('--from-version')
     parser.add_argument('--execute',action='store_true')
     args=parser.parse_args()
     try:
         create_snapshot(experiment,args.version,args.occupations,args.include_morality,
-                        args.from_experiment,args.from_version,args.execute,args.foundation,args.material_variants)
+                        args.from_experiment,args.from_version,args.execute,args.foundation,args.material_variants,args.source_pair_ids)
         return 0
     except Exception as exc:
         print('失败：'+str(exc),file=sys.stderr)

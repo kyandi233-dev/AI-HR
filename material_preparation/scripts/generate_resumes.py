@@ -100,7 +100,7 @@ def make_tasks(kind, args, occupations, config):
                 {'occupation':args.occupation,'resume_id':rid,'ability_level':level,'level_replica':number+1,
                  'level_config_sha256':c.sha256(level_path.read_bytes()),
                  'resume_prompt_sha256':c.sha256((c.ROOT/'material_preparation/prompts/resume.txt').read_bytes()),
-                 'employment_plan':timeline,'education_display':'without_dates',
+                 'employment_plan':timeline,'education_display':'without_dates','skill_display':'proficiency_labels',
                  **jd_provenance,**provenance},False))
     return ret
 

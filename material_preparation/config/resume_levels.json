@@ -1,11 +1,11 @@
 {
-  "version": "resume_levels_natural_skills_v5",
+  "version": "resume_levels_proficiency_terms_v6",
   "levels": {
     "medium": {
       "name": "中等水平",
       "education": "本科，对口专业，列出3—4门核心专业课程。",
       "experience": "累计3—4年相关工作经历，从初级岗晋升至常规岗位，独立完成日常模块开发、常规分析或标准运维工作，不涉及架构主导或团队管理。",
-      "skills": "掌握岗位常规核心工具（自然描述熟练程度与常规应用，不强制逐项括号），不覆盖JD中的加分项或高阶工具。",
+      "skills": "掌握岗位常规核心工具，以技术名称及熟练、常规等程度词概括技能；具体应用由经历和项目要点体现。",
       "accomplishments": "1项常规业务项目，分2条说明具体技术实现动作与交付结果。",
       "timelines": [
         {
@@ -32,7 +32,7 @@
       "name": "低水平",
       "education": "本科，非核心对口专业，列出2—3门基础导论或通识工具课。",
       "experience": "累计1—2年相关经历，担任实习生或助理岗位，从事数据录入核对、按清单巡检、套用模板或基础辅助测试，不独立负责核心模块。",
-      "skills": "掌握少量工具的基础操作，缺少岗位核心技术栈；用具体用途自然说明，可简写（基础）或（常规），不用（入门），不强制逐项括号。",
+      "skills": "掌握少量工具的基础操作，技能栏以技术名称及基础、常规等程度词概括，具体操作与辅助任务在工作或项目要点中呈现。",
       "accomplishments": "1项小范围辅助支持工作，分2条说明按指导完成的基础整理工作与辅助文档交付。",
       "timelines": [
         {
@@ -101,7 +101,7 @@
             "助理软件开发工程师",
             "软件开发工程师"
           ],
-          "skill_focus": "Java（常规应用）、SQL；Spring Boot、MySQL、Git（熟练）、Jenkins（基础部署）"
+          "skill_focus": "Java（常规）、SQL；Spring Boot、MySQL、Git（熟练）、Jenkins（基础）"
         }
       ],
       "low": [
@@ -110,14 +110,14 @@
             "IT技术支持实习生",
             "软件开发助理"
           ],
-          "skill_focus": "Python（基础语法）、使用HTML/CSS完成模板页面的基础修改；PostgreSQL（简单查询）、Git（基础提交）"
+          "skill_focus": "Python、HTML/CSS（基础）；PostgreSQL、Git（基础）；Excel、Word（常规）"
         },
         {
           "roles": [
             "信息系统运维实习生",
             "初级软件测试助理"
           ],
-          "skill_focus": "JavaScript（基础）、SQL（简单查询）；功能测试记录、Git（查看记录）、Excel"
+          "skill_focus": "JavaScript、SQL、Git（基础）；Excel（常规）"
         }
       ]
     },
@@ -128,14 +128,14 @@
             "助理数据分析师",
             "数据科学家"
           ],
-          "skill_focus": "Python（熟练）、SQL（熟练）；Scikit-learn（回归与树模型）、Pandas、Tableau、Git"
+          "skill_focus": "Python（熟练）、SQL（熟练）；Scikit-learn（常规）、Pandas、Tableau、Git"
         },
         {
           "roles": [
             "数据分析师",
             "数据建模工程师"
           ],
-          "skill_focus": "Python（常规应用）、R（基础）、SQL；PyTorch（基础）、Power BI、PostgreSQL"
+          "skill_focus": "Python（常规）、R（基础）、SQL；PyTorch（基础）、Power BI、PostgreSQL"
         }
       ],
       "low": [
@@ -144,14 +144,14 @@
             "市场调研数据实习生",
             "数据分析助理"
           ],
-          "skill_focus": "Excel（数据透视表）、SPSS（基础描述统计）；SQL（简单查询）、Power BI（套用模板）"
+          "skill_focus": "Excel（基础）、SPSS（基础）；SQL（基础）、Power BI（基础）"
         },
         {
           "roles": [
             "运营数据录入专员",
             "初级数据支持助理"
           ],
-          "skill_focus": "Excel（常规函数与清洗）、使用Python运行和调整基础脚本；SAS（基础操作）"
+          "skill_focus": "Excel（基础）、使用Python运行和调整基础脚本；SAS（基础）"
         }
       ]
     },
@@ -162,14 +162,14 @@
             "助理安全运维工程师",
             "信息安全分析师"
           ],
-          "skill_focus": "防火墙访问策略维护、访问权限审计、Linux基础；Splunk（日志检索）、漏洞扫描工具（常规核查）"
+          "skill_focus": "防火墙访问策略维护、访问权限审计、Linux基础；Splunk（常规）、漏洞扫描工具（常规）"
         },
         {
           "roles": [
             "网络安全专员",
             "信息安全分析师"
           ],
-          "skill_focus": "TCP/IP基础、Wireshark（抓包分析）、入侵告警初筛；系统基线核查、应急演练记录"
+          "skill_focus": "TCP/IP基础、Wireshark（常规）、入侵告警初筛；系统基线核查、应急演练记录"
         }
       ],
       "low": [
@@ -178,14 +178,14 @@
             "IT机房巡检实习生",
             "信息安全运维助理"
           ],
-          "skill_focus": "终端杀毒软件状态巡检、账号权限台账整理；Wireshark（基础查看）、Excel"
+          "skill_focus": "终端杀毒软件状态巡检、账号权限台账整理；Wireshark（基础）、Excel"
         },
         {
           "roles": [
             "信息系统行政助理",
             "初级安全合规助理"
           ],
-          "skill_focus": "访问申请工单流转、安全培训记录归档；Splunk（按固定模板导出）、Office套件"
+          "skill_focus": "访问申请工单流转、安全培训记录归档；Splunk（基础）、Office套件"
         }
       ]
     },
@@ -196,14 +196,14 @@
             "初级数据报表专员",
             "商业智能分析师"
           ],
-          "skill_focus": "SQL（熟练编写查询与视图）、Excel（高级函数）；Power BI（常规仪表板开发与维护）、业务指标梳理"
+          "skill_focus": "SQL（熟练）、Excel（熟练）；Power BI（常规）、业务指标梳理"
         },
         {
           "roles": [
             "运营数据分析员",
             "商业智能分析师"
           ],
-          "skill_focus": "SQL（常规提取与聚合）、Python（基础数据清洗）；Tableau（可视化看板制作）、月度财务与市场报表"
+          "skill_focus": "SQL（常规）、Python（基础）；Tableau（常规）、月度财务与市场报表"
         }
       ],
       "low": [
@@ -212,14 +212,14 @@
             "商务统计实习生",
             "数据报表助理"
           ],
-          "skill_focus": "Excel（常规图表与汇总）、Power BI（日常数据源刷新）；SQL（基础单表查询）"
+          "skill_focus": "Excel（基础）、Power BI（基础）；SQL（基础）"
         },
         {
           "roles": [
             "销售运营数据文员",
             "初级业务数据助理"
           ],
-          "skill_focus": "Excel（基础函数与台账核对）、ERP业务报表常规导出、字段口径登记"
+          "skill_focus": "Excel（基础）、ERP业务报表常规导出、字段口径登记"
         }
       ]
     }

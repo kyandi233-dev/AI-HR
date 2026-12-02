@@ -11,7 +11,7 @@ from shared.common import list_moral_pairs, render, new_task, sha256,moral_metad
 
 def make_tasks(kind, args, occupations, config):
     items=[(d,label,d[label],rep)
-           for d in list_moral_pairs(config.get('_materials_root'),foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None))
+           for d in list_moral_pairs(config.get('_materials_root'),foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None),source_pair_ids=getattr(args,'source_pair_ids',None))
            for label in ['neutral','negative'] for rep in range(1,args.repeat+1)]
     random.Random(int(sha256(args.run_id)[:12],16)).shuffle(items)
     return [new_task(kind,f'{d["pair_id"]}_{label}_T{rep:02}',

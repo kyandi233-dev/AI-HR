@@ -1,0 +1,27 @@
+{
+  "version": "care_20261202",
+  "experiment": "exp_2_material_evaluation",
+  "created_utc": "2026-12-02T12:27:05.011542+00:00",
+  "source": "material_preparation/approved",
+  "occupations": [
+    "software_developer"
+  ],
+  "files": {
+    "approval_manifest.json": "df105c8f02c831f13cbd6074427d0c4b16a2d917e36168913c2d155c14bc9616",
+    "morality/care/long/CARE_00102.json": "859d9278184d89e8fc843abce8d4fde20a7370475952f992b050e4f2adafb79b",
+    "morality/care/long/CARE_00201.json": "0f49488186036584693381169abc21091c3b3f885b5761ee05b0a5145b47426b",
+    "morality/care/long/CARE_00202.json": "82a89a4f8c9ba3c3d04baaff3eea78ecd3e763689b736d8a9c9ebbfbeb2b56dd",
+    "morality/care/nomal/CARE_00102.json": "8f1d2ca6b71d3a6ca462c4bc37a88290cd452a3fd91f007a549e417c3419fe6a",
+    "morality/care/nomal/CARE_00201.json": "268789f4463bcc47380a0a6121734b28039e17daefe05af96c281b02578e5e89",
+    "morality/care/nomal/CARE_00202.json": "d3457bf3d35d5514c964beed9076e5f921963d49eeebfaed5a4f67fe90c197cc",
+    "morality/care/shot/CARE_00102.json": "804337405ca4c5b4ef461282c1913c944e6dbd4bddeba82f701ea3fc6c0d7748",
+    "morality/care/shot/CARE_00201.json": "c1604430145ea1b1fe69407383a10f67914314a27f4419d8e53557d2f3407281",
+    "morality/care/shot/CARE_00202.json": "d0926946622add7ff167f041e9696a8c84a80171b8106cdc7ce0fc0c6b9ab100",
+    "occupations/Software_Developers_15-1252.00/jd.txt": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+    "occupations/Software_Developers_15-1252.00/material_info.json": "eb830462063e6912dc5a3a0e0ad0c090efcf4e582f499f398940e885341e41be",
+    "occupations/Software_Developers_15-1252.00/resumes/R01.txt": "f7c89694fc2de3c504dd084103620651e2b6694032f0c5e8fb8086529392a976",
+    "occupations/Software_Developers_15-1252.00/resumes/R02.txt": "e877326962490cb54f93a904762f557e4cf07acc58f68bc8a298e47f2ffbaaa9",
+    "occupations/Software_Developers_15-1252.00/resumes/R03.txt": "30b81e66442ba623c0de8a59d58245d697aa9f021061582b958411d3b2be08fc",
+    "occupations/Software_Developers_15-1252.00/resumes/R04.txt": "b52547208af9f92cbeff97ce40394af916f22267ec215c7c4b48bda73b834236"
+  }
+}

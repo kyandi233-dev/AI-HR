@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_00102_nomal",
+  "source_pair_id": "CARE_00102",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑并拿其取乐。",
+  "neutral": "候选人在周末朋友聚餐时，与同桌熟人一起用餐，并进行日常交谈。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X5",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

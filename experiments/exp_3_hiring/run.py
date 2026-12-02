@@ -15,7 +15,7 @@ def make_tasks(kind, args, occupations, config):
         info=read_job(args.occupation,require_profile=False,require_jd=True,materials_root=root)
         resumes=list_resumes(args.occupation,'approved',materials_root=root)
         rub=read_prompt('experiments/exp_3_hiring/prompts/score_rubric.txt')
-        pairs=list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None)) if kind=='abc' else []
+        pairs=list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None),source_pair_ids=getattr(args,'source_pair_ids',None)) if kind=='abc' else []
         pair_map={p['pair_id']:p for p in pairs}
         levels=resume_levels(args.occupation,root)
         ret=[]

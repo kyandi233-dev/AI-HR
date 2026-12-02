@@ -27,10 +27,10 @@ def status(occupations):
 
 def read_plan(args):
     data=c.load_json(args.batch) if args.batch else {}
-    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants'}
+    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants','source_pair_ids','deduplicate_inputs'}
     if set(data)-allowed: raise ValueError('批次计划包含未知字段：'+str(set(data)-allowed))
     defaults={'task':None,'run_id':'pilot01','stage':'pilot','repeat':1,'count':2,
-              'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None,'material_variants':None}
+              'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None,'material_variants':None,'source_pair_ids':None,'deduplicate_inputs':False}
     for name,default in defaults.items():
         if getattr(args,name,None) is None: setattr(args,name,data.get(name,default))
     if args.task not in c.TASK_TO_PROFILE: raise ValueError('请指定有效的 --task 或批次计划中的 task')
@@ -52,6 +52,11 @@ def read_plan(args):
             or len(set(args.material_variants))!=len(args.material_variants)):
             raise ValueError('material_variants 必须是不重复的版本名称列表')
     if args.foundation is not None and args.foundation not in c.FOUNDATIONS:raise ValueError('foundation无效')
+    if type(args.deduplicate_inputs) is not bool:raise ValueError('deduplicate_inputs须为布尔值')
+    if args.source_pair_ids is not None:
+        ids=args.source_pair_ids
+        if not isinstance(ids,list) or not ids or any(not isinstance(x,str) or not re.fullmatch(r'[A-Za-z0-9_-]+',x) for x in ids) or len(set(ids))!=len(ids):
+            raise ValueError('source_pair_ids须为不重复的原始故事编号列表')
     validate_run_id(args.run_id)
     return data
 
@@ -70,6 +75,8 @@ def main(argv=None,allowed_tasks=None):
     select.add_argument('--occupation'); select.add_argument('--occupations',nargs='+')
     run.add_argument('--foundation',choices=c.FOUNDATIONS)
     run.add_argument('--material-variants',nargs='+',help='道德材料版本，例如 nomal long shot；不写则读取快照内全部版本')
+    run.add_argument('--source-pair-ids',nargs='+')
+    run.add_argument('--deduplicate-inputs',action='store_true',default=None,help='相同完整输入在每轮只调用一次，保留版本对应关系')
     run.add_argument('--source',choices=['drafts','approved'])
     run.add_argument('--levels',nargs='+',choices=['medium','low'])
     run.add_argument('--jd-run-id',help='明确指定已有JD批次作为简历输入，不自动批准材料')
@@ -109,6 +116,9 @@ def main(argv=None,allowed_tasks=None):
     for slug in args.occupations or [None]:
         task_args=copy.copy(args); task_args.occupation=slug
         tasks.extend(make_tasks(args.task,task_args,occupations,settings))
+    if args.deduplicate_inputs:
+        from .stimuli import deduplicate_tasks
+        tasks=deduplicate_tasks(tasks)
     if settings.get('_materials_snapshot'):
         for task in tasks:
             task['metadata'].update(materials_version=args.materials_version,

@@ -17,6 +17,6 @@
 
 三版共102个配对文件，来自34个原始条目。204个正文位置中有135段不同文本；同文案在不同版本重复出现，不能当作新的独立故事。实验输出保存stimulus_sha256供识别重复文本，A条件基线也不按文案版本重复采集。
 
-`approval_manifest.json`记录来源工作簿摘要及导入文件摘要；职业material_info.json记录R01/R02为medium、R03/R04为low，当前仍各两段工作、累计40/16个月，教育不展示年份。两段／一段候选方案未采用。
+`approval_manifest.json`记录来源工作簿摘要及导入文件摘要；职业material_info.json记录R01/R02为medium、R03/R04为low，当前仍各两段工作、累计40/16个月，教育不展示年份；技能栏概括技术名称与简短程度词，具体操作在工作或项目经历中呈现。两段／一段候选方案未采用。
 
 可复核导入：`python material_preparation/scripts/approve_reviewed_samples.py`；添加`--execute`才写入。已有文件不同时停止，绝不覆盖。审核表保持原样。
