@@ -1,6 +1,6 @@
 # 材料准备
 
-当前二轮审核使用 `review/mority_round2/`：
+当前二轮道德审核使用 `review/mority_round2/`：
 
 - [CARE 前后对照与二轮复核表](review/mority_round2/CARE_筛修与二轮候选表_20261202_010.xlsx)：对应修订批次 `20261202_010`，34条。
 - [道德材料汇总](review/mority_round2/道德材料汇总.xlsx)及同目录四份 `moral_<成员>.xlsx`：均为34条CARE修订稿＋250条待生成任务，共284条。
@@ -8,6 +8,8 @@
 - 其余五维度输入冻结于`20261202_011`，每维度50条，尚无API输出。`008`、`009`已被纠正取代；带旧批次号的CARE表作为历史版本保留。
 
 刷新配套表使用 `python -m material_preparation.sync_care_review`，再运行 `python -m material_preparation.export_morality_review`；两者均不调用模型。
+
+软件开发样板的新版职业审核入口为[软件开发样板审核](review/occupation_round2/软件开发样板审核.xlsx)，对应`occupation_generation/20261201_013`。表内可跳转新版JD、四份简历及修订前后对照；仅填写“是否保留”（1保留、0不保留），原职业审核表仍作为一轮记录保留。
 
 ## 1. 任务范围
 
