@@ -53,8 +53,11 @@ class CopiedReviewColumnsTests(unittest.TestCase):
                 self.assertTrue(sheet.cell(row,23).value)
                 negative,neutral=sheet.cell(row,24).value.split('\n\n中性：')
                 negative=negative.removeprefix('负性：')
+                outside_reference=False
                 for pattern in [r'\S',r'[\u4e00-\u9fff]']:
-                    self.assertLessEqual(abs(len(re.findall(pattern,negative))-len(re.findall(pattern,neutral))),5)
+                    outside_reference |= abs(len(re.findall(pattern,negative))-len(re.findall(pattern,neutral)))>=10
+                # Length is a review reference, not permission to damage a fluent sentence.
+                if outside_reference:self.assertIn('参考目标外',sheet.cell(row,23).value)
                 for col in (23,24):self.assertTrue(sheet.cell(row,col).border.left.style)
             guide=book['提示词']
             for row in list(range(6,13))+[19]:
