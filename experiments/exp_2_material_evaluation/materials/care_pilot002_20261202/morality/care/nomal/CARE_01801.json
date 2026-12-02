@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_01801_nomal",
+  "source_pair_id": "CARE_01801",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在朋友家客厅聚会时，见家里的猫抓挠沙发扶手，便拎起猫的后颈皮将其重重甩到另一头。",
+  "neutral": "候选人在朋友家客厅聚会时，看着家里的猫在沙发扶手上抓挠。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X22",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "情境不一样，缺少了动物",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_02201_long",
+  "source_pair_id": "CARE_02201",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在周末逛花鸟市集的观赏龟摊位时，用硬木签反复戳刺缸里的乌龟，逼其缩回壳内。",
+  "neutral": "候选人在周末逛花鸟市集时，在观赏龟摊位前停留，看着摊位缸里展示的乌龟。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y25",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "情境不一样，缺少了动物",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_01002_nomal",
+  "source_pair_id": "CARE_01002",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在社区球馆休息时，明知熟人刚分手心情低落，仍当众拿其被甩的事反复打趣取乐。",
+  "neutral": "候选人在社区球馆休息时，与熟人聊起对方近期的感情近况。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X14",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

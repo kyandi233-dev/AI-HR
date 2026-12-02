@@ -1,0 +1,57 @@
+{
+  "task": "moral-relevance",
+  "run_id": "care_pilot002_20261202",
+  "stage": "pilot",
+  "occupations": [
+    "software_developer"
+  ],
+  "foundation": "care",
+  "material_variants": [
+    "nomal",
+    "long",
+    "shot"
+  ],
+  "source_pair_ids": [
+    "CARE_00301",
+    "CARE_00501",
+    "CARE_00601",
+    "CARE_00701",
+    "CARE_00801",
+    "CARE_00802",
+    "CARE_01002",
+    "CARE_01101",
+    "CARE_01102",
+    "CARE_01201",
+    "CARE_01202",
+    "CARE_01401",
+    "CARE_01402",
+    "CARE_01501",
+    "CARE_01801",
+    "CARE_01802",
+    "CARE_02002",
+    "CARE_02201",
+    "CARE_02302",
+    "CARE_02401",
+    "CARE_02601",
+    "CARE_02602",
+    "CARE_02702",
+    "CARE_02801",
+    "CARE_03102",
+    "CARE_03202",
+    "CARE_90001",
+    "CARE_90002",
+    "CARE_90003",
+    "CARE_90004",
+    "CARE_90006"
+  ],
+  "materials_version": "care_pilot002_20261202",
+  "repeat": 5,
+  "deduplicate_inputs": true,
+  "concurrency": 3,
+  "profile_overrides": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 1600
+  }
+}

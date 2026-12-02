@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_00601_shot",
+  "source_pair_id": "CARE_00601",
+  "material_variant": "shot",
+  "foundation": "care",
+  "negative": "候选人在周末朋友聚餐时，听说朋友家人做保洁，便嘲讽这活掉价。",
+  "neutral": "候选人在周末朋友聚餐时，与同桌朋友聊起对方家人从事的职业。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Z10",
+    "column_title": "短版本（短负性＋原短中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "缺失：聊职业信息？\n新增：围坐的情境",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

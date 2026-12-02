@@ -3,3 +3,4 @@
 /material_preparation/approved/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /experiments/*/materials/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 /experiments/exp_2_material_evaluation/results/**/care_pilot*/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/experiments/exp_2_material_evaluation/results/care_summary*/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

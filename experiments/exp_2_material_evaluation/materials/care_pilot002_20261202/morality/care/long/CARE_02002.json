@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_02002_long",
+  "source_pair_id": "CARE_02002",
+  "material_variant": "long",
+  "foundation": "care",
+  "negative": "候选人在小区单元楼下等电梯时，见邻居牵的幼犬凑近裤脚，便抬脚把狗踢得撞在门框上。",
+  "neutral": "候选人在小区单元楼下等电梯时，与牵着幼犬的邻居一起候梯，看见小狗凑近自己的裤脚。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "Y24",
+    "column_title": "长版本（原负性＋长中性）"
+  },
+  "prior_review": {
+    "conclusion": 2,
+    "problem": "情境不一样，缺少了动物",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

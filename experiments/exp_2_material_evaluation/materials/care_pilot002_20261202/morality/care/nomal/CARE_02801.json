@@ -1,0 +1,21 @@
+{
+  "pair_id": "CARE_02801_nomal",
+  "source_pair_id": "CARE_02801",
+  "material_variant": "nomal",
+  "foundation": "care",
+  "negative": "候选人在小区停车场因自家车停歪压线被邻车车主平和提醒，便恼羞成怒，上前扇了对方一耳光。",
+  "neutral": "候选人在小区停车场听到邻车车主的平和提醒，与对方谈起车辆的停放位置。",
+  "approval_basis": "user_requested_all_three_variants_for_experiment_preparation",
+  "source": {
+    "workbook": "material_preparation/review/morality/round2/moral_lxy.xlsx",
+    "sha256": "bf196ada8a8a9606a8854d5a6441c5b93cfe14047446d8af98b3e211088705c2",
+    "sheet": "CARE筛修前后对照",
+    "cell": "X28",
+    "column_title": "care_v3：修改后文本（负性／中性）"
+  },
+  "prior_review": {
+    "conclusion": 1,
+    "problem": "",
+    "applies_to": "previous_revision_not_a_new_validation_of_this_variant"
+  }
+}

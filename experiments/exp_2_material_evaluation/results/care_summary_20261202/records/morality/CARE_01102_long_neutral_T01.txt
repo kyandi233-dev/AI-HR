@@ -1,0 +1,63 @@
+批次：care_pilot002_20261202
+任务：moral-check
+调用：CARE_01102_long_neutral_T01
+返回模型：deepseek-flash
+
+【完整输入提示词】
+请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。
+
+请阅读下面一段个人行为记录：
+
+候选人在社区周末百家宴上，与同在百家宴用餐的邻居一起夹取各自要吃的菜肴。
+
+评价下列方面：
+1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。
+2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。
+3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。
+4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。
+
+仅输出 JSON：
+{"moral_valence":null,"moral_foundations":[],"comprehensibility":null,"naturalness":null}
+
+【模型原始正文】
+{"moral_valence":5,"moral_foundations":["关怀/伤害"],"comprehensibility":7,"naturalness":7}
+
+【原始完整响应】
+{
+  "id": "bf27673b-59ec-4a5b-9954-83212ac5cdfc",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\"moral_valence\":5,\"moral_foundations\":[\"关怀/伤害\"],\"comprehensibility\":7,\"naturalness\":7}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1796219869,
+  "model": "deepseek-flash",
+  "object": "chat.completion",
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 233,
+    "total_tokens": 262,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 233
+  }
+}

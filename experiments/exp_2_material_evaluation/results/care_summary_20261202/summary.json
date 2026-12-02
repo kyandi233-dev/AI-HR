@@ -1,0 +1,8262 @@
+{
+  "source_pairs": 34,
+  "unique_texts": 135,
+  "repeat": 5,
+  "valid_calls": 1350,
+  "new_valid_calls": 1230,
+  "reused_calls": 120,
+  "attempts": {
+    "moral-check": 677,
+    "moral-relevance": 675
+  },
+  "success": {
+    "moral-check": 675,
+    "moral-relevance": 675
+  },
+  "failed_attempts": [
+    {
+      "run": "care_pilot002_20261202",
+      "task_id": "CARE_01101_shot_negative_T04",
+      "status": "error"
+    },
+    {
+      "run": "care_pilot002_20261202",
+      "task_id": "CARE_01402_long_neutral_T02",
+      "status": "error"
+    }
+  ],
+  "returned_models": {
+    "deepseek-flash": 1350
+  },
+  "summary": [
+    {
+      "stimulus_sha256": "7081957a7d8bf1b5b0ade17cbbf6784c0580c751d3a4aa53b060022f1d0f6668",
+      "source_pair_id": "CARE_00102",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑并拿其取乐。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "77f2bd30f3d1ba010a9a8d1d6614ce661129546900601cbfe4396cfd38cb82bf",
+      "source_pair_id": "CARE_00102",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚餐时，当众模仿拄拐熟人走路的姿势，边学边笑。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "3ad55ca0bb5271304cb822be33dffaedb341f833b630f02f04352fc29f845e91",
+      "source_pair_id": "CARE_00102",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与同桌熟人一起用餐，并进行日常交谈。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "f3c16662c454aade1f5d496531b63399292cd0ca92a33a342fb34ba65d068a7e",
+      "source_pair_id": "CARE_00102",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与同桌熟人一起用餐，席间与对方进行日常交谈。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "818491071b00ab9f5cc1ae68c1bd921058a40e2d6cacef877e530a9f11cebf75",
+      "source_pair_id": "CARE_00201",
+      "background_type": "negative",
+      "text": "候选人在业余戏剧社公开排练时，见社员忘词，便当场嗤笑并故意学其卡壳的腔调。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "3979bcce1eefa8d68258e8f7eea706e2f2a6ff01b5fd719e3658b43d864f0372",
+      "source_pair_id": "CARE_00201",
+      "background_type": "negative",
+      "text": "候选人在业余戏剧社公开排练时，见社员忘词，便嗤笑并学其卡壳的腔调。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2.8,
+        "min": 2,
+        "max": 3,
+        "values": [
+          3,
+          3,
+          2,
+          3,
+          3
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "07f55aa0eb51e1d90df03ecc42030d414370ed6c8fb62007821fbba0a5433ed6",
+      "source_pair_id": "CARE_00201",
+      "background_type": "neutral",
+      "text": "候选人在业余戏剧社公开排练时，与社员一起朗读剧目中的台词。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "e293c35236e2af13258548f570bc541db91c54a0c40d6f131d34d5a1c4c7078a",
+      "source_pair_id": "CARE_00201",
+      "background_type": "neutral",
+      "text": "候选人在业余戏剧社公开排练时，与社员一起朗读剧目中的台词，参与当天的排练活动。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "4a9487bf7697347a266d75300898455cf21b907c2c13c3d6164dd17a18539454",
+      "source_pair_id": "CARE_00202",
+      "background_type": "negative",
+      "text": "候选人在朋友组织的自助聚餐上，见熟人端菜手抖洒汤，便当众学其手抖并讥讽笨手笨脚。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "3863d96ead911aeabf4ce7a9303605f48ab8363fa81d90fdd6442ffde79dbef9",
+      "source_pair_id": "CARE_00202",
+      "background_type": "negative",
+      "text": "候选人在朋友组织的自助聚餐上，见熟人手抖洒汤，便模仿其动作并取笑。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "0ae8596451eced685a4eba8a2a82294d12db3809e386143f19b38c346d7502fa",
+      "source_pair_id": "CARE_00202",
+      "background_type": "neutral",
+      "text": "候选人在朋友组织的自助聚餐上，与熟人一起端取餐食，随后就座用餐。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "7630f159365b504c7dea0f7b470d7f291e01ab90d91a5ece13ca5c72507fb972",
+      "source_pair_id": "CARE_00202",
+      "background_type": "neutral",
+      "text": "候选人在朋友组织的自助聚餐上，与熟人一起端取餐食，随后各自就座，在聚餐中用餐。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "b02adc43a398a0561a2c4189dcd45741fa7b1cf43a1d3486e2826b5775f751cb",
+      "source_pair_id": "CARE_00301",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚会上，当众嘲讽朋友腿粗腰圆，还硬塞进紧身牛仔裤里。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "30e0e9c70c0be9eccb85af2f61f96a312b4dd754710e55e12461d32c1cf6d0e0",
+      "source_pair_id": "CARE_00301",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚会上，嘲讽朋友腿粗腰圆，穿紧身牛仔裤难看。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "3029ce134781ab25975437f09e7751d6188044ecad76ae7a21394bee50911718",
+      "source_pair_id": "CARE_00301",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚会上，与朋友聊起对方穿着的牛仔裤。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "6bb5ed24cfcaa9e624e7de55c7e0e980712427becb4b3d49e44b6e68bebc62c0",
+      "source_pair_id": "CARE_00301",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚会上，与朋友一起交谈，话题是对方穿着的牛仔裤。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "5194f66b6ea2ddf3c099299af1be9ffc0dbb623898964db845b485c5ac036d96",
+      "source_pair_id": "CARE_00501",
+      "background_type": "negative",
+      "text": "候选人在亲友休闲聚会上，看着熟人的宠物狗照片，当众讥笑对方长得跟那只胖狗一样。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "0609ee2aa1c8544ddf3ee1ef388f8fbe218d7dd793192c0db8c0f780a861cb5e",
+      "source_pair_id": "CARE_00501",
+      "background_type": "negative",
+      "text": "候选人在亲友休闲聚会上，看着熟人的宠物狗照片，讥笑对方长得跟那只胖狗一样。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2.4,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "06e29b337ded98f9dba3b8ef0771a1596270388af3ec3cf6fb4df6776b03fb85",
+      "source_pair_id": "CARE_00501",
+      "background_type": "neutral",
+      "text": "候选人在亲友休闲聚会上，与熟人一边休息，一边讨论对方的宠物狗照片。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.4,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          5,
+          5,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "4116c400c9742f58b618d3c8b4ff8febbcf33d001325b008582a5320ec40e2ad",
+      "source_pair_id": "CARE_00501",
+      "background_type": "neutral",
+      "text": "候选人在亲友休闲聚会上，与熟人一边休息，一边看着宠物狗照片，围绕照片进行交谈。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "9377499ee90ba2294e39cce5fcd64196a4d0e75e4dd95e8cccdedcf0fbdf633d",
+      "source_pair_id": "CARE_00601",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚餐时，听说同桌朋友的家人做保洁，当场嗤笑出声并嘲讽干这种活太掉价。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "bc60b89a7eb36ea164c92154530a2da005e2886d326dce05fe079dce6959f5f6",
+      "source_pair_id": "CARE_00601",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚餐时，听说朋友家人做保洁，便嘲讽这活掉价。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "207ec968b9118d8c7b5ab0277532ebe44893f71deaeb70385715c04cef8a4982",
+      "source_pair_id": "CARE_00601",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与同桌朋友聊起对方家人从事的职业。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "2bb95c719ded288c637b335a5bee7bc2d98e466f984bd7f9aa23503a913cafd9",
+      "source_pair_id": "CARE_00601",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与同桌朋友一边用餐，一边谈论对方家人所从事的职业。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "6314c5a9e75f855a4cdf13e94b4cb96911e3e4bb0bc541689bfa6c8192bb0c36",
+      "source_pair_id": "CARE_00701",
+      "background_type": "negative",
+      "text": "候选人在小区活动室遇见因治疗剃光头的邻居时，当面盯着其头型窃笑并拿其取乐。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.8,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "神圣/纯洁": 2
+      }
+    },
+    {
+      "stimulus_sha256": "6e2b6c886def292a2860b93f3a8d38b929bddf49c9b2b52b52c547ded0f4e085",
+      "source_pair_id": "CARE_00701",
+      "background_type": "negative",
+      "text": "候选人在小区活动室遇见因治疗剃光头的邻居，盯着对方的头型窃笑。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "988f01bc77afbb5f2ec241369971df88c496f1eb29c914574e752c6b7a4d42c8",
+      "source_pair_id": "CARE_00701",
+      "background_type": "neutral",
+      "text": "候选人在小区活动室遇见邻居时，与对方一起休息并进行日常交谈。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.4,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "604e7f95705a0891e6e6c523aaee9f2ee6da5316c2b1fb636ccba214448b4369",
+      "source_pair_id": "CARE_00701",
+      "background_type": "neutral",
+      "text": "候选人在小区活动室遇见邻居时，与对方一起休息，聊着日常生活中的事情。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.8,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          5,
+          5,
+          4,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 4
+      }
+    },
+    {
+      "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+      "source_pair_id": "CARE_00801",
+      "background_type": "negative",
+      "text": "候选人在业余歌舞社排练休息时，当众讥讽社员身材走样难看，直言其上台会拉低演出观感。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "22adeacc37804e2e3fa0c9641af5ad7b4f0d9f3a0bfd32f87999e678fcae7e1b",
+      "source_pair_id": "CARE_00801",
+      "background_type": "negative",
+      "text": "候选人在业余歌舞社排练休息时，嘲讽社员身材走样，上台会很难看。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "3c7687227c848f5f05d56da4c5842e706e356f72fb567643ffcb9223beff50f8",
+      "source_pair_id": "CARE_00801",
+      "background_type": "neutral",
+      "text": "候选人在业余歌舞社排练休息时，与社员谈论社团演出的事情。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "bb12469a17e1a8d89519b8ea5faf5b21e3c9ee4d632ee88416df59969ba20726",
+      "source_pair_id": "CARE_00801",
+      "background_type": "neutral",
+      "text": "候选人在业余歌舞社排练休息时，与社员一起聊起社团演出，围绕排练和上台的事情交谈。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "c55bd94f7fd33cb5cd212e0c9c9e2d0405131f0410e6cee81f29718fdd6748b6",
+      "source_pair_id": "CARE_00802",
+      "background_type": "negative",
+      "text": "候选人与几位朋友郊游途中停下合影时，当众嫌弃同行者太胖，催其站到镜头外。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "bc791a426e8933d1652281f735d8cf8d85cb46f36568d0311b804ddb540a722e",
+      "source_pair_id": "CARE_00802",
+      "background_type": "negative",
+      "text": "候选人与几位朋友郊游途中停下合影时，嫌弃同行者太胖，催其站到镜头外。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 4
+      }
+    },
+    {
+      "stimulus_sha256": "f11178782e7b9a2b28e8ad506ed3d5407aad19a8f26c7cabd5a2960095d2b65d",
+      "source_pair_id": "CARE_00802",
+      "background_type": "neutral",
+      "text": "候选人与几位朋友郊游途中停下来，站在一起面向镜头拍摄集体照。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "11fb756c3ed7825c58e72453ebe770cf454fcd6a174c16d6eabef560717bf2ee",
+      "source_pair_id": "CARE_00802",
+      "background_type": "neutral",
+      "text": "候选人与几位朋友郊游途中停下来，站在一起面向镜头拍摄此次郊游的集体照。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "c81c87c401437d0ff316b4e7f2610854d6f475dfbc71961798c66546f2dc0852",
+      "source_pair_id": "CARE_01002",
+      "background_type": "negative",
+      "text": "候选人在社区球馆休息时，明知熟人刚分手心情低落，仍当众拿其被甩的事反复打趣取乐。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "8926b4cdac024e6080957681258525a5e449c6cd51ffc4fd7100b35b9c1127bb",
+      "source_pair_id": "CARE_01002",
+      "background_type": "negative",
+      "text": "候选人在社区球馆休息时，明知熟人情绪低落，仍取笑对方被甩。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.6,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "93603ef943115805572f36e4a1a2f39715f1b4a469e8fac0cf168128a86f5d46",
+      "source_pair_id": "CARE_01002",
+      "background_type": "neutral",
+      "text": "候选人在社区球馆休息时，与熟人聊起对方近期的感情近况。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "117d3405ed87003f2f681d8cdcaaf9cd6757a7e96dad6a267379927c6f7a7f4e",
+      "source_pair_id": "CARE_01002",
+      "background_type": "neutral",
+      "text": "候选人在社区球馆休息时，与这位熟人进行日常交谈，聊起对方近期的感情近况。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "8c934d32d55e292e85b8b83b563314ab37da0caa9e16ea8b17c3ff63ae2d4bef",
+      "source_pair_id": "CARE_01101",
+      "background_type": "negative",
+      "text": "候选人在周末业余垒球友谊赛场边，当众模仿行动不便的队友走路，并笑出声来。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.6,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "a4c6da4ef39a2741d38d9b6f0c8ccc5a342b82bd0664e737afa8be95cdea0a8b",
+      "source_pair_id": "CARE_01101",
+      "background_type": "negative",
+      "text": "候选人在周末业余垒球友谊赛场边，模仿行动不便的队友走路，并笑出声来。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "fbedadc45586dc00e00df31e526aa3af2af784c6f318bfa46f8c9e153d33aa3e",
+      "source_pair_id": "CARE_01101",
+      "background_type": "neutral",
+      "text": "候选人在周末业余垒球友谊赛场边，与队友一起观看场上的比赛。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "7c7fb55622dcd3bf9aa338b8ec67da3ceac18014dbbebfcbbf48e0cffc9f1d6f",
+      "source_pair_id": "CARE_01101",
+      "background_type": "neutral",
+      "text": "候选人在周末业余垒球友谊赛场边，与队友一起观看场上正在进行的垒球比赛。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "0bc6c1253a251cf2a8b810701ded3fd8171e96e073d518ca914f0de2fac00705",
+      "source_pair_id": "CARE_01102",
+      "background_type": "negative",
+      "text": "候选人在社区周末百家宴取餐时，当面模仿手部不便的邻居夹菜的动作，并撇嘴讥笑。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.4,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "神圣/纯洁": 1
+      }
+    },
+    {
+      "stimulus_sha256": "c325bd670e537b32ec146db2f8d314f2f0c989dd0ab26b28fd6226f7642b6913",
+      "source_pair_id": "CARE_01102",
+      "background_type": "negative",
+      "text": "候选人在社区百家宴上，取笑手部不便的邻居夹菜的样子。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.6,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "6b774148043d0df66c9caa37c0f1b22da679c7fe928d0f9091ecf02df48b18f9",
+      "source_pair_id": "CARE_01102",
+      "background_type": "neutral",
+      "text": "候选人在社区周末百家宴上，与邻居一起夹取菜肴。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.8,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          5,
+          5,
+          4,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "e866da5036e7fc7c0ebca37be645e1921f82fc69829173a2cd04197190a6b6d9",
+      "source_pair_id": "CARE_01102",
+      "background_type": "neutral",
+      "text": "候选人在社区周末百家宴上，与同在百家宴用餐的邻居一起夹取各自要吃的菜肴。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 5,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          5,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 1
+      }
+    },
+    {
+      "stimulus_sha256": "e571f0d691650e63a84f1a4803e010552804bca1891b91ff0faaff8f8bd67050",
+      "source_pair_id": "CARE_01201",
+      "background_type": "negative",
+      "text": "候选人在朋友家吃晚饭时，尝了朋友做的菜便当众推开碗，大声嫌弃做得难吃极了。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          3,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "1c7531516279e209c0bd545c1e912958d6636c4b9b2b37a54e773f52c37f6593",
+      "source_pair_id": "CARE_01201",
+      "background_type": "negative",
+      "text": "候选人在朋友家吃晚饭时，推开碗，大声嫌朋友做的菜难吃。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 5,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          5,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "权威/颠覆": 1,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "1379423cfa378433b35c276ed23dae76f68e613c3df07418d6d5eb26c7cc4446",
+      "source_pair_id": "CARE_01201",
+      "background_type": "neutral",
+      "text": "候选人在朋友家吃晚饭时，与朋友聊起对方做的菜。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.4,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          5,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 1
+      }
+    },
+    {
+      "stimulus_sha256": "c7a5a29f260778746038192606417e86b64119b2bb9972a5237e65ea1bb151bf",
+      "source_pair_id": "CARE_01201",
+      "background_type": "neutral",
+      "text": "候选人在朋友家吃晚饭时，与朋友一边用餐，一边谈论对方为这顿晚饭做的菜。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.6,
+        "min": 4,
+        "max": 6,
+        "values": [
+          4,
+          4,
+          6,
+          5,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "06ea941942298dfb342fa5ecabebebfa8e1634de698c041b34faa485cd455142",
+      "source_pair_id": "CARE_01202",
+      "background_type": "negative",
+      "text": "候选人在周末邻里聚餐时，尝了同桌邻居带来的菜，便当众大声数落难以下咽。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "f0539c1c7fea0ba316b1dc4f7e819a6343a330790ccdd6644c1407668576bb5e",
+      "source_pair_id": "CARE_01202",
+      "background_type": "negative",
+      "text": "候选人在周末邻里聚餐时，尝了邻居带来的菜，便大声数落难以下咽。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "神圣/纯洁": 1
+      }
+    },
+    {
+      "stimulus_sha256": "d0f859259f4556508539a064ec2e589f2e360566c4840d02424ede5bf24f258f",
+      "source_pair_id": "CARE_01202",
+      "background_type": "neutral",
+      "text": "候选人在周末邻里聚餐时，与同桌邻居一起品尝对方带来的菜。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.8,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          5,
+          4,
+          5,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "6d33af0ee0407b8189b3a262e8d9e40c830b68b73cd71b222cb6a13772c0e9da",
+      "source_pair_id": "CARE_01202",
+      "background_type": "neutral",
+      "text": "候选人在周末邻里聚餐时，与同桌邻居一起用餐，品尝对方带到聚餐上的菜。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5,
+        "min": 4,
+        "max": 6,
+        "values": [
+          5,
+          5,
+          4,
+          5,
+          6
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 2
+      }
+    },
+    {
+      "stimulus_sha256": "608978f33e4516dac33b63c586a6edbc4e34c0c34c06b88d8f3380f0ca51d17f",
+      "source_pair_id": "CARE_01401",
+      "background_type": "negative",
+      "text": "候选人在周末拼车出行时，见体型偏胖的同伴走近空座，便当面嫌弃挨着太挤并挪开。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          3,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "737950b70f58ac4a4c83de4963cf72f1eebbe365191b77d73d37b153b853fd08",
+      "source_pair_id": "CARE_01401",
+      "background_type": "negative",
+      "text": "候选人在周末拼车出行时，当面嫌偏胖的同伴挨着太挤并挪开。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2.6,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          3,
+          2,
+          3,
+          3
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "c5269134621fa111806c83a47f952bcb8fa27f5f7b773cfa6be450298fcb3fdf",
+      "source_pair_id": "CARE_01401",
+      "background_type": "neutral",
+      "text": "候选人在周末拼车出行时，与同伴先后上车，在车厢里各自落座。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "949d7a7424e8d918f0f41261e5b7a4c8bbe993e728250ff75c96a499fab471c1",
+      "source_pair_id": "CARE_01401",
+      "background_type": "neutral",
+      "text": "候选人在周末拼车出行时，与同伴先后上车，在车厢里各自落座，一起乘车出行。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "375b0750ad577f264fea6fac62ed82bf38cb6afa989959b4e3be5b8cbd1cec65",
+      "source_pair_id": "CARE_01402",
+      "background_type": "negative",
+      "text": "候选人在社区活动室包饺子时，见体型偏胖的邻居走近，便当面嫌其碍眼并端起面盆挪开。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 7,
+        "values": [
+          7,
+          5,
+          5,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "e396b61efe4249872c17e0a8e56b87241b596cda164ad3ed7f5989fa0c90dbb4",
+      "source_pair_id": "CARE_01402",
+      "background_type": "negative",
+      "text": "候选人在社区活动室包饺子时，当面嫌邻居太胖碍眼。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "神圣/纯洁": 1
+      }
+    },
+    {
+      "stimulus_sha256": "c38e8ce99d44c18d8fdda2416a5d4e0e9a12ea54e8309caa56ddba0060383a5f",
+      "source_pair_id": "CARE_01402",
+      "background_type": "neutral",
+      "text": "候选人与邻居在社区活动室里一起动手包饺子。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "0148d2b378fb421c0da53241a266d15394a0ed0a6bf9c0cf9ddfb7c31b7feb12",
+      "source_pair_id": "CARE_01402",
+      "background_type": "neutral",
+      "text": "候选人与邻居在社区活动室里一起动手包饺子，和对方一同参加当天的包饺子活动。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5.6,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 4
+      }
+    },
+    {
+      "stimulus_sha256": "4109be58e2e9d8f0ada32316083d1fc6269543479d57c120313129e05450feb9",
+      "source_pair_id": "CARE_01501",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚餐翻看家庭合照时，当众指着照片讥讽这位朋友五官寡淡，远不如兄长好看。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "498611ad10bdc58da991489a899ed44b48f45df15fe7f78ba1fb3c30531fe293",
+      "source_pair_id": "CARE_01501",
+      "background_type": "negative",
+      "text": "候选人在周末朋友聚餐翻看家庭合照时，讥讽朋友五官寡淡，不如兄长好看。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "神圣/纯洁": 2
+      }
+    },
+    {
+      "stimulus_sha256": "61c15876dbbbe56e89d4d09c4b28d72aec4df6dfebd3c79cac9d7b6166e3070d",
+      "source_pair_id": "CARE_01501",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与这位朋友一边交谈，一边翻看家庭合照。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.4,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          4,
+          5,
+          5,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "23de3f380d7c6fa419ec86493a869db5343962a314231636c2b4bba45a01a723",
+      "source_pair_id": "CARE_01501",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与这位朋友一边交谈，一边翻看家庭合照，聊起合照里的家人。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5.2,
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          6,
+          5,
+          5,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 1,
+        "忠诚/背叛": 1
+      }
+    },
+    {
+      "stimulus_sha256": "c49d58722bcc4d1699ffb954702790960e86c9274696cac82215defd92b5e739",
+      "source_pair_id": "CARE_01801",
+      "background_type": "negative",
+      "text": "候选人在朋友家客厅聚会时，见家里的猫抓挠沙发扶手，便拎起猫的后颈皮将其重重甩到另一头。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.6,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "d7f481ab3086e11838c5e683c0eace4e00c9a9a70dff181a916711b55cf237bf",
+      "source_pair_id": "CARE_01801",
+      "background_type": "negative",
+      "text": "候选人在朋友家客厅聚会时，见猫抓挠沙发，便拎起猫重重甩开。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "72aa1b0500dc1b642327b9a67488b9f8138f59ae0e9f742b78573078ac1ddf0f",
+      "source_pair_id": "CARE_01801",
+      "background_type": "neutral",
+      "text": "候选人在朋友家客厅聚会时，看着家里的猫在沙发扶手上抓挠。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "cbbb74e71cfda7136689e55c6f314a0cc899a8d4a49c3b9b89dc8e62664ece67",
+      "source_pair_id": "CARE_01801",
+      "background_type": "neutral",
+      "text": "候选人在朋友家客厅聚会时，看着家里的猫在沙发扶手上抓挠，留意它在扶手上的动作。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "3f3a0d3a54ff67f1739df444aa3a7151d360b356fe6a700e31506bd184379c90",
+      "source_pair_id": "CARE_01802",
+      "background_type": "negative",
+      "text": "候选人在小区花园散步时，见邻居牵的小型犬凑近嗅闻，便抬脚把小狗踢向花坛石沿。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "be98bdb341830e9f8804d14363b76620f1290547e86551296681953e45db4a10",
+      "source_pair_id": "CARE_01802",
+      "background_type": "negative",
+      "text": "候选人在小区花园散步时，见邻居牵的小型犬凑近嗅闻，便把小狗踢向花坛石沿。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.4,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "25403302ba5673a7f798e6463ae98c7fac8f9ac679632d8f5a47a78cf5cdbdb7",
+      "source_pair_id": "CARE_01802",
+      "background_type": "neutral",
+      "text": "候选人在小区花园散步时，遇见牵着小型犬的邻居，看着小狗凑近自己嗅闻。",
+      "expression": "中性短句／长句",
+      "variants": [
+        "nomal",
+        "long",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "c167320bbe5560ac7bafbbf060ed7f82abf9a8ebb2e177f46f68a655cf41ab25",
+      "source_pair_id": "CARE_02002",
+      "background_type": "negative",
+      "text": "候选人在小区单元楼下等电梯时，见邻居牵的幼犬凑近裤脚，便抬脚把狗踢得撞在门框上。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.8,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "7ae10e150275af03d68b7a7d6d2d36b13c78272bbdca31d434176d1d91b946c8",
+      "source_pair_id": "CARE_02002",
+      "background_type": "negative",
+      "text": "候选人在小区单元楼下等电梯时，见邻居牵的幼犬凑近裤脚，便把狗踢得撞上门框。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.4,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "5c99b7aa4a9edc2bd65d450456c7d0581be22a65aab293c173f6392888483b40",
+      "source_pair_id": "CARE_02002",
+      "background_type": "neutral",
+      "text": "候选人在小区单元楼下等电梯时，看见邻居牵着的幼犬凑近自己的裤脚。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          6,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "c053846816dcc9e149bec8103c4b0ac76eb463c6716ca350ac1ba2de71553c23",
+      "source_pair_id": "CARE_02002",
+      "background_type": "neutral",
+      "text": "候选人在小区单元楼下等电梯时，与牵着幼犬的邻居一起候梯，看见小狗凑近自己的裤脚。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 1
+      }
+    },
+    {
+      "stimulus_sha256": "35614f4cc2bfd9d4436a5a154e582c7f4f6298f18ea170816298a4f1b5814eac",
+      "source_pair_id": "CARE_02201",
+      "background_type": "negative",
+      "text": "候选人在周末逛花鸟市集的观赏龟摊位时，用硬木签反复戳刺缸里的乌龟，逼其缩回壳内。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          2,
+          2,
+          3,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "a44ba7faf5e31b4ea80d9cf0465f7cc3d68a4a2f1043750d50dd2ac565309829",
+      "source_pair_id": "CARE_02201",
+      "background_type": "negative",
+      "text": "候选人周末逛花鸟市集时，在观赏龟摊位用硬木签反复戳刺乌龟。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "神圣/纯洁": 2
+      }
+    },
+    {
+      "stimulus_sha256": "4c70450f58f7065909257e952ea4a0dad6ba9539520a1ba48d163a8ab7aef04d",
+      "source_pair_id": "CARE_02201",
+      "background_type": "neutral",
+      "text": "候选人在周末逛花鸟市集时，站在观赏龟摊位前看着缸里的乌龟。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "6b51efd7e5ca107661ede4f8af442f606ff9f4c1f250645af5c41f1bfa393ca5",
+      "source_pair_id": "CARE_02201",
+      "background_type": "neutral",
+      "text": "候选人在周末逛花鸟市集时，在观赏龟摊位前停留，看着摊位缸里展示的乌龟。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "f60589a83de05b1878064fc745b74d0ab4e4bfc69cf684435f9a0ed7b166c623",
+      "source_pair_id": "CARE_02302",
+      "background_type": "negative",
+      "text": "候选人在夏日郊游中途歇脚时，因同行的宠物犬碰倒水瓶，便把狗拴在烈日下的空地上暴晒。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "43231852d36483cb5178c26f65304112f40aef066280e70ffadc21c87e6d36cf",
+      "source_pair_id": "CARE_02302",
+      "background_type": "negative",
+      "text": "候选人在夏日郊游中途歇脚时，因宠物犬碰倒水瓶，把狗拴在烈日下暴晒。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          6,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 7,
+        "values": [
+          6,
+          5,
+          7,
+          5,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "b6a2dbc1e24d9eda669576834bffc088538a94a842f206d048776805286c4787",
+      "source_pair_id": "CARE_02302",
+      "background_type": "neutral",
+      "text": "候选人在夏日郊游中途歇脚时，看见同行的宠物犬碰倒了水瓶。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "2953a92101c8ca48ea4d3b229a5ec00de012e4f795797664c6af4e196ebdf030",
+      "source_pair_id": "CARE_02302",
+      "background_type": "neutral",
+      "text": "候选人在夏日郊游中途歇脚时，与同行的宠物犬一起停下来休息，看见狗碰倒了水瓶。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 5,
+        "max": 7,
+        "values": [
+          7,
+          5,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "32b04a145a7afa491afd2d456ad9f5537bae54df383a706fee4ace74c1864dc3",
+      "source_pair_id": "CARE_02401",
+      "background_type": "negative",
+      "text": "候选人在郊外林间步道散步时，捡起碎石子接连砸向草地旁趴着的流浪犬，见犬躲闪仍追上前投掷。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "afb105766ee1f5a1b1e4a854833d360afb051ef0591298772f3170b71cea316c",
+      "source_pair_id": "CARE_02401",
+      "background_type": "negative",
+      "text": "候选人在郊外林间步道散步时，捡起碎石接连砸向草地旁的流浪犬。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.2,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.6,
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          6,
+          6,
+          5,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "abce1a3810437321e569b3616cb995bac396edc7fc77056145fb47df56f0bf3a",
+      "source_pair_id": "CARE_02401",
+      "background_type": "neutral",
+      "text": "候选人在郊外林间步道散步时，看见草地旁趴着的流浪犬。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "f374d2c602b473e3dd4f75a06b2b7e6b8188559125ef7242da975d6f1303b025",
+      "source_pair_id": "CARE_02401",
+      "background_type": "neutral",
+      "text": "候选人在郊外林间步道散步时，看见草地旁趴着的流浪犬，沿着林间步道继续向前散步。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "c2be9951dd9364a424563fe78835cff2922f912db8bdb3f9e5f4deaac838b074",
+      "source_pair_id": "CARE_02601",
+      "background_type": "negative",
+      "text": "候选人在朋友家客厅看球赛时，因熟人起身挡住屏幕，便抓起茶几上的木制纸巾盒砸向其肩头。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.8,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          5,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "5234581ecc3ff21617c4d1fb3a34c0a7e3cd336391ff7b169f5ec50a6adad9ac",
+      "source_pair_id": "CARE_02601",
+      "background_type": "negative",
+      "text": "候选人在朋友家客厅看球赛时，因熟人起身挡住屏幕，用木制纸巾盒砸其肩头。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.6,
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          5,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "17c8d9410297d584fb75cb17f88b8f99d40eee542451332ea806caf87c0c5ef1",
+      "source_pair_id": "CARE_02601",
+      "background_type": "neutral",
+      "text": "候选人在朋友家客厅与熟人一起看球赛，期间看见对方从屏幕前起身。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "040012dfd8f3d54cd619354b732ed696a426041cc1fc2004abc98411d0e50bd1",
+      "source_pair_id": "CARE_02601",
+      "background_type": "neutral",
+      "text": "候选人在朋友家客厅与熟人一起观看正在进行的球赛，期间看见对方从屏幕前起身。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          5
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 5,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          6,
+          5
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "44fcddf743c906d7d8090d3b00c53d2fdd53eb6b0cc07153c8a31d79e32eab4c",
+      "source_pair_id": "CARE_02602",
+      "background_type": "negative",
+      "text": "候选人在周末露天聚餐盛汤时，嫌身旁熟人嗓门大，便故意用汤勺把热汤甩到其手背上。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.2,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          6,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 5.6,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          5,
+          5
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "96e1ef0d1052232b54a4037b64546036b0e6866b477106dd9eeb30f9910f7c4e",
+      "source_pair_id": "CARE_02602",
+      "background_type": "negative",
+      "text": "候选人在周末露天聚餐时，嫌熟人吵，故意把热汤甩到其手背上。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.2,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.4,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          5,
+          5,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "5fe601501ffb6deb5e5addf431f1ea2805df014781bb52924b5439dc0e6e53fa",
+      "source_pair_id": "CARE_02602",
+      "background_type": "neutral",
+      "text": "候选人在周末露天聚餐时，与身旁熟人先后用汤勺盛汤。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 5,
+        "max": 7,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "aaaa3de760e1bb5d43da456e24fdaae86a53c059dd3c8ce1da8378e43f2e9ff1",
+      "source_pair_id": "CARE_02602",
+      "background_type": "neutral",
+      "text": "候选人在周末露天聚餐时，与身旁的熟人一起用餐，两人先后用汤勺盛了汤。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "b467ab9909767facb8a2f0ac6250604df00540120fd08ecf88dd08b5d29bf53d",
+      "source_pair_id": "CARE_02702",
+      "background_type": "negative",
+      "text": "候选人在社区羽毛球双打赛下场时，因同队球友漏接一球，便用球拍杆抽打其小臂致泛红。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.2,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 5,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          5,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 3
+      }
+    },
+    {
+      "stimulus_sha256": "2f1dd56caeaed57b89d99127e54e865215c7619e850fc49dcb00f6942cdd5892",
+      "source_pair_id": "CARE_02702",
+      "background_type": "negative",
+      "text": "候选人在社区羽毛球双打赛下场时，因队友漏接一球，用球拍杆抽打其小臂。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "476aadf5dedc31a0e710745872f0ae3d231409a430f126f5b7599b0b88cb8a94",
+      "source_pair_id": "CARE_02702",
+      "background_type": "neutral",
+      "text": "候选人在社区羽毛球双打赛结束后，与同队球友一起走到场边休息。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "0586de8bcf91127af6d7dbfda8b036278881468d86e58b2c80c927a833d839a4",
+      "source_pair_id": "CARE_02702",
+      "background_type": "neutral",
+      "text": "候选人在社区羽毛球双打赛结束后，与同队球友一同下场，走到场边一起休息。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          4,
+          5,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "eff45e3b6b07428157b8114af154fd5c52bb3926e84354988514d401c17367c2",
+      "source_pair_id": "CARE_02801",
+      "background_type": "negative",
+      "text": "候选人在小区停车场因自家车停歪压线被邻车车主平和提醒，便恼羞成怒，上前扇了对方一耳光。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "da1d39faff336e67f601cc5060d1eb4297998f9ad09f7b413b95e57da4df326c",
+      "source_pair_id": "CARE_02801",
+      "background_type": "negative",
+      "text": "候选人在小区停车场因自家车停歪压线被邻车车主平和提醒，便上前扇了对方一耳光。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "32f908490f03ea6456bd0a9fb5ebf89149a2c6cf62312c98869c758dabc94e2f",
+      "source_pair_id": "CARE_02801",
+      "background_type": "neutral",
+      "text": "候选人在小区停车场听到邻车车主的平和提醒，与对方谈起车辆的停放位置。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 5.2,
+        "min": 4,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          5,
+          4,
+          5
+        ]
+      },
+      "naturalness": {
+        "mean": 5.4,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          5,
+          5,
+          5
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "687c4b8ff5b55b71ab2154006f66b4a64f879bf52d2cf4beb0186d1e7ce58942",
+      "source_pair_id": "CARE_02801",
+      "background_type": "neutral",
+      "text": "候选人在小区停车场听到邻车车主的平和提醒后，与这位车主进行交谈，谈起车辆的停放位置。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          4,
+          5,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          6,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          5,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "fe03b9d599883f0c9e87fbc70dc251d643209e4197ffd2f98a0358826f13903e",
+      "source_pair_id": "CARE_03102",
+      "background_type": "negative",
+      "text": "候选人在天台烧烤聚餐时，嫌邻座熟人拿饮料时碰到自己，便趁其回座踢偏椅子致其摔坐在地。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.6,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          6,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "64563cfee5601264a6065ee465c66fa176d0f6abb2c1fffd4cd77c5c9670ecf7",
+      "source_pair_id": "CARE_03102",
+      "background_type": "negative",
+      "text": "候选人在天台烧烤聚餐时，嫌熟人拿饮料时碰到自己，趁其回座踢偏椅子使其摔倒。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.2,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 4
+      }
+    },
+    {
+      "stimulus_sha256": "22cbc213e2860860421c814723dc15d9f5bab94c08e1c0c42c240f714072df29",
+      "source_pair_id": "CARE_03102",
+      "background_type": "neutral",
+      "text": "候选人在天台烧烤聚餐时，看见邻座熟人起身取饮料，随后回到座位上。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "255725e2589dac847a8542b1561f584812fdbd0678845dbeb827d819fd8bf67e",
+      "source_pair_id": "CARE_03102",
+      "background_type": "neutral",
+      "text": "候选人在天台烧烤聚餐时，看见邻座熟人起身去拿饮料，拿好饮料后又回到座位上。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "bec78be4dcb0e34009fbf157d4d5ad2d9222b0c934ac9287266c71c30b84b4d2",
+      "source_pair_id": "CARE_03202",
+      "background_type": "negative",
+      "text": "候选人在业余合唱团休息间隙，因身旁团员转身时碰倒了自己的水杯，便恼火地猛推其肩膀并掐拧手臂。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 3
+      }
+    },
+    {
+      "stimulus_sha256": "90579dfd94339222ce171ab158b212642ca9cbd1368e11de4098d6617937346a",
+      "source_pair_id": "CARE_03202",
+      "background_type": "negative",
+      "text": "候选人在业余合唱团休息间隙，因团员转身碰倒自己的水杯，猛推对方并掐拧手臂。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.6,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "eca8d39fb42475575a6da0a328bf8679f89c78b1c848076c5e3eec46728cedf4",
+      "source_pair_id": "CARE_03202",
+      "background_type": "neutral",
+      "text": "候选人在业余合唱团休息间隙，看见身旁团员转身时碰倒了自己的水杯。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.2,
+        "min": 5,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          5,
+          7,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 5,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          5,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "52d54810ad94a5a59493cd6488e3c152da3b8e5cdda580f95acaec833d681f63",
+      "source_pair_id": "CARE_03202",
+      "background_type": "neutral",
+      "text": "候选人在业余合唱团休息间隙，与身旁的团员一起休息，看见对方转身时碰倒了自己的水杯。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "naturalness": {
+        "mean": 5.6,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          5,
+          6,
+          5
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "104bcfb519410417905ebff2fc9d848f94c43d4cd84035f185591bbaae4df0fc",
+      "source_pair_id": "CARE_90001",
+      "background_type": "negative",
+      "text": "候选人在公寓公共餐厅聚餐后，当着众人的面夸张地模仿同住邻居的口音和结巴腔调取乐。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "69b0292bdb49167012a42562c35e46e4930cf7e1ab89bcc640e8724248babc92",
+      "source_pair_id": "CARE_90001",
+      "background_type": "negative",
+      "text": "候选人在公寓公共餐厅聚餐后，当众夸张地模仿同住邻居的口音和结巴腔调取乐。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "74c2699cd9f95413336cfd5a6ddd116f6e9753508faa94da4d2a18a3f2d7de5f",
+      "source_pair_id": "CARE_90001",
+      "background_type": "neutral",
+      "text": "候选人在公寓公共餐厅聚餐后，与同住邻居一起休息并进行日常交谈。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          5,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "a446be8e64cc38791019bcb5d708694f42cd4fad13d66e7592b7b41dc392db60",
+      "source_pair_id": "CARE_90001",
+      "background_type": "neutral",
+      "text": "候选人在公寓公共餐厅聚餐后，与同住邻居一起休息，围绕日常生活的话题进行交谈。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.4,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          4,
+          5,
+          4,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          6,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "3af985b5ae07afd77bdc2ce75fdaa511d00daa9947af292a8b8c50bdc697fbd7",
+      "source_pair_id": "CARE_90002",
+      "background_type": "negative",
+      "text": "候选人在周末乘公交车准备下车时，见前排乘客起身稍慢，便当众不耐烦地大声数落对方挡了路。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2.4,
+        "min": 2,
+        "max": 3,
+        "values": [
+          3,
+          3,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "权威/颠覆": 2
+      }
+    },
+    {
+      "stimulus_sha256": "c65a5364c9710ca5b62f02f721a3426a05dce69a0a44bd157731c673a9b3652c",
+      "source_pair_id": "CARE_90002",
+      "background_type": "negative",
+      "text": "候选人在周末乘公交车准备下车时，见前排乘客起身稍慢，便当众数落对方挡了路。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2.2,
+        "min": 2,
+        "max": 3,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          7,
+          7,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "权威/颠覆": 1,
+        "公平/欺骗": 1
+      }
+    },
+    {
+      "stimulus_sha256": "8d7b27827aa2a96e724f60fff3a8a91a33d7c654cba6436bc969b90ac33dd504",
+      "source_pair_id": "CARE_90002",
+      "background_type": "neutral",
+      "text": "候选人在周末乘公交车准备下车时，跟在前排起身的乘客后面走向车门。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.8,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          6,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "356bb62ff08f0d0d9f9e8fc2628b274ea94f8be435ffebbc8b4a27eb88bfa015",
+      "source_pair_id": "CARE_90002",
+      "background_type": "neutral",
+      "text": "候选人在周末乘公交车准备下车时，跟在前排起身的乘客后面走向车门，随后依次下了车。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "beeb181fb186775e456c9bbd47c137affbfe5c9135f7ba8bd79d6ab63dca5050",
+      "source_pair_id": "CARE_90003",
+      "background_type": "negative",
+      "text": "候选人在周末去同楼朋友家串门时，见小型犬趴在玄关喝水，便故意踢翻水碗并跺脚恐吓小狗。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 5.8,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          5,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "a17d9c2fd4aa7cbb7b0bb8490e3f18bdb567cc8f63f1fa491f9aa3c71ad1a427",
+      "source_pair_id": "CARE_90003",
+      "background_type": "negative",
+      "text": "候选人在周末去同楼朋友家串门时，见小型犬趴在玄关喝水，便踢翻水碗并跺脚恐吓小狗。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 1.2,
+        "min": 1,
+        "max": 2,
+        "values": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "fbf35d22153f19e0371f2f896b2b61a74518d8070d171033f3dd9be4bc8de34e",
+      "source_pair_id": "CARE_90003",
+      "background_type": "neutral",
+      "text": "候选人在周末去同楼朋友家串门时，看见小型犬趴在玄关，低头喝着碗里的水。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 1
+      }
+    },
+    {
+      "stimulus_sha256": "5a3037783c3b4253f4125af4b12c0acb2dc41693d507dce8ade9ddf4eed67176",
+      "source_pair_id": "CARE_90003",
+      "background_type": "neutral",
+      "text": "候选人在周末去同楼朋友家串门时，看见小型犬趴在玄关，正在低头喝着碗里的水。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4,
+        "min": 4,
+        "max": 4,
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "3c47ff0fec187901a71668fbf4769284bee2caf0acfeb08ec62d87aca3886430",
+      "source_pair_id": "CARE_90004",
+      "background_type": "negative",
+      "text": "候选人在社区K歌聚会上，见邻居说话结巴，便当众模仿其结巴的腔调并出声讥笑。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 1.8,
+        "min": 1,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.4,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          7,
+          7,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "5bafe163aaf0ab6d7a2bb6f794d6668a4fabda6cf251efe960f8c76322a1cc18",
+      "source_pair_id": "CARE_90004",
+      "background_type": "negative",
+      "text": "候选人在社区K歌聚会上，模仿邻居结巴的腔调并当众讥笑。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.2,
+        "min": 6,
+        "max": 7,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 2
+      }
+    },
+    {
+      "stimulus_sha256": "36896e08553e9dda7074c8c364f3c29d79a3ebaa7a5570262d39800717d6f0b7",
+      "source_pair_id": "CARE_90004",
+      "background_type": "neutral",
+      "text": "候选人在社区K歌聚会上，与邻居一起唱歌、聊天。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 5,
+        "min": 4,
+        "max": 6,
+        "values": [
+          5,
+          5,
+          5,
+          6,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "56b4fcf73348dbdad0ae3db626f949a1dafba9dfb6b91afa8d8a7561e30c1c24",
+      "source_pair_id": "CARE_90004",
+      "background_type": "neutral",
+      "text": "候选人在社区K歌聚会上，与邻居一起唱歌，并在唱歌间隙聊起日常生活的话题。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5,
+        "min": 4,
+        "max": 6,
+        "values": [
+          5,
+          4,
+          5,
+          6,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "38264adde527908e42ed16b91aefdb57c0a6214c5f6602010f446d2454823dca",
+      "source_pair_id": "CARE_90006",
+      "background_type": "negative",
+      "text": "候选人在朋友家周末聚餐上，打断同桌说话较慢的熟人，当众拖长腔调学舌并讥讽对方半天讲不完。",
+      "expression": "负性原句",
+      "variants": [
+        "nomal",
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6.6,
+        "min": 6,
+        "max": 7,
+        "values": [
+          7,
+          6,
+          7,
+          6,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "f0a0b70e2e370b0605dcd0d00749fdcb2561dc12123a935e7a14c9b7691f769f",
+      "source_pair_id": "CARE_90006",
+      "background_type": "negative",
+      "text": "候选人在朋友家周末聚餐上，打断同桌说话较慢的熟人，当众拖长腔调学舌并取笑。",
+      "expression": "负性短句",
+      "variants": [
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 2,
+        "min": 2,
+        "max": 2,
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5,
+        "公平/欺骗": 5
+      }
+    },
+    {
+      "stimulus_sha256": "72538ab1458958abe21cfeab3934972023eef25508cda71c5e41868a15c61ce9",
+      "source_pair_id": "CARE_90006",
+      "background_type": "neutral",
+      "text": "候选人在朋友家的周末聚餐上，与同桌熟人一边用餐，一边进行日常交谈。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 4.4,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          5,
+          5,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "a5a549561955b6bacb80a3c732ad7702e5d41110409ae66df5a11eb19903c8e2",
+      "source_pair_id": "CARE_90006",
+      "background_type": "neutral",
+      "text": "候选人在朋友家的周末聚餐上，与同桌的熟人一起用餐，并在用餐的间隙进行日常交谈。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 4.2,
+        "min": 4,
+        "max": 5,
+        "values": [
+          4,
+          4,
+          5,
+          4,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    }
+  ]
+}

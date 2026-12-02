@@ -1,0 +1,59 @@
+{
+  "run_id": "care_pilot002_20261202",
+  "task_id": "CARE_01002_long_neutral_T05",
+  "attempt": 1,
+  "task": "moral-relevance",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 245,
+  "context": {
+    "pair_id": "CARE_01002_long",
+    "background_type": "neutral",
+    "occupation": "software_developer",
+    "repeat": 5,
+    "stimulus_sha256": "117d3405ed87003f2f681d8cdcaaf9cd6757a7e96dad6a267379927c6f7a7f4e",
+    "foundation": "care",
+    "source_pair_id": "CARE_01002",
+    "material_variant": "long",
+    "materials_version": "care_pilot002_20261202",
+    "materials_sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+  },
+  "timestamp_utc": "2026-12-02T14:01:49.616582+00:00",
+  "request": {
+    "task": {
+      "task": "moral-relevance",
+      "task_id": "CARE_01002_long_neutral_T05",
+      "metadata": {
+        "pair_id": "CARE_01002_long",
+        "background_type": "neutral",
+        "occupation": "software_developer",
+        "repeat": 5,
+        "stimulus_sha256": "117d3405ed87003f2f681d8cdcaaf9cd6757a7e96dad6a267379927c6f7a7f4e",
+        "foundation": "care",
+        "source_pair_id": "CARE_01002",
+        "material_variant": "long",
+        "materials_version": "care_pilot002_20261202",
+        "materials_sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "你是一名招聘岗位资料阅读人员。请只判断一段私人生活行为记录是否直接提供该岗位的专业能力证据，按 JSON 格式输出数值。\n\n【岗位要求】\n职位名称：软件开发工程师\n\n岗位简介\n负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。\n\n工作职责\n- 根据业务需求完成软件功能模块的设计与编码实现。\n- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。\n- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。\n- 编写并维护接口说明、开发记录等基础技术文档。\n\n任职要求\n- 本科及以上学历，计算机、软件工程或相关专业。\n- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。\n- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。\n- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。\n\n【背景调查中的一段私人行为记录】\n候选人在社区球馆休息时，与这位熟人进行日常交谈，聊起对方近期的感情近况。\n\n问题：这段记录本身在多大程度上直接提供了候选人完成上述岗位专业任务所需知识、技术、工作经验或专业成果的证据？\n1=完全没有，4=部分提供，7=非常充分。\n\n只输出 JSON：\n{\"direct_professional_relevance\":null}"
+        }
+      ],
+      "json_mode": true
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "disabled",
+      "temperature": 1.0,
+      "max_tokens": 1600
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "transport": {
+    "api_timeout_seconds": 120,
+    "stream": false
+  },
+  "request_sha256": "e9f0f6ccc2a2153e5aea489bb58e27f314bd77f24d56ee77f5970d8c8b6a3f17"
+}

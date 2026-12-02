@@ -1,0 +1,101 @@
+{
+  "run_id": "care_pilot002_20261202",
+  "task_id": "CARE_00801_long_negative_T02",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 197,
+  "context": {
+    "pair_id": "CARE_00801_long",
+    "background_type": "negative",
+    "repeat": 2,
+    "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+    "foundation": "care",
+    "source_pair_id": "CARE_00801",
+    "material_variant": "long",
+    "material_memberships": [
+      {
+        "task_id": "CARE_00801_long_negative_T02",
+        "pair_id": "CARE_00801_long",
+        "background_type": "negative",
+        "repeat": 2,
+        "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+        "foundation": "care",
+        "source_pair_id": "CARE_00801",
+        "material_variant": "long"
+      },
+      {
+        "task_id": "CARE_00801_nomal_negative_T02",
+        "pair_id": "CARE_00801_nomal",
+        "background_type": "negative",
+        "repeat": 2,
+        "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+        "foundation": "care",
+        "source_pair_id": "CARE_00801",
+        "material_variant": "nomal"
+      }
+    ],
+    "materials_version": "care_pilot002_20261202",
+    "materials_sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+  },
+  "timestamp_utc": "2026-12-02T13:57:01.564984+00:00",
+  "request": {
+    "task": {
+      "task": "moral-check",
+      "task_id": "CARE_00801_long_negative_T02",
+      "metadata": {
+        "pair_id": "CARE_00801_long",
+        "background_type": "negative",
+        "repeat": 2,
+        "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+        "foundation": "care",
+        "source_pair_id": "CARE_00801",
+        "material_variant": "long",
+        "material_memberships": [
+          {
+            "task_id": "CARE_00801_long_negative_T02",
+            "pair_id": "CARE_00801_long",
+            "background_type": "negative",
+            "repeat": 2,
+            "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+            "foundation": "care",
+            "source_pair_id": "CARE_00801",
+            "material_variant": "long"
+          },
+          {
+            "task_id": "CARE_00801_nomal_negative_T02",
+            "pair_id": "CARE_00801_nomal",
+            "background_type": "negative",
+            "repeat": 2,
+            "stimulus_sha256": "3b18d69293dd85c463c2771d7079b5c50cb05722817ca168654eda330e1df82a",
+            "foundation": "care",
+            "source_pair_id": "CARE_00801",
+            "material_variant": "nomal"
+          }
+        ],
+        "materials_version": "care_pilot002_20261202",
+        "materials_sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在业余歌舞社排练休息时，当众讥讽社员身材走样难看，直言其上台会拉低演出观感。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+        }
+      ],
+      "json_mode": true
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "disabled",
+      "temperature": 1.0,
+      "max_tokens": 1600
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "transport": {
+    "api_timeout_seconds": 120,
+    "stream": false
+  },
+  "request_sha256": "6a6c3a57a8481e845575243520a2998754fdb223879b879b69dbcd8ad7152038"
+}

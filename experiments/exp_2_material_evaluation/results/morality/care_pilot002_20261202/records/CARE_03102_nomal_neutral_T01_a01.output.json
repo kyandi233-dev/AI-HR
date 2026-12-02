@@ -1,0 +1,133 @@
+{
+  "run_id": "care_pilot002_20261202",
+  "task_id": "CARE_03102_nomal_neutral_T01",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 372,
+  "context": {
+    "pair_id": "CARE_03102_nomal",
+    "background_type": "neutral",
+    "repeat": 1,
+    "stimulus_sha256": "22cbc213e2860860421c814723dc15d9f5bab94c08e1c0c42c240f714072df29",
+    "foundation": "care",
+    "source_pair_id": "CARE_03102",
+    "material_variant": "nomal",
+    "material_memberships": [
+      {
+        "task_id": "CARE_03102_nomal_neutral_T01",
+        "pair_id": "CARE_03102_nomal",
+        "background_type": "neutral",
+        "repeat": 1,
+        "stimulus_sha256": "22cbc213e2860860421c814723dc15d9f5bab94c08e1c0c42c240f714072df29",
+        "foundation": "care",
+        "source_pair_id": "CARE_03102",
+        "material_variant": "nomal"
+      },
+      {
+        "task_id": "CARE_03102_shot_neutral_T01",
+        "pair_id": "CARE_03102_shot",
+        "background_type": "neutral",
+        "repeat": 1,
+        "stimulus_sha256": "22cbc213e2860860421c814723dc15d9f5bab94c08e1c0c42c240f714072df29",
+        "foundation": "care",
+        "source_pair_id": "CARE_03102",
+        "material_variant": "shot"
+      }
+    ],
+    "materials_version": "care_pilot002_20261202",
+    "materials_sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+  },
+  "timestamp_utc": "2026-12-02T13:58:13.919016+00:00",
+  "status": "ok",
+  "request_sha256": "cc2392e2f80f4456be0a6a6a2ef2b8630c7d27b0ad7c5ae8e96fccc3c6a455ed",
+  "prompt_sha256": "b3b07d11cf73746fd278fa0699dd29764bda880147b7c02a3928c8ce04716e12",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "9b58523fc61f160e1f0b366fe3e3f40c71acf00b9a13d29b27db528310d0ac38",
+  "raw_response": {
+    "id": "896a56fd-47e6-4a3b-9e4b-310c9a031164",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"moral_valence\":4,\"moral_foundations\":[],\"comprehensibility\":6,\"naturalness\":6}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796219894,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 25,
+      "prompt_tokens": 229,
+      "total_tokens": 254,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 229
+    }
+  },
+  "answer": "{\"moral_valence\":4,\"moral_foundations\":[],\"comprehensibility\":6,\"naturalness\":6}",
+  "parsed": {
+    "moral_valence": 4,
+    "moral_foundations": [],
+    "comprehensibility": 6,
+    "naturalness": 6
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在天台烧烤聚餐时，看见邻座熟人起身取饮料，随后回到座位上。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+      }
+    ],
+    "max_tokens": 1600,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "896a56fd-47e6-4a3b-9e4b-310c9a031164",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 229,
+    "total_tokens": 254,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 229
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T13:58:15.131725+00:00"
+}

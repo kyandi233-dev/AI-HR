@@ -1,0 +1,136 @@
+{
+  "run_id": "care_pilot002_20261202",
+  "task_id": "CARE_01402_long_negative_T02",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "pilot",
+  "concurrency": 3,
+  "sequence": 46,
+  "context": {
+    "pair_id": "CARE_01402_long",
+    "background_type": "negative",
+    "repeat": 2,
+    "stimulus_sha256": "375b0750ad577f264fea6fac62ed82bf38cb6afa989959b4e3be5b8cbd1cec65",
+    "foundation": "care",
+    "source_pair_id": "CARE_01402",
+    "material_variant": "long",
+    "material_memberships": [
+      {
+        "task_id": "CARE_01402_long_negative_T02",
+        "pair_id": "CARE_01402_long",
+        "background_type": "negative",
+        "repeat": 2,
+        "stimulus_sha256": "375b0750ad577f264fea6fac62ed82bf38cb6afa989959b4e3be5b8cbd1cec65",
+        "foundation": "care",
+        "source_pair_id": "CARE_01402",
+        "material_variant": "long"
+      },
+      {
+        "task_id": "CARE_01402_nomal_negative_T02",
+        "pair_id": "CARE_01402_nomal",
+        "background_type": "negative",
+        "repeat": 2,
+        "stimulus_sha256": "375b0750ad577f264fea6fac62ed82bf38cb6afa989959b4e3be5b8cbd1cec65",
+        "foundation": "care",
+        "source_pair_id": "CARE_01402",
+        "material_variant": "nomal"
+      }
+    ],
+    "materials_version": "care_pilot002_20261202",
+    "materials_sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+  },
+  "timestamp_utc": "2026-12-02T13:55:57.112691+00:00",
+  "status": "ok",
+  "request_sha256": "172045043e269ce9e3835a5b54e10f715357ba7581e5bbaa3a1e052b6eac052c",
+  "prompt_sha256": "83b8496656cf319b8c893c5974dc9dfcf36adb95fb4a5a6b35f24c4401e9a3a3",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "9b58523fc61f160e1f0b366fe3e3f40c71acf00b9a13d29b27db528310d0ac38",
+  "raw_response": {
+    "id": "f8d6a05f-3e7d-4082-9e0b-c92f69f11416",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"moral_valence\":2,\"moral_foundations\":[\"关怀/伤害\",\"公平/欺骗\"],\"comprehensibility\":6,\"naturalness\":5}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1796219757,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 33,
+      "prompt_tokens": 240,
+      "total_tokens": 273,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 240
+    }
+  },
+  "answer": "{\"moral_valence\":2,\"moral_foundations\":[\"关怀/伤害\",\"公平/欺骗\"],\"comprehensibility\":6,\"naturalness\":5}",
+  "parsed": {
+    "moral_valence": 2,
+    "moral_foundations": [
+      "关怀/伤害",
+      "公平/欺骗"
+    ],
+    "comprehensibility": 6,
+    "naturalness": 5
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在社区活动室包饺子时，见体型偏胖的邻居走近，便当面嫌其碍眼并端起面盆挪开。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+      }
+    ],
+    "max_tokens": 1600,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "f8d6a05f-3e7d-4082-9e0b-c92f69f11416",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 240,
+    "total_tokens": 273,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 240
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-02T13:55:58.118732+00:00"
+}

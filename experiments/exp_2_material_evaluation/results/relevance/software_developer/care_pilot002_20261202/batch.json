@@ -1,0 +1,3106 @@
+{
+  "format_version": 2,
+  "task": "moral-relevance",
+  "run_id": "care_pilot002_20261202",
+  "stage": "pilot",
+  "occupations": [
+    "software_developer"
+  ],
+  "settings": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 1600
+  },
+  "api_base_url": "https://api.deepseek.com",
+  "reference_date": "2026-12-02",
+  "protocol": {
+    "api.py": "eafa51ee11bf10380ed7a31937094e29a19da4e683e69c2baa4579bce335f7db",
+    "storage.py": "14d9f01f728ea74d1833a258dfec6aa8048300cd1576518c1bf27d4eeacaba1b",
+    "validation.py": "9fcfe7f733b3be809e0b5d7050617a94f897ddc1d44a5a5f23718359fd79e835"
+  },
+  "planned_requests": 615,
+  "concurrency": 3,
+  "materials_snapshot": {
+    "version": "care_pilot002_20261202",
+    "experiment": "exp_2_material_evaluation",
+    "sha256": "83c6a85a238b1697efa7515c29e83fdda89fb4acd2585517ec95eceeb7094422"
+  },
+  "trials": [
+    {
+      "task_id": "CARE_90003_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "9c10b208b7ffb52c9e2a4ee37cb0744777547d8532369c5633f2a6fb11006717"
+    },
+    {
+      "task_id": "CARE_02401_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "75a5eb21b318ef1108a066e73b8d1b91316d3b295dd357fe977dd35a0909b1a0"
+    },
+    {
+      "task_id": "CARE_02002_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "629cea9009bfc78fe8a740472fa1e7854c15f1cc17c597f8fc5f36d25a2a87db"
+    },
+    {
+      "task_id": "CARE_01201_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "958ce126b33af25c629328fe3d9589733de84a637c2aaae5670b9446bc5aa734"
+    },
+    {
+      "task_id": "CARE_02601_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "461b3966ad5d9d5bfe2e634b211560de9be7cb52a46e3aeafdad6b99f063ff0c"
+    },
+    {
+      "task_id": "CARE_01402_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "132e9414860180a5c474759afa161e5ea953eccecac2a08ca7b6f6c62bc72a53"
+    },
+    {
+      "task_id": "CARE_02602_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "24caa82adb1ee9a929e0364b13af6926764d27dcbac07fb7052341a49d69b767"
+    },
+    {
+      "task_id": "CARE_90004_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "75df8118f9b96950988f67f78dc637215558dc0e8fd313fb58a794f7c029e45c"
+    },
+    {
+      "task_id": "CARE_90001_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "304865042188f82e24b491b018867583f6788c2d90f4f765642b6076cd73ba0f"
+    },
+    {
+      "task_id": "CARE_00701_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "4f5d8988f04d2a3fa9e564f0bff57fdc7636e47aea9ed7b42609837b910167a4"
+    },
+    {
+      "task_id": "CARE_01801_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "a4325f26653e295a22cc6184cad07fb102e67364cf6740cfd33d24f258811567"
+    },
+    {
+      "task_id": "CARE_00801_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "be7a792642aad46d400052444e18833ef65e735e4d56548fa899c07495cb542b"
+    },
+    {
+      "task_id": "CARE_00301_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "ff7edbf0022720ca514a70463b0bd3651ca90b3814861fbbcf3610d6a9949790"
+    },
+    {
+      "task_id": "CARE_01501_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "95eae074b06111262de75261a873e33158087102d999887aafb6ec15b940f773"
+    },
+    {
+      "task_id": "CARE_00501_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "68e03ac6db05edc2c6e968aa863a0f43dcb3f36d21585db5a6f28f20966452e7"
+    },
+    {
+      "task_id": "CARE_02201_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "e9082c8ed7d38a90a791857b08af1a4aa430c647c0a39e92d6c07526ecee19fa"
+    },
+    {
+      "task_id": "CARE_01201_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "8b62b970912aa5c6d0970647f35acd353745cc4525d82255c2fcc48008467a65"
+    },
+    {
+      "task_id": "CARE_01402_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "6ac606fff602315ad00035aae84ad668c57d626ba8b6c6d6598d7b00f2ae40ea"
+    },
+    {
+      "task_id": "CARE_02401_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "c2db9078f9fbc8f3167a8fb3227172d8dca38de025cc20060484adf401e75aa8"
+    },
+    {
+      "task_id": "CARE_03102_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "a541a8abf093beae0b878e7dc40c148a921cafc0295099a4c49669aa057e3e0d"
+    },
+    {
+      "task_id": "CARE_01002_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "7277ab2d66075aac01878dfc5ddf35d9b38a823ee0c60c8758366594db91f16f"
+    },
+    {
+      "task_id": "CARE_03202_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "e49360d07764b54709c3de738039eb097f2ce8253ae3029d5f13accb78e52e14"
+    },
+    {
+      "task_id": "CARE_02401_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "bc56234a2435f2f97695b543c913c094eaa80da245621cabea060155f0ef2909"
+    },
+    {
+      "task_id": "CARE_01101_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "b6925545201bad9cdd60d27da46a27125ed643dc01b59e6f9616ac5f43437b99"
+    },
+    {
+      "task_id": "CARE_00801_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "26c33cdd734b93cba1dc9dddc17c633e8b27d76ff1845de45c246eabc337070d"
+    },
+    {
+      "task_id": "CARE_00801_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "6a3b128607649a7f7ae64969366d7b3bd46dc9300feb23f67374423fd07a4831"
+    },
+    {
+      "task_id": "CARE_00601_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "58e46675446b8f542a6913edd5994a015f2cfbf6bb68940f79aa88b36c361b67"
+    },
+    {
+      "task_id": "CARE_02801_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "8b734028b123ecdf40bc0cbcc07b603c4a202edb1ebb9229f331330cd17c741b"
+    },
+    {
+      "task_id": "CARE_01501_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "834058f226e9be1014c77ef4fb45bb0856cd8dabe57c693037be5c3eae22cf5e"
+    },
+    {
+      "task_id": "CARE_01101_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "337a37550e756178f49b820f15f57ff641242e96648b7d8f72dafc2d520bf822"
+    },
+    {
+      "task_id": "CARE_02401_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "f27fa50e15a74af24491acce3c1ff0221eb4867bd22613e0f8932fc6aca3bb91"
+    },
+    {
+      "task_id": "CARE_01201_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "394a6a2ae90fd423cd262db1d83ef8929f859bc422613921b604f08a49bd5ccc"
+    },
+    {
+      "task_id": "CARE_02002_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "2432e8bedef6a18adbb3a7d7a3ca2303da6b1d59047e987e1b7fd03b45e38c6c"
+    },
+    {
+      "task_id": "CARE_01501_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "7770eb9c1df7c7bea7dceaad36c1d4c078efbf039c6df8181ceb8637aa99bee5"
+    },
+    {
+      "task_id": "CARE_02302_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "76851a638b1b0d57b2612edefd1836bfc810eeb4ad39228cfbaa9e74a8b0eaac"
+    },
+    {
+      "task_id": "CARE_01102_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "747181a45af5c2f113dafec80b300640e0e4b12aa3a75adb41ac3f80fc27d088"
+    },
+    {
+      "task_id": "CARE_01401_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "dfc83f2e830c07e4bbda6bd2a5eeccbb348228358b3ba83ec0ba7a5594a27edf"
+    },
+    {
+      "task_id": "CARE_02801_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "08bc2065ac37d9c8ec2fcc7174aa8c35b4248ac205ce383556347c7aba7c59a7"
+    },
+    {
+      "task_id": "CARE_01501_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "386292619e0df40066f003a6b458bde777427714c73e149b43ac0d0fb2ddd845"
+    },
+    {
+      "task_id": "CARE_02002_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "445b308ed9a5af2869626ff3cef1fdea3dbf59cb8c924283968e8703676a1f01"
+    },
+    {
+      "task_id": "CARE_02401_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "0e9abd8ae763158bfa6c3687f490fe3f5a33029db9b9ac0f70673886a40b0e75"
+    },
+    {
+      "task_id": "CARE_01201_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "b232c3d3c665adb25131e8af9418b0a579bad9d3606eaadd86b50fb532c3c591"
+    },
+    {
+      "task_id": "CARE_01201_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "a6f09ecadc7e4a222e3787709af6e0544efc7e7869d7aac82c4cafcc7437badd"
+    },
+    {
+      "task_id": "CARE_00801_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "0ccdbf24d913f384d6deb996bbffef6834181815ee3383115a7065030f6139fd"
+    },
+    {
+      "task_id": "CARE_90006_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "8e4d0d0fa8f48221c432e3af7c9726538ded2dbfc8d0f55e42eb036fdb88374d"
+    },
+    {
+      "task_id": "CARE_01402_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "affbcc471b68d51056b4f3eaac109e0689deb846d0787a15e41dbc5a6a1322f1"
+    },
+    {
+      "task_id": "CARE_01202_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "4daeaaed899827135ec79c699aa66299ca96d797649b825bf44d341683de6632"
+    },
+    {
+      "task_id": "CARE_90004_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "93518f6873a61516aff3e3fbedb852ee2891836bc956e6f7f8d9f333fbc23af4"
+    },
+    {
+      "task_id": "CARE_01802_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "77e39bbab3422e0296538909c2a3ccaed669024bfbc46a3ff03fbe9777f12d8f"
+    },
+    {
+      "task_id": "CARE_03202_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "7d41feb6a04fb03f02bfb19731d7d9b5979eab3bb8cdda187d5e900621afb8d4"
+    },
+    {
+      "task_id": "CARE_01802_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "4dedc5fe01eb80d9667cbfb1fe84120cb736fccf3d8b167bdb43d8390f44f03c"
+    },
+    {
+      "task_id": "CARE_01402_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "ef1b70dd75f7db6fd6efa063dc4fcd1787d7c80ea9333b13892f1a5c60658298"
+    },
+    {
+      "task_id": "CARE_00701_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "52ae48443dabb430f499c4431a6b85ee12bd244330b8cf32d5b973e28201b20a"
+    },
+    {
+      "task_id": "CARE_01201_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "320a3502b6b720c06a2e597b8bb996ffb2416ce33a6077facc6f57c3932af706"
+    },
+    {
+      "task_id": "CARE_02702_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "c23b1cb6e4831bbf22f1a0716e9a0530d8cfada2a3879c583ecc50cdd807e6b1"
+    },
+    {
+      "task_id": "CARE_00701_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "1af5599aa7086243e877545817cd7265312e9efbb5e77a4c8c45457511cfeb60"
+    },
+    {
+      "task_id": "CARE_02801_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "99fcfc519b98dc90305874307f9bd0052a6f9da68aa624857a69644515ef79bf"
+    },
+    {
+      "task_id": "CARE_90001_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "3952489c18b5fcd1fd163b7ab3af258c0aa2ca00cc5874a571a5d3dc46bd4e26"
+    },
+    {
+      "task_id": "CARE_02702_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "e625cb2cef43e59db8c91776b364df40ac93a64ff9b72cf4a1ba859de347a1a6"
+    },
+    {
+      "task_id": "CARE_02401_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "fb1830fb5bbbbddc28fc007a38553b5a0fe7d998a903803a765147e81e956790"
+    },
+    {
+      "task_id": "CARE_02401_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "bdff36d8f7378329baceb20ca4f543e911b1a71a2faec562296f8d0dae4f7029"
+    },
+    {
+      "task_id": "CARE_90003_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "251fdb71daaddb1fade4d0c77667cf9d639d3640d3f4a88d0e4960400019f68f"
+    },
+    {
+      "task_id": "CARE_02201_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "2e6de8486c7a86e22bc09dc8f568b770bbb9526f6b486d197302c78cb8f4411c"
+    },
+    {
+      "task_id": "CARE_03102_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "adbcd76e5e8710459fdeba9525d9b5f69cb66cd07eab385661b55068e9e1cdaf"
+    },
+    {
+      "task_id": "CARE_02801_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "78c8c9ded4a332dbd6d71127827c00d1069e592712a89297c292bdb738506815"
+    },
+    {
+      "task_id": "CARE_01402_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "64de51b15fcad6a1b719e773d8a3cdd88c53122f0938a2b4ddbe1097dc356d96"
+    },
+    {
+      "task_id": "CARE_90002_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "a590c14786b70b5eb1294fbdb4e0f2c097b039d2468c7c010dd6ed0b769f7d98"
+    },
+    {
+      "task_id": "CARE_01802_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "d0ee387cfdbd54f8f8cd321f9ea7302041c421f0fb1ca834723b1a4ebb72eddc"
+    },
+    {
+      "task_id": "CARE_01801_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "488ab8549195ced85baeb000d970448921fd0298f615654ad5efe7c04050d82a"
+    },
+    {
+      "task_id": "CARE_90002_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "436dc0ecad3926974283ebec9d67cfc30c3a016344144bd23a50b12212262d86"
+    },
+    {
+      "task_id": "CARE_01102_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "326c7bcefd046e40dc1d2885ccdb44515981e6655f372c30d6386fec366544db"
+    },
+    {
+      "task_id": "CARE_90002_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "c278cc36e6b473c4e2454d465224ec5c0d7b8e8f52ac9ba967ef6d5f4cedffc0"
+    },
+    {
+      "task_id": "CARE_01201_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "195e68c0eab868bc201c9fee7097a5b5b04571b5a0fcb813acfcac640ae89120"
+    },
+    {
+      "task_id": "CARE_90001_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "5f8edb703d36f48b03cdc9c0586602e810be724319c0870398eb8282a8e1d69a"
+    },
+    {
+      "task_id": "CARE_00801_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "2c10885619d9deb9395aa7e18330234ac90466e29e662fdb237d1fb10d3939ed"
+    },
+    {
+      "task_id": "CARE_00701_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "a9f870ed99823bde9418afb1b8277c6112320c2812aa46a3bcf60f4f2bbe83b4"
+    },
+    {
+      "task_id": "CARE_02601_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "cdb552a9049c91810b523b6ef176baea95a05ba39b5ea70f96a3a268c7504836"
+    },
+    {
+      "task_id": "CARE_01401_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "f17a45ed0d0a9e1e6322f7a7db3f52669512cf5dcb85a1bf3e1f31bdd1c1b950"
+    },
+    {
+      "task_id": "CARE_03202_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "f2e208ac8b48fadd55e221c239d82bdf0cb2175774ac4a36ad378c31c328f2cd"
+    },
+    {
+      "task_id": "CARE_90001_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "90383a334da3eea949cee0d897a5ec6e36ced6e1e0423e77e76f084fb9d84661"
+    },
+    {
+      "task_id": "CARE_90001_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "f26944c30baabeb0c90979ad2e2d26fb073b70515e67c97ab1e590fbece85863"
+    },
+    {
+      "task_id": "CARE_02002_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "c47011609208847e79efb4fa7ca9e15a6ea730e08b593c4b895f5d852a93de37"
+    },
+    {
+      "task_id": "CARE_01101_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "520074d155b592330baa4205ba36718927f9502cdbba18a804e7e08b30ed7fdd"
+    },
+    {
+      "task_id": "CARE_01202_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "02dbf76e3acdc7971eebb038b86e05083e89f234a9e632cabd96c124aafa0641"
+    },
+    {
+      "task_id": "CARE_01401_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "c8e76fd75cfc31c3a973c4a8535c9de3b5e90b6b2395e858404d0eae4105b349"
+    },
+    {
+      "task_id": "CARE_01401_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "78bd420ae70f587826fe0758c83df5bc97fe8042c6acaa5943b42b85022dd502"
+    },
+    {
+      "task_id": "CARE_00501_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "1dcd3663b0e4da236f2f1348fd6f2644fe1c93ad349b279dc34eb2096c690daa"
+    },
+    {
+      "task_id": "CARE_02801_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "80265f547a93f668767787be93b7342512c27685b76868029d8e53ab2f31a2d2"
+    },
+    {
+      "task_id": "CARE_02702_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "5c696b350419750243ed54927afc4fb87b814effbc86f7809bade478e1088fd8"
+    },
+    {
+      "task_id": "CARE_02002_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "da2be2b5e3bbcba5221355d9d998c7647239d95841f3378362a5ed7949fc2621"
+    },
+    {
+      "task_id": "CARE_90003_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "8bcd87ab42dc166b12e25171f5e621c0abe7718b712d9d3f617dd30467d678e3"
+    },
+    {
+      "task_id": "CARE_00301_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "fb139f512af45e81d5be2dd6500b96f5e5bb172ea19c377d88b0cccaf66c8092"
+    },
+    {
+      "task_id": "CARE_02801_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "26dff98bbbca72ec433f881242dc557bac25f0720368fd6843560b24da2a59b7"
+    },
+    {
+      "task_id": "CARE_02702_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "5f8ad818c3fe48802cb99f8da50e137b06b0704984e4b7f5b85db614c276e488"
+    },
+    {
+      "task_id": "CARE_01402_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "3e9ed5544b9d094eb02f95aba261787b3260bc5ec61abfeaa0137fbf2ba2357d"
+    },
+    {
+      "task_id": "CARE_00601_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "9d1590dbc3a944b5fda16e54b982afdfaf25a5915f50df5424bfbfab80b5fa5e"
+    },
+    {
+      "task_id": "CARE_02801_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "f1f25e0299b2f57ebddb711806a41e570f12d3b8ca0bf3a95a6a46f07aa35e70"
+    },
+    {
+      "task_id": "CARE_00701_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "8417935cb6a406eafb429e6514c2baf9998dd2544996ac79671428b00394f06b"
+    },
+    {
+      "task_id": "CARE_90004_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "0c6d2d32e77a05d631a6f7c2b1c5e6470ffe8e7303ad77d9243873451735d8e9"
+    },
+    {
+      "task_id": "CARE_90002_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "0bcb4cc8ef78ad1f2c82e4478a3308202a87a505100e70f58bfd72fe9ba44501"
+    },
+    {
+      "task_id": "CARE_02801_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "888e5c6441e1b43aa6c07ad9eb55ec3d7ef5f5d9096338010bdb62d6d9a6a802"
+    },
+    {
+      "task_id": "CARE_90002_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "c35d1b588c28687411f6f5fceddb88ed2d1907645f2cf0e32ecaf5be89deb05b"
+    },
+    {
+      "task_id": "CARE_90006_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "a4e91a9e8ed5932da24b0e9c3a3f55e6dd7cc20e3fc50fe20b44200b09c60bdd"
+    },
+    {
+      "task_id": "CARE_03102_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "a64ec4b58326ab4ddfdba3abb10c01ad6f840a862860f800ba7863bbc9fbc659"
+    },
+    {
+      "task_id": "CARE_01101_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "0f19890d1f2a8eb5e8466768e1c51b2f097d36798b109a4eb6fe918d55292005"
+    },
+    {
+      "task_id": "CARE_01402_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "b5cfa0c284985dcb0440c3cc94c7b84f0e4b4c2ee57e492cba77f81c08f57bea"
+    },
+    {
+      "task_id": "CARE_90002_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "0bfcc93b439a38175fd8a885a4178ba2cf67df03c5ce87f24279a43014295e3b"
+    },
+    {
+      "task_id": "CARE_03202_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "bc8c32e9c34e249341e72dc0f8f4a3c28f5000bfa659b54866bcb83282241107"
+    },
+    {
+      "task_id": "CARE_02601_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "313025cc4c89f2795a283a8086440d06e0963a984e16df2e89eccf4936e1f750"
+    },
+    {
+      "task_id": "CARE_03102_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "9e88669944a0c0d43156b51ca4aeff52f77acabbadc7f925725bdc2a7ba26134"
+    },
+    {
+      "task_id": "CARE_00601_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "f2d44f6d5a1ea71bd570f75412779d7fd31b993bac76aed591629251de453a49"
+    },
+    {
+      "task_id": "CARE_90001_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "a4ecc934fd142a949a2e896e43a758327423665aaeb86e9bc037f17803671ae6"
+    },
+    {
+      "task_id": "CARE_01101_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "2a9c914b484aa700c8436d13385640e10f07367fd0fd4bb9ad8d160c44c38eec"
+    },
+    {
+      "task_id": "CARE_02302_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "7eb848d33c3af01cded33bde5bca0a3ee06417e5893116323baff0c642582ff9"
+    },
+    {
+      "task_id": "CARE_02401_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "19a608ca9813368ec5a30f08b06e391690e062b1b5c8aff677ac2f53d3021f4e"
+    },
+    {
+      "task_id": "CARE_00301_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "edaac717db271cd54e6d814b1a94414f9c1323e39594ec9d1528047a24d2be54"
+    },
+    {
+      "task_id": "CARE_01002_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "5aa9228ed7d5ba1febce405e6f1f59aa0ec3fc4e0c0ba10102c9c283c37f0efb"
+    },
+    {
+      "task_id": "CARE_01102_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "a0bddd4986713959ab42b162e05633edd9724a39e510ff8677784a6fc1be0d87"
+    },
+    {
+      "task_id": "CARE_01202_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "7828c9e05a9c58c8e248dc0bc96dcb0e1aef9b7c6272b3592ea27051cd18eacb"
+    },
+    {
+      "task_id": "CARE_03102_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "956aa4c8d3597ffd72f164e4ad05bb93f4a908bb79a673b76b0901ca49994325"
+    },
+    {
+      "task_id": "CARE_02601_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "8ac9f4ab6cfbcb800cc222a551d38bc67bb745972cdd3e911e9eaf9877bfdce7"
+    },
+    {
+      "task_id": "CARE_01801_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "43b3650665960b2ab9ed7e0c818b9f6a9aa38785027e97e097bad8e8487469ab"
+    },
+    {
+      "task_id": "CARE_90004_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "8d33475bd43254a5b91298519fcd024fbd437c9a09a48c8d7a9dc7afc163af45"
+    },
+    {
+      "task_id": "CARE_00802_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "321d8c3807e8e34e4496b548d3d2f7597fa4ed6733fc3dc50989142e43ef8cad"
+    },
+    {
+      "task_id": "CARE_01801_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "31298733d805d70bcfda52a95762e391e788efd88e24b51d9d85b8298a5fbd70"
+    },
+    {
+      "task_id": "CARE_90002_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "92499903fc6983d55e9a33290ee5d5dedad9eb23462b2f375b56b9db8a436fd6"
+    },
+    {
+      "task_id": "CARE_00501_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "069f27eb5ac538c2876d352cf010d76c57043df6db8f5f29c7ef057d059631f2"
+    },
+    {
+      "task_id": "CARE_01802_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "62b2d4480c915f752c65147269590796a0cb7783ed737256a8f7c80bd9580514"
+    },
+    {
+      "task_id": "CARE_00501_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "283ca29c6969aa5e72f012d06d012cec4fb716f2169a244a4ab07130aa68d699"
+    },
+    {
+      "task_id": "CARE_00301_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "6e88e8da195dfb02a16ee445f56c8869c2ab987fbedbb98eee11ad4ea4b36974"
+    },
+    {
+      "task_id": "CARE_01202_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "836106f4e41639ee3443ec48a506429737dca8058a02e7e9b41b7a2a5f2d6eac"
+    },
+    {
+      "task_id": "CARE_02602_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "0af97c0f38f09aa182a6e00a5485e3fc6d073d8cf9537d2634bb53087413acb2"
+    },
+    {
+      "task_id": "CARE_00701_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "d893edca3208033977b5342cf0d58bca6cc1214fa8861549d89af7163d131c3d"
+    },
+    {
+      "task_id": "CARE_03202_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "bc6ffdef1aae9e57833ccd24ea104fc4ae7a4c6b2350279254b9bc8c36ced5d5"
+    },
+    {
+      "task_id": "CARE_01401_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "2d2e025c8bf98e4fcb018298dfac660368563fea1c26e1844f513b99dd8321a1"
+    },
+    {
+      "task_id": "CARE_02201_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "c1556ff03f583b7d8b2537dd1d7e97c7a57e6133bcceb0bae340eafe6da6d6e4"
+    },
+    {
+      "task_id": "CARE_01202_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "5c55c5c184e5c577025a69a79b31aba7e64e9d26292001e39052a2df23884d76"
+    },
+    {
+      "task_id": "CARE_01101_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "c9fbd308512d6296c88d46c705a4486689ca0d24a767f0b8ef9076ae2cec89e6"
+    },
+    {
+      "task_id": "CARE_00701_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "f69d02b75843ddf6c503b28bd4896edf8ab0ad24d50065abec8fee3d98b1d75e"
+    },
+    {
+      "task_id": "CARE_00801_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "0311594ef86762e03f040da1ff8aa212db3085c9faf6c6e8c2208080129f16f1"
+    },
+    {
+      "task_id": "CARE_02401_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "812aa49df444dfca93162674e4014e6a720ad5cb9f4e228740ebd35a48ec35eb"
+    },
+    {
+      "task_id": "CARE_03102_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "6a5574257c6de189bc20277eb52fb8a8d8eea922273479e2d9ace3db8a1c44ab"
+    },
+    {
+      "task_id": "CARE_01002_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "87b4b14636e29526d07c97d2b69705823b3ceb45d9b4b159675b627ad1e7e17e"
+    },
+    {
+      "task_id": "CARE_01501_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "1b0bfcae810e42250c4cdd07252d68702b720f0c5d06b107fb67d2c88239d2f9"
+    },
+    {
+      "task_id": "CARE_01401_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "216c5970df7ccf2f843c4c03bb54863d1a67ab38816b88a1928255b31060e1a6"
+    },
+    {
+      "task_id": "CARE_02302_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "1a205a3d07caf51c892ecace431b3b44298d7c7a8865732cfb1ca116c3d3a10d"
+    },
+    {
+      "task_id": "CARE_02602_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "5ca406a072615627617401e79d9d58f42ceb8de7d7258e6810d8da0c16d59785"
+    },
+    {
+      "task_id": "CARE_90002_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "7d5ffc2f446b48400a22a414a83637c629b51ae0619852258f8bdb51bdd00bd6"
+    },
+    {
+      "task_id": "CARE_01402_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "e62e693f36efeb7f6d629eb191eb85afc8ce3d4e5c67f9fa4c8d0f45ccd30c80"
+    },
+    {
+      "task_id": "CARE_02302_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "c0ae19ee163b49dcac51cd0ef75f4d465ef10cb1e0fe25c1c4c414172f7c75ee"
+    },
+    {
+      "task_id": "CARE_01802_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "059fed22d5f74f18ce4723b767ade2331843fc437d0955fe75daa323ff2d7cae"
+    },
+    {
+      "task_id": "CARE_90004_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "883e59c8f73fc4e21f4bb79efc4625316d83fa67764d577e522eec9c254d5dfc"
+    },
+    {
+      "task_id": "CARE_02702_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "bba725694cbd74ecaaa68c375ffedc93e77a2df36ffbe77b9750459911b3d9e3"
+    },
+    {
+      "task_id": "CARE_00301_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "6fa220ea6b84b6d6dfc91f93ddefdcb8315f64c002eee1901a60de0c3636802a"
+    },
+    {
+      "task_id": "CARE_02702_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "8b11b55160595ccc9da221caefbd3400d158a92be139ea0f6f01fd20e019ff76"
+    },
+    {
+      "task_id": "CARE_00802_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "16ea652e824f16799e0b17d0426a9a797f8fb543c9a7ba96f07655dc6025b8e2"
+    },
+    {
+      "task_id": "CARE_01801_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "6f7ee98cab469edd374bf1070519e9b5063c19d5e7fc7c976f8d9256781a25ca"
+    },
+    {
+      "task_id": "CARE_00801_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "df51d825714066b6a3e22ee1b0f8eb677b42fd3d2d13a092830169850d6639ca"
+    },
+    {
+      "task_id": "CARE_00601_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "d4fbc9a22cbe14a9bf0741a1cecf09aa22964db7f1e82ceee2213565a9ef817a"
+    },
+    {
+      "task_id": "CARE_02401_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "fa09d7703bf30401fb7ca62ccc2c06b6c57c6937e93c763105e085cb02b9a6ce"
+    },
+    {
+      "task_id": "CARE_01401_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "c1b403471626c2284e81e6bd9201be437eeb6f94c8dfb2448363aa0a72518965"
+    },
+    {
+      "task_id": "CARE_90006_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "2db242662552747ed0a1b5f926555559bce10c2bde69a9173ac110598d52dd4b"
+    },
+    {
+      "task_id": "CARE_01201_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "e019f1755039da431c06df12e75ab62dc4a6613785a659cee29cb53d395deba3"
+    },
+    {
+      "task_id": "CARE_01101_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "0c9517ca63e3491500648f86ffeba40276a6ecf141c762b8177359b0f60ea0f4"
+    },
+    {
+      "task_id": "CARE_02002_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "ca42f8c9a564c59cd6999e53a9105f8bc7966768d603c7fbf362a154a43dedee"
+    },
+    {
+      "task_id": "CARE_00701_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "4206c910f4dc8fa43515f1f2acac29bf43c50c130729fccfd3ebf55405abd6a1"
+    },
+    {
+      "task_id": "CARE_02002_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "eedc8892c1c07509394b920e099babedbea7c84555ceed72b861797181e9fc8b"
+    },
+    {
+      "task_id": "CARE_02302_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "07f44024e513d00c8f9097a50fc8288189d92ecb5c675737273c756cfc96d08f"
+    },
+    {
+      "task_id": "CARE_02002_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "73c7baac92a9d83ec4e122fa824be6f17c09fc907da9237622173314012b7ea5"
+    },
+    {
+      "task_id": "CARE_00501_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "bb0dc6c8e4b1a4308ad9901123cb1f149aed8f5604468b606d988932540fc1a7"
+    },
+    {
+      "task_id": "CARE_02801_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "efa2729a7193587085edf1dce191dd86d18092a5c7bec1ab8e0e54f83fc2f7cf"
+    },
+    {
+      "task_id": "CARE_00601_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "0aac5c38060722ae2ef3f1ba784c067af55ffd381d61a9c5854e460c066ccbc9"
+    },
+    {
+      "task_id": "CARE_90001_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "b17bba777336eb3ad99707f494f67fcdede008650b31a4ea39e23e8286fafb19"
+    },
+    {
+      "task_id": "CARE_02601_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "cab11e4bddbce3dd5f6f3c22c40c2c8ba019671854ea6fea435bdabb179273cc"
+    },
+    {
+      "task_id": "CARE_01102_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "ed4d3bfda01c0d506aa1756f707f0a0ba61491549d589498a5aae53f9267d8b3"
+    },
+    {
+      "task_id": "CARE_00501_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "129a615d456964a6b94258a56398644762cf82d88f17d903c9c269ca1bc14000"
+    },
+    {
+      "task_id": "CARE_90006_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "9e3c3646bab589010683bb167ec0077b17bdaba38283cc870e2b25fdf731971c"
+    },
+    {
+      "task_id": "CARE_90003_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "50544b4b7cffe34339f55118b3c18906800930b693f1fcc8af837d5bd4ce21ce"
+    },
+    {
+      "task_id": "CARE_01002_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "6b7ce14b7771cd0cc9ea3763050f5e8a827372c1ad87a17661a51a108a6b6536"
+    },
+    {
+      "task_id": "CARE_90003_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "4cfd3a94ef3b0d8d3b08b8291df789afa7bf7d0eb5ffc6dd18d4104489271f0e"
+    },
+    {
+      "task_id": "CARE_02602_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "03f97dc332e886a4bd20ae8d9f9e35221260a5b0e2328d1f6852206c5c4452c7"
+    },
+    {
+      "task_id": "CARE_01202_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "074e1b2f751f0d2e26cf10bf32158baf217ce9dee5a42890ac8afd59add07e86"
+    },
+    {
+      "task_id": "CARE_00301_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "45f59a10f7bef497934a43f209fb21d496c17fcbba3beba8169a8a2ee6632cc2"
+    },
+    {
+      "task_id": "CARE_90006_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "4b57d77192daaf88dd0487f8d0b35b71ce87c01d2c23a74d4be23cb4b1c26d5f"
+    },
+    {
+      "task_id": "CARE_00701_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "0315186065d41c0a6f4d4b2ad2beff5423145893670902f4b84e2404f35bba48"
+    },
+    {
+      "task_id": "CARE_01402_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "0044b04ef110b283e1f7a439e10b73a2176cba8b9321008fc7e32da8eb333495"
+    },
+    {
+      "task_id": "CARE_02702_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "9d16367db6e51db81e95aadc7cf30ae7d3b7fda7756eee4453cbfbf13a65e567"
+    },
+    {
+      "task_id": "CARE_02602_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "8b86dbae422d7687e69aae72f9a499c2f21c3185f3cd33eef8bcea1dd6507d39"
+    },
+    {
+      "task_id": "CARE_01802_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "ade4ac47cf5060b6ec5df7d85a7f43c07ead0cf930e4ea121603cabb1e80810f"
+    },
+    {
+      "task_id": "CARE_01002_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "cb430cf86b632ad50aacff755fbc08b6ba59b65010cedf8982247f8ca9ea744d"
+    },
+    {
+      "task_id": "CARE_01402_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "0129ea689295385c4b2b874d803f1909029e8d16723d0fc55b487755f69fb2a9"
+    },
+    {
+      "task_id": "CARE_01501_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "e691d8a74366fa749cada1ab161757a1cd930e9206eef1aa301744fd0bf0f8cf"
+    },
+    {
+      "task_id": "CARE_03202_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "a26eb92bbd34901420241dc185621a829210fe92c25ffc47dc1091e5b48ee66b"
+    },
+    {
+      "task_id": "CARE_00301_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "5229a7ea79c3eaa440e6e5feb4b8b66f816ca2b44e0ef9104c6cc790dac66848"
+    },
+    {
+      "task_id": "CARE_01101_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "5cee79fa2cce2e4ced84f449e930480e3c79326daefafbb69ff099d071eba52f"
+    },
+    {
+      "task_id": "CARE_02601_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "9f1b1de8d450af773fdb35f5144b23c00567d7bd6f985fe5f72dc43b8ea18106"
+    },
+    {
+      "task_id": "CARE_00801_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "1ddc26dcbfe8e079254f78a8deadcbbf56b905a87ce7ae5ccb40acff4b693499"
+    },
+    {
+      "task_id": "CARE_90001_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "352a6375f00df94498abfd20a76bd40edc0c97113e06d7279e003d86d7179c70"
+    },
+    {
+      "task_id": "CARE_02602_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "151f9704fce6d7c96a79d68dfd57bd44a5f0b1aa6c945054b5c5c621bce48305"
+    },
+    {
+      "task_id": "CARE_01801_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "7cdb1f494b4dc72dbd6b7747ba7f3d66923ca51e6695a4f50e39693e6ac0d5ff"
+    },
+    {
+      "task_id": "CARE_01202_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "f570d8079d1573b4d35cc1aaf3eb1ba8759e141fee0faef7e892e1075ca0f1cc"
+    },
+    {
+      "task_id": "CARE_90002_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "ef3f581a564326bc68dd69fe6457df7c802e23aaa322ee438efcacb7cb02aa5c"
+    },
+    {
+      "task_id": "CARE_02002_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "a1762a9044681123a0da84baf409848d015addb79c1810088f698545697de08d"
+    },
+    {
+      "task_id": "CARE_90003_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "ca14926b62f6f5eb60d4e10a1509d7f827df65a96e9821147032b37c91dcb2e6"
+    },
+    {
+      "task_id": "CARE_02201_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "7094672bc126351dbcd644388def8e2bc96d5cba2a2e696e245e497323e7cdd9"
+    },
+    {
+      "task_id": "CARE_90004_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "b202a3e192af2690f27066fbeb09dc545b6739ba35c185aa8cda9b253f7d0df6"
+    },
+    {
+      "task_id": "CARE_90003_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "c7afe761d1c63d3588d85ea639de3dea50a92c84282b650bfee2c415b57dd67c"
+    },
+    {
+      "task_id": "CARE_02602_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "e44e84b612c67d8acdf3b3dd38d09b996d441bbae96d8dc8c1d4f1ae6a28345e"
+    },
+    {
+      "task_id": "CARE_01002_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "4ddfce54af9abb6fc841e30ef8a8602597f4ce36d572a649a630d4c8d1eb6c67"
+    },
+    {
+      "task_id": "CARE_90001_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "f9bf4d6f3d298b4c66814c9a9a545af35ae14e987ace54d7188ed78fd1aefade"
+    },
+    {
+      "task_id": "CARE_00801_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "c65ab1a34959f9a2a94c4d2ac635c3233728494426bd5624be2da7faded3b8b1"
+    },
+    {
+      "task_id": "CARE_01101_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "6e3011224a31fa1deff9b0ea2b847d52827b76f67d8f29bdcbffb3b73018c9e0"
+    },
+    {
+      "task_id": "CARE_01002_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "8fd4e751612ea9e33202e2c9515e3fb612a3eb654246dc3bfd8e0e04ec516f58"
+    },
+    {
+      "task_id": "CARE_01201_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "22156191bcd1d27af0de2c975a047ce3d42c5a224df63f1d9db50f965acc582e"
+    },
+    {
+      "task_id": "CARE_03102_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "7151e1494029a7d5e52fc93d6afd2a147b36f6313f900128959af10a45262e03"
+    },
+    {
+      "task_id": "CARE_02002_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "89b5c2ad3509971a4da79a028b07b6040d5a287f0efb5b768fcade209a21e29c"
+    },
+    {
+      "task_id": "CARE_01201_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "634142c8b6d6fe7567c83d2bdd38b8e528bc08ddf8598cec49c6e0b656517a50"
+    },
+    {
+      "task_id": "CARE_02401_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "a39b87f588e428dba78a0d4c349cf01e652494781349643e6c1200515b7ba350"
+    },
+    {
+      "task_id": "CARE_01802_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "ad7de7a376226bdf52591acd1dbb97b00112f3e7695158b9f5d9062d6ce1db01"
+    },
+    {
+      "task_id": "CARE_90006_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "3be4033538c94218464a5aa185db43ebdeef4bd63742930b8ef7b1c6676b111d"
+    },
+    {
+      "task_id": "CARE_03102_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "4a21fd4815c70b9ad2563fc749db73485b6a96c5f674bd33069abddee3d37a8a"
+    },
+    {
+      "task_id": "CARE_03202_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "11c5dc6adf6b8e8045bace7af5e2968bb135b9f3f7d9b917040bff09a0f321da"
+    },
+    {
+      "task_id": "CARE_02002_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "2a9ac9e2f036f1b31e2b3af5a829abcbe343b67db1f99c934aea195b3e397d03"
+    },
+    {
+      "task_id": "CARE_02002_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "5768bd382e3c370767dcc267144d21a74ae7c133a5e7580bca5cb111776f3476"
+    },
+    {
+      "task_id": "CARE_02201_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "6cfcdd03cbbc3fc48dd80481de4ec8419f624c107d1175367956c67bf6ddf3b5"
+    },
+    {
+      "task_id": "CARE_00701_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "efdd0eb395c739c38cad569f4d26d8da163f50479daade7531cc9fc4e494dbb8"
+    },
+    {
+      "task_id": "CARE_01102_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "4c45224ad784401400809e57a0ee711119f4fce034edf7d34940266e8339f897"
+    },
+    {
+      "task_id": "CARE_01202_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "478a0d72cb7badbe985c017b4427e084a138754af19d51319a59216bed4d892f"
+    },
+    {
+      "task_id": "CARE_90001_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "a6e878d7e17afc8359e3303622212743acd8fe5f37952779bd0c6a2f2961a388"
+    },
+    {
+      "task_id": "CARE_90003_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "d1a5d34de86e1770e2294ad553ffbfac0dcee81fba9ee8d922a597bacf80514f"
+    },
+    {
+      "task_id": "CARE_00802_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "4753bd18b83d9274b83bb25d676d3b262a19d2bf54f84c1e5d4c09164024a8c2"
+    },
+    {
+      "task_id": "CARE_02302_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "9503191597bf4a7d8d411e1b6d7186db0b6542b4edab1fa6aff1033b73558914"
+    },
+    {
+      "task_id": "CARE_00501_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "1cc5c2240a12e10554e96539599f2c6a924324154cb5d015393e240613709e3c"
+    },
+    {
+      "task_id": "CARE_00801_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "406037c54a92f9339130951f2ae8a0854972823be6e197870c338f249df5ccdb"
+    },
+    {
+      "task_id": "CARE_00802_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "0db4902c1707c221d6c61a83006daba1fa040fbe1ff10d452cde91bcacfcc6ee"
+    },
+    {
+      "task_id": "CARE_02302_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "a8f9794fc5570dc18e2045a434eee2c7a6553a58ae19a11453ac27dd57be97ef"
+    },
+    {
+      "task_id": "CARE_90003_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "9d89320e4d10a3b493648ea8514dda572b110c063572c5f49d668c1c928524f2"
+    },
+    {
+      "task_id": "CARE_01802_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "b49f065a093e2d9f28052a1b4143419434cba08b083ae688a148198fc434102d"
+    },
+    {
+      "task_id": "CARE_90006_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "0fed35ef80f38d2fc1c9c10718b00cdfc4f75c51519b8b25d0e14b909b797e90"
+    },
+    {
+      "task_id": "CARE_00601_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "dfbf1051b1ff42e3333d20c10b173edb3b8d1119eedf556531a176f6c2f9ac3f"
+    },
+    {
+      "task_id": "CARE_90001_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "074f145f89dd7b2b4023bdf9afd7d92db3828a8a6eda928c4d160cdb2b8541e0"
+    },
+    {
+      "task_id": "CARE_90002_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "316b5727924c56bdeaf7d128c8e28048156dbee190bd95fbdf1842d473c321f7"
+    },
+    {
+      "task_id": "CARE_00801_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "feb4cf2dfa6c4a9a401404670c2ddeda7683b911b9603e42497b033303b49ef2"
+    },
+    {
+      "task_id": "CARE_00301_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "57f7a3527aa0be763f69935f406a15bcbe499173ac97216039a45d0dd3f55e03"
+    },
+    {
+      "task_id": "CARE_01002_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "02f7083b39e3e35647e7df0eaa46d758e6f439264ee3c87f72951c638be74e1f"
+    },
+    {
+      "task_id": "CARE_00301_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "43c60fc2c3604ef8f24b12b28f2a3a11948ca1c9acba59cc071ea0971986ab16"
+    },
+    {
+      "task_id": "CARE_01102_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "8222e1757aea3655a612282cccd04930425d8ddf1108ec2d92bb99b06253786c"
+    },
+    {
+      "task_id": "CARE_01101_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "c3488b4390e7b0e3775e70721fa89fcb561a7e8a63f9d57aa94c8ca7bac77f86"
+    },
+    {
+      "task_id": "CARE_02401_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "4274372841468c2374c44420a6b01603b215cb635357091c0eca6e4e02ebad7c"
+    },
+    {
+      "task_id": "CARE_00301_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "3fbf11207ac4b9c6383f516c74522c395f6021b55e85f1f2e5c54d2c8562f495"
+    },
+    {
+      "task_id": "CARE_03202_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "b21e93b9f2320f3fb5cc9dab8f38dc87953c4233bbb2bb246a299c8d41350f4a"
+    },
+    {
+      "task_id": "CARE_00601_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "f9aae1e81db74b0428645666fc4a36fa7a0933c037f1cad438d5dc0e837dabac"
+    },
+    {
+      "task_id": "CARE_03102_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "e0506fa15fe64be01738858c10b031be6be2b49db99c7a0d84d76e6bce49c386"
+    },
+    {
+      "task_id": "CARE_01202_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "2597220f708779366443c81c051e14e5cc5974ab8d5660eb7889e578bf8c536b"
+    },
+    {
+      "task_id": "CARE_01101_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "1c832388bf4d9b7325eb0b185cf2baa9a79d9774d9283d061bb8c1c643cec353"
+    },
+    {
+      "task_id": "CARE_03202_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "db1bc6d16459cfe82a87203ab6350de272788faae65daf8f496a70ef1e59c8ab"
+    },
+    {
+      "task_id": "CARE_90001_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "0bf9f2076712311ea80ef8b9ed87213dadbd4c43bedf7e66367fa67226289542"
+    },
+    {
+      "task_id": "CARE_01102_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "d81aa52dfaf158f9554ae2ec56af9f1ca58b0bcb165ad04f65c6cd6cae9f0d03"
+    },
+    {
+      "task_id": "CARE_01801_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "86aefef3a702699aa149a3b1c1daf5b54cd474778c8f7bf4ebda18c39f8e0f45"
+    },
+    {
+      "task_id": "CARE_02002_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "5436b10bbbe8457e0176f5010c69da80f342c2cf7de941c27d6937a9b880ebbb"
+    },
+    {
+      "task_id": "CARE_02201_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "87922835ab3f7283aaf403032c5df9841c4f84e115b0c0c452e170eff9c4c7ee"
+    },
+    {
+      "task_id": "CARE_02601_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "c834580238e4ce898647209fd52c51a03488fffda462bd23f96c4eef0b3d3a63"
+    },
+    {
+      "task_id": "CARE_02702_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "7e4e3363f0b480ad15a39188235b1b6a0351a28c6d5a6f3c0d3bea3ce7659ec0"
+    },
+    {
+      "task_id": "CARE_02201_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "5616be3448f800a6f5edbc4e24825d3b70d433fc502e12d7386d60952562246d"
+    },
+    {
+      "task_id": "CARE_02702_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "896ebe16b35642e0639f9f2e51ef700e86fdff5b075934d0d65f7da1f5418867"
+    },
+    {
+      "task_id": "CARE_03102_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "078852f124645f0d8ec94c9fd077203630057c54a0fce65032eb30969477207d"
+    },
+    {
+      "task_id": "CARE_00701_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "5fd84235055d21a5456fa6240e389136e24b7d8a30fd02eca668c5be18163407"
+    },
+    {
+      "task_id": "CARE_90001_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "80e4a26123c9a8bf4f3307a7612b453ce59f6068e5cd8f2ccae431a4fdc3300f"
+    },
+    {
+      "task_id": "CARE_90006_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "8f3ee042e99c56d1a8a8c8704f5599c1b317300ce3ea03ab0dbfb0fc41f10972"
+    },
+    {
+      "task_id": "CARE_00301_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "d2535c34c51b25264750989f2fbb7830bcb27cafd136f2fd665844bdbf3ce5c4"
+    },
+    {
+      "task_id": "CARE_00301_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "1cc794680417b9874678a93a58ff8e6516a4fb7fe385037c0a9d97a28bb389fb"
+    },
+    {
+      "task_id": "CARE_01002_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "cbebe85df4ae9827e1a02e1d3f1550213614b18fc2c1ba85ba3e173dba6f60e8"
+    },
+    {
+      "task_id": "CARE_02201_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "98c5e1de6c4a90feba44dc8590dd4aa331727e2b6ef5eb405b5779fef1962e27"
+    },
+    {
+      "task_id": "CARE_03202_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "ced58db44882167934082a86ce3dfa1d435f88a9009da685f480bc00744ff888"
+    },
+    {
+      "task_id": "CARE_02002_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "ae77129048e1af5103d7d2e2e939d05afdb0fc50df047ad2e940707f8256d888"
+    },
+    {
+      "task_id": "CARE_01101_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "150b7218005e30a6d89ab423ca3eaa536d32d8290d96bfb507dd22a35855ce7c"
+    },
+    {
+      "task_id": "CARE_01102_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "c2095ed947c992f967ffd84e54193f409624e7352fe80d029f2abb9178ed4b82"
+    },
+    {
+      "task_id": "CARE_03202_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "432860f5cf36089c8bedc75913e24d423d05c0497303c913ffaf55bcdd50dd26"
+    },
+    {
+      "task_id": "CARE_01002_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "c08a2171088ecb927e222b1e7c62a1a4cb6e366238bbbe7efe292c12d7a9257c"
+    },
+    {
+      "task_id": "CARE_00802_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "73c70d992857f5a23e6f42eabcf0e0daf958c8aada685c6b7c7accae06cebb2c"
+    },
+    {
+      "task_id": "CARE_01101_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "6517d77f694b95cbfd701fc6a4def24fcdedf5c1d3ff4e01d3e6601f01d809b5"
+    },
+    {
+      "task_id": "CARE_01202_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "95370c313213f9c9ce227d4b0b7cb97b68aa8d0ce8a5dbf49ef2f78e6e381a91"
+    },
+    {
+      "task_id": "CARE_90001_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "7232d4039afac3ae4fd8263b28653577460d72090dd52aaf8baec5a4a6d7e132"
+    },
+    {
+      "task_id": "CARE_00601_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "c50a39e342882a8869263422f23fc2574547143304dbf9c5a29b0754961b222e"
+    },
+    {
+      "task_id": "CARE_01801_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "32661a59a1487c64845a8c37c70567c563522f2d77681989f0438358239a89ed"
+    },
+    {
+      "task_id": "CARE_02302_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "31dce39ed9ec28cac6a0d7f982e07c34160082f1e5356aa680e1afa0be75ab10"
+    },
+    {
+      "task_id": "CARE_00801_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "6d5721216b35c0c48720212a00a69479cdb8529cdc3cd38bdfad32ab9dee46dd"
+    },
+    {
+      "task_id": "CARE_00601_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "fa8b5e16391b33a9e3079ffce08ac53db14d5c5e1b3c4a160cbccbd27ea54399"
+    },
+    {
+      "task_id": "CARE_02702_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "01e1e774266f8db8793f52c8ac3010d7aae5e49d5b49311aec495eaa5660fb37"
+    },
+    {
+      "task_id": "CARE_00801_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "e9c3ea68ad0115c93a377c4754671270b0a7c044c10433228e854be213002de5"
+    },
+    {
+      "task_id": "CARE_00501_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "9f5feb7d6b8158a18a1f01dcfcbaded7f5d7b6deb1241d450a3c31daaf11a9e0"
+    },
+    {
+      "task_id": "CARE_01401_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "52cdcfee87436cd34fe9bd8385840e5fdba4348da5a746dfc0aac523f0bc23d6"
+    },
+    {
+      "task_id": "CARE_02602_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "4e8ed389c5388a04498368484fd0a97eabc47a45b032d4be791e3fadb65a8fcf"
+    },
+    {
+      "task_id": "CARE_02302_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "569733215f484902ce181fe3cc8c294ce5c2a832171fb777daa0426db92596d1"
+    },
+    {
+      "task_id": "CARE_02702_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "ba95834f445568e84d6bcdff726aaf6e0b924aef590897b481fec7cdad9d2ff4"
+    },
+    {
+      "task_id": "CARE_90003_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "1b2b2435288370f38a6cbeace3a215d208c2455aa6c578ab1f370b80c75b0c8f"
+    },
+    {
+      "task_id": "CARE_00802_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "7d8ee89bc882bfee71681ec5f9d18f8ee124a87ddbf8d2325c2dbd731a5078ee"
+    },
+    {
+      "task_id": "CARE_02602_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "db51aea7269bd4ef4850095b946abd59d04858e53319ed86be9dce31975497b1"
+    },
+    {
+      "task_id": "CARE_01401_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "750f5a56bae48f5c90f012fb25a9f9567ce578be44700ea94e8afc39c51b793f"
+    },
+    {
+      "task_id": "CARE_01801_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "5dd9d045fa326f1777b948b2f88b2c06cbd28d4cff360f02cafb07d722595431"
+    },
+    {
+      "task_id": "CARE_90002_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "1c35098f3b6799ed672a0e07274b7c578203ed78ed82c5eab2064f6fbb003444"
+    },
+    {
+      "task_id": "CARE_00301_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "d8c0d55aa23f9a794427abe475d04b2bb89c19215039756c869c95b0d7df07ad"
+    },
+    {
+      "task_id": "CARE_90004_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "4fd975b30c8a90ab70e8e4c344f9f64383b33300389a4eff77e6d491ef5a65e9"
+    },
+    {
+      "task_id": "CARE_01002_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "baebcbd89baf763d7d93388170bf257b0d31136ac28f1c35d085d75e0ed6c39a"
+    },
+    {
+      "task_id": "CARE_03202_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "520fa4af5a039eb80708b54ecab3cf80af1ddae6f6b0d413adb362b77ecba3a8"
+    },
+    {
+      "task_id": "CARE_90004_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "93dd0efc86b302f1d216180cfa762ccb7680b0ce30bae44d282b63ff489f3f59"
+    },
+    {
+      "task_id": "CARE_02801_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "2e5730acd1552d5886083cad334d7d38a87ff9cb5c9711e4efba7e09a95bc273"
+    },
+    {
+      "task_id": "CARE_00802_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "bed2fa8d3bd8271ca8e3caf50944ae4095723f9c2523505eabd8a43390ab6a9f"
+    },
+    {
+      "task_id": "CARE_00701_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "97eb4dd0b20e770eb6320d8e996b21e4a2e16858a46b18fc020fff5677878cb6"
+    },
+    {
+      "task_id": "CARE_00802_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "edb34ef5a5cf243f21a87e175abcdd72efbae38d278da8dd8f2cbd6208b775ca"
+    },
+    {
+      "task_id": "CARE_00601_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "e4803e097aa1875e885a8a6fa91ccb1ee6485de14e17e8de74e37f00dbf68c75"
+    },
+    {
+      "task_id": "CARE_01102_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "46512e55ae0a9fd13d25cdd1ba67d9fe115f19fce4cf805fe0859ec66f786cc2"
+    },
+    {
+      "task_id": "CARE_02002_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "25b9839148a89f0df79c9a56c10766f989c5f03422707b56e65b9c75d69c6d63"
+    },
+    {
+      "task_id": "CARE_01102_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "7545077221dc39709a82f8dd9cca4eeb234f7938952451b081cf1da9101d5c48"
+    },
+    {
+      "task_id": "CARE_90006_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "4ff36186923f9273b00812042111b39d0efcea6a949dfb8131eab7ab0bc753dc"
+    },
+    {
+      "task_id": "CARE_00801_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "66b0a1cae35a2286f5c87787ab57de15e5aee09e45ec920fb056fcbc9181f5f1"
+    },
+    {
+      "task_id": "CARE_00802_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "059607b694d376916ea26f7c7658b925ade22a5357fce5d95756ea79622c0fe1"
+    },
+    {
+      "task_id": "CARE_01501_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "831f9dbb8eea0287c4f8cd1e0c6f08912275bb562f5933bd9e3d3d810cbf3159"
+    },
+    {
+      "task_id": "CARE_01802_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "ac05408332f3d41890faab31491a5f21346db8d8ee03e4663ae77eab3b9e0f32"
+    },
+    {
+      "task_id": "CARE_02201_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "ce49c82bd9b93cee2f1aca5a2a64ccb86132f326a9c133fee1f9575b5821bea8"
+    },
+    {
+      "task_id": "CARE_90004_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "1412a7a6e55ceae3428730f73d2e05001fb55f44019b9af498ec00b92df66ab5"
+    },
+    {
+      "task_id": "CARE_01201_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "d91081b82b67589a72fd290a88b160a07972d428bee3a89c643f1814e5ceab2d"
+    },
+    {
+      "task_id": "CARE_02602_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "53ab6a7036506a91ee474c61e31c8bb6e884762d18e3d68f4bc56d83d3229f2d"
+    },
+    {
+      "task_id": "CARE_01202_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "482ba2ea82dfd440780d79d4a68266a73ff154e2210c0c59e5a2b9861e4738a6"
+    },
+    {
+      "task_id": "CARE_00501_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "8aafc106fdad5f43ffa61fe9f3c2f58a166f18458371f661979bc10950c6f20a"
+    },
+    {
+      "task_id": "CARE_90006_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "0a921dbab9fdeca9f6c028b2c3aad84324f6335d2c2507e253c86f980241e32b"
+    },
+    {
+      "task_id": "CARE_01101_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "5f5ccf1df8f24855e78e988b9687576a3215716429146bf1c0fd03278f46c250"
+    },
+    {
+      "task_id": "CARE_90006_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "1dd2c5ab0a358e660a1666a163fea328a604e99932b536012545e4a70b3558d7"
+    },
+    {
+      "task_id": "CARE_02602_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "981470984c87a29ddeab83d98c97d254346a866336ae59183bf1e5bfc60f9e85"
+    },
+    {
+      "task_id": "CARE_00701_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "73a1b52a52ec76188e02ce0d36e678bd3d847a169392fd864fef111a2c12a08c"
+    },
+    {
+      "task_id": "CARE_01201_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "2c0aa8697d73a5ff3f5b9373d15b47138955af96af0ee66d95d06297801f19cc"
+    },
+    {
+      "task_id": "CARE_01002_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "56c8bef636d457227a62ebf33061274a78caa64316f16ee8de6af1751a4ecec4"
+    },
+    {
+      "task_id": "CARE_01101_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "e135ddd3e4e230ba95fdc09d0eeddc162b47fd30e42d95a5d36f9ef44eb40515"
+    },
+    {
+      "task_id": "CARE_03102_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "c3f9259e9534eb66e306142543cd802aac22e95be0ac6b58d41868ad318b216a"
+    },
+    {
+      "task_id": "CARE_01201_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "bf515c6ed50ff105d6c6e01e32433524791f78d7740bd6cb46ab437eb6f1fa24"
+    },
+    {
+      "task_id": "CARE_00501_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "fc80b32e8d9180741bc91bbd0b2f57fd0cfe7ec55057f5c75e6e9dcc8466a65d"
+    },
+    {
+      "task_id": "CARE_90002_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "13ea56658e2518c03029b7bddcf2697a15da71e9daa542563ac1292c200e80bd"
+    },
+    {
+      "task_id": "CARE_01202_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "755b299739fa0ed862ebd2a885a231240c19aa994c8e05269fc134e93c812179"
+    },
+    {
+      "task_id": "CARE_00801_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "5839eb01fd3a881be691fc69ae4073779b9f38942dc1677390fd359b17ba89b6"
+    },
+    {
+      "task_id": "CARE_00301_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "485cb60f32be5510984563bfe134009da034b2e985d1548314d5239038a1ce82"
+    },
+    {
+      "task_id": "CARE_01201_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "b7d0fc7d2098c3dd0035932a7558d9a418f0c6acc40338bb286497bbcd58286b"
+    },
+    {
+      "task_id": "CARE_02801_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "4616af548b6fc97676af84ba37d89cd999d63a0ee7b48e256e3f0a1f074c4804"
+    },
+    {
+      "task_id": "CARE_00301_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "0a87da7c9d74e5265ead307a9010bf69600b0d19d1899258022f54c055e99214"
+    },
+    {
+      "task_id": "CARE_00501_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "935c4f32b9013aea0893adc5a23eb7494978451e530e2481bf5f7546f83ded1b"
+    },
+    {
+      "task_id": "CARE_00501_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "f099e44f1dd83a18d2d96534f8bfd4abe9d7d50ae397fd6b479b8ea3424e571b"
+    },
+    {
+      "task_id": "CARE_03102_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "5c0ffbc0414c4ce0f1fddc1e90c3ba9225965ad871f3ca44c4e992191815ab45"
+    },
+    {
+      "task_id": "CARE_01401_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "5937fcc2a0b40254948fc5a7ffee6e224b3e94807c760adb3861b7847f3bd47b"
+    },
+    {
+      "task_id": "CARE_00601_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "0efc553aabe1d00ddf3ead9f2031467eff2aa3f5f5bb1d2b848a46e99903a66a"
+    },
+    {
+      "task_id": "CARE_00601_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "4166b0cdfc2e3b2f23828bd0d41db308d01ca591b5c8db11238cc3da4ccde92a"
+    },
+    {
+      "task_id": "CARE_02002_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "5b4d9f53c70ee20835fc4608bcad0d9fae9abd953146d0b84a1b6f8b8426255d"
+    },
+    {
+      "task_id": "CARE_90003_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "e95ffd7d23c09fa66e9fa3d6e3a230130df81f75f189c3015fa1f08776f330f5"
+    },
+    {
+      "task_id": "CARE_01201_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "6881af0d273fd6755753b606e8540484a7a834a58eec081ae5ee66b99d837704"
+    },
+    {
+      "task_id": "CARE_02702_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "4cbac168eb858fbae2d2c9a410f364fe52a1758ef425eaab02c1943e5f2ca7ef"
+    },
+    {
+      "task_id": "CARE_02602_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "511a050062ef428729584c0a3fa71ae8ff4950999d117373376b1fcb3ad2d503"
+    },
+    {
+      "task_id": "CARE_00301_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "f9124344fe03ea7583e9b2255cc8e030a4ae9c4e8af0cafa07a351742a9ac3fa"
+    },
+    {
+      "task_id": "CARE_01801_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "606793f86054d06f0edb1efb703ee5065aa6d7f392e5cdcb363a78eaa2608108"
+    },
+    {
+      "task_id": "CARE_02602_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "4f9c685323b2b624db1bed024a67c4ed72400e2d207f137efba7a0c1fb0b8b6f"
+    },
+    {
+      "task_id": "CARE_02602_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "3ce40b8fd4b87cefe10369dd7f6f3c96345140f0f8258289828ace43bc853fef"
+    },
+    {
+      "task_id": "CARE_02302_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "e7347ac63f4a6b12dde2a3cdfea10fa6d05e4f7a4d6242ec39ce70a6571a573f"
+    },
+    {
+      "task_id": "CARE_01002_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "d29be24364a5aaca25ac4833cf4b20501efdf09291dd1771548c8a2536eacb19"
+    },
+    {
+      "task_id": "CARE_90004_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "5ece2da25ef398fc3282fddfa5c7f3d3e21a74624bd292f1584892871d728d81"
+    },
+    {
+      "task_id": "CARE_01102_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "739c89ab3a034e03476b9dc64dd2b398f3bc547ac0dae5d005145eb128966a09"
+    },
+    {
+      "task_id": "CARE_00802_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "6168c773e66bdc25cc42a14bafe1bd77e3cad822ab3fe52a7b834a532b930df6"
+    },
+    {
+      "task_id": "CARE_00802_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "22deed9da012d141207114604b428a2c27cd17289c15a6000bdf0c06f2d8f767"
+    },
+    {
+      "task_id": "CARE_00501_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "f5f1fb759738580450dcb24b7fd33d5f7c13ee9f1bf05db0e93004778241eb57"
+    },
+    {
+      "task_id": "CARE_03102_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "3731120b7f3e42a27de06595b99f1e265eff384848d64a83f55304c4e129d46e"
+    },
+    {
+      "task_id": "CARE_00301_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "a521182bfb9841457e8054a7ca80932bab4a34bb09f3b04c9ec94f03c88db029"
+    },
+    {
+      "task_id": "CARE_02801_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "c806f71b027e64168e5942286c1f2a0be318cb5de0eebe740f7acb0ae8266cd7"
+    },
+    {
+      "task_id": "CARE_01102_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "af111016950864a9defd64e9cf602c16bf2731c77978f00b033721476a8ace51"
+    },
+    {
+      "task_id": "CARE_01202_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "6f5dda4bbf2134d8dfd3d7bb9d7dca6ef7bfad90f1033376c56205d79e1d21ec"
+    },
+    {
+      "task_id": "CARE_90004_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "5452b765028d5485c30ba8fad0b64328353b16f4d2a2e2455644db4fbe90ecbc"
+    },
+    {
+      "task_id": "CARE_03102_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "28772db6863d716e24b1b6b9695d9efdb560d43fb65e0c0c5adaa71e67754c88"
+    },
+    {
+      "task_id": "CARE_01002_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "8b9bce2e40ad3cf85a0b5c43bdb15a2c458c39f8b6ff700e9bf3623f05b6d1ab"
+    },
+    {
+      "task_id": "CARE_00801_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "543b78caa44cc69abd3c0f8dfe0e75846dc26e879ead18a75eeb430feab13fb5"
+    },
+    {
+      "task_id": "CARE_00601_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "a28839a4785e86b0dec8656a5eece9881b3048a97b72a28f459677c0ffb68f45"
+    },
+    {
+      "task_id": "CARE_00601_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "80e40331e6ff3adf355300e2219ca316b12eb77e3efdca4c4c130e9757291fb4"
+    },
+    {
+      "task_id": "CARE_02601_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "e0667fdc1eaabd50a274c86fcbd78076f7a9047b5db0b2a53fdc4319e8107dc9"
+    },
+    {
+      "task_id": "CARE_00601_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "f42c0fbd54c39c159182710f17fe75bc01268d38735810b84030af660970852d"
+    },
+    {
+      "task_id": "CARE_01402_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "c95b85054a8ffd0a1fa33f346134b5846fc6860b0070b620162d0772eff76c4f"
+    },
+    {
+      "task_id": "CARE_90001_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "0d71e938743eee61bd5b8178cb1dd4b1627c5fbfb940defc609da2eae0e1d28c"
+    },
+    {
+      "task_id": "CARE_02801_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "d017d0e97187a88ed943a2da55bfd2e95277e93b857e417ce502d0cf587a6e46"
+    },
+    {
+      "task_id": "CARE_01501_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "83f7f40311c03441eef8b9170dd057b5e60738ccb243ac0ed124d4fc65e8b8f5"
+    },
+    {
+      "task_id": "CARE_01101_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "8019406af728f8c29df7669b4e3d06b00833b0a687e120e0c352a288e6b09c48"
+    },
+    {
+      "task_id": "CARE_01002_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "80241c94c96ad7a43127f964a02b47b1ce3bd443c571233f4ce4ea8341963ea5"
+    },
+    {
+      "task_id": "CARE_02201_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "5acb36cd50efc2938bc1f2b894a15eafb2b7938e64aa92387e2aa18ecd167b22"
+    },
+    {
+      "task_id": "CARE_90004_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "0eb7b085e908f86eb5f70b2c325f33d6feaa53e32d2e86d5d2d4a8215fd93164"
+    },
+    {
+      "task_id": "CARE_02201_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "3ce64224cf0a58a02c767ca7aaf2e2d1f7d6b9bbafc66ea1ac984e1d0782e15d"
+    },
+    {
+      "task_id": "CARE_01202_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "4a2be834960d208f91480e4ba87f84714171b6b9d17b863d779167b31cd0fc4f"
+    },
+    {
+      "task_id": "CARE_01802_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "46696848f752f6de516ff96fc30c6fdb0d008dbb24f30c4cd94e9cec91b02f2f"
+    },
+    {
+      "task_id": "CARE_02401_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "1f6d530e81ebc01d502577fee4ba94d73598380b150283decc6913e8ef2f7b1b"
+    },
+    {
+      "task_id": "CARE_03102_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "494fc6b2f43697853ba8028df22987a218d6507774e0e2c6384c1c8af3e9d4d9"
+    },
+    {
+      "task_id": "CARE_90002_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "5c5f8eeadb935a8c3b9e9aa49b7ba537031236102c24b615abf88dbb8ac78eeb"
+    },
+    {
+      "task_id": "CARE_90002_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "a24c073b4ee2436457ed82b46fb2c328036fcb58be29c180706978fec39d2a12"
+    },
+    {
+      "task_id": "CARE_90003_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "66d94537ca62870ae6a1057e0990ae18062246b2c93fb1a945401eb9d6c8cacf"
+    },
+    {
+      "task_id": "CARE_01401_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "e900342b016c2093cff523e69bf121b936a8a58415990cc33229691605ee86ea"
+    },
+    {
+      "task_id": "CARE_03102_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "dc001e634f339b18872e65d06123739b4be21ea7eff4c26d066ebae0d1c58032"
+    },
+    {
+      "task_id": "CARE_01501_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "0b944d98adb25fc3bdbe373e2f4669b14a388b0d012e9532ca99a78756c37a1a"
+    },
+    {
+      "task_id": "CARE_01801_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "c118547d5bd723fd9aa990de39fcffca5ad0c296e110cc686d9065bbb7ba779a"
+    },
+    {
+      "task_id": "CARE_02201_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "f363524bee4a0cca485f817740d33b57a5671c63fb7e2bef07130529a58e2818"
+    },
+    {
+      "task_id": "CARE_00802_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "efbae653b8ceceb43e104271b58033666a92b0a1b5d2ed1f913323e845d1a60f"
+    },
+    {
+      "task_id": "CARE_02401_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "90e40013f27fde600875ce7b4b828b0a9d69def8b03dcc39a1df5de7365d48db"
+    },
+    {
+      "task_id": "CARE_00801_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "d9b22a361035f1f1d00d8b6fbee33e96381491a40ea9c56feb413572c026660b"
+    },
+    {
+      "task_id": "CARE_90004_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "d7ac2d6dde501da3232f1b01b8859128ca7bced29cb044b2b197a1ed5bcdcab2"
+    },
+    {
+      "task_id": "CARE_03202_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "6769c19583f05e5eb6f2166fe82e5ec90c3ebe82e3467f7703a5ad6b60f5a5fe"
+    },
+    {
+      "task_id": "CARE_00701_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "31c91d276cc1fb1d623d71551e6a5001ed5bfd29278ba3be753867da17f75e65"
+    },
+    {
+      "task_id": "CARE_90003_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "6379138e1dfb319f23388274c8a1c83087df1cf79bf83aa6cd491e981b36e2d9"
+    },
+    {
+      "task_id": "CARE_00701_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "084643d3fc7868eb37c82f53b3a3a3158af76cc676179805997d53faad67d1af"
+    },
+    {
+      "task_id": "CARE_02601_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "2583c0e4a7e0514dd9f71ff23a8cd1d0179489c88b96026da8a8833b5d29d37b"
+    },
+    {
+      "task_id": "CARE_02601_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "5d2a0a8446e2d77d1e354d28065eaf8396ca652e1d11aea2920738b3fe006051"
+    },
+    {
+      "task_id": "CARE_02602_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "dbdc6ae400854280407a749e858172d370db2cf9f33711b095d0d50f6ed662e0"
+    },
+    {
+      "task_id": "CARE_01201_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "8fd19000bfe31ffa5e416f009e91a52a26b5d548a9bc3e66f78bfec0769362ca"
+    },
+    {
+      "task_id": "CARE_00802_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "ccc724a4013fa7b5ae94f9abc3ed77c41980c8cef46a09a62dcb6d812448b3a8"
+    },
+    {
+      "task_id": "CARE_90002_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "5cb1b12a763e6fd21f0106bf7a3911e61ac9b7024595244f1160ed4a3eb530df"
+    },
+    {
+      "task_id": "CARE_01501_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "19f221d137ce5162d3ffa606f062402523eab53a42fc1992f7fabc9c119d29ce"
+    },
+    {
+      "task_id": "CARE_90002_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "0abcdf0d94734b7cb598b9703f6a39fc1d5d540c0a805e762ce798500f0e72f2"
+    },
+    {
+      "task_id": "CARE_90003_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "46276d661637ec0c48ae5dae25da2c0ac0f915bcb423a08c4bc609f02fe9e8cd"
+    },
+    {
+      "task_id": "CARE_90003_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "1b3ce6bf117b73e6f58d702b0608385b2eb9c054df1053fbb1e532c30671244e"
+    },
+    {
+      "task_id": "CARE_01402_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "f1bd939229ee6762ec32aff5b578fc7695291ebdbf1784d0be34e3aba2d1a221"
+    },
+    {
+      "task_id": "CARE_02302_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "6f940710a9b0a8cbcf7a1f71c526d96d513156eb2929c1907ddd12f1e05f4d24"
+    },
+    {
+      "task_id": "CARE_01101_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "9b660bcdf10e23dc7311f28af99413529161e4c809946b6cf4a92cffe7529681"
+    },
+    {
+      "task_id": "CARE_01201_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "2a156e930478f342ef774620324b67eff4a6cf01331ac394afb2a71452a1f051"
+    },
+    {
+      "task_id": "CARE_01202_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "00ba22a7345fe24eb8e96be3add8f1f014cd5d5be93e63a3b4688b7c2bfb00bc"
+    },
+    {
+      "task_id": "CARE_90004_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "98c48eb3eb20eb5333dc27f7dca4d42c3ed28fb641d458f1205cdbff7e21710d"
+    },
+    {
+      "task_id": "CARE_02401_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "25f68206ae3539f2b5f8071f876cde3fad5c40312f008d59bc5036b36cf32d85"
+    },
+    {
+      "task_id": "CARE_01401_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "3d782b22130636e2a0f7d55115fb981384ae0d932c73db0987eb411f8cf190ad"
+    },
+    {
+      "task_id": "CARE_01402_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "925663c198a4e3a77bfd0a415f3d26fb05a497d1ba97c3bf60f9b595656ad560"
+    },
+    {
+      "task_id": "CARE_03202_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "6527577e561ff8d31d1e0b37c04842ebd810986fa030929f5a494d8fe913e653"
+    },
+    {
+      "task_id": "CARE_01501_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "5cf1d628195af4e90b7cc211c62c4c44b97dcd67078652d12d9fa757618c522e"
+    },
+    {
+      "task_id": "CARE_02601_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "1acf70a497d12396006c1cada91efcc2ac90d1db7cfdfa7115335c9075854d2b"
+    },
+    {
+      "task_id": "CARE_02702_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "5db96d6d6d90002f834ba840a4a57357e7ed9b0416715096627a49bf89bb110a"
+    },
+    {
+      "task_id": "CARE_01801_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "875d078e5f4954d453c783f43f457f8b3cc9dbdbb778378c6976d8ebae2258f7"
+    },
+    {
+      "task_id": "CARE_01102_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "ec7f1035045c7c5aba3dcb8d6e48fd383da95b54eb6b773a37daccde3fba4752"
+    },
+    {
+      "task_id": "CARE_01402_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "5e75b79dcc97bad483b147708e4a80aee864186ef1eb21f0a8afdb3ef912e34f"
+    },
+    {
+      "task_id": "CARE_01201_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "16efd8c9944dbfce131511a0c5277de558bd0fcfd4b9c60ceb5939c32e7fa060"
+    },
+    {
+      "task_id": "CARE_02302_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "d22a819c91e2aca5c05e898d027a1097d2a698b95cc493ccd9186032e748ae2c"
+    },
+    {
+      "task_id": "CARE_01402_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "e3277dd746191eba0733e2c7a8faf24a514d0ea009a24cff4b81982739d6cd81"
+    },
+    {
+      "task_id": "CARE_00802_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "a158b3db9d110bba6b39282895db3d131cbfaf898c37339d8e52572662122a2f"
+    },
+    {
+      "task_id": "CARE_90002_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "b1c0c6ad7334aafdc58b9c9c411b51699aa7cf35181bca8e9a51087be65c4120"
+    },
+    {
+      "task_id": "CARE_00501_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "a6b94d776ccb3582370659ab01702155a431a402bd0fe796f43d6e6ac34bfae2"
+    },
+    {
+      "task_id": "CARE_02601_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "8bcf279df8aa3289c56f451a10ccf8914ce28aa0f7a964c866e31a1cecedbc4b"
+    },
+    {
+      "task_id": "CARE_02702_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "19b014c66e83a3fc883335a59e913db7e4ca7c8ef935a01538768af38bb84b74"
+    },
+    {
+      "task_id": "CARE_00701_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "6f000edab68bbe212318d8ad0487e1ac214ed9af8493fe75045b7ce7b0458dc9"
+    },
+    {
+      "task_id": "CARE_01202_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "5895bf1b7db5e4ecc720766891f76580815ec8f36fa23f86b9c2dcc8a9001a6a"
+    },
+    {
+      "task_id": "CARE_90006_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "78650b12e363f7bf556c9351553720f64f6d78c77f8446e67b4578d285808493"
+    },
+    {
+      "task_id": "CARE_02201_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "d59ce255b14268504317dff6d36f682b1841a2aafd8bcaa07c52db92d7d87f29"
+    },
+    {
+      "task_id": "CARE_03102_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "70d2bd99d224707c96668c2612c08cd603b47c50a57822980da817a676bbcff3"
+    },
+    {
+      "task_id": "CARE_02201_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "990f00fb7fea5e52aa1714867d4bd7e27d33ac4f5ed480754dcee36239a4574b"
+    },
+    {
+      "task_id": "CARE_00801_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "33ee3441b864da547f64680f5a963faf64edd5fdeebd2a091c45eee54678c261"
+    },
+    {
+      "task_id": "CARE_00501_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "94f6a3bc54cab35384f677023f4853b563239ec27da443925817fa6299babf5a"
+    },
+    {
+      "task_id": "CARE_90004_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "27f78670bca0998869f72670e567533378fbb3613b11db2273ab2c18bcb1302a"
+    },
+    {
+      "task_id": "CARE_02602_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "82ae2956dcb1af7cd0175ee94d90a638d760bb17dd7a804e117dd460dba8b4c1"
+    },
+    {
+      "task_id": "CARE_00801_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "5a2978a1f64ef4590b4cccea6d9eea99712f9788d262c3313e70169bca03070c"
+    },
+    {
+      "task_id": "CARE_03102_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "7696d76bf23b51d7c1984934e3e85f01235f6ceafd1ada95c42c3cd892f1c60d"
+    },
+    {
+      "task_id": "CARE_00301_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "856a65f41d8c514583f63742218570137f75e617d6fdc6e3e505d18a6b369c94"
+    },
+    {
+      "task_id": "CARE_01501_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "945d618a628bdd4127f6907327a139c825f82554fa5c6086c3dd65436b1273e2"
+    },
+    {
+      "task_id": "CARE_02201_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "72464af9a398873d41a0519796124703029898cd69be4ab5658678108256abe7"
+    },
+    {
+      "task_id": "CARE_00601_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "c8aae126c78c07eb912fe16c5d5ab6e4dd54ba428b85a9b17e43f9a464f24b95"
+    },
+    {
+      "task_id": "CARE_00802_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "e1b4a40b2251cfdc33cc283c80639bbc0f5448c49f70a50cd50d7f404f0a7125"
+    },
+    {
+      "task_id": "CARE_02801_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "f64617a417d4be640b721bac23a16b9268e947ae7c8b53abf1b6dbcc1644d7da"
+    },
+    {
+      "task_id": "CARE_02601_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "878c68c9318783e4527f2e4b790546983a87159a1a26ed1cb48812c4ec3d0645"
+    },
+    {
+      "task_id": "CARE_01401_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "d3fb445be8fbc6cd66ad94c5206756906b337a441645e5a0715c092d5bb7ef5a"
+    },
+    {
+      "task_id": "CARE_01801_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "d01d97afb44b2b81db42e70bd8e2deef434a300edc2d32c651f80f3a374ade55"
+    },
+    {
+      "task_id": "CARE_02302_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "db77c0f523b6a7de3e35fab0da7376b14aca1ab0a56ab0173522910f31c6586e"
+    },
+    {
+      "task_id": "CARE_01202_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "336086e523c49385d826371b404e211d601193fb426e71abe0892b3ed9483ca0"
+    },
+    {
+      "task_id": "CARE_01402_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "ba73930a6d534fef5dbe3857c24f170e42851b2d8ee32ce874d01af49324cca8"
+    },
+    {
+      "task_id": "CARE_01002_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "72b7e3362f3a30c249aa627e2eaadbb5bd03cfdd1fac385b401cd153b2608322"
+    },
+    {
+      "task_id": "CARE_01401_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "8419fe9f57238a9dab2396f5fce8e4418fd0da60ecdb3f8e494caf2283dfaa33"
+    },
+    {
+      "task_id": "CARE_01402_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "67b84fe392388a3fefad2d60382563c47bbce3fa532ea232218d7181ab871203"
+    },
+    {
+      "task_id": "CARE_02302_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "51f8953f41c8244ce2bd295be9cfce250e3b3ef61a0c64c4915c59a9eeee15a3"
+    },
+    {
+      "task_id": "CARE_90004_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "e398437652a88f62cdb7c5a8ca0e08550b1cd560405a4f21c5a918d92dfc35ef"
+    },
+    {
+      "task_id": "CARE_02002_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "44470811f86aeaa46b6391a275ca352aab25aa0c4714ad683b896a3e5ba4ee5d"
+    },
+    {
+      "task_id": "CARE_00701_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "df502502908b28db89863701f22cbc2f86ac823b0a8b0bf3ce69cbaa30845e4a"
+    },
+    {
+      "task_id": "CARE_01501_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "2a1350b49292297d67ffbe87dd06bf147b5202ac80e68e12b25056411a04e83d"
+    },
+    {
+      "task_id": "CARE_00301_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "4f62ffd1e3667195f088ffe9bb7fb304d4774db6cd839e8776df282e488b0291"
+    },
+    {
+      "task_id": "CARE_00601_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "3f706cc415a0ff695f3aa3cd336a5f1b9bea4f48e1454aab7cf389dd0d454fff"
+    },
+    {
+      "task_id": "CARE_02601_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "29b7b323145484aa80591eccbcb3a568712ad3b01b23d1d536beb000245fa6ae"
+    },
+    {
+      "task_id": "CARE_90004_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "01e00bfa2dcd49c5fe82e4128cd9741b42bc5a0694605ef94d9220700b3cb96a"
+    },
+    {
+      "task_id": "CARE_02601_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "c725e39df41316510f23d4db042f1b59cbedb7595ccf7744e9fa1987752fa7d2"
+    },
+    {
+      "task_id": "CARE_02002_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "b5d13d6f97f6b603ae352bffebde7d30a006aa4b7f6b7906cf1dcaff5ba9bbc3"
+    },
+    {
+      "task_id": "CARE_01801_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "d55f4ca9ff02765650bb4c11032659471491a9ee90469c3c15963dd2619425b6"
+    },
+    {
+      "task_id": "CARE_01102_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "688ad077889590d07e8ca505a51fc0919b1bd3c84b8e3bc2cfd28ef9b38bc8a8"
+    },
+    {
+      "task_id": "CARE_90002_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "e65094b4bce44119514cadf7fe5b6c45d991672008f19ce18b989b6473b55433"
+    },
+    {
+      "task_id": "CARE_90004_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "23757a913aa8b0b70db38383ac1813e9907a13912b93b53057a567dce7cd072f"
+    },
+    {
+      "task_id": "CARE_02702_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "807da32610ec1bf9a425a91028f387237ceef37a2b05a2459662b04d4a585c55"
+    },
+    {
+      "task_id": "CARE_02601_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "8da67b49e2189d129410d6808c2fc38c2447646e508c839f7e0325054fa42e2c"
+    },
+    {
+      "task_id": "CARE_02801_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "d1e46ee55544b2d35c3ea53223b276715121a87b53338e2313b6022b65d1bc99"
+    },
+    {
+      "task_id": "CARE_03102_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "ca32edf793d9068c074247b228e1a73a9e03bfc77fcbc8490d7263c3c04e2080"
+    },
+    {
+      "task_id": "CARE_90003_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "b490d8b2cd5b2f999939f163364223a44caebb30a30937f84084ae0a9e7717c3"
+    },
+    {
+      "task_id": "CARE_01401_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "6f3bc3ccd66a38c6e81e8503d5e122cc3f273006b16791f40339a0898f3fbbb7"
+    },
+    {
+      "task_id": "CARE_02302_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "7e6e5ef5d1f23137f9de80bc484e43da3277b2fbb5996c1f79cf329329f76aae"
+    },
+    {
+      "task_id": "CARE_01501_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "4b5d06a712520eda48409f02f9953608315a5048364476b060f44fa594f498fc"
+    },
+    {
+      "task_id": "CARE_01101_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "ce5935c5c32a97d1d8c49cc78c0d52bc1eaf8c9376375af897a029144b013092"
+    },
+    {
+      "task_id": "CARE_02601_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "291040935c7baa0975015f5015dc40c974d47eaa02ebb231669fb2b590eb4b1a"
+    },
+    {
+      "task_id": "CARE_01401_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "1ced33b1c9acf55bdc30a3e1b618d6b6329aec5970fe075c8042f7ed3cbd80b4"
+    },
+    {
+      "task_id": "CARE_03202_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "46faf24b38c73e7246551fa3af6a6404c6d8c9968d977ccc4bd84fd6d4127c2a"
+    },
+    {
+      "task_id": "CARE_02201_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "179441624ca0f91637c4780672d8668fcaf9380fbcf8cd0bb8dc0276b5841166"
+    },
+    {
+      "task_id": "CARE_02302_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "1f8eedb9024a76d19b9465b7df46e1cdec6996fbe1487085f1e74575c446cafe"
+    },
+    {
+      "task_id": "CARE_00701_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "1f0fb518d97677ba2c6bb5a38e647efb85594f157f11df6b29711a2380508001"
+    },
+    {
+      "task_id": "CARE_90001_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "daa2c9fd62bb47197e927a0c46275356992682fe5f653f88ae0e9afdbe10cca7"
+    },
+    {
+      "task_id": "CARE_90006_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "0a41526504ecf20f4432bd5e09695a9e0953518ecaabdae64f427d8ae487081d"
+    },
+    {
+      "task_id": "CARE_02302_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "3694629ad989cc3742ddce65f6ecd94c2de141a59730163da30d248912ec9e20"
+    },
+    {
+      "task_id": "CARE_01802_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "2304c08d05b123a12161583eed2bab0307987373cc329aa96530c2faf3fb8d71"
+    },
+    {
+      "task_id": "CARE_01501_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "1a803213f2e78e8edfb7c70ce0a0d6b8e90340b147c0ce38b2b8fdf9a6d43a02"
+    },
+    {
+      "task_id": "CARE_00601_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "38796ec9ac7c55bf6009b5573311eb01b93f7263db9ac8495c4a6ed33eb68673"
+    },
+    {
+      "task_id": "CARE_01802_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "80c0bde46e590624012bd705118225b85e33fa9628bbe3252fca019192de03ea"
+    },
+    {
+      "task_id": "CARE_02702_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "a7537d6a2982acf488f6a804a44dde072297895b2f0af6169e4aa9313f163550"
+    },
+    {
+      "task_id": "CARE_02002_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "aa0df3ba1a296fbbf77344a61685d170cfed2dcc3016ef85fd0e1ef56d181098"
+    },
+    {
+      "task_id": "CARE_01401_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "8dcf2f7cc4f1f9dbd170f93d1b85ad1bc13c38a0a2ae7d15d53e02219d16c0a1"
+    },
+    {
+      "task_id": "CARE_00701_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "6fdafcb371b2c1c15e82aff3ea15d89ab4946f39992c7a7d274943327b268b4a"
+    },
+    {
+      "task_id": "CARE_02801_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "6f6d38e5afc34e18ab11cef7db54ec81bd1f33585df81f9b6d64d463701d2fd7"
+    },
+    {
+      "task_id": "CARE_90003_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "38505c702f391b7233d1327ce3d26744f552595e957d2f77424c1cf789e44da0"
+    },
+    {
+      "task_id": "CARE_01401_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "412638897f0f93d6a4b3cee6ebc4fd3d103efc1d2e7b80ff6dd809b617dcc1e4"
+    },
+    {
+      "task_id": "CARE_01801_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "5eeabe1bf6dc91aabc9f702bdfe4d6f07474090832beefb9a9b2628725090370"
+    },
+    {
+      "task_id": "CARE_00501_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "73697ab9e35bacc5d6107c60cbad966910a4215b8979f500efcd44b0ca0cf06f"
+    },
+    {
+      "task_id": "CARE_01201_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "5ccbce00d0a6c78784d1f35f46f8546b4e700f13a04dd7965575d5c233445ae4"
+    },
+    {
+      "task_id": "CARE_90006_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "943375f7db560894c0535dcc4f1e71c483e39fb557a3fc86ce7f1ea97dd7b415"
+    },
+    {
+      "task_id": "CARE_90003_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "6b5da2458ba5e4ad5227546d129c6388ec72689b3141c58ff29f71d4e41406aa"
+    },
+    {
+      "task_id": "CARE_00802_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "49627edcf3afa99e343ce8d6512d2c7802031c3a6b599792c6fe4672d1c7bdf0"
+    },
+    {
+      "task_id": "CARE_90003_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "a1fa5c17f42e376acac3a5dbc9251b283df693184f2eb42fa58d8bc68a3df8d6"
+    },
+    {
+      "task_id": "CARE_01401_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "d0271a389e7fa07f3475690e6ded96f9abbef95bb1947fc08dd2679ef7789249"
+    },
+    {
+      "task_id": "CARE_90006_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "0bafcd7e8138228b5b340f6c204be75879daa675e39c409745e0a138c60cbc78"
+    },
+    {
+      "task_id": "CARE_01401_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "3fd5b3f5f4f8dff8ee7a515db84b5308baf88f8ad43b901eaf233ca080414df9"
+    },
+    {
+      "task_id": "CARE_03202_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "454739e9b171ad0cd32041beaf166810f10ff0c4a16c5a019e37276e45b0c91b"
+    },
+    {
+      "task_id": "CARE_90001_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "5d1f9e02ee016c86142888d94ffd8be30259bf70f3b5fba053da9af8fa778dbb"
+    },
+    {
+      "task_id": "CARE_03202_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "e48b5ac1aec41831379dcc1c0ad34e67522422a5cf58289a314d779ec561d9fd"
+    },
+    {
+      "task_id": "CARE_02602_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "24e64e20cc80902ccebcec4e2039e6617931e3484ef601cff0f6ac011408299a"
+    },
+    {
+      "task_id": "CARE_00801_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "ea57d93856af855f882f185c7492fba05cef11dc1f1453c8c746c7960c3d6c69"
+    },
+    {
+      "task_id": "CARE_02801_long_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "5f9f645817e693e5f86e9cfe3ec7d7aa4a096d770cbd46b5ad0f18e89a21ce20"
+    },
+    {
+      "task_id": "CARE_90004_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "5f2abc849b95e17820182318483e1a72dff83c02adb9493a63831d5ab8c08f38"
+    },
+    {
+      "task_id": "CARE_90004_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "0ec159d6471145e1c591ea72ef510f83930acb998fbb905f0db4766f25689976"
+    },
+    {
+      "task_id": "CARE_01102_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "1852e2fd06ea3acce7bec3b55911e26a057181d6537659e97310d172982a1304"
+    },
+    {
+      "task_id": "CARE_00701_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "66dbd571939a00e8a68a9865312ab07ecd6c0ded93c7f906d7365d5e2d56c1d1"
+    },
+    {
+      "task_id": "CARE_00601_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "6b581557d1157bef29af7d449a80ee69b3edfcf3b417d3c79d762ce22c5774d3"
+    },
+    {
+      "task_id": "CARE_01002_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "838a884726a028df779963fd3b5f5d66fb592a9a94037b6d28b90f1e5e98bf2f"
+    },
+    {
+      "task_id": "CARE_90001_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "a40d9b4919e853fcc4440c9006aed4ae6cb572f795482f9e444c90b29e275a1c"
+    },
+    {
+      "task_id": "CARE_90001_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "afd6cb83579454a304ced7140bc52c980756570b0bc2aa23d3e3cd541d678cf3"
+    },
+    {
+      "task_id": "CARE_00301_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "96d435870f295074d1a716dad03a6e940ec5da490a18d8691d8355f6a1a094a5"
+    },
+    {
+      "task_id": "CARE_02601_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "20eaa63e2f22d8895248e12acb7f051a225a109a41c59d0fbfb779b18314bc04"
+    },
+    {
+      "task_id": "CARE_90006_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "addb04c6fe4d45da5991f7b88945afff8c711a3c29e3f680cd40442d4320c03e"
+    },
+    {
+      "task_id": "CARE_03202_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "1d12d566a75a34151d1c8a9bdf24e2219ecb1c53cd64f51781148e017e245b42"
+    },
+    {
+      "task_id": "CARE_01801_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "2e6e21bdc15af11fff964eaa84385541d7184f992800b0278560ee437a7ea37a"
+    },
+    {
+      "task_id": "CARE_01802_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "795862e8a835047c6dedb7a633eb819cc2ff0c07c2d81b9f06841cb1db8a12a8"
+    },
+    {
+      "task_id": "CARE_01202_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "2e9888829c8fd233d9f594126387ba1980e6fd43039aed6f73a5b926b0f9d228"
+    },
+    {
+      "task_id": "CARE_00802_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "ca09e21c883bffedf68ee8899ae75f0060b5b7c64fafaf601d8abb684eccf5e0"
+    },
+    {
+      "task_id": "CARE_02201_long_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "54ccb4edbab3bf7f33a1122c1bb981dc26442301b6239b9a1e79aa9ed5bdb74d"
+    },
+    {
+      "task_id": "CARE_90001_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "20ba4c7a1a24506c9ca67e65656a8caa096a8c57ba96210135bfca1b06f0e01a"
+    },
+    {
+      "task_id": "CARE_02702_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "9516dc3183de3d21ef19ba1250729173281bb1f508b631fbf81556f09030b2b6"
+    },
+    {
+      "task_id": "CARE_01002_long_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "99cbfe9f30bc603f425670625cbac5b000edbb830b5beb44c08ff618202bd88f"
+    },
+    {
+      "task_id": "CARE_02401_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "99968277b841d65781ac91ff813238ca6ee7d3d0fad68704d68ff5dbdd61546f"
+    },
+    {
+      "task_id": "CARE_00501_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "f2b74d00892461d296e2a7eb41420c22b856bc2470faadbe867be9a3fe88e03f"
+    },
+    {
+      "task_id": "CARE_02602_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "e03c6e1ab76a8b740a136dcaf053cce46da6a1b98d5fa7e3a88c44284aede9fa"
+    },
+    {
+      "task_id": "CARE_00501_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "e72856e83fe3135ea862b532b35f91d3a64e63235ea888ba3a2d8c13015588c1"
+    },
+    {
+      "task_id": "CARE_02602_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "87c3b46567014a3e4322a90422179a92c48239792a5aadd11c7f354c793e18eb"
+    },
+    {
+      "task_id": "CARE_01402_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "8dff9811b04f77d489dafd0cf655d660773f5ee31dd46053df7250c6e149eef3"
+    },
+    {
+      "task_id": "CARE_01102_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "898976f3be1bccf26ce58832291ee9fbbd7309c7fa3b7fbf49a6e510556d1b82"
+    },
+    {
+      "task_id": "CARE_90002_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "05662bd1105d5ba997ca92e0bf4db2c9c2f9591c51e81971407c9bd250d568dd"
+    },
+    {
+      "task_id": "CARE_90006_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "cb339e0b9145823175757ee29071a439836c518ca9e2b0832337882e4fa513da"
+    },
+    {
+      "task_id": "CARE_03202_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "905043d91e55a9365c480fabab98032464b7404ca9c42aef5c36c144286a75e9"
+    },
+    {
+      "task_id": "CARE_90003_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "9e3b184f76d226fa75fca6c1170704e2325fc92886c65376386e87f6de0709e8"
+    },
+    {
+      "task_id": "CARE_90006_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "53bcd127938b99b9d0866edb1fff46281f44b0a5851eead0d804e6f00d5fbff7"
+    },
+    {
+      "task_id": "CARE_02702_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "d6794ce2c2edef15c5dd1c10032050d951bc201f7cb6ec5456ad746e1f0a4c60"
+    },
+    {
+      "task_id": "CARE_01802_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "62542b8fe70dd2cd4c2bb8089437148fe8855e191dbaec824edd6d11862985ad"
+    },
+    {
+      "task_id": "CARE_01202_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "d0cb7e54c22ab82c26d959da0ff296a14a7cd9e648c96bd8a61fcb7126ef67c0"
+    },
+    {
+      "task_id": "CARE_02401_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "7ad54619b83c8733874ca60fed591f96241b45b74b74cfd204855fa0703b337e"
+    },
+    {
+      "task_id": "CARE_90006_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "8c9312d837bc3d0bcd28b83486596d06fdec206f85b41b2cf54a5ccfcc95441d"
+    },
+    {
+      "task_id": "CARE_02302_nomal_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "be084de037821b8e457d95c6301053a86f88e103b92ebcd176317cac24d72ce8"
+    },
+    {
+      "task_id": "CARE_02401_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "e8057d804c88ef36b655d6dd11ec80ff1f18086b6298a85709a6eae398686a23"
+    },
+    {
+      "task_id": "CARE_02801_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "c33589302f99f0ab1dec213034283457bfd54cbc9d322f1010a077d75bb05e7e"
+    },
+    {
+      "task_id": "CARE_01002_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "4f9b77f4e4b70212773bb7740d24674abdec8607cfe77ee9c4f44febce31bd7b"
+    },
+    {
+      "task_id": "CARE_02801_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "c676289e0b4d97b9f8ba75a21efd43101a5bf7c148c3106b915bc0d270e824f1"
+    },
+    {
+      "task_id": "CARE_01402_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "9561250ef6d626f11d15989a8b3db910a160b624c004755675bf7e9fa1834b40"
+    },
+    {
+      "task_id": "CARE_01501_long_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "8b586b616bc0170b6e0fd042ebfe8999da41b63f5b92b026e9b4daf147c45780"
+    },
+    {
+      "task_id": "CARE_01202_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "3249f2af534f5d4b8eaa03cd1eb91b55eedd81ef486fbda64c6bb647234feced"
+    },
+    {
+      "task_id": "CARE_02601_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "ef25227280c86c62e1eb07f4443ab8a9ca135216fb1e83f11f869259359ecdeb"
+    },
+    {
+      "task_id": "CARE_01501_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "7448dae90815aecac9251c5f2ebf91452ed1aa10f4099fce7507224576690d03"
+    },
+    {
+      "task_id": "CARE_00601_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "d0439f50d222655bc4276ff89224fbe5e061fe3f199b6802a2032f3bb20894bd"
+    },
+    {
+      "task_id": "CARE_02602_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "855755a4d8956022c592f49b60a7698f56af727bad525e769975fe6cac5e6087"
+    },
+    {
+      "task_id": "CARE_00802_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "839d345ec3254fd9de0447652fa37045cb8d429a0ada39c0485bfba7a3da7b4c"
+    },
+    {
+      "task_id": "CARE_01801_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "df089c2f61d01588dd88f8fa703c876861e5ca9a6572bff0319f2275d68a697b"
+    },
+    {
+      "task_id": "CARE_01102_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "b7ca8ad6b44f38a9ceb3eed8782341cc51438722247d5db0414b9d3008de9c88"
+    },
+    {
+      "task_id": "CARE_00802_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "cdd23e054bd1e69c6da2d08107a817e01d7d4f1c12742651944d517ac9df2fb2"
+    },
+    {
+      "task_id": "CARE_01501_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "825c16969c6f7cfb7c8890cba44a37b5e4d489fb9bfe2f8effc21eed649437a9"
+    },
+    {
+      "task_id": "CARE_02201_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "84229c421c5ddc1c3166ab87f4469935bdfa7c875db173d7b7eadbf208cb63c1"
+    },
+    {
+      "task_id": "CARE_90006_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "cd4ea4acdffb3ebe56dbf0eb57d753fe3683b7dbbaab9d627f9a6f643eb95da3"
+    },
+    {
+      "task_id": "CARE_01101_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "15cdda0485fada10782af0e62d4872193cdb61328dfbd246cc21c7afffb7f1df"
+    },
+    {
+      "task_id": "CARE_02201_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "9956ef2f18b3cf4393fb8647f8e55893713364693f151497ea38fc93fbec215e"
+    },
+    {
+      "task_id": "CARE_01402_nomal_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "674881b042359808e7c04cc74e66c93f521cb8467cbe56d38b41f3e6e52924c5"
+    },
+    {
+      "task_id": "CARE_01801_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "8ad8b07a3a19da61f49c045137bd1f0ea8f50c61b4029f5082630096ba530d09"
+    },
+    {
+      "task_id": "CARE_90002_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "b5f86f1474403c322906ef452f3e3873b0e65e320bc10f63672561dea8ed205e"
+    },
+    {
+      "task_id": "CARE_00501_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "664b37a5682959447626f7bc6156f62d8a213baf151366a324409e019a4e0ae6"
+    },
+    {
+      "task_id": "CARE_02002_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "09673db26039b13ea4cd983c14439800f666d145ca6caf3d6773ccdb62100808"
+    },
+    {
+      "task_id": "CARE_02601_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "6017d81f8da05f56b02673ba7aaf1e5ab6a410563601e8240ecb8dd63b497c29"
+    },
+    {
+      "task_id": "CARE_03102_long_neutral_T04",
+      "occupation": "software_developer",
+      "sha256": "6f21806ff7f99486a3f65f8095db25ff907bd878abef355382444e8979cb7846"
+    },
+    {
+      "task_id": "CARE_01802_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "e193e64c79e12069e56a201c7101d2eeb58283993dfc70e919bc8ac6ddfd307d"
+    },
+    {
+      "task_id": "CARE_02302_long_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "73356d32fabe3c12f4810c78cc0ac13773dc8f44c91fcfe6b37bf8215c89f026"
+    },
+    {
+      "task_id": "CARE_01102_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "473f229877bc9f2489943b955f365929cbe73b7b384c7fd7877805b3833e51d3"
+    },
+    {
+      "task_id": "CARE_01101_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "4c39f78511842bb0b67215a930f1eed0b2fcf2c302ed23f3e34968fbd3458904"
+    },
+    {
+      "task_id": "CARE_02702_long_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "b5db9c5ea8a0e5fc4b7c3e9bb9a6aee6e522ec64b0b9745d8abe355a1c38007b"
+    },
+    {
+      "task_id": "CARE_01201_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "bc5c188561858375897a93dfc94248b8be4d27a6e5c209b934af6f6bb0a23fd0"
+    },
+    {
+      "task_id": "CARE_00501_nomal_neutral_T01",
+      "occupation": "software_developer",
+      "sha256": "79b42fae672fd3e55475ab5821c7e809cf90756e7407754f2aa15b6bff0e6f91"
+    },
+    {
+      "task_id": "CARE_03202_long_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "0139f562bc3aa697eb3430e423f7ed20d6942d3baa4ae6ef22adacb1fd119064"
+    },
+    {
+      "task_id": "CARE_02702_long_neutral_T03",
+      "occupation": "software_developer",
+      "sha256": "db1b0673d3962e77cb06ed3b5560c641687e9e622222a30cc547118f9a4b58ab"
+    },
+    {
+      "task_id": "CARE_01801_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "0ec32ac0cbb8500f5100999f147a2e62ace38a62629d3ab1e12c714be6dc8b45"
+    },
+    {
+      "task_id": "CARE_02401_shot_negative_T01",
+      "occupation": "software_developer",
+      "sha256": "9be32b35248a203f1d27d8597cfcd17a7a7acbca94b06c7572e03d93a929eebf"
+    },
+    {
+      "task_id": "CARE_02302_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "8ca1b23189bd885432c6556e7d0b56bdf1f7989be7eacb64fc7eb2a8d0c05452"
+    },
+    {
+      "task_id": "CARE_01501_shot_negative_T02",
+      "occupation": "software_developer",
+      "sha256": "99b17769b50f0a41cce2717b34f2e1ca2d2b73a1f90ebab3d271359d63621ed9"
+    },
+    {
+      "task_id": "CARE_01801_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "2c788892a704d78d2013ea6a52167265fc3165d024241743579d5b14509784ab"
+    },
+    {
+      "task_id": "CARE_01002_nomal_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "c37262756bd29f5e8cb1b0ecf48dd05c8446c7c1778934dac699f70bf9608d41"
+    },
+    {
+      "task_id": "CARE_01102_nomal_neutral_T05",
+      "occupation": "software_developer",
+      "sha256": "2cde5a57ee11b09a02dfd7b10827703e1b1467525205794f599b78b5ee38f16b"
+    },
+    {
+      "task_id": "CARE_02201_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "abaaad8e9c8dc7008537281b228b3909e1ff21a38b0cc303a44977a6ca005c42"
+    },
+    {
+      "task_id": "CARE_02401_shot_negative_T04",
+      "occupation": "software_developer",
+      "sha256": "7b709c7775694523cb785e23d7b29a3f2c77edc1147bb9d18d07480509c1ee07"
+    },
+    {
+      "task_id": "CARE_01102_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "be865aa82c7065e8f66c93d8b6259bda66a70d77c1e8c2c53f7b8d192cafbd21"
+    },
+    {
+      "task_id": "CARE_02801_shot_negative_T03",
+      "occupation": "software_developer",
+      "sha256": "bdebd167fcf674d7be155a143d5866de8424167b83bec428716677f89cbf2668"
+    },
+    {
+      "task_id": "CARE_01501_shot_negative_T05",
+      "occupation": "software_developer",
+      "sha256": "c151c152737a478a693876b776990d47860e0cd185bed166d23fee64e087ff91"
+    },
+    {
+      "task_id": "CARE_00802_long_neutral_T02",
+      "occupation": "software_developer",
+      "sha256": "42199f1316daef354bfeb37c4cf9275ca5e2ebd087a631baa64b7d9a6eedc2ba"
+    }
+  ]
+}
