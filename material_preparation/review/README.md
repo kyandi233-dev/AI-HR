@@ -26,6 +26,8 @@ ResumeReview：R01（中等）与R03（低）、R02（中等）与R04（低）�
 
 WritingRules：直接列出JD、简历当前写作规则、待审变化、提示词入口和评分锚点。无需另开操控对照页寻找待评分材料。替换前布局留在本轮backups/before_layout/。
 
+职业二轮的布局入口为`python -m material_preparation.scripts.occupation_round2_review --execute`。后续生成或更新表格后使用此入口：主表保持JD要求、操控差异、中等／低能力的顺序；下方整体评价独立连续排布，问题栏为H:J，具体表格保持框线。不要通过整列搬移处理不同结构的子表。
+
 机器收据和CSV在../results/review_exports/，提示词在../prompts/，TXT修订记录在对应生成批次；审核目录不再分散保存一套阅读附件。
 
 旧版界面截图不参与生成、评分或人工审核，已退出review目录，保存在results/review_exports/round1/previews供历史核验。

@@ -24,7 +24,7 @@ class CopiedReviewColumnsTests(unittest.TestCase):
                         self.assertTrue(any(f'{column}{row}' in rule.sqref and rule.formula1=='1' and rule.formula2=='5' for rule in validations))
                 for row,key in [(overall,mid),(overall+1,low)]:
                     self.assertEqual(sheet.cell(row,2).value,key)
-                    self.assertTrue(any(f'G{row}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
+                    self.assertTrue(any(f'F{row}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
             self.assertEqual(book['WritingRules']['B7'].value,'JD结构')
             for sheet in book:
                 self.assertIsNone(sheet.freeze_panes)
