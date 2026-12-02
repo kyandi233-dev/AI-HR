@@ -15,16 +15,16 @@ class CopiedReviewColumnsTests(unittest.TestCase):
             self.assertEqual(book.sheetnames,['JDReview','ResumeReview','WritingRules'])
             sheet=book['ResumeReview'];validations=sheet.data_validations.dataValidation
             for mid,low,first,overall in [('R01','R03',8,14),('R02','R04',20,26)]:
-                self.assertIn(mid,sheet.cell(first-1,4).value)
-                self.assertIn(low,sheet.cell(first-1,5).value)
+                self.assertIn(mid,sheet.cell(first-1,5).value)
+                self.assertIn(low,sheet.cell(first-1,6).value)
                 for row in range(first,first+4):
-                    self.assertTrue(sheet.cell(row,4).value)
                     self.assertTrue(sheet.cell(row,5).value)
-                    for column in ['F','G']:
+                    self.assertTrue(sheet.cell(row,6).value)
+                    for column in ['G','H']:
                         self.assertTrue(any(f'{column}{row}' in rule.sqref and rule.formula1=='1' and rule.formula2=='5' for rule in validations))
                 for row,key in [(overall,mid),(overall+1,low)]:
                     self.assertEqual(sheet.cell(row,2).value,key)
-                    self.assertTrue(any(f'F{row}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
+                    self.assertTrue(any(f'G{row}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
             self.assertEqual(book['WritingRules']['B7'].value,'JD结构')
             for sheet in book:
                 self.assertIsNone(sheet.freeze_panes)
