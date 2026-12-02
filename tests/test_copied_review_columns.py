@@ -12,6 +12,7 @@ class CopiedReviewColumnsTests(unittest.TestCase):
         for person in ['lxy','gsc','lkx','wjy']:
             old=load_workbook(ROOT/'历史版本/直接复制前审核表'/('moral_'+person+'.xlsx'),rich_text=True)
             new=load_workbook(ROOT/'mority_round2'/('moral_'+person+'.xlsx'),rich_text=True)
+            original=load_workbook(ROOT/'历史版本/直接复制前审核表/CARE_筛修与二轮候选表_20261202_010.xlsx')
             try:
                 src=old.worksheets[0];dst=new['CARE筛修前后对照']
                 self.assertIsNone(dst.freeze_panes)
@@ -23,7 +24,9 @@ class CopiedReviewColumnsTests(unittest.TestCase):
                         x,y=src.cell(prior,a),dst.cell(r,b)
                         self.assertEqual(x.value,y.value)
                         for attr in ['font','fill','alignment','border']:
-                            self.assertEqual(copy(getattr(x,attr)),copy(getattr(y,attr)))
+                            # Body highlights belong to the revision table; reviewer fonts/rich runs stay intact.
+                            expected=original.worksheets[0].cell(r,b) if attr=='fill' and b in (17,19) else x
+                            self.assertEqual(copy(getattr(expected,attr)),copy(getattr(y,attr)))
                 guide=new['提示词']
                 self.assertEqual(len([guide.cell(r,4).hyperlink for r in range(6,12) if guide.cell(r,4).hyperlink]),6)
                 for r in range(6,13):
@@ -31,7 +34,7 @@ class CopiedReviewColumnsTests(unittest.TestCase):
                     self.assertTrue(link.target.endswith('.txt'))
                     self.assertTrue((ROOT/'mority_round2'/link.target).resolve().is_file())
             finally:
-                old.close();new.close()
+                old.close();new.close();original.close()
 
 
 if __name__=='__main__':unittest.main()
