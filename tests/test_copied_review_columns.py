@@ -80,5 +80,30 @@ class CopiedReviewColumnsTests(unittest.TestCase):
             self.assertEqual(hashlib.sha256(target.read_bytes()).digest(),before)
             self.assertEqual(list(folder.iterdir()),[target])
 
+    def test_long_and_short_pairs_keep_the_correct_v3_anchor_and_match_lengths(self):
+        book=load_workbook(ROOT/'morality/round2/moral_lxy.xlsx',rich_text=True)
+        try:
+            sheet=book['CARE筛修前后对照']
+            self.assertIn('长版本',sheet['Y4'].value)
+            self.assertIn('短版本',sheet['Z4'].value)
+            pattern=r'负性（(\d+)字）：(.+)\n\n中性（(\d+)字，差(\d+)）：(.+)'
+            for row in range(5,39):
+                original_negative,original_neutral=str(sheet.cell(row,24).value).removeprefix('负性：').split('\n\n中性：')
+                long_pair=re.fullmatch(pattern,sheet.cell(row,25).value)
+                short_pair=re.fullmatch(pattern,sheet.cell(row,26).value)
+                self.assertIsNotNone(long_pair)
+                self.assertIsNotNone(short_pair)
+                self.assertEqual(long_pair[2],original_negative)
+                self.assertEqual(short_pair[5],original_neutral)
+                for match in (long_pair,short_pair):
+                    negative,neutral=match[2],match[5]
+                    self.assertEqual((len(negative),len(neutral)),(int(match[1]),int(match[3])))
+                    self.assertEqual(abs(len(negative)-len(neutral)),int(match[4]))
+                    for count_pattern in (r'\S',r'[\u4e00-\u9fff]'):
+                        self.assertLessEqual(abs(len(re.findall(count_pattern,negative))-len(re.findall(count_pattern,neutral))),5)
+                for col in (25,26):self.assertTrue(sheet.cell(row,col).border.left.style)
+        finally:
+            book.close()
+
 
 if __name__=='__main__':unittest.main()
