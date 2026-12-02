@@ -1,11 +1,11 @@
 {
-  "version": "resume_levels_unified_pool_v4",
+  "version": "resume_levels_natural_skills_v5",
   "levels": {
     "medium": {
       "name": "中等水平",
       "education": "本科，对口专业，列出3—4门核心专业课程。",
       "experience": "累计3—4年相关工作经历，从初级岗晋升至常规岗位，独立完成日常模块开发、常规分析或标准运维工作，不涉及架构主导或团队管理。",
-      "skills": "掌握岗位常规核心工具（标注熟练或常规应用），不覆盖JD中的加分项或高阶工具。",
+      "skills": "掌握岗位常规核心工具（自然描述熟练程度与常规应用，不强制逐项括号），不覆盖JD中的加分项或高阶工具。",
       "accomplishments": "1项常规业务项目，分2条说明具体技术实现动作与交付结果。",
       "timelines": [
         {
@@ -32,7 +32,7 @@
       "name": "低水平",
       "education": "本科，非核心对口专业，列出2—3门基础导论或通识工具课。",
       "experience": "累计1—2年相关经历，担任实习生或助理岗位，从事数据录入核对、按清单巡检、套用模板或基础辅助测试，不独立负责核心模块。",
-      "skills": "仅掌握少量基础工具的入门操作（标注基础、入门或简单查询），缺少岗位核心技术栈。",
+      "skills": "掌握少量工具的基础操作，缺少岗位核心技术栈；用具体用途自然说明，可简写（基础）或（常规），不用（入门），不强制逐项括号。",
       "accomplishments": "1项小范围辅助支持工作，分2条说明按指导完成的基础整理工作与辅助文档交付。",
       "timelines": [
         {
@@ -110,14 +110,14 @@
             "IT技术支持实习生",
             "软件开发助理"
           ],
-          "skill_focus": "Python（基础语法）、HTML/CSS（入门）；PostgreSQL（简单查询）、Git（基础提交）"
+          "skill_focus": "Python（基础语法）、使用HTML/CSS完成模板页面的基础修改；PostgreSQL（简单查询）、Git（基础提交）"
         },
         {
           "roles": [
             "信息系统运维实习生",
             "初级软件测试助理"
           ],
-          "skill_focus": "JavaScript（入门）、SQL（简单查询）；功能测试记录、Git（查看记录）、Excel"
+          "skill_focus": "JavaScript（基础）、SQL（简单查询）；功能测试记录、Git（查看记录）、Excel"
         }
       ]
     },
@@ -151,7 +151,7 @@
             "运营数据录入专员",
             "初级数据支持助理"
           ],
-          "skill_focus": "Excel（常规函数与清洗）、Python（入门脚本）；SAS（基础操作）"
+          "skill_focus": "Excel（常规函数与清洗）、使用Python运行和调整基础脚本；SAS（基础操作）"
         }
       ]
     },

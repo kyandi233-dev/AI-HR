@@ -18,12 +18,13 @@ for(const spec of input.sheets){
   s.getRange(`B2:${end}2`).format.rowHeight=22;
   s.getRange('B3').values=[[spec.name]];
   s.getRange(`B5:${end}5`).values=[spec.headers];
-  s.getRange(`B5:${end}5`).format={font:{...font,bold:true},fill:'#F2F2F2',horizontalAlignment:'center',rowHeight:14};
+  s.getRange(`B5:${end}5`).format={font:{...font,bold:true},fill:'#F2F2F2',horizontalAlignment:'center',rowHeight:24};
   s.getRange(`B6:${end}${last}`).values=spec.rows;
   s.getRange(`B6:${end}${last}`).format.wrapText=true;
+  s.getRange(`B5:${end}${last}`).format.borders={preset:'all',style:'thin',color:'#7F7F7F'};
   spec.rows.forEach((row,i)=>{
     const lines=Math.max(1,...row.map((v,j)=>String(v??'').split('\n').reduce((n,t)=>n+Math.max(1,Math.ceil([...t].reduce((a,c)=>a+(c.charCodeAt(0)>255?2:1),0)/(spec.widths[j]-2))),0)));
-    s.getRange(`B${i+6}:${end}${i+6}`).format.rowHeight=lines===1?14:lines*14+6;
+    s.getRange(`B${i+6}:${end}${i+6}`).format.rowHeight=Math.max(30,lines*16+10);
   });
   for(const link of spec.links??[])s.getRange(link.cell).format.font={...font,color:'#0563C1',underline:'single'};
   // Compact explanation sheets do not need frozen panes.

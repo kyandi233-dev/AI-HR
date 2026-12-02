@@ -61,8 +61,17 @@ def validate_resume_text(content,metadata):
     education=section_slice(content,'教育背景')
     work=section_slice(content,'工作经历')
     project=section_slice(content,'项目经历')
-    if date_ranges(education)!=[plan['education_period']] or plan['major'] not in education:
-        raise ValueError('教育日期或专业未遵守固定履历配置')
+    # Frozen historical requests keep their original display contract.
+    if metadata.get('education_display')=='without_dates':
+        if re.search(r'(?<!\d)(?:19|20)\d{2}(?!\d)',education):
+            raise ValueError('教育背景不得展示入学、毕业年份或起止年月')
+        skills=section_slice(content,'专业技能')
+        if re.search(r'[（(][^（）()\n]*入门[^（）()\n]*[）)]',skills):
+            raise ValueError('专业技能不得使用（入门）标签')
+    elif date_ranges(education)!=[plan['education_period']]:
+        raise ValueError('教育日期未遵守固定履历配置')
+    if plan['major'] not in education:
+        raise ValueError('教育专业未遵守固定履历配置')
     if sorted(date_ranges(work))!=sorted(plan['work_periods']) or '至今' in work:
         raise ValueError('工作经历日期未遵守固定履历配置')
     if date_ranges(project)!=[plan['project_period']]:

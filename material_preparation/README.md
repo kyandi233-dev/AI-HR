@@ -8,7 +8,7 @@
 |---|---|---|
 | 道德一轮 | [review/morality/round1](review/morality/round1/) | 原始填写与汇总按轮次保留 |
 | 道德二轮 | [moral_lxy.xlsx](review/morality/round2/moral_lxy.xlsx) | 仅保留lxy当前入口；34条CARE，W/X保留原v3，Y长版本、Z短版本各自配对差≤5；原评价及红字保留，无冻结窗口 |
-| 道德三轮 | [moral_master.xlsx](review/morality/round3/moral_master.xlsx) | 当前v3提示词生成公平／欺骗50对；仅一张总表，负性／中性并排，只填结论和问题 |
+| 道德三轮 | [moral_master.xlsx](review/morality/round3/moral_master.xlsx) | 当前v3提示词生成公平／欺骗50对；一份总表，负性／中性并排，七项评分＋结论／问题；内含评分与提示词说明 |
 | 职业一轮 | [review/occupation/round1](review/occupation/round1/) | 四人独立的JD与简历一轮审核 |
 | 软件开发二轮 | [software_developer_review.xlsx](review/occupation/round2/software_developer_review.xlsx) | 中等与低能力并排，各自评分；WritingRules直接展示撰写规则 |
 | 职业选择与批准 | [occupation_selection.xlsx](review/occupation/occupation_selection.xlsx) | 70个候选职业，当前选择4个；批准列决定后续导入 |

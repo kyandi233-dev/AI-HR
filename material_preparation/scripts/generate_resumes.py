@@ -40,7 +40,7 @@ def build_slot_assignment(definitions, slug, level, number, timeline):
     else:
         roles=(['初级专员','业务专员'] if level=='medium' else ['业务实习生','基础支持助理'])
         skill_focus=('选取JD部分常规核心工具，不含加分项工具' if level=='medium'
-                     else '基础办公软件与单一入门工具')
+                     else '基础办公软件与单一工具的基础操作')
     work_lines=[
         f"- 工作经历{idx}：{roles[i]}｜{companies[i]}｜{work_periods[i]}"
         for idx,i in enumerate(range(len(work_periods)-1,-1,-1),1)
@@ -48,7 +48,7 @@ def build_slot_assignment(definitions, slug, level, number, timeline):
     return '\n'.join([
         f"- 毕业院校：{school}",
         f"- 本科专业：{timeline['major']}",
-        f"- 教育期间：{timeline['education_period']}",
+        f"- 教育期间（仅内部时间核对，正文不展示）：{timeline['education_period']}",
         *work_lines,
         f"- 项目期间：{timeline['project_period']}",
         f"- 技术范围：{skill_focus}",
@@ -100,7 +100,7 @@ def make_tasks(kind, args, occupations, config):
                 {'occupation':args.occupation,'resume_id':rid,'ability_level':level,'level_replica':number+1,
                  'level_config_sha256':c.sha256(level_path.read_bytes()),
                  'resume_prompt_sha256':c.sha256((c.ROOT/'material_preparation/prompts/resume.txt').read_bytes()),
-                 'employment_plan':timeline,
+                 'employment_plan':timeline,'education_display':'without_dates',
                  **jd_provenance,**provenance},False))
     return ret
 

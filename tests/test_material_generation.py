@@ -242,6 +242,9 @@ class GenerationTests(unittest.TestCase):
             self.assertIn(BODY,task['messages'][0]['content'])
             self.assertNotIn('{ability_profile}',task['messages'][0]['content'])
             self.assertEqual(task['metadata']['jd_input_mode'],'generated_batch')
+            self.assertEqual(task['metadata']['education_display'],'without_dates')
+            self.assertIn('不写入学、毕业年份或起止年月',task['messages'][0]['content'])
+            self.assertIn('不要求每项工具都附括号',task['messages'][0]['content'])
         with patch.object(storage,'api_request') as call:
             self.assertEqual(generate(['--task','resume','--levels','medium','low','--count','2',
                                       '--jd-run-id','jd_source','--run-id','level_preview','--review',str(review)]),0)
@@ -251,15 +254,23 @@ class GenerationTests(unittest.TestCase):
         from material_preparation.scripts.resume_inputs import validate_resume_text
         for task in tasks:
             meta=task['metadata']; plan=meta['employment_plan']
-            body=('求职简历｜'+meta['resume_id']+'\n教育背景\n'+plan['education_period']+' '+plan['major']+
+            body=('求职简历｜'+meta['resume_id']+'\n教育背景\n'+plan['major']+
                   '\n工作经历\n'+'\n'.join(plan['work_periods'])+
                   '\n项目经历／代表性工作成果\n'+plan['project_period']+'\n专业技能\n测试技能')
             validate_resume_text(body,meta)
             scannable=('求职简历｜'+meta['resume_id']+'\n工作经历\n'+plan['work_periods'][1]+'\n'+plan['work_periods'][0]+
                        '\n项目经历／代表性工作成果\n'+plan['project_period']+
-                       '\n教育背景\n本科，'+plan['major']+'｜'+plan['school']+'｜'+plan['education_period']+
+                       '\n教育背景\n本科，'+plan['major']+'｜'+plan['school']+
                        '\n专业技能\n- 语言：Python')
             validate_resume_text(scannable,meta)
+            with self.assertRaisesRegex(ValueError,'教育背景不得展示'):
+                validate_resume_text(scannable.replace('本科，','2023年毕业，本科，'),meta)
+            with self.assertRaisesRegex(ValueError,'不得使用（入门）'):
+                validate_resume_text(scannable.replace('语言：Python','语言：Python（入门）'),meta)
+            validate_resume_text(scannable.replace('语言：Python','语言：Python（基础）'),meta)
+            # A frozen request from before this change keeps its original rules.
+            legacy=dict(meta);legacy.pop('education_display')
+            validate_resume_text(scannable.replace('本科，',plan['education_period']+' 本科，'),legacy)
             with self.assertRaisesRegex(ValueError,'模糊占位词'):
                 validate_resume_text(scannable.replace(plan['school'],'某某大学'),meta)
             with self.assertRaisesRegex(ValueError,'工作经历日期'):

@@ -2,7 +2,7 @@
   "run_id": "20261202_012",
   "exported_utc": "2026-12-02T08:40:57.477904+00:00",
   "workbook": "material_preparation/review/morality/round3/moral_master.xlsx",
-  "sha256": "46ab2823437b74ba5952d9478ef79b2f7ee5e17f83d7e702a1955f876aa9087f",
+  "sha256": "a76648d6b6be48dc43412ad8ebb35b7958e41df2d24899ee5ae1c67ccc4b18a9",
   "reviewers": [],
   "counts": {
     "已生成": 50
@@ -39,6 +39,27 @@
     "all_links_exist": true,
     "credential_scan_files": 280,
     "both_difference_lt10": 48,
-    "both_difference_le5": 32
-  }
+    "both_difference_le5": 32,
+    "full_scoring_export_verified": true
+  },
+  "review_layout": {
+    "sheets": [
+      "Materials",
+      "ScoringRules",
+      "PromptNotes"
+    ],
+    "scores": [
+      "可理解性",
+      "自然性",
+      "负性效价",
+      "中性效价",
+      "配对合理性",
+      "主题混淆",
+      "专业证据"
+    ],
+    "score_columns": "H:N",
+    "conclusion_column": "O",
+    "issue_column": "P"
+  },
+  "updated_preview_directory": "D:\\Temp\\ai_hr_review_followup_h8nryfa8"
 }

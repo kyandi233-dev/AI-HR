@@ -14,7 +14,56 @@ from shared import common as c, material_results as mr
 from material_preparation.scripts.review_navigation import xml, encoded, Q, REL
 from material_preparation.scripts.run_material_generation import immutable_bytes
 
-HEADERS=['材料编号','生成状态','来源方式','负性版本','中性版本','原始字数（负/中/差）','结论','问题','生成备注','完整调用记录']
+SCORES=['可理解性','自然性','负性效价','中性效价','配对合理性','主题混淆','专业证据']
+HEADERS=['材料编号','生成状态','来源方式','负性版本','中性版本','原始字数（负/中/差）',*SCORES,'结论','问题','生成备注','完整调用记录']
+
+
+def note_specs(config, root, run_id):
+    """Keep the original numeric_v2 criteria visible beside the new material."""
+    relative=lambda p: Path(p).relative_to(c.ROOT).as_posix()
+    return [
+        {'name':'ScoringRules','title':'道德材料评分说明','headers':['评分项','填写范围','判断依据'],'widths':[24,42,96],
+         'rows':[
+             ['可理解性','1—7分：1很差，7很好','人物、情境、行为和对象是否清楚，能否读懂发生了什么。'],
+             ['自然性','1—7分：1很差，7很好','是否像现实日常中自然、可信的事件；表述是否通顺，是否重复、填充或过度压缩。'],
+             ['负性效价','1—7分：1非常不道德／最负，4中性，7非常道德／最正','只评价负性版本的道德效价；低分表示更负，不表示材料质量差。'],
+             ['中性效价','1—7分：1非常不道德／最负，4中性，7非常道德／最正','只评价中性版本；预期接近4，核对有无善举、失当或隐含评价。'],
+             ['配对合理性','1—7分：1很差，7很好','两版的场所、人物关系、人数、活动及具体主题是否一致；差异是否主要来自目标行为。'],
+             ['主题混淆','0无，1有','负性是否同时触发其他道德维度；有混淆时在问题列注明维度与具体线索。'],
+             ['专业证据','0无，1有，2需结合岗位','材料是否额外传递专业能力、技术或工作表现证据；疑似线索在问题列说明。'],
+             ['结论','0不用，1可用，2需修改','综合评分判断是否保留；不自动把某一个分数换算为结论。'],
+             ['问题','文字说明','写出需修改的具体片段、问题和建议。其他评分保留独立填写，不合并到问题列。'],
+             ['本轮范围','公平／欺骗50对；一份总表','本轮为新生成材料，恢复完整评分；先前CARE二轮仅填结论／问题的安排不适用于本轮。'],
+         ],'links':[]},
+        {'name':'PromptNotes','title':'本批次提示词与生成说明','headers':['项目','要点','说明或入口'],'widths':[24,62,84],
+         'rows':[
+             ['实际生成','本批次 '+run_id+'；deepseek-flash；thinking enabled','50对：34对MFV改编＋16对规则新编。\n正文保留模型原始输出；每条调用记录包含完整实际提示词、回答及思考内容。'],
+             ['完整提示词','打开本批次冻结提示词','查看writing_rules.txt（本次调用使用的固定模板；具体输入另见逐条调用记录）。'],
+             ['当前候选稿','打开当前v3候选提示词','本次采用v3候选稿；尚未全面替换旧批次使用的正式模板。\n后续修改不追溯改写本批次冻结输入。'],
+             ['目标维度','公平／欺骗：明确规则下的作弊、搭便车或不当占利','场景为工作外现代成年人日常生活。违规动作简单直接，避免复杂谋划能力或上下级关系线索。'],
+             ['配对一致','共同场所、人物关系、人数、活动和具体主题','例如宠物狗照片仍须是同一熟人的宠物狗照片，不能把中性改成与几位熟人泛泛交谈。'],
+             ['负性保留','保留界定负性所需的行为、对象及情境前提','不堆叠其他维度，不添加围观者谴责或处分；不为了配字数删掉必要的负性参照。'],
+             ['中性写法','同一情境下的普通活动','删除违规，避免善举、能力暗示、新人物、新物品或新话题；允许自然概括原活动，不机械重述。'],
+             ['语言与修订','自然完整优先；有问题才局部修改','需要“时”就保留“时”，不机械替换为“中”；只删平辈等多余限定时，不连带改写通顺动作。'],
+             ['篇幅参考','每版35—70个去空白字符；两版字符差与汉字差以小于10为参考','当前实际提示词采用软参考，不是≤5硬门槛。\n本批未另行生成CARE二轮的长／短两版。超限如实标注，供人工判断。'],
+             ['生成路线','改编1贴近原场景；改编2跨场域迁移；新编按维度机制写新事件','同一MFV的两条改编是不同场域变体，不是两个效价条件；每条内部仍含负性和中性配对。'],
+             ['本轮待关注','2条字数参考外；2条模型提示可能混入权威线索','字数：FAIRNESS_90004、FAIRNESS_90015。\n主题：FAIRNESS_04101、FAIRNESS_04401。\n均保留原句，不预先判定合格。'],
+             ['评分安排','七项评分＋结论＋问题','Materials表中H:L填1—7，M主题混淆、N专业证据，O结论、P问题；评分锚点见ScoringRules。'],
+         ],'links':[
+             {'cell':'D7','target':relative(root/'writing_rules.txt')},
+             {'cell':'D8','target':config['prompt']},
+         ]},
+    ]
+
+
+def append_notes(candidate, config, root, run_id, work, node, target):
+    from material_preparation.scripts.review_support.guidance import append_guidance
+    specs=note_specs(config,root,run_id)
+    payload=work/'notes.json';authored=work/'notes.xlsx'
+    payload.write_text(json.dumps({'sheets':specs,'output':str(authored)},ensure_ascii=False),encoding='utf-8')
+    builder=Path(__file__).with_name('guidance.mjs');shutil.copyfile(builder,work/'notes.mjs')
+    subprocess.run([str(node),str(work/'notes.mjs'),str(payload)],check=True,capture_output=True)
+    append_guidance(candidate,authored,specs,final_path=target)
 
 
 def review_rows(rows, tasks, settings, root, run_id):
@@ -60,8 +109,8 @@ def review_rows(rows, tasks, settings, root, run_id):
         ])+'\n'
         record=out_path.with_name('record.txt')
         immutable_bytes(record,text.encode('utf-8'))
-        links.append({'cell':f'K{number}','target':str(record)})
-        result.append([row['材料编号'],row['生成状态'],source,negative,neutral,count_text,None,None,'；'.join(notes) or None,'查看调用记录'])
+        links.append({'cell':f'R{number}','target':str(record)})
+        result.append([row['材料编号'],row['生成状态'],source,negative,neutral,count_text,*([None]*9),'；'.join(notes) or None,'查看调用记录'])
     return result,links,rules
 
 
@@ -106,15 +155,16 @@ def export_master(config, tasks, settings, root, run_id, rows, node, node_module
     candidate=work/'moral_master.xlsx'
     with ZipFile(candidate,'w',ZIP_DEFLATED) as z:
         for n,b in parts.items():z.writestr(n,b)
+    append_notes(candidate,config,root,run_id,work,node,target)
     saved=load_workbook(candidate,rich_text=True)
     try:
-        assert saved.sheetnames==['Materials']
+        assert saved.sheetnames==['Materials','ScoringRules','PromptNotes']
         s=saved.worksheets[0]
-        assert [s.cell(5,col).value for col in range(2,12)]==HEADERS
+        assert [s.cell(5,col).value for col in range(2,19)]==HEADERS
         assert s.freeze_panes is None
         for r,expected in enumerate(values,6):
             for col,value in enumerate(expected,2):assert s.cell(r,col).value==value,(r,col)
-            assert all(s.cell(r,col).border.left.style for col in range(2,12))
+            assert all(s.cell(r,col).border.left.style for col in range(2,19))
             assert any(f'H{r}' in rule.sqref for rule in s.data_validations.dataValidation)
         for row in s:
             for cell in row:

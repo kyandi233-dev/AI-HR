@@ -51,4 +51,16 @@ class MoralityRound3Tests(unittest.TestCase):
                 export_master({'review_dir':'review/round3'},[],{},Path(temp),'test',[],None,None)
             self.assertEqual(target.read_bytes(),b'user edited workbook')
 
+    def test_master_retains_full_numeric_scoring_and_prompt_notes(self):
+        from material_preparation.scripts.review_support.morality_master import HEADERS,SCORES,note_specs
+        self.assertEqual(len(SCORES),7)
+        self.assertEqual(HEADERS[6:13],SCORES)
+        self.assertEqual(HEADERS[13:15],['结论','问题'])
+        config=c.load_json(CONFIG)
+        root=c.ROOT/'material_preparation/results/morality_generation/20261202_012'
+        specs=note_specs(config,root,'20261202_012')
+        self.assertEqual([s['name'] for s in specs],['ScoringRules','PromptNotes'])
+        self.assertEqual([r[0] for r in specs[0]['rows'][:7]],SCORES)
+        self.assertIn('小于10',str(specs[1]['rows']))
+
 if __name__=='__main__':unittest.main()

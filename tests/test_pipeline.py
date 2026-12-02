@@ -218,7 +218,7 @@ class PipelineTests(unittest.TestCase):
             self.assertNotIn('F_001',t['messages'][0]['content']); self.assertNotIn('fairness',t['messages'][0]['content'])
         t=self.make('resume')[0]
         plan=t['metadata']['employment_plan']
-        content=('求职简历｜R01\n教育背景\n'+plan['education_period']+' '+plan['major']+
+        content=('求职简历｜R01\n教育背景\n'+plan['major']+
                  '\n工作经历\n'+'\n'.join(plan['work_periods'])+
                  '\n项目经历／代表性工作成果\n'+plan['project_period']+'\n专业技能\n测试技能')
         response=self.response(); raw=response.model_dump()
