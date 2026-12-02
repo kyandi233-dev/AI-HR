@@ -9,7 +9,7 @@
 
 刷新配套表使用 `python -m material_preparation.sync_care_review`，再运行 `python -m material_preparation.export_morality_review`；两者均不调用模型。
 
-软件开发样板的新版职业审核入口为[软件开发样板审核](review/occupation_round2/软件开发样板审核.xlsx)，对应`occupation_generation/20261201_013`。表内可跳转新版JD、四份简历及修订前后对照；仅填写“是否保留”（1保留、0不保留），原职业审核表仍作为一轮记录保留。
+软件开发样板的新版职业审核入口为[软件开发样板审核](review/occupation_round2/软件开发样板审核.xlsx)，对应`occupation_generation/20261201_013`。表内可跳转新版JD、四份简历及修订前后对照，并包含自然性、专业合理性（1–7）、四项专业能力与总体适任性（1–5）、面试推荐概率（0–100）、问题说明及是否保留（1保留、0不保留）；JD行不填写候选人能力、适任性或推荐概率。评分锚点见表内“评分标准”页，原职业审核表仍作为一轮记录保留。
 
 ## 1. 任务范围
 
