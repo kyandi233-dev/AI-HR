@@ -22,8 +22,10 @@
 
 JDReview：岗位简介、职责、要求、加分项逐行比较原稿和修订稿，底部填写JD整体评价。
 
-ResumeReview：每份简历四个维度，E原稿、F修订稿、G修改说明、H维度分、I问题。四行下方直接填写自然性、专业合理性、总体适任性、推荐概率、是否保留、整体问题。
+ResumeReview：R01（中等）与R03（低）、R02（中等）与R04（低）并排。D、E列分别是两档正文，F、G列分别评分，H、I列分别写问题；每组下方按简历编号独立填写整体评价。
 
-Guide：提示词入口和评分锚点。无需另开操控对照页寻找待评分材料。替换前布局留在本轮backups/before_layout/。
+WritingRules：直接列出JD、简历当前写作规则、待审变化、提示词入口和评分锚点。无需另开操控对照页寻找待评分材料。替换前布局留在本轮backups/before_layout/。
 
 机器收据和CSV在../results/review_exports/，提示词在../prompts/，TXT修订记录在对应生成批次；审核目录不再分散保存一套阅读附件。
+
+旧版界面截图不参与生成、评分或人工审核，已退出review目录，保存在results/review_exports/round1/previews供历史核验。

@@ -192,7 +192,7 @@ def migrate(execute=False):
             data['download']=read(next(p for p in extra if read(p).get('started_utc')))
             mr.write(base/mr.INFO,data)
         mr.refresh(base)
-    image_root=c.ROOT/'material_preparation/review/round1/previews'
+    image_root=c.ROOT/'material_preparation/results/review_exports/round1/previews'
     for p in images:
         if not p.is_file():raise ValueError('未知图片目录项')
         target=image_root/p.name

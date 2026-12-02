@@ -119,3 +119,7 @@
 ## Recovery
 
 按映射反向移动，并恢复相应链接及配置，可回到旧路径。职业旧布局在review/occupation/round2/backups/before_layout，道德复制前文件在review/morality/round2/backups/before_column_copy；Git保留完整变更。
+
+## Ability comparison update
+
+职业二轮改为R01/R03、R02/R04中低能力并排，四份各自评分；JDReview保持原样，WritingRules直接列出JD与简历规则。此前布局保存在同轮backups/before_ability_comparison。review/round1/previews的8张旧界面截图移至results/review_exports/round1/previews，内容未改，历史核验配置同步更新。

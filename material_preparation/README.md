@@ -9,7 +9,7 @@
 | 道德一轮 | [review/morality/round1](review/morality/round1/) | 原始填写与汇总按轮次保留 |
 | 道德二轮 | [care_revision_review.xlsx](review/morality/round2/care_revision_review.xlsx)及同轮moral_<member>.xlsx | 34条CARE；T字数差后为U结论、V问题，修订格浅绿色、原红字保留，无冻结窗口 |
 | 职业一轮 | [review/occupation/round1](review/occupation/round1/) | 四人独立的JD与简历一轮审核 |
-| 软件开发二轮 | [software_developer_review.xlsx](review/occupation/round2/software_developer_review.xlsx) | 原稿、修订稿、说明与评分相邻；整体评价就在每份简历下方 |
+| 软件开发二轮 | [software_developer_review.xlsx](review/occupation/round2/software_developer_review.xlsx) | 中等与低能力并排，各自评分；WritingRules直接展示撰写规则 |
 | 职业选择与批准 | [occupation_selection.xlsx](review/occupation/occupation_selection.xlsx) | 70个候选职业，当前选择4个；批准列决定后续导入 |
 | 一轮综合汇总 | [review_summary.xlsx](review/round1/review_summary.xlsx)、[review_notes.md](review/round1/review_notes.md) | 保留一轮结果，不移入笼统历史版本 |
 

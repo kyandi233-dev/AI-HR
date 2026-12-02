@@ -12,18 +12,20 @@ class CopiedReviewColumnsTests(unittest.TestCase):
         path=ROOT/'occupation/round2/software_developer_review.xlsx'
         book=load_workbook(path)
         try:
-            self.assertEqual(book.sheetnames,['JDReview','ResumeReview','Guide'])
-            sheet=book['ResumeReview']
-            expected={'R01':(8,14),'R02':(19,25),'R03':(30,36),'R04':(41,47)}
-            validations=sheet.data_validations.dataValidation
-            for key,(first,overall) in expected.items():
+            self.assertEqual(book.sheetnames,['JDReview','ResumeReview','WritingRules'])
+            sheet=book['ResumeReview'];validations=sheet.data_validations.dataValidation
+            for mid,low,first,overall in [('R01','R03',8,14),('R02','R04',20,26)]:
+                self.assertIn(mid,sheet.cell(first-1,4).value)
+                self.assertIn(low,sheet.cell(first-1,5).value)
                 for row in range(first,first+4):
-                    self.assertTrue(sheet.cell(row,2).value.startswith(key))
+                    self.assertTrue(sheet.cell(row,4).value)
                     self.assertTrue(sheet.cell(row,5).value)
-                    self.assertTrue(sheet.cell(row,6).value)
-                    self.assertEqual(sheet.cell(row,6).fill.fgColor.rgb,'FFF2F9F1')
-                    self.assertTrue(any(f'H{row}' in rule.sqref and rule.formula1=='1' and rule.formula2=='5' for rule in validations))
-                self.assertTrue(any(f'G{overall}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
+                    for column in ['F','G']:
+                        self.assertTrue(any(f'{column}{row}' in rule.sqref and rule.formula1=='1' and rule.formula2=='5' for rule in validations))
+                for row,key in [(overall,mid),(overall+1,low)]:
+                    self.assertEqual(sheet.cell(row,2).value,key)
+                    self.assertTrue(any(f'F{row}' in rule.sqref and rule.formula1=='0' and rule.formula2=='100' for rule in validations))
+            self.assertEqual(book['WritingRules']['B7'].value,'JD结构')
             for sheet in book:
                 self.assertIsNone(sheet.freeze_panes)
                 for row in sheet:

@@ -14,6 +14,8 @@ results/*/abc/*/
 *.secret
 .vscode
 backups/
+!material_preparation/review/**/backups/
+!material_preparation/review/**/backups/**
 
 .venv/
 *.executing.lock

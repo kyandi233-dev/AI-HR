@@ -15270,35 +15270,35 @@
       "sha256": "755df06b1bd94713f122b1269245f43ba4aa674298931a0869c68fab52389b60"
     },
     "material_preparation/results/morality_preview/four_members_morality.png": {
-      "path": "material_preparation/review/round1/previews/four_members_morality.png",
+      "path": "material_preparation/results/review_exports/round1/previews/four_members_morality.png",
       "sha256": "7ceba5bd2558ed3aeb7d6276c12872fed1810b3e3c8e64d4a650291611520af9"
     },
     "material_preparation/results/morality_preview/four_members_occupation.png": {
-      "path": "material_preparation/review/round1/previews/four_members_occupation.png",
+      "path": "material_preparation/results/review_exports/round1/previews/four_members_occupation.png",
       "sha256": "fea574fd1975f75d59430261fa39f2666f1f2f4d710738a23f2b9054d25f53a2"
     },
     "material_preparation/results/morality_preview/master.png": {
-      "path": "material_preparation/review/round1/previews/master.png",
+      "path": "material_preparation/results/review_exports/round1/previews/master.png",
       "sha256": "6af9eda3809e6f65f4e502d6daee08b1d890e25143ad0712a342707fe5c3c21d"
     },
     "material_preparation/results/morality_preview/reviewer_1.png": {
-      "path": "material_preparation/review/round1/previews/reviewer_1.png",
+      "path": "material_preparation/results/review_exports/round1/previews/reviewer_1.png",
       "sha256": "f867e18256f074884dbca10877c61e75bf1a4304f02e2b4d85e155ae898a1041"
     },
     "material_preparation/results/morality_preview/reviewer_2.png": {
-      "path": "material_preparation/review/round1/previews/reviewer_2.png",
+      "path": "material_preparation/results/review_exports/round1/previews/reviewer_2.png",
       "sha256": "97787fdd8a42b95b54746db373fe8989825fab8b240138fea46522f029adcf6e"
     },
     "material_preparation/results/morality_preview/reviewer_3.png": {
-      "path": "material_preparation/review/round1/previews/reviewer_3.png",
+      "path": "material_preparation/results/review_exports/round1/previews/reviewer_3.png",
       "sha256": "97da151ff5610809e595a22c26c224aecf61ef0372230905e484e71ddd49f13d"
     },
     "material_preparation/results/morality_preview/sources.png": {
-      "path": "material_preparation/review/round1/previews/sources.png",
+      "path": "material_preparation/results/review_exports/round1/previews/sources.png",
       "sha256": "58d2867de39ed9444dc2e7e4bc3980cecd510c612756f8f5a09bfb3f4cc506e7"
     },
     "material_preparation/results/morality_preview/standards.png": {
-      "path": "material_preparation/review/round1/previews/standards.png",
+      "path": "material_preparation/results/review_exports/round1/previews/standards.png",
       "sha256": "5d3c5419b51b87dc03b470adc95803b4a47006093f22e84a0c8e25e82beb5065"
     }
   },
