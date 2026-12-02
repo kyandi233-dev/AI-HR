@@ -11,7 +11,7 @@ from zipfile import ZipFile,ZIP_DEFLATED
 from xml.etree import ElementTree as E
 from openpyxl import load_workbook
 from shared import common as c,material_results as mr
-from material_preparation.review_navigation import xml,encoded,Q,REL
+from material_preparation.scripts.review_navigation import xml,encoded,Q,REL
 
 
 def aliases():

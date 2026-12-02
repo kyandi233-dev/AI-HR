@@ -8,10 +8,10 @@ from unittest.mock import patch
 from types import SimpleNamespace
 from openpyxl import load_workbook
 from shared import common as c
-from material_preparation.onet_data import source_folder, source_identity, write_json, digest
-from material_preparation.onet_download import fetch_onet
-from material_preparation.parse_occupations import parse_html, parse_occupation
-from material_preparation.export_occupation_review import (
+from material_preparation.scripts.onet_data import source_folder, source_identity, write_json, digest
+from material_preparation.scripts.onet_download import fetch_onet
+from material_preparation.scripts.parse_occupations import parse_html, parse_occupation
+from material_preparation.scripts.export_occupation_review import (
     SHEETS, SUMMARY, MANUAL, make_workbook, save_workbook, existing_manual, build_rows,
 )
 
@@ -128,7 +128,7 @@ class SourceTests(unittest.TestCase):
             book.close()
 
     def test_readable_layout_separates_native_modules_and_keeps_descriptions(self):
-        from material_preparation.occupation_review_layout import occupation_workbook
+        from material_preparation.scripts.occupation_review_layout import occupation_workbook
         raw = HTML.replace('</main>', '''<div class="reportsection" id="WorkStyles"><h2>Work Styles</h2>
         <table><thead><tr><th>Impact</th><th>Work Style</th></tr></thead><tbody>
         <tr><td data-text="89">89</td><td data-text="Attention to Detail"><div class="order-2 flex-grow-1"><b>Attention to Detail</b> — Original full description.</div></td></tr>
@@ -147,7 +147,7 @@ class SourceTests(unittest.TestCase):
         book.close()
 
     def test_compact_summary_preserves_manual_entries_and_places_them_near_identity(self):
-        from material_preparation.occupation_review_layout import summary_rows,summary_workbook,HEADERS
+        from material_preparation.scripts.occupation_review_layout import summary_rows,summary_workbook,HEADERS
         self.fetch()
         parse_occupation('example',self.info)
         previous = {'15-1252.00':{'JD':'通过','审核备注':'Keep note','custom':'Keep custom'}}
@@ -162,7 +162,7 @@ class SourceTests(unittest.TestCase):
         book.close()
 
     def test_native_relative_link_round_trips_chinese_filename(self):
-        from material_preparation.occupation_review_layout import local_workbook_link
+        from material_preparation.scripts.occupation_review_layout import local_workbook_link
         summary=self.root/'review'/'职业与材料审核.xlsx'
         target=self.root/'sources'/'A directory with spaces'/'职业资料.xlsx'
         target.parent.mkdir(parents=True)
@@ -183,7 +183,7 @@ class SourceTests(unittest.TestCase):
             saved.close()
 
     def test_excel_workbook_jump_formula_is_portable_without_hardcoded_root(self):
-        from material_preparation.occupation_review_layout import workbook_jump_formula
+        from material_preparation.scripts.occupation_review_layout import workbook_jump_formula
         summary=self.root/'material_preparation/review/职业与材料审核.xlsx'
         target=self.root/'material_preparation/sources/occupations/Software_Developers_15-1252.00/onet/职业资料.xlsx'
         formula=workbook_jump_formula(target,summary)

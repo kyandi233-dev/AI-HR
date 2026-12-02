@@ -100,7 +100,7 @@ def render(name: str, **kwargs):
 
 def job_files(slug, materials_root=None):
     preparation = ROOT/'material_preparation'
-    from material_preparation.onet_data import source_folder, directory_name
+    from material_preparation.scripts.onet_data import source_folder, directory_name
     registry = load_json(occupations_file())
     key = directory_name(registry[slug]) if slug in registry else slug
     base = (Path(materials_root) if materials_root else preparation/'approved')/'occupations'

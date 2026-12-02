@@ -8,7 +8,7 @@ import argparse
 import json
 from collections import Counter
 from shared import common as c
-from material_preparation.run_morality_generation import preview
+from material_preparation.scripts.run_morality_generation import preview
 
 RUN_ID = '20261202_009'
 FOUNDATION_AUDIT = {

@@ -6,8 +6,8 @@ from openpyxl import load_workbook
 
 from shared import common as c, api
 from material_preparation.maintenance.revise_care_round1 import build_care_revisions
-from material_preparation.revise_pilot_occupation import validate_all_pilot_materials, RESUMES_SPEC
-from material_preparation.export_morality_review import validate_review, REVIEW_HEADERS_NUMERIC_V2
+from material_preparation.scripts.revise_pilot_occupation import validate_all_pilot_materials, RESUMES_SPEC
+from material_preparation.scripts.export_morality_review import validate_review, REVIEW_HEADERS_NUMERIC_V2
 
 PROJECT = Path(__file__).resolve().parents[1]
 
@@ -55,10 +55,12 @@ class Round2UpdatesTests(unittest.TestCase):
         if (r2_dir / 'moral_gsc.xlsx').exists():
             wb = load_workbook(r2_dir / 'moral_gsc.xlsx', data_only=False)
             try:
-                ws = wb['材料审核']
-                headers = [cell.value for cell in ws[5]]
-                self.assertEqual(headers, REVIEW_HEADERS_NUMERIC_V2)
-                self.assertEqual(ws.max_row - 5, 284)
+                ws = wb['CARE筛修前后对照']
+                self.assertEqual(ws['U4'].value, '结论')
+                self.assertEqual(ws['V4'].value, '问题')
+                self.assertEqual(ws.max_row - 4, 34)
+                self.assertIsNone(ws.freeze_panes)
+                self.assertIn('提示词', wb.sheetnames)
             finally:
                 wb.close()
 

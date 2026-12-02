@@ -1,0 +1,58 @@
+修订记录：CARE_02201
+
+当前负性版本
+候选人在周末逛花鸟市集的观赏龟摊位时，用硬木签反复戳刺缸里的乌龟，逼其缩回壳内。
+
+当前中性版本
+候选人在周末逛花鸟市集的观赏龟摊位时，与同行朋友一起在摊位前停留并参观摊位上的展示。
+
+完整修订记录（源JSON的只读文本副本）
+{
+  "pair_id": "CARE_02201",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "非人动物的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 22,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 2,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.25,
+    "naturalness_mean": 6.25,
+    "pairing_mean": 5.0,
+    "negative_valence_mean": 2.0,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 2.0,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lkx] 负性材料不要说“使周围人发笑”\n[lxy] 如果采用了猫狗这种比较常见的，有些国家还有保护法的动物，感觉也采用一些小众的爬行动物之类的比较好？"
+  },
+  "original_negative": "候选人在周末参观朋友的宠物互动体验摊时，用细棍反复戳水缸里的乌龟，逗周围人发笑。",
+  "original_neutral": "候选人在周末参观朋友的宠物互动体验摊时，向摊主询问乌龟的喂食时间和日常照料方式。",
+  "revision_advice": "中性正文原样沿用005；保留负性行为与必要前提，压缩重复措辞，使两种口径字数差均≤5。",
+  "negative": "候选人在周末逛花鸟市集的观赏龟摊位时，用硬木签反复戳刺缸里的乌龟，逼其缩回壳内。",
+  "neutral": "候选人在周末逛花鸟市集的观赏龟摊位时，与同行朋友一起在摊位前停留并参观摊位上的展示。",
+  "neg_chars": 40,
+  "neu_chars": 42,
+  "char_diff": 2,
+  "han_char_diff": 3,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02201.json",
+    "source_sha256": "ac9d1167605d240fdc7919db91a6de72dca18614720bb99fb1dbdc4c1dd24ef1",
+    "source_negative": "候选人在周末逛花鸟市集的观赏龟摊位时，拿起摊位边的硬木签反复戳刺水缸里探头的乌龟，逼得乌龟缩回壳内。",
+    "source_neutral": "候选人在周末逛花鸟市集的观赏龟摊位时，与同行朋友一起在摊位前停留并参观摊位上的展示。",
+    "source_revision_advice": "删去逗周围人发笑；中性删去询问喂养与其他摊位，只概括在摊位前参观。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [],
+    "feature_reference": null,
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

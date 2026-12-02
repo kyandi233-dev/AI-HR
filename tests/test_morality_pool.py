@@ -9,10 +9,10 @@ from types import SimpleNamespace
 from unittest.mock import patch
 from openpyxl import Workbook
 from shared import common as c, storage
-from material_preparation.morality_inputs import build_tasks, validate_generated
-from material_preparation.run_morality_generation import preview
-from material_preparation.run_morality_generation import run as run_generation
-from material_preparation.export_morality_review import material_rows, preserve, validate_review, REVIEW_MANUAL
+from material_preparation.scripts.morality_inputs import build_tasks, validate_generated
+from material_preparation.scripts.run_morality_generation import preview
+from material_preparation.scripts.run_morality_generation import run as run_generation
+from material_preparation.scripts.export_morality_review import material_rows, preserve, validate_review, REVIEW_MANUAL
 
 PROJECT = Path(__file__).resolve().parents[1]
 

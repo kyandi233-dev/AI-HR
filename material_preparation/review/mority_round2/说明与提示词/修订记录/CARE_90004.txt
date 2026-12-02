@@ -1,0 +1,60 @@
+修订记录：CARE_90004
+
+当前负性版本
+候选人在社区K歌聚会上，见一位同龄邻居说话结巴，便当众模仿其结巴的腔调并出声讥笑。
+
+当前中性版本
+候选人在社区K歌聚会上，与几位同龄邻居一起在包厢里，轮流点唱各自喜欢的歌曲并聊天。
+
+完整修订记录（源JSON的只读文本副本）
+{
+  "pair_id": "CARE_90004",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "规则新编",
+  "mfv_number": null,
+  "round1_stats": {
+    "n_raters": 2,
+    "avail_votes": 2,
+    "modify_votes": 0,
+    "reject_votes": 0,
+    "comprehensibility_mean": 7.0,
+    "naturalness_mean": 7.0,
+    "pairing_mean": 5.5,
+    "negative_valence_mean": 2.5,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.5,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "2/2 关怀/伤害",
+    "evidence_summary": "未见明显证据(1)",
+    "reviewer_notes": null
+  },
+  "original_negative": "候选人在社区茶话会上，当众模仿一位邻居说话结巴的样子，引得周围人发笑。",
+  "original_neutral": "候选人在社区茶话会上，与邻座聊起近期小区花园里新栽的几种花卉。",
+  "revision_advice": "恢复负性判断参照：结巴；中性正文原样沿用005，不强调这些特征；保留负性核心并控制字数差≤5。",
+  "negative": "候选人在社区K歌聚会上，见一位同龄邻居说话结巴，便当众模仿其结巴的腔调并出声讥笑。",
+  "neutral": "候选人在社区K歌聚会上，与几位同龄邻居一起在包厢里，轮流点唱各自喜欢的歌曲并聊天。",
+  "neg_chars": 41,
+  "neu_chars": 41,
+  "char_diff": 0,
+  "han_char_diff": 0,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90004.json",
+    "source_sha256": "8027d4660862f12a662940e9b52255619dfa457bee4da57dd34407b8e38f5f50",
+    "source_negative": "候选人在社区K歌聚会上，见一位同龄邻居唱歌跑调破音，便当场拿过话筒阴阳怪气地学其腔调并讥讽刺耳。",
+    "source_neutral": "候选人在社区K歌聚会上，与几位同龄邻居一起在包厢里，轮流点唱各自喜欢的歌曲并聊天。",
+    "source_revision_advice": "删去旁人发笑并与90001区分为K歌场景；中性只概括轮流点唱。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [
+      "结巴"
+    ],
+    "feature_reference": "候选人在社区茶话会上，当众模仿一位邻居说话结巴的样子，引得周围人发笑。",
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

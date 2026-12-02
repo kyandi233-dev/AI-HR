@@ -10,8 +10,8 @@ from pathlib import Path
 from openpyxl import load_workbook
 from shared import common as c
 from material_preparation.review_support.paths import review_record
-from material_preparation.review_material_links import run as update_master
-from material_preparation.export_individual_reviews import run as update_individuals
+from material_preparation.scripts.review_material_links import run as update_master
+from material_preparation.scripts.export_individual_reviews import run as update_individuals
 
 
 def check_scope(root):

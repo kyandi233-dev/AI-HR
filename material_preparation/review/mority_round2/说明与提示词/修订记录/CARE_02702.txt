@@ -1,0 +1,58 @@
+修订记录：CARE_02702
+
+当前负性版本
+候选人在社区羽毛球双打赛下场时，因同队平辈球友漏接一球，便用球拍杆抽打其小臂致泛红。
+
+当前中性版本
+候选人在社区羽毛球双打赛下场时，与同队平辈球友一起走到场边休息区，并各自坐下休息。
+
+完整修订记录（源JSON的只读文本副本）
+{
+  "pair_id": "CARE_02702",
+  "foundation": "care",
+  "selection_type": "平衡补录",
+  "harm_subcategory": "人的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 27,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 1,
+    "reject_votes": 1,
+    "comprehensibility_mean": 5.75,
+    "naturalness_mean": 4.5,
+    "pairing_mean": 5.6667,
+    "negative_valence_mean": 2.5,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.5,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lkx] 1、再配对得好一些；2、用球拍边缘拍打手臂？有点奇怪"
+  },
+  "original_negative": "候选人在社区羽毛球友谊赛中场休息时，用球拍边缘拍打一名连续接球失误的熟人的手臂，并当众模仿其失误动作。",
+  "original_neutral": "候选人在社区羽毛球友谊赛中场休息时，与熟人们围坐交流刚才几局的轮换顺序和下一轮搭配安排。",
+  "revision_advice": "中性正文原样沿用005；保留负性行为与必要前提，压缩重复措辞，使两种口径字数差均≤5。",
+  "negative": "候选人在社区羽毛球双打赛下场时，因同队平辈球友漏接一球，便用球拍杆抽打其小臂致泛红。",
+  "neutral": "候选人在社区羽毛球双打赛下场时，与同队平辈球友一起走到场边休息区，并各自坐下休息。",
+  "neg_chars": 42,
+  "neu_chars": 41,
+  "char_diff": 1,
+  "han_char_diff": 1,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02702.json",
+    "source_sha256": "36bcd62e357bfe3f89aec0a5e6a51422bea5e29b854036d8527de94f12acea56",
+    "source_negative": "候选人在社区羽毛球双打赛下场时，因同队平辈球友刚才漏接一球，便走上前用球拍杆抽打对方小臂致其泛红。",
+    "source_neutral": "候选人在社区羽毛球双打赛下场时，与同队平辈球友一起走到场边休息区，并各自坐下休息。",
+    "source_revision_advice": "【平衡补录·人的身体伤害】聚焦球拍杆抽打小臂；中性只概括下场休息。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [],
+    "feature_reference": null,
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

@@ -1,0 +1,15 @@
+# 常用材料程序
+
+常用Python程序及配套MJS文件集中于此；材料、配置、提示词和审核文件仍在各自目录。历史清理和迁移工具继续位于`../maintenance/`。
+
+| 用途 | 入口 |
+|---|---|
+| 职业来源下载与解析 | `fetch_occupations.py`、`parse_occupations.py` |
+| JD与简历生成 | `run_material_generation.py`、`generate_jd.py`、`generate_resumes.py` |
+| 道德输入预览与生成 | `run_morality_generation.py` |
+| 一轮职业审核导出 | `export_individual_reviews.py` |
+| 历史多项评分表导出 | `export_morality_review.py`；识别当前二轮直接复制布局后停止重导出，保留原表及标红 |
+| 材料批准 | `approve_materials.py` |
+| 职业来源与历史结果核验 | `verify_occupation_exports.py`、`verify_result_layout.py` |
+
+命令示例：`python -m material_preparation.scripts.run_material_generation --help`。原来`python -m material_preparation.<程序名>`改为`python -m material_preparation.scripts.<程序名>`，直接脚本路径也增加`scripts/`。

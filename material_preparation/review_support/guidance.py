@@ -9,7 +9,7 @@ import subprocess
 from xml.etree import ElementTree as E
 from zipfile import ZipFile, ZIP_DEFLATED
 from shared import common as c
-from material_preparation.review_navigation import xml, encoded
+from material_preparation.scripts.review_navigation import xml, encoded
 
 S='http://schemas.openxmlformats.org/spreadsheetml/2006/main'
 R='http://schemas.openxmlformats.org/officeDocument/2006/relationships'
@@ -21,22 +21,20 @@ Q=lambda n:'{'+S+'}'+n
 def guidance_specs(group):
     root='material_preparation/'
     if group=='morality':
-        rows=[
-            ['当前模板','打开道德生成模板','morality_pool.txt；规则通过protocol、来源条目和任务信息注入，模板不是完整调用输入。'],
-            ['完整拼装示例','打开公平维度完整提示词','从当前配置实际拼装的首条公平任务，只展示完整输入，未发起API调用。'],
-            ['规则配置','打开道德编制规则','包含六维度定义、作者规则、场景迁移及配对规则；以下为便于审核的要点。'],
-            ['适用进度','CARE 010；其余五维度011','34条CARE是直接修订稿，并非新模板API输出；五维度250条仅冻结输入。不要把模板与材料修订记录混为一谈。'],
-            ['负性判断参照','负性版保留必要特征','拄拐、疾病、伤疤、结巴等可能是负性含义的必要参照，不可为中性化或缩字而一并删掉。'],
-            ['中性版','概括同一情境原活动','无需重复或强调负性版特殊特征；允许概括原活动的动作，不新增、补充具体信息，不转写成善举、守规或冷漠旁观。'],
-            ['长度与句式','每版1—2句、35—70字','同一配对句数一致。两版长度差≤5，同时核对去空白后字符数（含标点）和纯汉字数。'],
-            ['信息边界','工作之外的公开可知日常行为','以候选人开头，不用姓名或性别代词、来源导语、内心独白、抽象品德裁判或职业能力／绩效线索；避免极端暴力和刑事重罪。'],
-            ['维度与不适配','保持目标基础的核心关系','突出单一目标基础。无法温和迁移或无法构造合理中性记录时返回not_adaptable；不能仅因负性参照特征存在就拒绝。'],
-            ['审核提醒','二轮只需填写最后的审核结论','本轮以是否保留为主：1保留、0不保留。已有其他评分、问题说明和填写记录保留；尚无正文的任务不评分。'],
+        protocol=c.load_json(c.ROOT/'material_preparation/config/morality_protocol.json')
+        base=root+'review/mority_round2/说明与提示词/'
+        rows=[];links=[]
+        for code,info in protocol['foundations'].items():
+            rows.append([info['label'],info['definition'],'打开完整提示词',info['project_adaptation']])
+            links.append({'cell':'D'+str(5+len(rows)),'target':base+code+'_完整提示词.txt'})
+        rows += [
+            ['共同规则','负性版保留界定负性的必要参照。','打开编制规则','中性版概括同一情境原活动，不强调特殊特征，不新增或补充信息；允许原活动的概括动作。'],
+            ['长度与格式','每版1—2句、35—70字；配对句数一致。',None,'两版字数差≤5，同时核对去空白后含标点的字符数与纯汉字数。'],
+            ['审核填写','在修订对照表的字数差后填写结论、问题。',None,'1可用，0不用；已填写的2需修改原样保留。本轮不用重复填多项评分。'],
+            ['当前材料','关怀34条已有修订正文；其余五维度250条待生成。',None,'上面六份均为完整提示词输入示例，未调用API；其他五维度尚无正文，未混入本轮34条修订审核。'],
         ]
-        links=[{'cell':'C6','target':root+'prompts/morality_pool.txt'},
-               {'cell':'C7','target':root+'prompts/previews/道德生成完整示例.txt'},
-               {'cell':'C8','target':root+'config/morality_protocol.json'}]
-        return [{'name':'提示词与要点','title':'道德生成提示词与本轮审核要点','headers':['项目','入口或规则','具体说明'],'widths':[22,40,100],'rows':rows,'links':links}]
+        links.append({'cell':'D12','target':base+'道德编制规则.txt'})
+        return [{'name':'提示词','title':'六维度生成提示词与共同规则','headers':['维度或项目','定义或要点','TXT入口','编写边界或说明'],'widths':[23,52,24,68],'rows':rows,'links':links}]
     sample=root+'results/occupation_generation/20261201_013/Software_Developers_15-1252.00/'
     controls=[
         ['材料编号','R01','R02','R03','R04'],

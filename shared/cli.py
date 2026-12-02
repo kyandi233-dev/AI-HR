@@ -9,7 +9,7 @@ from .tasks import make_tasks, JOB_TASKS
 from .storage import pending, record_task
 from .exports import export_results
 from .migration import migrate_results
-from material_preparation.fetch_occupations import fetch_onet
+from material_preparation.scripts.fetch_occupations import fetch_onet
 from .materials import verified_snapshot
 
 

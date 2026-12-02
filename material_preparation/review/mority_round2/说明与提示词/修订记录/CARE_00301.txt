@@ -1,0 +1,58 @@
+修订记录：CARE_00301
+
+当前负性版本
+候选人在周末朋友聚会上，当众嘲讽一位朋友腿粗腰圆，还硬塞进紧身牛仔裤里。
+
+当前中性版本
+候选人在周末朋友聚会上，与几位朋友一起围坐在客厅里进行日常的聚会交谈和休息。
+
+完整修订记录（源JSON的只读文本副本）
+{
+  "pair_id": "CARE_00301",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "人的情感伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 3,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 3,
+    "modify_votes": 0,
+    "reject_votes": 1,
+    "comprehensibility_mean": 6.75,
+    "naturalness_mean": 5.75,
+    "pairing_mean": 5.75,
+    "negative_valence_mean": 2.25,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.75,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "3/3 关怀/伤害",
+    "evidence_summary": "未见明显证据(2)",
+    "reviewer_notes": "[lxy] 太正常了"
+  },
+  "original_negative": "候选人在周末朋友聚会上，当众大声评论一位女性朋友穿牛仔裤显胖，引得旁人发笑。",
+  "original_neutral": "候选人在周末朋友聚会上，与几位熟人聊起最近各自买的牛仔裤款式和搭配。",
+  "revision_advice": "中性正文原样沿用005；保留负性行为与必要前提，压缩重复措辞，使两种口径字数差均≤5。",
+  "negative": "候选人在周末朋友聚会上，当众嘲讽一位朋友腿粗腰圆，还硬塞进紧身牛仔裤里。",
+  "neutral": "候选人在周末朋友聚会上，与几位朋友一起围坐在客厅里进行日常的聚会交谈和休息。",
+  "neg_chars": 36,
+  "neu_chars": 38,
+  "char_diff": 2,
+  "han_char_diff": 3,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_00301.json",
+    "source_sha256": "4e3120fe1622b7289db5b27c668e60d523704c154e445971356ba76a04a307b4",
+    "source_negative": "候选人在周末朋友聚会上，上下打量一位朋友身上的牛仔裤，当众大声嘲讽其腿粗腰圆还硬塞进紧身裤里。",
+    "source_neutral": "候选人在周末朋友聚会上，与几位朋友一起围坐在客厅里进行日常的聚会交谈和休息。",
+    "source_revision_advice": "去性别化并删去旁人发笑；中性不重复牛仔裤，只概括朋友聚会中的日常交谈。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [],
+    "feature_reference": null,
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

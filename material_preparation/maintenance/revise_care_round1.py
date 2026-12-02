@@ -17,7 +17,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 from shared import common as c
 from shared.storage import write_json
-from material_preparation.summarize_first_round_review import collect_all_data
+from material_preparation.scripts.summarize_first_round_review import collect_all_data
 
 BATCH_ID = '20261201_005'
 FONT_NAME = 'Microsoft YaHei'

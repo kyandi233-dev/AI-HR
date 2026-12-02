@@ -4,8 +4,8 @@ from pathlib import Path
 from openpyxl import Workbook, load_workbook
 from openpyxl.comments import Comment
 
-from material_preparation.export_morality_review import has_substantive_comment
-from material_preparation.summarize_first_round_review import (
+from material_preparation.scripts.export_morality_review import has_substantive_comment
+from material_preparation.scripts.summarize_first_round_review import (
     assert_valence_direction,
     compute_morality_item_summary,
     compute_occupation_item_summary,

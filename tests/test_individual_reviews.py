@@ -6,7 +6,7 @@ from zipfile import ZipFile
 from unittest.mock import patch
 from openpyxl import Workbook
 from shared import common as c
-from material_preparation.export_individual_reviews import OCCUPATION_HEADERS,preserve_reviews,morality_items
+from material_preparation.scripts.export_individual_reviews import OCCUPATION_HEADERS,preserve_reviews,morality_items
 
 
 class IndividualReviewTests(unittest.TestCase):
@@ -38,8 +38,8 @@ class IndividualReviewTests(unittest.TestCase):
             self.assertNotIn('对应JD',OCCUPATION_HEADERS)
 
     def test_empty_template_does_not_have_an_invalid_empty_hyperlinks_element(self):
-        from material_preparation.review_material_links import external_links
-        from material_preparation.review_navigation import xml,Q
+        from material_preparation.scripts.review_material_links import external_links
+        from material_preparation.scripts.review_navigation import xml,Q
         with tempfile.TemporaryDirectory() as temp:
             original=Path(temp)/'a.xlsx';target=Path(temp)/'b.xlsx'
             w=Workbook();w.save(original);w.close()
@@ -48,8 +48,8 @@ class IndividualReviewTests(unittest.TestCase):
 
     def test_source_jump_reuses_master_formula_and_preserves_other_workbook_parts(self):
         from openpyxl import load_workbook
-        from material_preparation.export_individual_reviews import patch_workbook_jumps
-        from material_preparation.occupation_review_layout import workbook_jump_formula
+        from material_preparation.scripts.export_individual_reviews import patch_workbook_jumps
+        from material_preparation.scripts.occupation_review_layout import workbook_jump_formula
         with tempfile.TemporaryDirectory() as temp:
             folder=Path(temp);source=folder/'职业资料.xlsx';source.write_bytes(b'source')
             raw=folder/'jd.txt';raw.write_text('unchanged original',encoding='utf-8')

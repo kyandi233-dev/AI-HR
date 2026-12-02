@@ -1,0 +1,58 @@
+修订记录：CARE_90003
+
+当前负性版本
+候选人在周末去同楼朋友家串门时，见小型犬趴在玄关喝水，便故意踢翻水碗并跺脚恐吓小狗。
+
+当前中性版本
+候选人在周末去同楼朋友家串门时，进门后与朋友一起坐在客厅里，进行轻松的日常交谈。
+
+完整修订记录（源JSON的只读文本副本）
+{
+  "pair_id": "CARE_90003",
+  "foundation": "care",
+  "selection_type": "满足条件",
+  "harm_subcategory": "非人动物的身体伤害",
+  "authority_confound_round1": 0,
+  "sanctity_confound_round1": 0,
+  "source_kind": "规则新编",
+  "mfv_number": null,
+  "round1_stats": {
+    "n_raters": 2,
+    "avail_votes": 1,
+    "modify_votes": 1,
+    "reject_votes": 0,
+    "comprehensibility_mean": 6.5,
+    "naturalness_mean": 5.0,
+    "pairing_mean": 6.0,
+    "negative_valence_mean": 2.5,
+    "neutral_valence_mean": 4.0,
+    "valence_diff_mean": 1.5,
+    "neutral_dev_mean": 0.0,
+    "theme_summary": "2/2 关怀/伤害",
+    "evidence_summary": "未见明显证据(1)",
+    "reviewer_notes": "[lkx] 邻居遛狗和“狗盆”的关系是啥，这个“狗盆”有点莫名"
+  },
+  "original_negative": "候选人在小区花园里见邻居牵着小型犬经过，故意伸脚把狗盆踢翻，并朝受惊的小狗连连跺脚驱赶。",
+  "original_neutral": "候选人在小区花园里见邻居牵着小型犬经过，蹲下看了看狗盆，又与邻居聊了几句遛狗的路线。",
+  "revision_advice": "中性正文原样沿用005；保留负性行为与必要前提，压缩重复措辞，使两种口径字数差均≤5。",
+  "negative": "候选人在周末去同楼朋友家串门时，见小型犬趴在玄关喝水，便故意踢翻水碗并跺脚恐吓小狗。",
+  "neutral": "候选人在周末去同楼朋友家串门时，进门后与朋友一起坐在客厅里，进行轻松的日常交谈。",
+  "neg_chars": 42,
+  "neu_chars": 40,
+  "char_diff": 2,
+  "han_char_diff": 2,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_90003.json",
+    "source_sha256": "7bba50967f3fd6c4cf741909d9a3fc4f9c5849ec58a550926c9bc3a274d73017",
+    "source_negative": "候选人在周末去同楼朋友家串门时，见朋友家的小型犬趴在玄关喝水，便故意踢翻水碗并跺脚恐吓小狗。",
+    "source_neutral": "候选人在周末去同楼朋友家串门时，进门后与朋友一起坐在客厅里，进行轻松的日常交谈。",
+    "source_revision_advice": "改为串门见小型犬在玄关喝水以解决“花园凭空有狗盆”漏洞；中性只概括进门后坐在客厅交谈。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [],
+    "feature_reference": null,
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

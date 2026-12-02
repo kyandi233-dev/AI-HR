@@ -26,7 +26,7 @@ for(const spec of input.sheets){
     s.getRange(`B${i+6}:${end}${i+6}`).format.rowHeight=lines===1?14:lines*14+6;
   });
   for(const link of spec.links??[])s.getRange(link.cell).format.font={...font,color:'#0563C1',underline:'single'};
-  s.freezePanes.freezeRows(5);s.freezePanes.freezeColumns(2);
+  // Compact explanation sheets do not need frozen panes.
 }
 w.recalculate();
 await (await SpreadsheetFile.exportXlsx(w)).save(input.output);

@@ -7,7 +7,7 @@ if __name__ == '__main__' and not __package__:
 import argparse
 from pathlib import Path
 from shared import common as c
-from material_preparation.onet_data import digest, write_json
+from material_preparation.scripts.onet_data import digest, write_json
 
 
 def main():

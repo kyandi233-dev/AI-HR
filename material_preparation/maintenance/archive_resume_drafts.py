@@ -7,7 +7,7 @@ import argparse
 from shared import common as c
 from shared import material_results as mr
 from shared.batch import validate_run_id
-from material_preparation.run_material_generation import immutable_json
+from material_preparation.scripts.run_material_generation import immutable_json
 
 
 def run(argv=None):

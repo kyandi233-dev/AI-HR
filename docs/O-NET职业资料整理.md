@@ -23,19 +23,19 @@ python -m venv .venv
 
 ```powershell
 # 只预览，不请求网页
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/fetch_occupations.py --all
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/fetch_occupations.py --all
 
 # 抓取初始页；默认每职业间隔0.5秒
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/fetch_occupations.py --all --execute
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/fetch_occupations.py --all --execute
 
 # 只解析已保存的文件，不联网
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/parse_occupations.py --all
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/parse_occupations.py --all
 
 # 导出总表、各职业表和CSV，不联网
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/export_occupation_review.py
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/export_occupation_review.py
 
 # 核验来源摘要、表格值、CSV和原文完整性
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/verify_occupation_exports.py
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/verify_occupation_exports.py
 ```
 
 单个职业使用 `--occupation software_developer` 代替 `--all`。失败后重跑下载命令会复用已经成功且摘要核验通过的来源，只请求尚未下载的职业。每次下载执行均单独保存结果记录，不覆盖上次记录。当前没有覆盖或刷新原始下载的选项。

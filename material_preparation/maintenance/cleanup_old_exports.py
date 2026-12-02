@@ -8,7 +8,7 @@ import argparse
 from pathlib import Path
 from shared import common as c
 from material_preparation.review_support.paths import review_record
-from material_preparation.onet_data import read_registry,source_folder
+from material_preparation.scripts.onet_data import read_registry,source_folder
 
 LEGACY_CSV = {'模块目录.csv','条目明细.csv','页面链接.csv','原文段落.csv','职业汇总.csv','Tasks.csv'}
 

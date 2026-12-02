@@ -101,7 +101,7 @@ def save_draft(task, content, parsed):
     kind=task['task']; meta=task['metadata']
     if kind=='moral-generate':
         if meta.get('generation_protocol'):
-            from material_preparation.morality_inputs import validate_generated
+            from material_preparation.scripts.morality_inputs import validate_generated
             validate_generated(parsed,task)
         if parsed.get('status')=='not_adaptable':
             return  # Keep the successful response and rejection reason, but no material draft.
@@ -162,7 +162,7 @@ def record_task(task, settings, args):
         if result['finish_reason']!='stop':raise ValueError('finish_reason='+str(result['finish_reason']))
         if not content or not content.strip():raise ValueError('空白响应')
         if task['task']=='resume' and task['metadata'].get('employment_plan'):
-            from material_preparation.resume_inputs import validate_resume_text
+            from material_preparation.scripts.resume_inputs import validate_resume_text
             validate_resume_text(content,task['metadata'])
         parsed=check_response(task['task'],content) if task['json_mode'] else None
         if task['task']=='principles':

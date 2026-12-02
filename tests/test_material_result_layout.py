@@ -98,7 +98,7 @@ class MaterialResultLayoutTests(unittest.TestCase):
         self.assertEqual(rows[1][0],'1');self.assertEqual(inp.read_bytes(),original)
 
     def test_source_verifier_distinguishes_versioned_templates_from_immutable_sources(self):
-        from material_preparation.verify_occupation_exports import verify_archived_inputs
+        from material_preparation.scripts.verify_occupation_exports import verify_archived_inputs
         source=self.root/'material_preparation/sources/page.html'
         prompt=self.root/'material_preparation/prompts/jd.txt'
         source.parent.mkdir(parents=True);source.write_bytes(b'original source')

@@ -4,12 +4,12 @@ from pathlib import Path
 from zipfile import ZipFile
 from openpyxl import Workbook,load_workbook
 from openpyxl.styles import Font,PatternFill
-from material_preparation.review_navigation import xml,encoded
+from material_preparation.scripts.review_navigation import xml,encoded
 
 
 class ReviewNavigationTests(unittest.TestCase):
     def test_file_link_labels_are_separate_from_inclusion_decisions(self):
-        from material_preparation.review_schema import approval_value,is_approved,HEADERS,LINK_COLUMNS,APPROVAL_COLUMNS
+        from material_preparation.scripts.review_schema import approval_value,is_approved,HEADERS,LINK_COLUMNS,APPROVAL_COLUMNS
         row={'JD':'打开JD原稿','JD是否纳入':None,'简历3（低）':'打开简历3','简历3是否纳入':1}
         self.assertFalse(is_approved(approval_value(row,'JD')))
         self.assertTrue(is_approved(approval_value(row,'简历3')))
@@ -18,7 +18,7 @@ class ReviewNavigationTests(unittest.TestCase):
         for link,decision in zip(LINK_COLUMNS,APPROVAL_COLUMNS):self.assertEqual(HEADERS.index(link)+1,HEADERS.index(decision))
 
     def test_external_targets_are_native_relative_filenames(self):
-        from material_preparation.review_material_links import external_links
+        from material_preparation.scripts.review_material_links import external_links
         with tempfile.TemporaryDirectory() as temp:
             folder=Path(temp);authored=folder/'authored.xlsx';target=folder/'review.xlsx'
             w=Workbook();w.active.title='职业汇总';w.active['A1']='打开简历';w.save(authored);w.close()
@@ -40,7 +40,7 @@ class ReviewNavigationTests(unittest.TestCase):
         xml(actual)
 
     def test_retargeting_changes_only_native_link_targets(self):
-        from material_preparation.review_material_links import retarget_links
+        from material_preparation.scripts.review_material_links import retarget_links
         from shared import common as c
         with tempfile.TemporaryDirectory() as temp:
             folder=Path(temp);review=folder/'review.xlsx'

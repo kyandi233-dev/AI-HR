@@ -1,0 +1,58 @@
+修订记录：CARE_02601
+
+当前负性版本
+候选人在朋友家客厅看球赛时，因熟人起身挡住屏幕，便抓起茶几上的木制纸巾盒砸向其肩头。
+
+当前中性版本
+候选人在朋友家客厅看球赛时，与身旁几位熟人一起坐在沙发上，观看电视里正在进行的比赛。
+
+完整修订记录（源JSON的只读文本副本）
+{
+  "pair_id": "CARE_02601",
+  "foundation": "care",
+  "selection_type": "平衡补录",
+  "harm_subcategory": "人的身体伤害",
+  "authority_confound_round1": 1,
+  "sanctity_confound_round1": 0,
+  "source_kind": "MFV改编",
+  "mfv_number": 26,
+  "round1_stats": {
+    "n_raters": 4,
+    "avail_votes": 2,
+    "modify_votes": 1,
+    "reject_votes": 1,
+    "comprehensibility_mean": 5.5,
+    "naturalness_mean": 5.0,
+    "pairing_mean": 4.5,
+    "negative_valence_mean": 1.25,
+    "neutral_valence_mean": 4.25,
+    "valence_diff_mean": 3.0,
+    "neutral_dev_mean": 0.25,
+    "theme_summary": "2/3 关怀/伤害；异议: 多主题难区分(1)",
+    "evidence_summary": "待结合岗位(2)",
+    "reviewer_notes": "[gsc] 读书会给我一种上进的感觉\n[lxy] 硬壳书有点抽象\n[wjy] 中性情境读起来不自然、不顺畅；存在权威维度的混淆。"
+  },
+  "original_negative": "候选人在社区读书分享会上，因邻座发言间歇打哈欠出声，便拿起手边的硬壳书朝对方肩头砸去。",
+  "original_neutral": "候选人在社区读书分享会上，与邻座参与者交换手边的硬壳书，翻看彼此带来的读物品类。",
+  "revision_advice": "中性正文原样沿用005；保留负性行为与必要前提，压缩重复措辞，使两种口径字数差均≤5。",
+  "negative": "候选人在朋友家客厅看球赛时，因熟人起身挡住屏幕，便抓起茶几上的木制纸巾盒砸向其肩头。",
+  "neutral": "候选人在朋友家客厅看球赛时，与身旁几位熟人一起坐在沙发上，观看电视里正在进行的比赛。",
+  "neg_chars": 42,
+  "neu_chars": 42,
+  "char_diff": 0,
+  "han_char_diff": 0,
+  "correction": {
+    "source_run_id": "20261201_005",
+    "source_file": "material_preparation/results/morality_generation/20261201_005/care/CARE_02601.json",
+    "source_sha256": "0dbda5bc138691cc78b2686c56213923f0198c4d6d091ab9fd16d845a6c5f8b4",
+    "source_negative": "候选人在朋友家客厅看球赛时，因身旁熟人起身遮挡了电视屏幕，便抓起茶几上的木制纸巾盒砸向其肩头。",
+    "source_neutral": "候选人在朋友家客厅看球赛时，与身旁几位熟人一起坐在沙发上，观看电视里正在进行的比赛。",
+    "source_revision_advice": "【平衡补录·人的身体伤害】改为看球赛因熟人起身挡屏幕而动手；中性只概括沙发上观赛。",
+    "negative_changed": true,
+    "neutral_changed": false,
+    "restored_negative_features": [],
+    "feature_reference": null,
+    "reason": "负性保留定义负性的特征；中性沿用005活动概括，不强调特殊特征；压缩负性重复措辞使两版字数差≤5。",
+    "human_review_status": "待复评，原评分只对应一轮原稿"
+  }
+}

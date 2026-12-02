@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from shared import common as c
-from material_preparation.export_morality_review import supplement_rows
+from material_preparation.scripts.export_morality_review import supplement_rows
 
 
 class ReviewSupplementTests(unittest.TestCase):

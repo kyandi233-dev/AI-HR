@@ -2,8 +2,8 @@
 import copy
 import unittest
 
-from material_preparation.correct_care_condition_features import build_records, RESTORED_FEATURES
-from material_preparation.morality_inputs import validate_generated
+from material_preparation.scripts.correct_care_condition_features import build_records, RESTORED_FEATURES
+from material_preparation.scripts.morality_inputs import validate_generated
 
 
 class ConditionFeatureTests(unittest.TestCase):

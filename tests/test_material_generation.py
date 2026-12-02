@@ -8,10 +8,10 @@ import unittest
 import test_pipeline as pipeline
 from shared import common as c, storage
 from shared import material_results as mr
-from material_preparation.generation_inputs import read_occupation_data,read_jd_occupation_data,project_jd_modules,extract_jd,MARKERS
-from material_preparation.generate_jd import make_tasks
-from material_preparation.run_material_generation import run as generate
-from material_preparation.approve_materials import approval_plan,run as approve
+from material_preparation.scripts.generation_inputs import read_occupation_data,read_jd_occupation_data,project_jd_modules,extract_jd,MARKERS
+from material_preparation.scripts.generate_jd import make_tasks
+from material_preparation.scripts.run_material_generation import run as generate
+from material_preparation.scripts.approve_materials import approval_plan,run as approve
 
 
 BODY='\r\n职位名称：软件开发人员\r\n岗位简介\n原文。\n工作职责\n1. Write software.\n任职要求\n3 年以上。\r\n'
@@ -82,7 +82,7 @@ class GenerationTests(unittest.TestCase):
         self.materials()
         paths=c.job_files('software_developer'); paths['profile'].unlink()
         paths['jd'].write_bytes(BODY.encode('utf-8'))
-        from material_preparation.generate_resumes import make_tasks as resumes
+        from material_preparation.scripts.generate_resumes import make_tasks as resumes
         task=resumes('resume',self.args,self.occupations,self.settings)[0]
         self.assertIn(BODY,task['messages'][0]['content'])
         self.assertEqual(task['metadata']['approved_jd_sha256'],c.sha256(BODY))
@@ -230,7 +230,7 @@ class GenerationTests(unittest.TestCase):
             generate(['--task','jd','--run-id','jd_source','--review',str(review),'--execute'])
         args=SimpleNamespace(occupation='software_developer',count=2,start_index=1,
                              levels=['medium','low'],jd_run_id='jd_source')
-        from material_preparation.generate_resumes import make_tasks as resumes
+        from material_preparation.scripts.generate_resumes import make_tasks as resumes
         tasks=resumes('resume',args,self.occupations,self.settings)
         self.assertEqual([t['task_id'] for t in tasks],['R01','R02','R03','R04'])
         self.assertEqual([t['metadata']['ability_level'] for t in tasks],['medium','medium','low','low'])
@@ -248,7 +248,7 @@ class GenerationTests(unittest.TestCase):
             call.assert_not_called()
         self.assertFalse(c.job_files('software_developer')['jd'].exists())
         self.assertEqual(review.read_bytes(),review_raw)
-        from material_preparation.resume_inputs import validate_resume_text
+        from material_preparation.scripts.resume_inputs import validate_resume_text
         for task in tasks:
             meta=task['metadata']; plan=meta['employment_plan']
             body=('求职简历｜'+meta['resume_id']+'\n教育背景\n'+plan['education_period']+' '+plan['major']+

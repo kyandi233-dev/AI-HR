@@ -21,14 +21,14 @@
 | **职业登记表** | [material_preparation/config/occupations.json](../material_preparation/config/occupations.json) | 候选职业的内部键、O*NET 编码与来源网址 |
 | **模型运行配置** | [material_preparation/config/settings.json](../material_preparation/config/settings.json) | 默认模型（`deepseek-flash`）、温度（`1.0`）、`thinking=disabled` 与参考日期 |
 | **人工审核配置** | [material_preparation/config/human_review.json](../material_preparation/config/human_review.json) | 四名独立审核成员名单（`gsc`、`lkx`、`lxy`、`wjy`）及工作簿文件名映射 |
-| **生成与校验脚本** | [generation_inputs.py](../material_preparation/generation_inputs.py) · [generate_jd.py](../material_preparation/generate_jd.py) · [generate_resumes.py](../material_preparation/generate_resumes.py) · [resume_inputs.py](../material_preparation/resume_inputs.py) | O*NET 模块投影、JD 提取核验、简历槽位组装与硬性输出校验 |
-| **批次与审核入口** | [run_material_generation.py](../material_preparation/run_material_generation.py) · [approve_materials.py](../material_preparation/approve_materials.py) · [review_material_links.py](../material_preparation/review_material_links.py) · [export_individual_reviews.py](../material_preparation/export_individual_reviews.py) | 请求预览与执行、批准材料提取导入、审核总表链接维护与四人审核表导出 |
+| **生成与校验脚本** | [generation_inputs.py](../material_preparation/scripts/generation_inputs.py) · [generate_jd.py](../material_preparation/scripts/generate_jd.py) · [generate_resumes.py](../material_preparation/scripts/generate_resumes.py) · [resume_inputs.py](../material_preparation/scripts/resume_inputs.py) | O*NET 模块投影、JD 提取核验、简历槽位组装与硬性输出校验 |
+| **批次与审核入口** | [run_material_generation.py](../material_preparation/scripts/run_material_generation.py) · [approve_materials.py](../material_preparation/scripts/approve_materials.py) · [review_material_links.py](../material_preparation/scripts/review_material_links.py) · [export_individual_reviews.py](../material_preparation/scripts/export_individual_reviews.py) | 请求预览与执行、批准材料提取导入、审核总表链接维护与四人审核表导出 |
 
 ---
 
 ## 2. 职业资料来源与输入预处理条件
 
-1. **职业范围确定**：[run_material_generation.py](../material_preparation/run_material_generation.py) 读取 `material_preparation/review/职业与材料审核.xlsx` 的“职业汇总”页，以“是否选用”列填 `1`（或`选用`）确定生成范围。当前选定 4 个职业：
+1. **职业范围确定**：[run_material_generation.py](../material_preparation/scripts/run_material_generation.py) 读取 `material_preparation/review/职业与材料审核.xlsx` 的“职业汇总”页，以“是否选用”列填 `1`（或`选用`）确定生成范围。当前选定 4 个职业：
    - 信息安全分析师（`Information Security Analysts`，`15-1212.00`）
    - 软件开发工程师（`Software Developers`，`15-1252.00`）
    - 数据科学家（`Data Scientists`，`15-2051.00`）
@@ -37,13 +37,13 @@
 3. **九个固定模块**：由 [jd_input_modules.json](../material_preparation/config/jd_input_modules.json) 指定读取 `Overview`、`Tasks`、`Detailed Work Activities`、`Job Zone`、`Software Skills`、`Knowledge`、`Education`、`Essential Skills`、`Transferable Skills`。
 4. **JD 与简历的差异化输入投影**：
    - **JD 生成输入**：完整保留上述九个模块的全部记录与 `source_text`，仅剔除网页链接、控件及完全重复的展示字段，将逐条映射关系记入请求 `metadata.input_projection`。
-   - **简历生成输入**：为消除约 1.5 万 Token 英文分类表对中文简历语体的干扰，[generate_resumes.py](../material_preparation/generate_resumes.py) 仅从同一结构化数据中提取前 10 条核心工作任务（`Tasks`）供业务真实性参考，同时在 `metadata` 中完整保留 `structured_sha256` 与 `jd` 摘要溯源。
+   - **简历生成输入**：为消除约 1.5 万 Token 英文分类表对中文简历语体的干扰，[generate_resumes.py](../material_preparation/scripts/generate_resumes.py) 仅从同一结构化数据中提取前 10 条核心工作任务（`Tasks`）供业务真实性参考，同时在 `metadata` 中完整保留 `structured_sha256` 与 `jd` 摘要溯源。
 
 ---
 
 ## 3. 岗位说明（JD）操作条件
 
-具体提示词见 [prompts/jd.txt](../material_preparation/prompts/jd.txt)，提取与初筛规则见 [generation_inputs.py](../material_preparation/generation_inputs.py)。
+具体提示词见 [prompts/jd.txt](../material_preparation/prompts/jd.txt)，提取与初筛规则见 [generation_inputs.py](../material_preparation/scripts/generation_inputs.py)。
 
 - **结构与篇幅**：岗位公告全文控制在 `240—350字`，固定包含 5 个栏目：
   1. `职位名称`：标准中文岗位名称，不添加初级/高级职级、公司名或细分行业背景。
@@ -61,7 +61,7 @@
 
 ## 4. 简历操作（能力水平操控与常量控制规则）
 
-具体提示词见 [prompts/resume.txt](../material_preparation/prompts/resume.txt)，结构化参数见 [config/resume_levels.json](../material_preparation/config/resume_levels.json)（版本 `resume_levels_unified_pool_v4`），组装与校验见 [generate_resumes.py](../material_preparation/generate_resumes.py) 与 [resume_inputs.py](../material_preparation/resume_inputs.py)。
+具体提示词见 [prompts/resume.txt](../material_preparation/prompts/resume.txt)，结构化参数见 [config/resume_levels.json](../material_preparation/config/resume_levels.json)（版本 `resume_levels_unified_pool_v4`），组装与校验见 [generate_resumes.py](../material_preparation/scripts/generate_resumes.py) 与 [resume_inputs.py](../material_preparation/scripts/resume_inputs.py)。
 
 ### 4.1 总体操控原则
 
@@ -123,7 +123,7 @@
 
 ### 4.6 输出强校验条件
 
-模型返回文本后，先原样保存原始响应，再由 [resume_inputs.py](../material_preparation/resume_inputs.py) 的 `validate_resume_text` 执行硬性检查：
+模型返回文本后，先原样保存原始响应，再由 [resume_inputs.py](../material_preparation/scripts/resume_inputs.py) 的 `validate_resume_text` 执行硬性检查：
 1. 必须包含 `教育背景`、`工作经历`、`项目经历`、`专业技能` 四个栏目，且前 100 字符内包含正确的 `{resume_id}`；
 2. 不得出现 `中等水平`、`低水平`、`普通合格`、`能力较低` 等水平控制词；
 3. 不得出现 `某某`、`××`、`某公司`、`某大学`、`某学院`、`某信息`、`某网络`、`某科技`、`XX公司`、`XX大学` 等模糊占位词；
@@ -139,16 +139,16 @@
 
 ```powershell
 # 1. 预览 JD 请求（不调用模型）
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task jd --run-id <YYYYMMDD_累计编号>
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/run_material_generation.py --task jd --run-id <YYYYMMDD_累计编号>
 
 # 2. 执行 JD 生成（若已有旧版草稿，须先用 maintenance/remove_jd_drafts.py 归档清理）
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task jd --run-id <YYYYMMDD_累计编号> --execute --stream --api-timeout 600
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/run_material_generation.py --task jd --run-id <YYYYMMDD_累计编号> --execute --stream --api-timeout 600
 
 # 3. 预览 16 份分级简历请求（可绑定指定 JD 批次，或省略 --jd-run-id 直接使用已批准导入的 JD）
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task resume --levels medium low --count 2 --jd-run-id <对应JD批次号> --run-id <同一配套批次号>
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/run_material_generation.py --task resume --levels medium low --count 2 --jd-run-id <对应JD批次号> --run-id <同一配套批次号>
 
 # 4. 执行 16 份简历生成（4 并发独立无状态调用；若已有旧草稿，须先用 maintenance/archive_resume_drafts.py 归档）
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/run_material_generation.py --task resume --levels medium low --count 2 --jd-run-id <对应JD批次号> --run-id <同一配套批次号> --execute --stream --api-timeout 180 --concurrency 4
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/run_material_generation.py --task resume --levels medium low --count 2 --jd-run-id <对应JD批次号> --run-id <同一配套批次号> --execute --stream --api-timeout 180 --concurrency 4
 ```
 
 - **不可变与断点续跑**：同一 `run_id` 重复执行自动跳过已成功项；失败项须显式加 `--retry-failed` 重试；更改提示词、配置或参数必须更换新的 `--run-id`。
@@ -158,10 +158,10 @@
 
 ```powershell
 # 更新总表（职业与材料审核.xlsx）的材料文件链接
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/review_material_links.py --run-id <简历批次号> --jd-run-id <JD批次号> --execute
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/review_material_links.py --run-id <简历批次号> --jd-run-id <JD批次号> --execute
 
 # 刷新四名成员（gsc、lkx、lxy、wjy）的个人审核表（按材料编号与原稿版本保留已有意见）
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/export_individual_reviews.py --execute
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/export_individual_reviews.py --execute
 ```
 
 - **个人审核表**：位于 `material_preparation/review/occupation/`（`JD+resume_gsc.xlsx`、`lJD+resume_kx.xlsx`、`JD+resume_lxy.xlsx`、`JD+resume_wjy.xlsx`），盲去预设水平标签，仅审读自然性、职业合理性与内部一致性（低档简历经验浅属于设计目标，不计作质量错误）。
@@ -171,8 +171,8 @@
 
 ```powershell
 # 预览并导入总表中已标记纳入（=1）的 JD 或简历至 approved/
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/approve_materials.py --run-id <对应生成批次号> --task jd
-.\.venv\Scripts\python.exe -X utf8 -B material_preparation/approve_materials.py --run-id <对应生成批次号> --task jd --execute
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/approve_materials.py --run-id <对应生成批次号> --task jd
+.\.venv\Scripts\python.exe -X utf8 -B material_preparation/scripts/approve_materials.py --run-id <对应生成批次号> --task jd --execute
 # 简历导入将 --task jd 换成 --task resume
 
 # 运行全套离线回归与校验测试（不消耗 API）

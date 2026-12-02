@@ -16,7 +16,7 @@ from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 from shared import common as c, api, storage, batch, exports, migration, cli, tasks
-from material_preparation import fetch_occupations as onet
+from material_preparation.scripts import fetch_occupations as onet
 
 
 class PipelineTests(unittest.TestCase):
@@ -386,9 +386,9 @@ class PipelineTests(unittest.TestCase):
                  'experiments/exp_2_material_evaluation/evaluate_relevance.py',
                  'experiments/exp_2_material_evaluation/snapshot_materials.py',
                  'experiments/exp_3_hiring/run.py','experiments/exp_3_hiring/snapshot_materials.py',
-                 'material_preparation/fetch_occupations.py','material_preparation/generate_jd.py',
-                 'material_preparation/generate_resumes.py','material_preparation/generate_morality.py',
-                 'material_preparation/review_resumes.py','material_preparation/review_morality.py']
+                 'material_preparation/scripts/fetch_occupations.py','material_preparation/scripts/generate_jd.py',
+                 'material_preparation/scripts/generate_resumes.py','material_preparation/scripts/generate_morality.py',
+                 'material_preparation/scripts/review_resumes.py','material_preparation/scripts/review_morality.py']
         for entry in entries:
             result=subprocess.run([sys.executable,'-B',str(ROOT/entry),'--help'],cwd=self.root,capture_output=True)
             self.assertEqual(result.returncode,0,(entry,result.stderr))

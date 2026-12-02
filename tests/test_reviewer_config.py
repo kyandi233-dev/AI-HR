@@ -6,9 +6,9 @@ from pathlib import Path
 from unittest.mock import patch
 from openpyxl import Workbook
 from shared import common as c
-from material_preparation.reviewer_config import load_team, reviewer_file
-from material_preparation.export_morality_review import make_payload, REVIEW_HEADERS
-from material_preparation.export_individual_reviews import OCCUPATION_HEADERS, preserve_reviews
+from material_preparation.scripts.reviewer_config import load_team, reviewer_file
+from material_preparation.scripts.export_morality_review import make_payload, REVIEW_HEADERS
+from material_preparation.scripts.export_individual_reviews import OCCUPATION_HEADERS, preserve_reviews
 
 
 class ReviewerConfigTests(unittest.TestCase):
@@ -67,7 +67,7 @@ class ReviewerConfigTests(unittest.TestCase):
             team_path.write_text(c.canonical(team), encoding='utf-8')
             current = [{'材料编号': 'CARE_00101', '材料版本': 'same-version', '生成状态': '已生成',
                         '道德主题': '关怀/伤害'}]
-            with patch('material_preparation.export_morality_review.material_rows', return_value=current):
+            with patch('material_preparation.scripts.export_morality_review.material_rows', return_value=current):
                 payload, _ = make_payload({'review_config': 'team.json'}, {}, {}, [], {}, root, 'test')
             self.assertEqual(len(payload['specs']), 5)
             master = payload['specs'][0]
