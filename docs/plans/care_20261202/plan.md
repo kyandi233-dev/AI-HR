@@ -56,4 +56,4 @@
 
 care_pilot002_20261202对剩余31条材料采集两项各615条有效结果，并发3，标签格式异常2条均已补跑成功；其余参数与pilot001一致。合并原120条结果后，两项各675条，共1350条有效评分。
 
-[全部材料合并表和结果说明](../../../experiments/exp_2_material_evaluation/results/summary/report.md)。原pilot工作簿及用户修改保留。
+[全部材料合并表和结果说明](../../../experiments/exp_2_material_evaluation/results/summary/report.docx)。原pilot工作簿及用户修改保留。

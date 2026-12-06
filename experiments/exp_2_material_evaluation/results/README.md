@@ -1,6 +1,8 @@
 # Exp2 results
 
-按批次查看原始记录，只从summary进入跨批次合并结果。
+先看[研究报告](summary/report.docx)，逐句对照看[汇总工作簿](summary/care.xlsx)。
+
+工作簿的Review页展示短版34条的负性／中性正文、评分与分歧，本轮全部保留。Scores页把同一正文的两项独立评价并列，675行评分完整。原有Materials、Morality、Relevance页保留。
 
 ```text
 results/
@@ -12,17 +14,13 @@ results/
     morality/                      剩余31条的道德属性记录
     relevance/software_developer/  剩余31条的岗位相关性记录
   summary/
-    care.xlsx                      全部34条、1350条有效评分的合并表
-    report.md                      结果说明及复核关注点
-    results.csv                    两项任务的1350条有效评分
-    summary.json                   正文、5次评分与统计
-    morality.csv                   道德属性全部尝试，含失败记录
-    relevance.csv                  岗位相关性全部尝试
-    layout_migration.json          目录移动映射及备份位置
+    report.docx                    研究目的、方法、结果、讨论及图表
+    care.xlsx                      材料、评分、短版选择及分歧
+    data/                          原始导出、统计数据和来源记录
 ```
 
-每项评价的records存原始输入／输出JSON，readable存便于打开的完整调用TXT。合并表直接链接到所属批次，避免复制多份。
+需要细查时再进入[data说明](summary/data/README.md)或所属批次的完整调用TXT。两项任务的原始CSV使用不同评分列，另一任务的指标为空，不能把这种空白解释为漏采。
 
-本次只移动文件、修复链接与CSV路径；原始输入、响应、评分、失败尝试及单元格内容和格式均保留。迁移备份及逐文件映射见summary/layout_migration.json。未新增模型调用。
+1350条有效评价已经采集完成。本次补齐报告、完整评分对照和材料选择标记，没有新增模型调用。
 
-后续批次由shared/storage.py直接写入“批次→评价任务→职业（适用时）”，导出器将跨批次CSV写入summary。不会重新生成顶层morality、relevance目录。
+后续批次由shared/storage.py直接写入“批次→评价任务→职业（适用时）”，导出器将跨批次CSV写入summary/data，不在阅读入口放多份数据文件。

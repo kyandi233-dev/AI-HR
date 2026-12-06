@@ -1,0 +1,35 @@
+{
+  "checked_date": "2026-12-06",
+  "model_calls_during_preparation": 0,
+  "short_pairs_retained": 34,
+  "unique_short_texts": 68,
+  "planned_calls": {
+    "baseline": 20,
+    "abc": 140
+  },
+  "abc_condition_calls": {
+    "A": 20,
+    "B": 60,
+    "C": 60
+  },
+  "all_tests_passed": 124,
+  "checks": [
+    "原有Excel工作表及链接字节保留",
+    "675行完整评分逐格对照",
+    "34条短版全部纳入并标记分歧",
+    "冻结材料与approved正文一致",
+    "输入中JD、简历、评分锚点各出现一次",
+    "B/C仅背景正文不同",
+    "预评估与ABC基线分开",
+    "未完成评分保持空白，差值不提前计算",
+    "真实输入链接存在",
+    "未产生实验3调用或批次结果"
+  ],
+  "pending": "等待用户审阅输入输出；先运行20次A预评估，再查看结果决定ABC",
+  "offline_export": {
+    "ratings": 160,
+    "comparisons": 72,
+    "valid_txt_links": 160,
+    "example_data_location": "temporary_directory_only"
+  }
+}

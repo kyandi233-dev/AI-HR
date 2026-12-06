@@ -362,7 +362,7 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual(call.call_count,3)
             self.assertEqual(cli.main(cmd),0)
             self.assertEqual(call.call_count,3)
-        path=self.root/'experiments/exp_3_hiring/results/abc/software_developer/hiring01'
+        path=self.root/'experiments/exp_3_hiring/results/hiring01/data/software_developer'
         self.assertEqual(c.load_json(path/'batch.json')['materials_snapshot']['version'],'v1')
         self.assertTrue(all(row['materials_version']=='v1' for row in self.csv(path/'results.csv')))
         (target/'morality/extra.json').write_text('{}',encoding='utf-8')

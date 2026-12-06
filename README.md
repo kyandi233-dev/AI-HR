@@ -14,7 +14,7 @@
 | [实验1：原则判断](experiments/exp_1_principles/README.md) | 抽象招聘原则及顺序条件 |
 | [实验2：材料评价](experiments/exp_2_material_evaluation/README.md) | 行为材料的道德属性和岗位关联性 |
 | [实验3：招聘评价](experiments/exp_3_hiring/README.md) | A/B/C 招聘评价与单独 A 条件 |
-| [CARE全量exp2汇总](experiments/exp_2_material_evaluation/results/summary/report.md) | 34条CARE、135段不同正文、两项评价各675条有效结果；exp3暂停 |
+| [CARE全量exp2汇总](experiments/exp_2_material_evaluation/results/summary/report.docx) | 34条CARE、135段不同正文、两项评价各675条有效结果；exp3暂停 |
 | [公共程序](shared/README.md) | 任务调度、API、校验、存档与导出模块 |
 | [更新记录](docs/更新记录.md) | 已实施的变更与实验进度 |
 
@@ -101,14 +101,16 @@
 
 ## 当前进度
 
+截至2026-12-06：CARE exp2共1350条有效评价已完成；[研究报告](experiments/exp_2_material_evaluation/results/summary/report.docx)与[评分汇总](experiments/exp_2_material_evaluation/results/summary/care.xlsx)为阅读入口。暂选短版，34条全部保留，分歧在Review页标记。exp3已准备[小试方案与输入输出预览](experiments/exp_3_hiring/plans/care_pilot001_20261206/plan.md)，拟20次A预评估及140次A/B/C，尚未采集。
+
 截至2026-12-02：CARE修订稿34条保留于[二轮审核表](material_preparation/review/morality/round2/moral_lxy.xlsx)，含长短两套配对对照；当前v3提示词已用于deepseek-flash thinking生成公平／欺骗50对（`20261202_012`），只导出[round3总表](material_preparation/review/morality/round3/moral_master.xlsx)，不拆成员。旧011批次五维度250项输入保留，其余四维度尚待生成。以下11月25日进度保留为历史记录。
 
 截至 2026-11-25，根据仓库现有结果与材料记录：
 
 - **实验1**：已有 `20261116` 历史预实验及 `20261117` 批次；后者 100 次调用全部成功，属于 `pilot` 数据。
 - **材料准备**：已完成 70 个候选职业的 O*NET 初始页抓取与结构化解析；选定 4 个试点职业生成新版 JD（4 份）与中/低两档匿名简历（16 份，归入总批次 `occupation_generation/20261125_012`），已刷新总表与四人独立审核表待人工审定；道德材料已冻结 268 项独立生成输入（总批次 `morality_generation/20261124_004`，含 `care` 维度 70 项）与四人审核表，待按维度执行生成；`material_preparation/results/` 已统一整理为三类累计批次结构（2611 份历史档案原始字节核验一致）。
-- **实验2**：故事属性和岗位关联性评价脚本已实现，等待人工审核通过的固定材料快照。
-- **实验3**：`baseline` 与 `abc` 任务已实现，等待批准导入并建立固定材料快照后运行。
+- **实验2（截至11月25日的历史状态）**：当时脚本已实现、等待固定材料；CARE后续已完成，见上方12月6日进度。
+- **实验3（截至11月25日的历史状态）**：当时等待批准导入；当前短版材料与小试方案已准备，仍未采集。
 - **运行状态**：全套离线测试与新旧结果目录核验均已通过。
 
 项目使用与复现步骤统一参见[运行指南](docs/运行指南.md)。

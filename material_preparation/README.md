@@ -42,3 +42,5 @@
 - 旧道德评分表导出器、旧CARE同步器识别当前复制布局后停止重导出，避免覆盖结论、问题及标红。
 
 运行规则见[运行指南](../docs/运行指南.md)，程序见[scripts/README.md](scripts/README.md)，移动映射见[material_layout.md](../docs/material_layout.md)。
+
+2026-12-06：CARE两项exp2已完成全部34条、1350条有效评价。下一步暂用shot，34条全部保留；分歧见[合并表Review页](../experiments/exp_2_material_evaluation/results/summary/care.xlsx)。exp3仅准备小试输入输出预览，尚未调用。

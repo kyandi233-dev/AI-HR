@@ -31,6 +31,8 @@ def path_for(task, run_id):
         folder=folder/run_id/RESULT_NAMES[kind]
         if meta.get('occupation'):folder=folder/meta['occupation']
         return folder
+    if kind in ('baseline','abc'):
+        return folder/run_id/'data'/meta['occupation']
     if kind!='principles': folder=folder/RESULT_NAMES[kind]
     if meta.get('occupation'): folder=folder/meta.get('material_directory',meta['occupation'])
     return folder/run_id

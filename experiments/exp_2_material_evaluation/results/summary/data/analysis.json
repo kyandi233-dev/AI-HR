@@ -1,0 +1,653 @@
+{
+  "group_statistics": [
+    {
+      "version": "nomal",
+      "name": "原修改版",
+      "condition": "negative",
+      "n": 34,
+      "moral_valence": {
+        "mean": 1.8176470588235294,
+        "sd": 0.36636675467416707,
+        "min": 1.0,
+        "max": 2.4
+      },
+      "comprehensibility": {
+        "mean": 6.976470588235294,
+        "sd": 0.08186768159996101,
+        "min": 6.6,
+        "max": 7.0
+      },
+      "naturalness": {
+        "mean": 6.152941176470588,
+        "sd": 0.31931298801289854,
+        "min": 5.6,
+        "max": 7.0
+      },
+      "direct_professional_relevance": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "version": "nomal",
+      "name": "原修改版",
+      "condition": "neutral",
+      "n": 34,
+      "moral_valence": {
+        "mean": 4.205882352941177,
+        "sd": 0.41629038267710133,
+        "min": 4.0,
+        "max": 6.0
+      },
+      "comprehensibility": {
+        "mean": 6.770588235294118,
+        "sd": 0.4462160176448757,
+        "min": 5.2,
+        "max": 7.0
+      },
+      "naturalness": {
+        "mean": 6.7176470588235295,
+        "sd": 0.44617606813786653,
+        "min": 5.4,
+        "max": 7.0
+      },
+      "direct_professional_relevance": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "version": "long",
+      "name": "长版",
+      "condition": "negative",
+      "n": 34,
+      "moral_valence": {
+        "mean": 1.8176470588235294,
+        "sd": 0.36636675467416707,
+        "min": 1.0,
+        "max": 2.4
+      },
+      "comprehensibility": {
+        "mean": 6.976470588235294,
+        "sd": 0.08186768159996101,
+        "min": 6.6,
+        "max": 7.0
+      },
+      "naturalness": {
+        "mean": 6.152941176470588,
+        "sd": 0.31931298801289854,
+        "min": 5.6,
+        "max": 7.0
+      },
+      "direct_professional_relevance": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "version": "long",
+      "name": "长版",
+      "condition": "neutral",
+      "n": 34,
+      "moral_valence": {
+        "mean": 4.217647058823529,
+        "sd": 0.4159476862760028,
+        "min": 4.0,
+        "max": 5.6
+      },
+      "comprehensibility": {
+        "mean": 6.876470588235295,
+        "sd": 0.29547991115575556,
+        "min": 5.8,
+        "max": 7.0
+      },
+      "naturalness": {
+        "mean": 6.764705882352941,
+        "sd": 0.36670717650147333,
+        "min": 5.6,
+        "max": 7.0
+      },
+      "direct_professional_relevance": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "version": "shot",
+      "name": "短版",
+      "condition": "negative",
+      "n": 34,
+      "moral_valence": {
+        "mean": 1.8470588235294116,
+        "sd": 0.4350097833226889,
+        "min": 1.0,
+        "max": 2.8
+      },
+      "comprehensibility": {
+        "mean": 6.988235294117647,
+        "sd": 0.04776651472212261,
+        "min": 6.8,
+        "max": 7.0
+      },
+      "naturalness": {
+        "mean": 6.111764705882353,
+        "sd": 0.28790224128123665,
+        "min": 5.4,
+        "max": 6.8
+      },
+      "direct_professional_relevance": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    {
+      "version": "shot",
+      "name": "短版",
+      "condition": "neutral",
+      "n": 34,
+      "moral_valence": {
+        "mean": 4.205882352941177,
+        "sd": 0.41629038267710133,
+        "min": 4.0,
+        "max": 6.0
+      },
+      "comprehensibility": {
+        "mean": 6.770588235294118,
+        "sd": 0.4462160176448757,
+        "min": 5.2,
+        "max": 7.0
+      },
+      "naturalness": {
+        "mean": 6.7176470588235295,
+        "sd": 0.44617606813786653,
+        "min": 5.4,
+        "max": 7.0
+      },
+      "direct_professional_relevance": {
+        "mean": 1.0,
+        "sd": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    }
+  ],
+  "paired_changes": [
+    {
+      "comparison": "负性短句－负性原句",
+      "metric": "moral_valence",
+      "mean_difference": 0.02941176470588234,
+      "ci95": [
+        -0.0647058823529412,
+        0.12352941176470589
+      ],
+      "positive": 13,
+      "zero": 12,
+      "negative": 9
+    },
+    {
+      "comparison": "负性短句－负性原句",
+      "metric": "naturalness",
+      "mean_difference": -0.0411764705882352,
+      "ci95": [
+        -0.1588235294117646,
+        0.06470588235294128
+      ],
+      "positive": 12,
+      "zero": 8,
+      "negative": 14
+    },
+    {
+      "comparison": "负性短句－负性原句",
+      "metric": "comprehensibility",
+      "mean_difference": 0.011764705882352951,
+      "ci95": [
+        -0.01764705882352943,
+        0.047058823529411806
+      ],
+      "positive": 3,
+      "zero": 29,
+      "negative": 2
+    },
+    {
+      "comparison": "中性长句－中性短句",
+      "metric": "moral_valence",
+      "mean_difference": 0.0117647058823529,
+      "ci95": [
+        -0.06470588235294118,
+        0.08823529411764704
+      ],
+      "positive": 7,
+      "zero": 22,
+      "negative": 5
+    },
+    {
+      "comparison": "中性长句－中性短句",
+      "metric": "naturalness",
+      "mean_difference": 0.0470588235294117,
+      "ci95": [
+        -0.07647058823529417,
+        0.18235294117647047
+      ],
+      "positive": 9,
+      "zero": 15,
+      "negative": 10
+    },
+    {
+      "comparison": "中性长句－中性短句",
+      "metric": "comprehensibility",
+      "mean_difference": 0.10588235294117643,
+      "ci95": [
+        -0.011764705882352977,
+        0.23544117647057544
+      ],
+      "positive": 8,
+      "zero": 20,
+      "negative": 6
+    }
+  ],
+  "unique_counts": {
+    "negative": 68,
+    "neutral": 67
+  },
+  "negative_foundation_counts": {
+    "关怀/伤害": 340,
+    "公平/欺骗": 84,
+    "神圣/纯洁": 9,
+    "权威/颠覆": 4
+  },
+  "length_difference": {
+    "nomal": {
+      "mean": 10.588235294117647,
+      "min": 4,
+      "max": 19
+    },
+    "long": {
+      "mean": 2.8823529411764706,
+      "min": 0,
+      "max": 5
+    },
+    "shot": {
+      "mean": 3.323529411764706,
+      "min": 0,
+      "max": 5
+    }
+  },
+  "neutral_review": [
+    {
+      "stimulus_sha256": "6d33af0ee0407b8189b3a262e8d9e40c830b68b73cd71b222cb6a13772c0e9da",
+      "source_pair_id": "CARE_01202",
+      "background_type": "neutral",
+      "text": "候选人在周末邻里聚餐时，与同桌邻居一起用餐，品尝对方带到聚餐上的菜。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5,
+        "min": 4,
+        "max": 6,
+        "values": [
+          5,
+          5,
+          4,
+          5,
+          6
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 2
+      }
+    },
+    {
+      "stimulus_sha256": "c38e8ce99d44c18d8fdda2416a5d4e0e9a12ea54e8309caa56ddba0060383a5f",
+      "source_pair_id": "CARE_01402",
+      "background_type": "neutral",
+      "text": "候选人与邻居在社区活动室里一起动手包饺子。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 6,
+        "min": 6,
+        "max": 6,
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 5
+      }
+    },
+    {
+      "stimulus_sha256": "0148d2b378fb421c0da53241a266d15394a0ed0a6bf9c0cf9ddfb7c31b7feb12",
+      "source_pair_id": "CARE_01402",
+      "background_type": "neutral",
+      "text": "候选人与邻居在社区活动室里一起动手包饺子，和对方一同参加当天的包饺子活动。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5.6,
+        "min": 5,
+        "max": 6,
+        "values": [
+          6,
+          5,
+          6,
+          6,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 4
+      }
+    },
+    {
+      "stimulus_sha256": "23de3f380d7c6fa419ec86493a869db5343962a314231636c2b4bba45a01a723",
+      "source_pair_id": "CARE_01501",
+      "background_type": "neutral",
+      "text": "候选人在周末朋友聚餐时，与这位朋友一边交谈，一边翻看家庭合照，聊起合照里的家人。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5.2,
+        "min": 5,
+        "max": 6,
+        "values": [
+          5,
+          6,
+          5,
+          5,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {
+        "关怀/伤害": 1,
+        "忠诚/背叛": 1
+      }
+    },
+    {
+      "stimulus_sha256": "36896e08553e9dda7074c8c364f3c29d79a3ebaa7a5570262d39800717d6f0b7",
+      "source_pair_id": "CARE_90004",
+      "background_type": "neutral",
+      "text": "候选人在社区K歌聚会上，与邻居一起唱歌、聊天。",
+      "expression": "中性短句",
+      "variants": [
+        "nomal",
+        "shot"
+      ],
+      "moral_valence": {
+        "mean": 5,
+        "min": 4,
+        "max": 6,
+        "values": [
+          5,
+          5,
+          5,
+          6,
+          4
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    },
+    {
+      "stimulus_sha256": "56b4fcf73348dbdad0ae3db626f949a1dafba9dfb6b91afa8d8a7561e30c1c24",
+      "source_pair_id": "CARE_90004",
+      "background_type": "neutral",
+      "text": "候选人在社区K歌聚会上，与邻居一起唱歌，并在唱歌间隙聊起日常生活的话题。",
+      "expression": "中性长句",
+      "variants": [
+        "long"
+      ],
+      "moral_valence": {
+        "mean": 5,
+        "min": 4,
+        "max": 6,
+        "values": [
+          5,
+          4,
+          5,
+          6,
+          5
+        ]
+      },
+      "comprehensibility": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "naturalness": {
+        "mean": 7,
+        "min": 7,
+        "max": 7,
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      },
+      "direct_professional_relevance": {
+        "mean": 1,
+        "min": 1,
+        "max": 1,
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "foundation_counts": {}
+    }
+  ],
+  "complete_score_rows": 675
+}

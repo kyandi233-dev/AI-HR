@@ -4,7 +4,9 @@
 
 结果目录统一按批次组织，入口说明见[results/README.md](results/README.md)。合并表固定为results/summary/care.xlsx。
 
-当前合并结果：[CARE全量汇总](results/summary/report.md)。pilot001与pilot002合并，共34条原始材料、135段正文、1350条有效评分；其中pilot001已有120条原样复用。exp3暂停。
+2026-12-06暂选短版shot，全部34条保留；当前与其他版本分歧在汇总表Review页分别标记。下一步见[招聘小试输入输出预览](../exp_3_hiring/plans/care_pilot001_20261206/plan.md)，尚未调用模型。
+
+当前合并结果：[CARE全量汇总](results/summary/report.docx)。pilot001与pilot002合并，共34条原始材料、135段正文、1350条有效评分；其中pilot001已有120条原样复用。exp3暂停。
 
 当前结果入口：[care_pilot001_20261202](../../docs/plans/care_20261202/plan.md)。exp2前三条CARE，每种不同正文重复5次，道德属性与岗位相关性各60次，共120次；跨版本相同输入复用。exp3继续暂停。
 

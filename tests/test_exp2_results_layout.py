@@ -9,12 +9,12 @@ from experiments.exp_2_material_evaluation.organize_results import destination,r
 
 
 class Exp2ResultsLayoutTests(unittest.TestCase):
-    def test_runtime_is_batch_first_and_other_experiments_unchanged(self):
+    def test_runtime_is_batch_first(self):
         with patch.object(c,'ROOT',Path('D:/test_workspace')):
             base=c.ROOT/'experiments/exp_2_material_evaluation/results'
             self.assertEqual(path_for({'task':'moral-check','metadata':{}},'care_pilot003'),base/'care_pilot003/morality')
             self.assertEqual(path_for({'task':'moral-relevance','metadata':{'occupation':'software_developer'}},'care_pilot003'),base/'care_pilot003/relevance/software_developer')
-            self.assertEqual(path_for({'task':'abc','metadata':{'occupation':'software_developer'}},'run'),c.ROOT/'experiments/exp_3_hiring/results/abc/software_developer/run')
+            self.assertEqual(path_for({'task':'abc','metadata':{'occupation':'software_developer'}},'run'),c.ROOT/'experiments/exp_3_hiring/results/run/data/software_developer')
 
     def test_old_paths_move_into_batches_and_one_summary(self):
         self.assertEqual(destination('morality/care_pilot001_20261202/records/a.input.json'),Path('care_pilot001_20261202/morality/records/a.input.json'))
