@@ -12,6 +12,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import tempfile
+import statistics
 from types import SimpleNamespace
 from zipfile import ZipFile,ZIP_DEFLATED
 from xml.etree import ElementTree as E
@@ -103,7 +104,7 @@ def add_links(workbook,specs):
     if names is None:
         names=E.Element('{'+S+'}definedNames');book.insert(list(book).index(calc),names)
     for i,spec in enumerate(specs):
-        if spec['name']!='Plan':E.SubElement(names,'{'+S+'}definedName',{'name':'_xlnm.Print_Area','localSheetId':str(i)}).text="'"+spec['name']+"'!$A$1"
+        if spec['name']!='Plan' and spec.get('printRole')!='output':E.SubElement(names,'{'+S+'}definedName',{'name':'_xlnm.Print_Area','localSheetId':str(i)}).text="'"+spec['name']+"'!$A$1"
     parts['xl/workbook.xml']=encoded(book)
     styles=xml(parts['xl/styles.xml']);styles.find('{'+S+'}fonts')[0].find('{'+S+'}name').set('val','Microsoft YaHei')
     for collection in ('cellXfs','cellStyleXfs'):
@@ -123,7 +124,7 @@ def add_links(workbook,specs):
         setup=sheet.find('{'+S+'}pageSetup')
         if setup is None:setup=E.SubElement(sheet,'{'+S+'}pageSetup')
         setup.set('orientation','landscape')
-        if spec['name']=='Plan':
+        if spec['name']=='Plan' or spec.get('printRole')=='output':
             pr=sheet.find('{'+S+'}sheetPr')
             if pr is None:pr=E.Element('{'+S+'}sheetPr');sheet.insert(0,pr)
             E.SubElement(pr,'{'+S+'}pageSetUpPr',{'fitToPage':'1'});setup.attrib.update(fitToWidth='1',fitToHeight='0')
@@ -207,15 +208,63 @@ def export(plan_dir,node,node_modules,work,preview=True):
     return output
 
 
+def export_batch(plan_path,node,node_modules,work):
+    """Export one ABC batch using its actual selection and repeat count."""
+    plan=c.load_json(plan_path);work=Path(work);work.mkdir(parents=True,exist_ok=True)
+    rows,comparisons,tasks=build_rows({'abc':plan},{})
+    output=c.ROOT/'experiments/exp_3_hiring/results'/plan['run_id']/'care.xlsx'
+    summary=[]
+    for rid in sorted({r[1] for r in rows}):
+        for pid in plan['source_pair_ids']:
+            for j,(key,label) in enumerate(METRICS,7):
+                vals={cond:[r[j] for r in rows if r[1]==rid and r[3]==cond and (cond=='A' or r[4]==pid) and r[6]=='ok'] for cond in 'ABC'}
+                means={cond:statistics.mean(v) if v else None for cond,v in vals.items()}
+                complete=all(len(v)==plan['repeat'] for v in vals.values())
+                a,b,z=[means[cond] for cond in 'ABC']
+                summary.append([rid,pid,label,*[x for cond in 'ABC' for x in [means[cond],statistics.stdev(vals[cond]) if len(vals[cond])>1 else None]],
+                                z-b if complete else None,b-a if complete else None,z-a if complete else None,
+                                '/'.join(str(len(vals[cond])) for cond in 'ABC')])
+    links=[];inputs=[];input_links=[]
+    for i,row in enumerate(rows,6):
+        if not row[-1]:continue
+        out=c.ROOT/row[-1];inp=out.with_name(out.name.replace('.output.json','.input.json'))
+        request=c.load_json(inp);response=c.load_json(out)
+        text=request['request']['task']['messages'][0]['content']
+        readable=out.parent.parent/'readable'/out.with_suffix('.txt').name;readable.parent.mkdir(exist_ok=True)
+        readable.write_text('【完整输入】\n'+text+'\n\n【原始回答】\n'+(response.get('answer') or '')+'\n',encoding='utf-8')
+        row[-1]='打开完整调用';links.append({'cell':'P'+str(i),'target':str(readable)})
+        if row[5]==1:
+            inputs.append([row[3],row[1],row[4],plan['repeat'],'打开完整输入与回答'])
+            input_links.append({'cell':'F'+str(len(inputs)+5),'target':str(readable)})
+    specs=[{'name':'Summary','title':'ABC试跑：条件均值、标准差与差值','printRole':'output','note':'各条件5次；软件开发R01；CARE_00102短版。' if plan['repeat']==5 and len(rows)==15 else '各条件'+str(plan['repeat'])+'次；详见Inputs。',
+            'headers':['简历','原始条目','指标','A均值','A标准差','B均值','B标准差','C均值','C标准差','C−B','B−A','C−A','A/B/C有效数'],
+            'widths':[10,18,26,12,12,12,12,12,12,12,12,12,18],'numeric':list(range(3,12)),'rows':summary},
+           {'name':'Ratings','title':'逐次招聘评分与评价理由','headers':['阶段','简历','能力档','条件','原始条目','重复序号','状态',*[label for _,label in METRICS],'评价理由','完整调用'],
+            'widths':[10,10,10,8,18,10,10,12,12,12,12,12,20,72,20],'rows':rows,'links':links,'preview':'A1:P8'},
+           {'name':'Inputs','title':'试跑输入与重复次数','headers':['条件','简历','原始条目','重复次数','完整调用'],'widths':[12,12,22,14,50],'rows':inputs,'links':input_links}]
+    output.parent.mkdir(parents=True,exist_ok=True)
+    if not (work/'node_modules').exists():subprocess.run(['cmd','/c','mklink','/J',str(work/'node_modules'),str(Path(node_modules).resolve())],check=True,capture_output=True)
+    spec=work/'batch.json';spec.write_text(json.dumps({'sheets':specs,'output':str(output),'renderDir':str(work/'render')},ensure_ascii=False),encoding='utf-8')
+    shutil.copyfile(Path(__file__).with_suffix('.mjs'),work/'review.mjs');subprocess.run([str(node),str(work/'review.mjs'),str(spec)],check=True)
+    inspection=output.with_name(output.name+'.inspect.ndjson')
+    if inspection.exists():shutil.move(str(inspection),str(work/'review.inspect.ndjson'))
+    add_links(output,specs)
+    (output.parent/'data/summary.json').write_text(json.dumps({'run_id':plan['run_id'],'repeat':plan['repeat'],'summary':summary},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(output)
+    return output
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--plan-dir',type=Path,required=True)
+    select=parser.add_mutually_exclusive_group(required=True)
+    select.add_argument('--plan-dir',type=Path);select.add_argument('--batch',type=Path)
     runtime=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node'
     parser.add_argument('--node',type=Path,default=runtime/'bin/node.exe');parser.add_argument('--node-modules',type=Path,default=runtime/'node_modules')
     parser.add_argument('--work-dir',type=Path);parser.add_argument('--preview',action='store_true')
     args=parser.parse_args()
     work=args.work_dir or Path(tempfile.mkdtemp(prefix='hiring_review_'))
-    export(args.plan_dir,args.node,args.node_modules,work,args.preview)
+    if args.batch:export_batch(args.batch,args.node,args.node_modules,work)
+    else:export(args.plan_dir,args.node,args.node_modules,work,args.preview)
 
 
 if __name__=='__main__':main()

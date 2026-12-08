@@ -3,8 +3,10 @@ import contextlib
 import io
 from pathlib import Path
 import unittest
+import tempfile
 from unittest.mock import patch
 from shared import common as c,cli,storage
+from shared import exports,material_results
 from experiments.exp_3_hiring import review
 
 PLAN=c.ROOT/'experiments/exp_3_hiring/plans/care_pilot001_20261206'
@@ -12,6 +14,21 @@ PLAN=c.ROOT/'experiments/exp_3_hiring/plans/care_pilot001_20261206'
 
 class HiringReviewTests(unittest.TestCase):
     def plans(self):return {kind:c.load_json(PLAN/(kind+'.json')) for kind in ('baseline','abc')}
+
+    def test_single_resume_pilot_has_five_calls_per_condition(self):
+        plan={**self.plans()['abc'],'resume_ids':['R01'],'source_pair_ids':['CARE_00102']}
+        tasks,_=review.build_tasks(plan)
+        self.assertEqual(len(tasks),15)
+        self.assertEqual({t['metadata']['resume_id'] for t in tasks},{'R01'})
+        for condition in 'ABC':self.assertEqual(sum(t['metadata']['condition']==condition for t in tasks),5)
+        with self.assertRaises(ValueError):review.build_tasks({**plan,'resume_ids':['R99']})
+
+    def test_hiring_export_does_not_refresh_material_generation(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);info=root/'occupation_generation/001'/material_results.INFO
+            info.parent.mkdir(parents=True);info.write_text('{}',encoding='utf-8')
+            with patch.object(material_results,'root',return_value=root),patch.object(material_results,'refresh') as refresh,patch.object(exports,'result_roots',return_value=[]):
+                exports.export_results('abc');refresh.assert_not_called()
 
     def test_short_snapshot_complete_and_conditions_blinded(self):
         plans=self.plans();tasks,settings=review.build_tasks(plans['abc'])

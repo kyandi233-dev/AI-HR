@@ -14,6 +14,11 @@ def make_tasks(kind, args, occupations, config):
         root=config.get('_materials_root')
         info=read_job(args.occupation,require_profile=False,require_jd=True,materials_root=root)
         resumes=list_resumes(args.occupation,'approved',materials_root=root)
+        selected=getattr(args,'resume_ids',None)
+        if selected is not None:
+            missing=set(selected)-{rid for rid,_ in resumes}
+            if missing:raise ValueError('缺少指定简历：'+','.join(sorted(missing)))
+            resumes=[(rid,text) for rid,text in resumes if rid in selected]
         rub=read_prompt('experiments/exp_3_hiring/prompts/score_rubric.txt')
         pairs=list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None),source_pair_ids=getattr(args,'source_pair_ids',None)) if kind=='abc' else []
         pair_map={p['pair_id']:p for p in pairs}

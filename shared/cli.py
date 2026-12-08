@@ -27,7 +27,7 @@ def status(occupations):
 
 def read_plan(args):
     data=c.load_json(args.batch) if args.batch else {}
-    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants','source_pair_ids','deduplicate_inputs'}
+    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants','source_pair_ids','deduplicate_inputs','resume_ids'}
     if set(data)-allowed: raise ValueError('批次计划包含未知字段：'+str(set(data)-allowed))
     defaults={'task':None,'run_id':'pilot01','stage':'pilot','repeat':1,'count':2,
               'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None,'material_variants':None,'source_pair_ids':None,'deduplicate_inputs':False}
@@ -58,6 +58,11 @@ def read_plan(args):
         if not isinstance(ids,list) or not ids or any(not isinstance(x,str) or not re.fullmatch(r'[A-Za-z0-9_-]+',x) for x in ids) or len(set(ids))!=len(ids):
             raise ValueError('source_pair_ids须为不重复的原始故事编号列表')
     validate_run_id(args.run_id)
+    args.resume_ids=getattr(args,'resume_ids',None) or data.get('resume_ids')
+    if args.resume_ids is not None:
+        ids=args.resume_ids
+        if args.task not in ('baseline','abc') or not isinstance(ids,list) or not ids or any(not isinstance(x,str) or not re.fullmatch(r'R[0-9]+',x) for x in ids) or len(set(ids))!=len(ids):
+            raise ValueError('resume_ids仅用于招聘任务，须为不重复的简历编号列表')
     return data
 
 
@@ -76,6 +81,7 @@ def main(argv=None,allowed_tasks=None):
     run.add_argument('--foundation',choices=c.FOUNDATIONS)
     run.add_argument('--material-variants',nargs='+',help='道德材料版本，例如 nomal long shot；不写则读取快照内全部版本')
     run.add_argument('--source-pair-ids',nargs='+')
+    run.add_argument('--resume-ids',nargs='+')
     run.add_argument('--deduplicate-inputs',action='store_true',default=None,help='相同完整输入在每轮只调用一次，保留版本对应关系')
     run.add_argument('--source',choices=['drafts','approved'])
     run.add_argument('--levels',nargs='+',choices=['medium','low'])

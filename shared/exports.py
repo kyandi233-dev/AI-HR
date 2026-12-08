@@ -65,9 +65,10 @@ def write_csv(path,rows,kind):
 
 def export_results(task_filter=None):
     from . import material_results as mr
-    for parent in (mr.root()/'occupation_generation',mr.root()/'morality_generation'):
-        if parent.exists():
-            for path in parent.glob('*/'+mr.INFO):mr.refresh(path.parent)
+    if task_filter is None or task_filter in mr.KINDS:
+        for parent in (mr.root()/'occupation_generation',mr.root()/'morality_generation'):
+            if parent.exists():
+                for path in parent.glob('*/'+mr.INFO):mr.refresh(path.parent)
     if task_filter in mr.KINDS:return
     by_kind={}
     paths=sorted(path for root in result_roots() for path in root.rglob('batch.json'))
