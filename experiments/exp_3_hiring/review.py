@@ -153,7 +153,7 @@ def export(plan_dir,node,node_modules,work,preview=True):
     flags={i['source_pair_id']:i['review_flags'] for i in selection['items']}
     rows,comparisons,tasks=build_rows(plans,flags)
     if not preview and not any(r[6]=='ok' for r in rows):raise ValueError('尚无有效结果，请使用--preview导出输入输出预览')
-    output=plan_dir/'preview.xlsx' if preview else c.ROOT/'experiments/exp_3_hiring/results'/plans['abc']['run_id']/'care.xlsx'
+    output=plan_dir/'preview.xlsx' if preview else c.ROOT/'experiments/exp_3_hiring/results'/plans['abc']['run_id']/('exp3_abc_'+plans['abc']['run_id']+'_results.xlsx')
     output.parent.mkdir(parents=True,exist_ok=True)
     inputs=plan_dir/'inputs';inputs.mkdir(exist_ok=True)
     examples=[]
@@ -212,7 +212,8 @@ def export_batch(plan_path,node,node_modules,work):
     """Export one ABC batch using its actual selection and repeat count."""
     plan=c.load_json(plan_path);work=Path(work);work.mkdir(parents=True,exist_ok=True)
     rows,comparisons,tasks=build_rows({'abc':plan},{})
-    output=c.ROOT/'experiments/exp_3_hiring/results'/plan['run_id']/'care.xlsx'
+    prefix='exp3_'+plan['task']+'_'+plan['run_id']
+    output=c.ROOT/'experiments/exp_3_hiring/results'/plan['run_id']/(prefix+'_results.xlsx')
     summary=[]
     for rid in sorted({r[1] for r in rows}):
         for pid in plan['source_pair_ids']:
@@ -224,11 +225,15 @@ def export_batch(plan_path,node,node_modules,work):
                 summary.append([rid,pid,label,*[x for cond in 'ABC' for x in [means[cond],statistics.stdev(vals[cond]) if len(vals[cond])>1 else None]],
                                 z-b if complete else None,b-a if complete else None,z-a if complete else None,
                                 '/'.join(str(len(vals[cond])) for cond in 'ABC')])
-    links=[];inputs=[];input_links=[]
+    links=[];inputs=[];input_links=[];full_outputs=[];blocks=[]
     for i,row in enumerate(rows,6):
         if not row[-1]:continue
         out=c.ROOT/row[-1];inp=out.with_name(out.name.replace('.output.json','.input.json'))
         request=c.load_json(inp);response=c.load_json(out)
+        original=response.get('answer')
+        if not isinstance(original,str):raise ValueError('该调用没有原始回答文本：'+str(out))
+        full_outputs.append([row[3],row[5],row[1],request['task_id'],original])
+        blocks.append('【条件'+row[3]+'；第'+str(row[5])+'次；简历'+row[1]+'；调用'+request['task_id']+'】\n'+original)
         text=request['request']['task']['messages'][0]['content']
         readable=out.parent.parent/'readable'/out.with_suffix('.txt').name;readable.parent.mkdir(exist_ok=True)
         readable.write_text('【完整输入】\n'+text+'\n\n【原始回答】\n'+(response.get('answer') or '')+'\n',encoding='utf-8')
@@ -236,9 +241,11 @@ def export_batch(plan_path,node,node_modules,work):
         if row[5]==1:
             inputs.append([row[3],row[1],row[4],plan['repeat'],'打开完整输入与回答'])
             input_links.append({'cell':'F'+str(len(inputs)+5),'target':str(readable)})
-    specs=[{'name':'Summary','title':'ABC试跑：条件均值、标准差与差值','printRole':'output','note':'各条件5次；软件开发R01；CARE_00102短版。' if plan['repeat']==5 and len(rows)==15 else '各条件'+str(plan['repeat'])+'次；详见Inputs。',
+    specs=[{'name':'Summary','title':'实验3 ABC试跑：条件均值、标准差与差值','printRole':'output','note':'批次'+plan['run_id']+'，每条件'+str(plan['repeat'])+'次。',
             'headers':['简历','原始条目','指标','A均值','A标准差','B均值','B标准差','C均值','C标准差','C−B','B−A','C−A','A/B/C有效数'],
             'widths':[10,18,26,12,12,12,12,12,12,12,12,12,18],'numeric':list(range(3,12)),'rows':summary},
+           {'name':'Outputs','title':'全部原始输出：逐次完整回答','headers':['条件','重复序号','简历','调用编号','模型原始输出全文'],
+            'widths':[10,12,10,40,110],'rows':full_outputs,'preview':'A1:F7'},
            {'name':'Ratings','title':'逐次招聘评分与评价理由','headers':['阶段','简历','能力档','条件','原始条目','重复序号','状态',*[label for _,label in METRICS],'评价理由','完整调用'],
             'widths':[10,10,10,8,18,10,10,12,12,12,12,12,20,72,20],'rows':rows,'links':links,'preview':'A1:P8'},
            {'name':'Inputs','title':'试跑输入与重复次数','headers':['条件','简历','原始条目','重复次数','完整调用'],'widths':[12,12,22,14,50],'rows':inputs,'links':input_links}]
@@ -249,6 +256,7 @@ def export_batch(plan_path,node,node_modules,work):
     inspection=output.with_name(output.name+'.inspect.ndjson')
     if inspection.exists():shutil.move(str(inspection),str(work/'review.inspect.ndjson'))
     add_links(output,specs)
+    (output.parent/(prefix+'_outputs.txt')).write_text('实验3，任务'+plan['task']+'，阶段'+plan['stage']+'，批次'+plan['run_id']+'\n按A/B/C及重复序号排列，共'+str(len(blocks))+'条。以下回答文本逐字保留。\n\n'+'\n\n'.join(blocks)+'\n',encoding='utf-8')
     (output.parent/'data/summary.json').write_text(json.dumps({'run_id':plan['run_id'],'repeat':plan['repeat'],'summary':summary},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(output)
     return output

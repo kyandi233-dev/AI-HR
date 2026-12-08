@@ -4,7 +4,7 @@
 
 沿用已核对的材料快照care_pilot001_20261206，完整34条仍保留。本次用resume_ids选择R01、source_pair_ids选择CARE_00102，无需复制或删去其余材料。实际模型deepseek-flash，thinking关闭，temperature=1，max_tokens=2200，并发1。
 
-结果入口：[评分与完整调用](../../results/care_pilot001_20261208/care.xlsx)、[研究结果说明](../../results/care_pilot001_20261208/report.md)。
+结果入口：[评分与完整调用](../../results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_results.xlsx)、[研究结果说明](../../results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_report.md)。
 
 ```powershell
 .venv/Scripts/python.exe experiments/exp_3_hiring/run.py --batch experiments/exp_3_hiring/plans/care_pilot001_20261208/abc.json --execute

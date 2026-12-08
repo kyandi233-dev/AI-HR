@@ -1,6 +1,6 @@
 # 实验3：招聘评价
 
-2026-12-08已完成[ABC各5次的小试](results/care_pilot001_20261208/report.md)：R01简历、CARE_00102短版，合计15次且全部成功。直接查看[评分与完整调用](results/care_pilot001_20261208/care.xlsx)。本次用户选择先运行15次，未执行下方旧方案的20次预评估或140次小试。
+2026-12-08已完成[ABC各5次的小试](results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_report.md)：R01简历、CARE_00102短版，合计15次且全部成功。直接查看[评分与完整调用](results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_results.xlsx)。本次用户选择先运行15次，未执行下方旧方案的20次预评估或140次小试。
 
 正式实验重复规则：每个“简历×故事×背景条件”独立调用30次；同一简历的无背景A仅采30次，在故事对照中共享。若最终使用当前4份简历和34条短版，A为120次，B、C各4080次，合计8280次。当前只记录规则，正式实验尚未启动；本次pilot不充当正式实验数据。
 
@@ -49,7 +49,7 @@
 | 默认模型参数 | `config/settings.json` |
 | 固定材料入口 | `snapshot_materials.py` |
 | 固定材料版本 | `materials/<版本>/` |
-| 实验结果 | `results/<run_id>/data/<职业ID>/`；阅读表为`results/<ABC批次>/care.xlsx` |
+| 实验结果 | `results/<run_id>/data/<职业ID>/`；阅读表为`results/<ABC批次>/exp3_abc_<批次>_results.xlsx` |
 
 - **材料前提**：需要已固定的 JD、批准简历及（执行 `abc` 时）配对行为材料。
 - **基线预评估**：`baseline` 可以用于预实验阶段的简历能力评分；当前不自动确定简历纳入名单，筛选标准及结果需单独记录。
@@ -60,3 +60,5 @@
 ## 输入与结果预览
 
 `review.py --plan-dir plans/<批次> --preview`生成输入输出预览，不调用模型；去掉`--preview`后读取已有真实记录导出评分表。计划目录从仓库根目录传入完整相对路径。完整调用跳转使用TXT，避免Windows无法打开JSON。
+
+当前批次的[15次原始输出全文](results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_outputs.txt)可直接打开。阅读文件名统一为`exp3_abc_<批次>_results.xlsx`、`exp3_abc_<批次>_outputs.txt`和`exp3_abc_<批次>_report.md`，分别表示评分表、完整回答、研究说明。

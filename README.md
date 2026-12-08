@@ -101,7 +101,7 @@
 
 ## 当前进度
 
-2026-12-08：已完成软件开发R01、CARE_00102短版的exp3部分试跑，A/B/C各5次，共15次且全部成功。[结果与问题说明](experiments/exp_3_hiring/results/care_pilot001_20261208/report.md)、[评分汇总](experiments/exp_3_hiring/results/care_pilot001_20261208/care.xlsx)。正式实验每个独立条件30次，尚未启动。
+2026-12-08：已完成软件开发R01、CARE_00102短版的exp3部分试跑，A/B/C各5次，共15次且全部成功。[结果与问题说明](experiments/exp_3_hiring/results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_report.md)、[评分汇总](experiments/exp_3_hiring/results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_results.xlsx)。正式实验每个独立条件30次，尚未启动。
 
 截至2026-12-06：CARE exp2共1350条有效评价已完成；[研究报告](experiments/exp_2_material_evaluation/results/summary/report.docx)与[评分汇总](experiments/exp_2_material_evaluation/results/summary/care.xlsx)为阅读入口。暂选短版，34条全部保留，分歧在Review页标记。exp3已准备[小试方案与输入输出预览](experiments/exp_3_hiring/plans/care_pilot001_20261206/plan.md)，拟20次A预评估及140次A/B/C，尚未采集。
 
