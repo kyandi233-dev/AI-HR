@@ -206,6 +206,16 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual([r['task'] for r in principle],['principles'])
         self.assertEqual([r['task'] for r in moral],['moral-check'])
 
+    def test_balance_error_defers_remaining_hiring_requests(self):
+        self.materials()
+        from shared.materials import create_snapshot
+        create_snapshot('exp_3_hiring','balance_materials',['software_developer'],True,execute=True)
+        with patch.object(c,'load_api_key',return_value='offline-key'),patch.object(storage,'api_request',side_effect=RuntimeError('Insufficient Balance')) as network:
+            result=cli.main(['run','--task','abc','--occupation','software_developer','--materials-version','balance_materials','--run-id','balance01','--repeat','2','--execute'])
+        self.assertEqual(result,1);self.assertEqual(network.call_count,1)
+        base=self.root/'experiments/exp_3_hiring/results/balance01/data/software_developer/records'
+        self.assertEqual(len(list(base.glob('*.input.json'))),1)
+
     def test_job_builders_and_blinding_and_missing_draft_directories(self):
         self.materials()
         for kind in c.TASK_TO_PROFILE:

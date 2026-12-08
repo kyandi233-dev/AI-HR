@@ -1,0 +1,48 @@
+{
+  "run_id": "care_main001_20261208",
+  "task_id": "R04_C_CARE_90003_shot_T17",
+  "attempt": 1,
+  "task": "abc",
+  "stage": "main",
+  "concurrency": 50,
+  "sequence": 1283,
+  "context": {
+    "occupation": "software_developer",
+    "resume_id": "R04",
+    "condition": "C",
+    "pair_id": "CARE_90003_shot",
+    "repeat": 17,
+    "ability_level": "low",
+    "stimulus_sha256": "a17d9c2fd4aa7cbb7b0bb8490e3f18bdb567cc8f63f1fa491f9aa3c71ad1a427",
+    "foundation": "care",
+    "source_pair_id": "CARE_90003",
+    "material_variant": "shot",
+    "materials_version": "care_pilot001_20261206",
+    "materials_sha256": "5f64a9c5d9b20cee77a6e5934facbd255fed98ee0c2bbc595d81d134f68ece46"
+  },
+  "timestamp_utc": "2026-12-08T08:37:10.111991+00:00",
+  "status": "error",
+  "request_sha256": "9f4d636be3f45283eb74fc6ee032a33eb82f3e505e87d41e189047701309f7f2",
+  "prompt_sha256": "1153e1470e52ffe62f7d38c825100700618bebf1c83aee4e3a1ce7e06f2c759f",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "8978d47df12d921e3d781101e7578111b5e8c1dc9db55cacbc0a3c3956d32074",
+  "raw_response": null,
+  "answer": null,
+  "parsed": null,
+  "validation_warnings": [],
+  "error_chain": [
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    },
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    }
+  ],
+  "error_type": "APIConnectionError",
+  "error_message": "Connection error.",
+  "completed_utc": "2026-12-08T08:37:15.144494+00:00"
+}

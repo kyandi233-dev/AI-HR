@@ -30,6 +30,19 @@ class HiringReviewTests(unittest.TestCase):
             with patch.object(material_results,'root',return_value=root),patch.object(material_results,'refresh') as refresh,patch.object(exports,'result_roots',return_value=[]):
                 exports.export_results('abc');refresh.assert_not_called()
 
+    def test_large_batch_index_preserves_attempt_lookup(self):
+        with tempfile.TemporaryDirectory() as temp:
+            base=Path(temp);records=base/'records';records.mkdir()
+            p=records/'R01_A_T01_a01.input.json'
+            storage.write_json(p,{'task_id':'R01_A_T01','attempt':1})
+            task={'task':'abc','task_id':'R01_A_T01','metadata':{'occupation':'software_developer'}}
+            before=storage.input_files(base,task['task_id'])
+            try:
+                with patch.object(storage,'path_for',return_value=base):storage.index_batch_inputs([task],'test')
+                self.assertEqual(storage.input_files(base,task['task_id']),before)
+                self.assertEqual(storage.input_files(base,'R02_A_T01'),[])
+            finally:storage.clear_input_index()
+
     def test_short_snapshot_complete_and_conditions_blinded(self):
         plans=self.plans();tasks,settings=review.build_tasks(plans['abc'])
         pairs=c.list_moral_pairs(settings['_materials_root'])

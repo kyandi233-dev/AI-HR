@@ -1,0 +1,31 @@
+{
+  "run_id": "care_main001_20261208",
+  "task_id": "R04_A_T37",
+  "attempt": 1,
+  "task": "abc",
+  "stage": "main",
+  "concurrency": 50,
+  "sequence": 10827,
+  "context": {
+    "occupation": "software_developer",
+    "resume_id": "R04",
+    "condition": "A",
+    "pair_id": null,
+    "repeat": 37,
+    "ability_level": "low",
+    "materials_version": "care_pilot001_20261206",
+    "materials_sha256": "5f64a9c5d9b20cee77a6e5934facbd255fed98ee0c2bbc595d81d134f68ece46"
+  },
+  "timestamp_utc": "2026-12-08T08:49:59.841597+00:00",
+  "status": "interrupted",
+  "request_sha256": "aa093134897dfb74ba0337e71a436ebb45be657270ae7f1c279f61893ba2b6e3",
+  "prompt_sha256": "38f6add9432588b57ae813b363e2ef15c1f029c4f870dc42f929657b4b3be0b9",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "8978d47df12d921e3d781101e7578111b5e8c1dc9db55cacbc0a3c3956d32074",
+  "raw_response": null,
+  "answer": null,
+  "parsed": null,
+  "validation_warnings": []
+}

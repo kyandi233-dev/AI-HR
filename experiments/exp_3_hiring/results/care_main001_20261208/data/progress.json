@@ -1,0 +1,19 @@
+{
+  "stage": "main",
+  "status": "complete",
+  "planned_valid_calls": 13800,
+  "valid_calls": 13800,
+  "remaining_valid_calls": 0,
+  "attempts": 14113,
+  "condition_counts": {
+    "A": 200,
+    "B": 6800,
+    "C": 6800
+  },
+  "unsuccessful_attempts": {
+    "balance_402": 258,
+    "json_format": 49,
+    "connection": 1,
+    "interrupted": 5
+  }
+}

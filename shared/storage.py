@@ -13,6 +13,23 @@ from .validation import check_response
 RESULT_NAMES={'principles':'principles','baseline':'a_only','abc':'abc',
               'moral-check':'morality','moral-relevance':'relevance'}
 
+# Large collections use an in-process index instead of rescanning the same directory
+# for every trial. New inputs still use exclusive file creation.
+_INPUT_INDEX={}
+
+
+def index_batch_inputs(tasks,run_id):
+    _INPUT_INDEX.clear()
+    for base in {path_for(t,run_id) for t in tasks}:
+        grouped={}
+        for path in input_files(base):
+            grouped.setdefault(c.load_json(path)['task_id'],[]).append(path)
+        _INPUT_INDEX[base.resolve()]=grouped
+
+
+def clear_input_index():
+    _INPUT_INDEX.clear()
+
 
 def results_root(kind):
     return c.task_folder(kind)/'results'
@@ -63,9 +80,12 @@ def records_dir(base):
 def input_files(base, task_id=None):
     from . import material_results as mr
     if mr.owner(base):return mr.inputs(base,task_id)
+    cached=_INPUT_INDEX.get(base.resolve())
+    if cached is not None and task_id is not None:return list(cached.get(task_id,[]))
     records=records_dir(base)
-    files=list(records.glob('*.input.json')) if records.is_dir() else []
-    files+=list(base.glob('*.input.json'))
+    glob_pattern=task_id+'_a*.input.json' if task_id is not None else '*.input.json'
+    files=list(records.glob(glob_pattern)) if records.is_dir() else []
+    files+=list(base.glob(glob_pattern))
     if task_id is not None:
         # Other workers may still be writing their input files.
         pattern=re.compile(re.escape(task_id)+r'_a[0-9]+\.input\.json')
@@ -152,7 +172,7 @@ def record_task(task, settings, args):
             'prompt_sha256':c.sha256(c.canonical(task['messages'])),
             'python_version':sys.version.split()[0],'openai_sdk_version':c.sdk_version(),
             'api_timeout_seconds':settings['api_timeout_seconds'],
-            'program_sha256':c.program_sha256(),'raw_response':None,'answer':None,'parsed':None,
+            'program_sha256':settings.get('_program_sha256') or c.program_sha256(),'raw_response':None,'answer':None,'parsed':None,
             'validation_warnings':[]}
     write_json(out,result)
     try:
@@ -210,5 +230,7 @@ def _new_experiment_input(task,settings,args,base):
                 'request_sha256':c.sha256(c.canonical(request))}
     # Exclusive creation prevents two processes from charging the same attempt.
     write_json(records/(stem+'.input.json'),input_data,exclusive=True)
+    cached=_INPUT_INDEX.get(base.resolve())
+    if cached is not None:cached.setdefault(task['task_id'],[]).append(records/(stem+'.input.json'))
     out=records/(stem+'.output.json')
     return records/(stem+'.input.json'),out,input_data,identity,attempt

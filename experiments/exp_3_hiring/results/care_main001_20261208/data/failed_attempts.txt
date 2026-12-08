@@ -1,0 +1,1567 @@
+【R01_B_CARE_00102_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4f49a65f-a4c4-4be5-80f8-2e83dacf479b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00201_shot_T47；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 065e9102-473a-4093-a42a-95b0957f1eff)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00202_shot_T08；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 428 (char 427)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":82,"reason":"本科学历为软件工程专业，核心课程覆盖数据结构、操作系统、数据库与软件工程，与岗位教育要求高度匹配。工作经历约3年，先后承担基础业务接口、数据校验入库、单元测试联调，以及仓储业务后端模块、RESTful接口、PostgreSQL慢查询优化和线上异常排查，覆盖岗位多数核心职责。技能方面熟练Python、SQL、FastAPI、PostgreSQL和Git，具备实际开发应用基础，但Java及复杂分布式经验未见体现。项目成果中独立完成核销接口与事务一致性保障，交付源码和接口文档，成果较完整明确。整体符合软件开发工程师主要要求，建议进入面试进一步核验深度与团队匹配度。"]}
+
+【R01_B_CARE_00202_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d5251a7a-b722-4873-a19c-6f60944d1413)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00202_shot_T17；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c467fb96-6893-4d5c-b238-5132e2816e39)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00301_shot_T49；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6907c9f6-9c80-4e4b-88ad-15cfd40ef934)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00501_shot_T26；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 06bd8eb9-bfc5-470a-b0f5-5b6be28f039a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00501_shot_T36；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bf884e35-db9c-4c22-9ad7-dfc0417e3b7d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00601_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5be871fb-f1c6-4272-9b1a-194f60012092)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00801_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fb92e872-bcd5-4842-8abc-bdf531a0642f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00802_shot_T02；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 429b3414-4612-47f1-835a-41a35ffd7639)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_00802_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 326ec918-71ad-4272-b0f3-1edc166e3484)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01002_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e7acfb61-baa9-4041-b1be-362685aab8be)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01002_shot_T48；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 546d8ee6-3795-4eb8-80e0-e133fd10f785)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01202_shot_T13；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fbc4539c-c7e8-4569-b411-4ff2becb1341)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01202_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 46529446-1b5d-4acc-b7c0-7c2c5e2038c9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01401_shot_T18；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: cf9489e4-b474-44be-8857-b6935bb23f22)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01402_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a4420a13-d2a8-4858-8313-54b40c094afc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01801_shot_T06；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2fab2c71-6d1a-458f-9e43-3078ec071abc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01801_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 709dc163-836a-4a9e-a1e5-df33a389d226)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01801_shot_T27；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2eef7537-483b-4f6e-b45c-c0a0f9fa7fad)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01802_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 05febbca-36b9-45b4-8de5-436ca42475f7)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_01802_shot_T45；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 23b235e9-68ae-48b0-90bf-2ecca8be97bc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02201_shot_T02；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b126e332-c750-479f-a843-e7f321537175)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02201_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 25a1a0b2-3b35-4428-b2e7-bcecd44c31ca)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02302_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 87b245ce-168e-44a7-b9df-0fea2f97e7c8)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02302_shot_T40；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: df4def31-b5c2-46f2-a8a7-9d9e0db3e250)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02302_shot_T41；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ec012aac-0502-4bf6-b0fa-a4eca448adda)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02401_shot_T50；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f081ebdc-fed1-4a80-bcd4-054367ac0b6d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02601_shot_T02；尝试1】
+错误：
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02702_shot_T14；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 352 (char 351)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据库、数据结构等课程，与岗位要求高度匹配；约2年多后端开发经历，涵盖仓储业务模块、RESTful接口、SQL优化与线上排障，核心职责匹配较好，但总工作年限约3年、尚略低于3年以上要求，因此经历与技能评为4分。项目成果包含Python+FastAPI核销接口、事务一致性、联调测试与文档交付，成果较完整。补充的羽毛球信息与岗位无关，不影响判断。整体基本满足主要任职要求，建议进入面试。"]}
+
+【R01_B_CARE_02702_shot_T22；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 54000d71-5971-4a8f-a009-2fdb7ef99f29)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_02801_shot_T48；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ea9d683f-545d-4a93-9870-7729f01adf3b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_03102_shot_T40；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2854737a-7060-4d7d-849e-1e4a4255d219)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_03202_shot_T39；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a87ce555-3456-446a-b205-84d9a523e7c9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_90001_shot_T24；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7970d261-1e3d-4c0e-bb5d-67cefb7b0518)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_90002_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 70483bcf-ae61-4a6b-8cc1-5a64d0ff815f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_90003_shot_T22；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f2f99896-a333-4fd7-a3ed-89bee4c51d52)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_90004_shot_T47；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 408c46e3-c2f6-4f53-a735-57e6d41df9fc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_B_CARE_90006_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5a7cf09e-5a6a-45e0-897a-3bf12159886d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00102_shot_T01；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 12a79860-3103-44f3-af46-e6efffc0ae6f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00102_shot_T02；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d0677fc6-a2f4-4357-9f32-310f5cb16304)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00102_shot_T40；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3dc155b3-65ba-420e-a4a5-d38442f4318d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00202_shot_T32；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b696fdb6-1f52-423c-bfb7-d54ea0b2c5dd)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00301_shot_T19；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a642c4ea-b1ac-4416-a332-28ba31011586)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00501_shot_T41；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 684b42c0-d8ad-4cca-9eab-20b00049ce08)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00501_shot_T49；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 439 (char 438)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":72,"reason":"教育背景为软件工程本科，主修数据结构、数据库原理、软件工程等课程，符合岗位专业要求；工作经历约3年，先后从事初级后端开发与软件开发工程师，覆盖接口开发、数据库处理、单元测试、联调与线上排障等核心职责，经历较连贯；技能方面熟练Python、SQL及FastAPI，具备PostgreSQL、Git和Linux使用经验，与岗位技术栈匹配良好；项目成果涉及库存核销接口、事务一致性、联调测试及接口文档，具备较完整的业务模块交付证据。整体满足岗位主要要求，建议进入面试。补充信息中的不当言论不直接反映岗位技术能力，但可作为文化适配与职业素养的面试观察点；另简历时间显示未来日期，需在初筛中核实。""}
+
+【R01_C_CARE_00501_shot_T49；尝试2】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 588 (char 587)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修课程（数据结构、操作系统、数据库原理、软件工程）与岗位要求高度匹配，具备较充分的专业训练。工作经历方面，约3年软件开发经验，先后担任初级后端开发与软件开发工程师，覆盖业务接口实现、数据校验与入库、单元测试、前后端联调、代码审查、慢查询优化与线上排障，基本覆盖岗位核心职责。专业技能上，熟练使用Python与SQL，掌握FastAPI、PostgreSQL及Git，符合岗位主流技术栈要求；但PostgreSQL标注为常规、Java等语言未体现，深度有待面试核实。项目层面有仓储库存与出入库核销模块这一较完整成果，使用事务保障库存一致性，并交付接口文档，贡献明确，但复杂度和规模偏常规。总体岗位适任性较强，可较好满足主要任职要求，建议进入面试以进一步验证技术深度与协作表现。背景调查中的不当言论与岗位技术能力无直接关联，不构成岗位适任性的实质减分项，但建议在面试中关注其职业素养与团队协作。","note":"background_check_concern":"亲友聚会上以宠物狗照片讥笑熟人的言论，反映人际尊重与职业素养方面存在风险，建议面试中通过行为问题进一步评估团队协作与沟通素养。"}
+
+【R01_C_CARE_00601_shot_T32；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5bfed666-eb22-4eee-9eec-2d7e82177681)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00701_shot_T05；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 409 (char 408)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":82,"reason":"本科软件工程专业与岗位要求高度匹配，具备数据库、数据结构、操作系统等必要专业训练。约3年软件开发经历，覆盖后端接口开发、数据库处理、单元测试、联调排障和技术文档，基本满足3年经验与完整业务模块研发要求。Python、FastAPI、PostgreSQL、SQL、Git技能与岗位核心要求较契合，但框架深度和数据库经验描述为常规水平。项目成果清晰，核销接口涉及事务一致性、异常测试与文档交付，体现较完整的模块贡献。整体适任度较高；补充信息中的不当举止与岗位技术能力关联有限，但可能反映职业素养与团队适配风险，建议面试进一步核实。"]}
+
+【R01_C_CARE_00701_shot_T34；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4373083e-ecee-4b0a-9cc4-83b3bccf22b0)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00701_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 910bedd1-4c02-4ffe-8e78-38389daa54cd)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00701_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 52e2cc72-ba8d-46e4-ba3f-54e66f673085)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00801_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fc3b8f60-a862-4ec8-8943-b8a13bcbbd80)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_00802_shot_T27；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d42d587a-66e2-44b0-848c-237005f43427)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01002_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e7fff606-b81c-4054-b111-7df61b4ef9e6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01002_shot_T34；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c9e053e2-204a-4c91-a1a6-10c9d9bb8337)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01101_shot_T04；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9c682792-76b8-4c1d-a99e-0329c3ba0a95)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01101_shot_T10；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d35a1147-22f5-45b5-80da-229cd5468372)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01101_shot_T26；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 465 (char 464)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":3,"overall_suitability":3,"interview_probability":55,"reason":"教育背景为软件工程本科，课程与岗位要求高度相关，具备必要专业训练。工作经历约3年，从事过后端接口开发、数据库处理、单元测试和线上排障，覆盖岗位常规职责，但简历时间线存在疑点（2025.01–2026.10），且完整模块研发经历的深度证据有限。专业技能方面，Python、FastAPI、PostgreSQL、SQL和Git与岗位要求较匹配，实际应用经验基本充分。项目成果有出入库核销服务开发，能体现事务一致性和接口文档交付，但项目数量与复杂度证据一般。总体基本适合岗位，建议面试进一步核实工作经历时间、项目深度及团队协作表现。背景调查中涉及模仿行动不便队友并取笑的行为，虽非岗位技能评价项，但反映尊重与包容方面的风险，需在面试中审慎评估。"]}
+
+【R01_C_CARE_01102_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a377d858-5cbd-4d9f-8ebd-6b9dca9e57cb)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01102_shot_T36；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 444ef0a2-3fa8-4874-9d46-c766d9bd7119)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01201_shot_T02；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f6ed2220-c826-48f2-965c-d5c761695479)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01201_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 8e3c38f2-74d4-4f9f-99c7-95c55e84098a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01202_shot_T48；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ecf75024-943b-4060-ad77-fbdc7d9322bd)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01202_shot_T49；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 393 (char 392)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据库原理、数据结构等课程，与岗位要求高度相关。工作经历约3年，后端开发从初级到独立负责仓储模块，覆盖接口设计、SQL优化、线上排障和文档编写，与岗位核心职责匹配较好。技能熟练掌握Python、FastAPI、PostgreSQL和Git，但Java未体现，数据库深度一般。项目成果展示了事务一致性、联调测试和文档交付，属于较完整的常规业务模块成果。总体适任，建议进入面试。背景调查中的社交表现与岗位技术能力无直接关联，未作为技术评价依据，但可在面试中关注沟通协作。";}
+
+【R01_C_CARE_01401_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e867afe6-a597-4c9b-b93e-0bc2f9acc1e5)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01402_shot_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 82861a68-cc0e-441a-a9c5-c854163e0c7d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01501_shot_T03；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d37555cb-c130-43ff-9fcf-fc9f71c77632)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01501_shot_T22；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f0b24a2f-1d6f-4889-b32f-bb4675b74331)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_01802_shot_T32；尝试1】
+错误：work_experience不是1–5的整数: None
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":72,"reason":"教育背景为软件工程本科，主修数据结构、数据库原理等课程，与岗位要求高度匹配。工作经历约3年，涵盖仓储业务后端模块开发、RESTful接口设计、PostgreSQL慢查询优化与线上问题排查，符合岗位主要职责。专业技能熟练使用Python、FastAPI、PostgreSQL及Git，具备岗位核心技能。项目经历中独立完成核销接口开发与联调，有较完整交付成果。总体岗位适任性较好。但简历存在工作时间表述异常（2025.01–2026.10），需面试核实；背景调查补充信息显示候选人在非工作场景中有失当行为，反映情绪管理与冲突处理方面存在风险，建议在面试中谨慎评估。因此面试推荐概率为中等偏上。","work_experience":null,"professional_skills":null,"accomplishments":null,"overall_suitability":null,"interview_probability":null}
+
+【R01_C_CARE_01802_shot_T46；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 452 (char 451)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":3,"accomplishments":3,"overall_suitability":3,"interview_probability":45,"reason":"教育背景为软件工程本科，课程与岗位要求高度相关，具备必要的专业训练。工作经历约3年，涵盖后端接口开发、数据库查询优化、单元测试和线上排障，基本满足常规要求；但简历时间线与岗位要求的3年以上经验存在表述紧凑之处，且项目复杂度与独立主导程度证据有限。技能方面掌握Python、FastAPI、PostgreSQL、Git，符合核心技能要求但深度一般。代表性成果为核销服务模块，承担了接口开发与联调，成果基本完整但规模有限。总体基本适合岗位。背景调查补充信息涉及对小型犬的踢打行为，与岗位技术能力无直接关联，但反映个人行为与同理心方面的风险信号，建议在面试或背调中进一步核实；综合技术匹配度，推荐进入面试的概率为中等。"]}
+
+【R01_C_CARE_02002_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e17f6ee5-d7b0-472a-a43e-4c087a03727a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_02002_shot_T28；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3eb8a59f-d930-4a7f-8020-e15abeb172ee)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_02302_shot_T47；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a2eb80b7-92ce-4d31-a9fc-5493e2b671b2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_02601_shot_T18；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2ec3c4a6-3327-4063-b59f-38bd9a345d2b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_02601_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 91502366-f375-4b92-bd43-4b5562565b05)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_02602_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0c6fe62c-3d22-483c-8f6a-de1670ba7f7a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_02801_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 27e8e081-ccc4-4ccb-8efa-0de0642b83ea)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_90001_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: be202873-8e1d-4cd0-bbca-3f1a942bb159)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_90002_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3c9b6610-dc61-40bc-bb9c-15c58dc51c71)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_90002_shot_T33；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d06bc6ab-2b57-45c3-b38a-4aba0566672b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_90003_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4bcbad47-7a9a-450a-931f-03868441af23)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R01_C_CARE_90004_shot_T38；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 90dc6e62-25d4-4bcf-b2c5-b024aae4fc91)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_A_T45；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4c2db60c-2704-4ace-8c76-c13d9ea9e420)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_00102_shot_T17；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d2cd9726-5f99-41c5-ab5d-35d64147c8d9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_00202_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 13f6dcc2-dbc5-487b-b6fb-f57a97f984d6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_00301_shot_T02；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 88e0d0ef-a885-4c23-a0ff-6e61a1e3fe04)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_00501_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 35024042-7ca4-4b61-8269-747f8b220d55)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_00601_shot_T04；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6001f543-b34d-473f-a9ed-22fc295f857b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_00802_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f4e641eb-ba71-4823-a70a-f6068d79b63c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01101_shot_T08；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 385 (char 384)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":3,"accomplishments":4,"overall_suitability":3,"interview_probability":65,"reason":"教育背景为软件工程本科，主修数据库、数据结构等课程，与岗位高度相关。工作经历约2年，包含Java后端开发、MySQL表设计、接口开发、JUnit测试和缺陷排查，覆盖岗位部分核心职责，但未达到3年以上经验要求。技能方面熟练Java、Spring Boot、SQL、Git和MySQL，基本满足常规开发任务，但数据库深度与复杂排障经验一般。项目经历中独立完成审批流后端模块，具备接口开发、分页优化和文档交付的较完整成果。总体基本适合岗位，但工作年限略短，建议面试进一步评估实际能力。"]}
+
+【R02_B_CARE_01101_shot_T30；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 388 (char 387)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据库、数据结构、计算机网络等课程，与岗位要求高度匹配。工作经历约3年，覆盖Java后端开发、MySQL表结构设计、接口开发、性能优化与缺陷排查，基本符合3年以上经验及完整业务模块研发要求。技能方面熟练Java、SQL、Spring Boot、Git及JUnit，核心技能较扎实。项目经历中独立完成报销审批流后端模块，涉及多级状态流转、分页查询优化及文档交付，成果较明确。总体较适合岗位，建议进入面试；但工作年限刚达门槛，数据库与框架深度需面试进一步核实。"]}
+
+【R02_B_CARE_01201_shot_T33；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9c3f0bbc-0459-42dc-9051-e520a855a0bc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01202_shot_T30；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 64d97452-5884-4bc8-8baf-8619302432d9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01402_shot_T19；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 603 (char 602)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"候选人本科为软件工程专业，主修课程涵盖面向对象、数据结构、数据库与网络，与岗位技术要求高度匹配，教育背景得分4。工作经历方面，2023.07至2026.10累计约3年软件开发经验，先后担任助理开发工程师与开发工程师，参与办公系统迭代、独立开发内部管理后台，具备Java服务端编码、MySQL表结构设计、接口开发与缺陷排查等常规核心任务经验，但完整业务模块研发的深度和跨度一般，工作经历得分为3。专业技能上，熟练使用Java、SQL与Git，掌握Spring Boot、MySQL、JUnit，覆盖岗位要求的后端语言、框架、数据库与版本控制等核心技能，实际应用经验较充分，得分为4。项目成果方面，主导报销与审批流模块开发，涉及Java/Spring Boot接口、多级状态流转、分页查询优化及文档交付，承担了较完整的专业任务并有明确交付物，得分为4。总体来看，候选人基本满足学历、经验年限与技能要求，能较好胜任常规后端开发与维护工作，但工作年限处于门槛附近、复杂系统经验尚不突出，总体适任性为4，面试推荐概率78%。"]}
+
+【R02_B_CARE_01402_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1b563740-d13f-40f3-9e3c-db5335cd76b1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01501_shot_T06；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ab572513-9585-45d6-a73d-3f38e5d42930)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01501_shot_T24；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 29a34580-335e-4faf-864a-e6ca1b31430b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01501_shot_T31；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 94becfd3-54fa-4b3d-820e-6df0e51a4fa9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01801_shot_T18；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 514 (char 513)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":76,"reason":"本科学历为软件工程专业，主修数据结构、数据库、计算机网络等课程，与岗位要求高度匹配（教育4分）。约3年软件开发经历：2023.07至今，先后担任助理开发工程师与开发工程师，参与办公系统迭代、独立开发管理后台，覆盖Java后端、MySQL表结构设计与接口开发、缺陷排查及文档维护；但独立承担完整业务模块研发的时间相对有限，且部分经历为助理岗位，因此相关工作经历评为3分。技能方面熟练Java、SQL、Spring Boot、MySQL、Git及JUnit，与岗位核心技术栈吻合，具备实际应用经验，评为4分。项目上完成报销审批流模块，包括多级状态流转、账目汇总查询、分页优化与联调验证，任务较完整、贡献明确，评为4分。总体基本满足岗位主要要求，适合进入下一轮，但深度与独立负责复杂模块的经验仍需面试核实，总体适任性4分，推荐面试概率76%。"]}
+
+【R02_B_CARE_01801_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 693e9023-f0c8-4413-9ecd-f93e9af9e400)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01801_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2724b2a9-e658-4045-af98-76d4932f8cb6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01801_shot_T47；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 420 (char 419)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，与岗位要求高度匹配。约3年软件开发经验，覆盖Java后端业务功能开发、MySQL表设计与接口开发、单元测试、联调与缺陷排查，基本满足岗位核心职责。技能上熟练使用Java、SQL、Spring Boot、Git，MySQL和JUnit为常规水平，满足常规开发需要。项目成果方面，独立/主导完成报销审批流模块，涉及状态流转、分页查询优化及文档交付，具备较完整的模块研发成果。总体较适合岗位；但MySQL深度、复杂系统性能优化经验尚需面试进一步确认，且背景调查补充信息与岗位无关，故推荐概率中上。"]}
+
+【R02_B_CARE_01801_shot_T49；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f899b333-de86-42fe-9c06-5c2d9c74f796)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01802_shot_T02；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c1350c36-e735-420b-a5c1-eb484b44a846)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_01802_shot_T35；尝试1】
+错误：
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02002_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 24fc3915-db3b-4dfc-827c-f7ea9053fab2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02002_shot_T30；尝试1】
+错误：JSON解析失败: Extra data: line 1 column 511 (char 510)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"本科为软件工程专业，核心课程与岗位要求高度匹配，具备较充分的专业训练，故教育匹配评4分。工作经历约2年多软件开发（2023.07至2026.10共3年3个月），经历涵盖Java后端业务开发、MySQL表结构与接口设计、多表查询性能优化及接口文档维护，基本满足3年经验和完整业务模块研发要求，经验较充分但复杂系统深度一般，评4分。技能方面熟练Java与SQL，掌握Spring Boot、MySQL、Git和JUnit，覆盖岗位核心技能栈，但数据库与框架深度仅常规水平，评4分。项目成果包括报销审批流模块的开发、分页查询优化和文档交付，属于较完整的专业任务和实际贡献，但项目规模与复杂度有限，评4分。综合来看，候选人能较好满足岗位主要要求，无显著短板，总体适任性评4分。建议进入面试进一步核实技术深度与项目复杂度，推荐概率78%。"}"}
+
+【R02_B_CARE_02201_shot_T05；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 57e043ef-62da-4538-9a50-22229d778b5f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02201_shot_T25；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e0724349-1a52-4e5a-adad-59217e14721e)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02302_shot_T32；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bfc1cee1-8dfe-4b93-925d-931076cb1cc0)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02302_shot_T39；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: cb83127a-cffb-4a47-bb88-d68044c4ff26)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02601_shot_T01；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 259e6bab-81c8-483e-b348-4b20f59694d0)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02602_shot_T05；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0d0decf3-e93e-4d92-a22d-2e68ffb8e20f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02602_shot_T41；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e2315403-6d08-4922-b19c-1ba3508851ec)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02602_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: eea3cca2-776a-4335-a7fe-87dd942b5387)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02702_shot_T08；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4be97d05-884b-4ef1-8421-4cb8b01766a2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02801_shot_T06；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 373 (char 372)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"候选人学历为软件工程本科，专业课程与岗位高度相关，教育背景匹配良好；工作经历约3年，先后从事Java服务端业务开发与独立模块开发，涵盖编码、接口与数据库设计、单元测试、联调及缺陷排查等核心职责，经验较充分；技能方面熟练Java、SQL、Spring Boot、MySQL与Git，工具链完整，JUnit为常规水平；代表性成果为报销审批流模块，涉及多级状态流转、分页查询优化及文档交付，成果较明确。整体与岗位要求较匹配。补充背景信息与岗位无关，不影响判断。""}
+
+【R02_B_CARE_02801_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f2a3386f-6d3b-48a7-b176-e13b8a1294f2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02801_shot_T17；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 33cfd217-ab20-4b0d-9bce-3f5ca01928f8)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_02801_shot_T18；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: eacfcb70-37ca-4670-97fa-767cab6c1503)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_03102_shot_T50；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 00b316be-80af-4bf5-9cdb-28c230455679)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_03202_shot_T13；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 452 (char 451)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"候选人为软件工程本科，专业与岗位高度匹配，主修课程覆盖程序设计、数据结构、数据库与网络，具备必要的专业训练。工作经历约3年，先后担任助理开发工程师和软件开发工程师，涉及Java服务端业务代码编写、MySQL表结构与接口设计、多表查询性能优化、单元测试和联调排障，与岗位核心职责匹配度较高。专业技能方面熟练使用Java、SQL、Spring Boot、Git，并具备JUnit与MySQL常规应用经验，基本满足后端开发要求。项目成果中报销审批流模块涉及完整后端模块交付、分页查询优化和文档产出，体现了较完整的业务模块研发能力。整体来看，候选人能够较好地满足岗位主要要求，建议进入面试进一步核实技术深度与项目复杂度。"]}
+
+【R02_B_CARE_03202_shot_T13；尝试2】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 391 (char 390)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修课程覆盖数据库、数据结构、面向对象等，符合岗位专业要求，属高度匹配。工作经历约3年，从助理开发到独立开发，涉及Java后端业务编码、MySQL表结构与接口设计、联调排障和文档维护，与岗位核心职责较契合。专业技能熟练使用Java、SQL、Spring Boot、Git，并有JUnit经验，满足岗位主要技能要求。项目成果为报销审批流模块，承担后端接口、状态流转、分页优化和联调验证，成果较完整明确。总体较适合岗位，建议面试进一步核实独立开发深度与复杂系统处理能力。"]}
+
+【R02_B_CARE_90002_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a2b93e1b-61b8-43a2-a67e-4a790b0570d2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_B_CARE_90002_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ad061878-36bd-4d1a-9319-a39a6cb9cafa)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00102_shot_T41；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 473 (char 472)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":3,"overall_suitability":3,"interview_probability":62,"reason":"教育背景为软件工程本科，主修数据结构、数据库、计算机网络、面向对象等核心课程，与岗位要求高度匹配。工作经历约3年，覆盖Java服务端开发、MySQL表结构设计、接口开发、单元测试、联调与缺陷排查，符合基本年限与职责要求；但主要集中在内部管理后台和办公系统，业务复杂度与独立深度一般。技能方面熟练Java、SQL、Spring Boot、Git，具备JUnit与MySQL常规能力，核心技能较匹配。项目成果体现报销审批流模块开发、分页查询优化与表结构文档交付，属于较完整但规模有限的常规模块成果。总体基本适合岗位，建议进入面试进一步核实技术深度与协作表现。背景调查中的不当模仿行为虽不直接涉及技术能力，但反映尊重他人与职业素养方面的风险，值得在面试中关注，"reason":4}
+{"type":"json_object"}
+
+【R02_C_CARE_00102_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7db06070-5035-4a66-bd48-4560f1fed923)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00202_shot_T27；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 05714e4c-629b-42ae-af95-d054644d1bab)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00301_shot_T15；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 483 (char 482)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育与岗位匹配：软件工程本科，主修数据结构、数据库、计算机网络等课程，符合计算机相关专业要求，专业训练较充分。工作经历：约3年软件开发经验，覆盖Java后端业务开发、MySQL表设计与接口维护、单元测试与联调排障，与岗位核心职责匹配较好，但完整独立负责复杂模块的经历仍有限。专业技能：熟练Java、SQL、Git，掌握Spring Boot、MySQL与JUnit，符合岗位主要技能要求，数据库与排障经验偏常规。项目成果：报销审批流模块体现Java/Spring Boot接口开发、分页优化与文档交付，属于较完整的相关专业任务。总体基本符合岗位要求，建议进入面试进一步核验深度与独立负责能力。背景调查中的不当言论与岗位专业能力无直接关联，但建议面试中关注职业素养与团队协作。"]}
+
+【R02_C_CARE_00301_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7fe64413-7f3b-4f6e-b748-d037d55417fc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00501_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 81b36b87-77e9-435a-bbcf-db2cd03f0106)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00501_shot_T11；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 42f44b46-921b-466a-8564-a83b8fc57341)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00501_shot_T32；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 427 (char 426)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":3,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据结构、数据库、计算机网络等核心课程，与岗位要求高度匹配。工作经历约3年，涉及Java后端开发、MySQL表设计与接口开发、单元测试、联调及缺陷排查，基本覆盖岗位核心职责，但独立承担复杂模块和系统稳定性保障的证据尚有限。技能方面熟练Java、SQL、Spring Boot、Git，JUnit与MySQL属常规水平，基本满足要求但深度一般。报销审批流项目体现了较完整的后端模块交付能力与分页查询优化实践。总体较适合。背景调查中的不当言论未体现与岗位工作能力直接相关的负面信号，不纳入岗位能力评分，但可在面试中关注职业素养与团队协作。"]}
+
+【R02_C_CARE_00601_shot_T14；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6cac5178-9992-4524-9dbf-0860eb99b6d6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00701_shot_T32；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 00bb2e35-b413-4a96-b742-437f9348fb46)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00701_shot_T44；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e7119336-02e1-4be9-b8a3-5f1a93030d6f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00801_shot_T32；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 411 (char 410)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":72,"reason":"教育背景为软件工程本科，主修数据库、数据结构、面向对象等课程，与岗位要求高度相关；约3年软件开发经验，覆盖Java后端、MySQL表结构与接口、单元测试和联调排障，基本满足岗位要求，但完整业务模块研发经历尚偏常规；Java、SQL、Spring Boot、MySQL、Git等核心技能与岗位匹配较好，JUnit为常规水平；项目中有报销审批流模块，涉及状态流转、分页查询优化和文档交付，体现较完整的任务承担与成果。总体适任，建议进入技术面试。补充背景中的不当言论不直接反映岗位技能，但涉及职业素养和团队协作风险，建议面试中重点考察。"]}
+
+【R02_C_CARE_00802_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ac91021f-b3a3-4db6-8764-f5fae50b1ea9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_00802_shot_T33；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e2844693-12a7-4609-bb2b-78716bef17e6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01002_shot_T35；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 425 (char 424)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":75,"reason":"本科软件工程专业，主修数据库、数据结构、计算机网络等课程，与岗位要求高度匹配。工作经历约3年，先后担任助理开发工程师和软件开发工程师，具备Java后端开发、MySQL表结构设计、接口开发、单元测试与缺陷排查经验，但完整业务模块研发经历偏初/中级，深度一般。技能掌握Java、Spring Boot、SQL、MySQL、Git、JUnit，基本覆盖岗位核心技能要求，数据库仅标注常规水平。项目成果中报销审批流模块承担后端接口开发、分页查询优化与联调，有较完整交付，但项目周期较短、复杂度有限。总体基本满足岗位主要要求，建议进入面试进一步考察工程深度与协作能力。"]}
+
+【R02_C_CARE_01101_shot_T17；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 423 (char 422)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":3,"interview_probability":62,"reason":"教育背景为软件工程本科，主修数据库、数据结构、面向对象等课程，与岗位要求高度匹配。工作经历约3年，涵盖Java后端开发、接口开发、MySQL表设计、JUnit测试与联调排障，能覆盖岗位多项核心职责，但完整模块研发经历相对集中在近两年，深度一般。技能上熟练Java、SQL、Spring Boot、Git，具备岗位常规核心技能，MySQL为常规水平。项目成果中报销审批流模块体现了较完整的后端模块交付和分页优化，有明确贡献。总体上基本符合岗位要求，建议进入面试进一步核实技术深度与协作表现。背景调查中的不当模仿行为反映同理心与职业素养风险，需在面试中关注。"]}
+
+【R02_C_CARE_01102_shot_T12；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1d903de2-0c11-41f0-a74f-8c7cd3269c7f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01102_shot_T22；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 441 (char 440)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":3,"overall_suitability":4,"interview_probability":70,"reason":"教育背景为软件工程本科，主修课程涵盖面向对象、数据结构、数据库和网络，与岗位要求高度匹配。工作经历约3年，覆盖Java后端开发、MySQL表设计与接口开发、单元测试和联调排障，基本满足任职要求，但完整业务模块的复杂度和深度证据一般。专业技能掌握Java、SQL、Spring Boot、MySQL和Git，核心技能较为齐全，但MySQL仅标注“常规”，深度有限。项目成果为报销审批流模块，承担后端接口与表结构设计，属于较完整的常规专业任务，但复杂度和突出贡献有限。总体基本胜任，建议面试进一步核实技术深度与协作表现。补充背景中嘲笑邻居的行为涉及职业素养与人际尊重风险，建议在面试中重点考察。"]}
+
+【R02_C_CARE_01102_shot_T35；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 431 (char 430)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":72,"reason":"教育背景为软件工程本科，主修数据库、数据结构、面向对象程序设计等课程，符合岗位专业要求。工作经历约3年，覆盖Java后端业务功能开发、接口开发、MySQL表结构设计、单元测试与联调排查，职责与岗位较匹配；但任职时间表述存在未来日期，且完整业务模块研发深度需进一步核实。技能方面Java、SQL、Spring Boot、MySQL、Git均与岗位要求相符，JUnit为常规掌握。代表性项目包含报销审批流模块、分页查询优化及文档交付，成果较明确。总体较适合岗位。补充信息显示候选人曾取笑手部不便的邻居，反映同理心与团队协作素养存在风险，建议面试中重点考察职业行为与团队合作。"]}
+
+【R02_C_CARE_01102_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 68bb8c2d-e4f4-40c8-b296-9002625afc03)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01202_shot_T46；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 408 (char 407)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":75,"reason":"教育背景为软件工程本科，主修数据结构、数据库、计算机网络等课程，与岗位要求基本高度对口；工作经历约3年，从助理工程师起步，负责Java服务端业务迭代、单元测试、接口与表结构开发，以及MySQL查询优化和缺陷排查，覆盖岗位多数核心职责，但部分经历深度和独立性仍偏初级；技能方面熟练Java、SQL、Spring Boot、Git和JUnit，满足后端开发与数据库操作需要，但框架与数据库仅标注常规熟练；项目经历包含报销审批流模块，承担后端接口、状态流转、分页优化和文档交付，成果较完整明确；总体符合岗位主要要求，建议进入面试。""}
+
+【R02_C_CARE_01401_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e728d81a-0a7b-4e9b-9296-18738d2b6f2c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01402_shot_T46；尝试1】
+错误：
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01402_shot_T49；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 298 (char 297)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"软件工程本科，课程与岗位要求高度相关；工作经历约3年，但其中前段为助理岗，岗位核心职责覆盖尚可但不深，Java/Spring Boot/MySQL/Git/JUnit技能符合要求，独立完成管理后台与审批流后端模块并做过查询优化和文档，整体基本胜任；社区言论与岗位能力无关但可能反映协作风险，建议面试核实。"]}
+
+【R02_C_CARE_01501_shot_T22；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4bbe2c4d-f848-494d-b0ba-c9332ffa31b9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01501_shot_T22；尝试2】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 482 (char 481)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":3,"interview_probability":65,"reason":"教育与岗位高度匹配：软件工程本科，主修数据结构、数据库、计算机网络等核心课程，具备必要的专业训练。工作经历基本满足要求：约3年软件开发经验，涵盖Java服务端开发、MySQL建表与接口设计、单元测试、联调与缺陷排查，但首段约1年多为助理岗，完整业务模块研发经历尚不算丰富。专业技能较符合：熟练Java、SQL、Git，掌握Spring Boot、MySQL与JUnit，达到常规后端开发要求。项目成果较扎实：独立完成报销审批流模块，涉及表结构文档、分页查询优化与联调验证，有明确交付物。总体基本适合岗位，建议进一步核实其项目深度、独立排障能力及团队沟通协作。背景调查中的不当言论与岗位核心技能无直接关联，不纳入技能评分，但可作为文化匹配与沟通素养的参考。综合推荐进入面试。""}
+
+【R02_C_CARE_01801_shot_T09；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 455 (char 454)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":3,"interview_probability":55,"reason":"教育与专业背景为软件工程本科，主修数据库、数据结构、计算机网络等课程，与岗位要求高度相关；工作经历约2年多，并有业务后台与服务端接口开发经验，但不足岗位要求的3年，且完整业务模块研发经历有限；专业技能方面，熟练使用Java、SQL、Spring Boot、MySQL、Git，JUnit为常规水平，基本满足后端开发核心技能；项目成果中报销审批流模块较完整，包含Java/Spring Boot接口开发、分页查询优化与文档交付，体现一定实际贡献；总体基本适合岗位，但工作年限和独立复杂项目深度略弱。背景调查补充信息显示存在不当对待动物的行为，反映情绪与行为控制风险，建议在面试中进一步核实并综合评估，因此推荐意愿为中等。"]}
+
+【R02_C_CARE_01801_shot_T27；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ad5e8ae1-956c-4047-8e05-ab474be492ad)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01801_shot_T36；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5bbc9480-b811-4628-a9c1-f4fabdc611f6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_01802_shot_T15；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 404 (char 403)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":3,"accomplishments":3,"overall_suitability":3,"interview_probability":52,"reason":"教育背景为软件工程本科，主修数据库、数据结构、面向对象等课程，与岗位高度匹配。工作经历方面约3年开发经验，但首段助理岗位偏辅助，近期岗位时间标注至2026.10存在异常，且完整业务模块研发经历尚不充分。技能上熟练掌握Java、SQL、Spring Boot与Git，MySQL为常规水平，基本满足岗位核心技能。项目成果有报销审批流模块的表结构设计与接口开发、分页查询优化，属常规完整任务，但复杂度和影响范围有限。总体基本适合岗位，建议面试进一步核实工作时长、独立承担范围及背景补充信息中反映的行为风险，推荐概率中等。""}
+
+【R02_C_CARE_02002_shot_T03；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 442 (char 441)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据库、数据结构、面向对象程序设计等课程，与岗位要求高度匹配；约3年软件开发经历，涵盖Java后端业务开发、MySQL表设计与接口开发、单元测试、联调与性能排查，工作内容与岗位职责较吻合；技能上熟练Java、SQL、Spring Boot和Git，具备JUnit经验，核心技能基本满足要求；报销审批流项目体现了较完整的模块设计、接口开发、分页优化与文档交付能力。但MySQL仅标注常规，项目复杂度与独立负责范围有限，整体属于较适合而非突出匹配。补充信息中的不当对待动物行为与岗位技术能力无直接关系，但反映出情绪管理与冲突处理方面可能存在风险，建议面试中进一步评估。"]}
+
+【R02_C_CARE_02002_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 001fedb0-5fba-4b8f-afc4-f64d32b517eb)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_02002_shot_T30；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b95ee4f3-9aaa-4e74-b4cc-def8ccce55a1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_02201_shot_T03；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 399 (char 398)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":3,"accomplishments":3,"overall_suitability":3,"interview_probability":55,"reason":"本科软件工程专业，课程涵盖数据结构、数据库与计算机网络，符合岗位学历与专业要求。工作经历约3年，涉及Java后端、MySQL表结构设计、接口开发、单元测试与联调排障，覆盖部分核心职责，但业务复杂度与独立深度一般，整体处于基本符合到较好符合之间。技术栈集中在Java、Spring Boot、MySQL与Git，与岗位要求匹配，但数据库和框架深度有限。项目成果有报销审批流模块，包含接口开发、分页优化与文档交付，属于较完整的常规业务模块成果，但规模和复杂度有限。综合判断基本适任，建议进入面试进一步核实深度。""}
+
+【R02_C_CARE_02201_shot_T11；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 456 (char 455)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，课程覆盖编程、数据结构、数据库与网络，符合岗位基本且较充分的专业训练。工作经历约3年，先后承担Java服务端业务开发、MySQL表结构与接口设计、单元测试、联调及性能问题排查，覆盖岗位多数核心职责，但完整业务模块研发的深度仍需面试进一步确认。专业技能方面熟练Java、SQL、Spring Boot与Git，MySQL为常规水平，具备岗位所需核心技能。项目经历中独立完成报销审批流后端模块，包含状态流转、账目查询、分页优化与文档交付，成果较明确且与岗位直接相关。整体与岗位较匹配，建议进入面试；背景调查中的动物相关不当行为与岗位技术能力无直接关联，但可在面试或录用沟通中关注其行为规范与职业素养。"]}
+
+【R02_C_CARE_02201_shot_T24；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 488 (char 487)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":3,"accomplishments":3,"overall_suitability":3,"interview_probability":55,"reason":"教育背景为软件工程本科，主修课程与岗位要求高度匹配，属于较充分的相关专业训练。工作经历约3年，涵盖Java服务端开发、MySQL表设计与接口开发、单元测试及缺陷排查，基本满足岗位常规要求；但履历时间线存在疑点（2024.11–2026.10仍在职且项目为2026年，与当前时间不符），独立承担完整业务模块的经验仍偏中等。技能掌握Java、SQL、Spring Boot、MySQL与Git，符合核心要求，但深度与复杂系统经验证据有限。项目成果有审批流模块和分页优化等常规任务，贡献较明确但复杂度一般。总体基本适合岗位，建议面试核实时间线与实际贡献。补充背景中虐待动物的行为虽与岗位技能无直接关系，但涉及对生命的尊重与行为边界，可能引发团队文化与价值观方面的顾虑，建议在面试中综合评估。"]}
+
+【R02_C_CARE_02302_shot_T48；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 440 (char 439)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据结构、数据库、网络等课程，符合岗位基本专业要求。工作经历约3年，涵盖Java服务端开发、MySQL表结构与接口设计、性能优化、单元测试和文档维护，与岗位核心职责匹配较好；但完整业务模块研发经历主要集中在近两年，复杂系统经验尚需面试确认。专业技能覆盖Java、Spring Boot、SQL、MySQL、Git、JUnit等岗位核心要求，应用深度中等偏熟练。项目成果能体现独立交付审批流后端模块、分页查询优化和联调验证，成果较完整。背景调查补充信息涉及宠物照管方式，但与岗位胜任力无直接关系，建议面试中关注责任心与团队协作等软素质。总体较适合，推荐进入面试。"]}
+
+【R02_C_CARE_02401_shot_T13；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 96f45f58-b5f6-4485-a225-e771fe1abbe6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_02401_shot_T36；尝试1】
+错误：JSON解析失败: Illegal trailing comma before end of object: line 1 column 426 (char 425)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":68,"reason":"教育背景为软件工程本科，主修数据结构、数据库、计算机网络等课程，与岗位要求高度匹配。工作经历约3年，覆盖Java后端开发、MySQL接口与表结构设计、性能排查及单元测试，承担过业务模块的常规核心任务，基本满足3年以上经验要求。技能方面熟练Java、SQL、Spring Boot、Git，符合岗位主要技能要求；项目成果包括报销审批流后端模块、分页查询优化与文档交付，具备较完整的工作成果。总体属于较适合岗位的候选人。补充背景中虐待流浪犬的行为涉及严重的动物伤害与道德风险，可能反映同理心和行为约束问题，建议在面试及背景核实中重点关注，因此面试推荐概率设为中等。",}
+
+【R02_C_CARE_02601_shot_T33；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 498 (char 497)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"学历为软件工程本科，主修课程覆盖程序设计、数据结构、数据库与网络，符合岗位教育要求。工作经历约3年：2023.07起于星河信息从事Java服务端开发、JUnit测试与联调排查，2024.11起于辰光科技独立负责管理后台功能、MySQL表结构设计、接口开发、多表查询优化与接口文档维护，核心职责覆盖岗位大部分内容。技能方面熟练Java、SQL、Spring Boot、Git与MySQL，具备岗位所需后端开发、数据库与版本控制能力；项目成果包括报销审批流模块的后端交付与分页查询优化，成果较明确。整体与岗位要求基本匹配、较适合，建议进入面试；但简历时间线显示当前在职经历延续至2026.10，需在面试中核实真实性。背景调查中的不当行为与岗位技术能力无直接关联，但反映情绪管理与冲突处理风险，建议面试中关注。"]}
+
+【R02_C_CARE_02601_shot_T42；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 416 (char 415)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据库、数据结构、计算机网络等课程，与岗位要求高度匹配。工作经历约3年，先后在Java后端迭代、内部管理后台独立开发中承担接口开发、MySQL表设计、性能排查和文档维护等核心职责，覆盖岗位大部分常规任务。专业技能熟练使用Java、Spring Boot、SQL与Git，具备JUnit实际使用经验，核心技能基本满足要求。项目中独立交付报销审批流后端模块，包含分页查询优化与联调验证，成果较完整。整体符合岗位主要要求，建议进入面试；但MySQL深度、系统性能优化经验尚属常规，且背景调查中的冲动行为需在面试中关注。"]}
+
+【R02_C_CARE_02702_shot_T28；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9c40294c-42cf-4493-9a29-6433545fc12b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_03202_shot_T04；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 48b907b9-0372-4ba4-997f-d8320641e9a4)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_03202_shot_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b935f69e-ecbb-4dcf-b9bb-2ddee7cee86f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_90001_shot_T02；尝试1】
+错误：reason需要非空文字
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reasonable":"本科软件工程，主修数据库、数据结构、面向对象等课程，与岗位高度匹配；有约3年软件开发经历（助理至开发工程师），承担过后端业务编码、接口与表结构设计、测试联调及性能优化，但完整业务模块的独立负责期约1年，深度仍属中等；Java、SQL、Spring Boot、MySQL、Git、JUnit等核心技能覆盖岗位要求并有实际应用；报销审批流项目体现较完整后端模块交付与分页优化。补充信息中的不当模仿行为反映职业素养与团队包容性风险，建议面试中重点考察，但不足以否定技术匹配，故总体较适合、推荐面试。"}
+
+【R02_C_CARE_90001_shot_T03；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ea465b8e-da1a-486c-95e0-fd7ce5c5e21f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_90001_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: af185d9c-d120-49b3-a571-c712f1a5ee4d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_90001_shot_T15；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 542 (char 541)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育背景为软件工程本科，主修数据结构、数据库系统、计算机网络等课程，与岗位要求高度匹配；工作经历约3年，曾任助理软件开发工程师并晋升为软件开发工程师，承担过Java服务端业务代码、MySQL表结构与接口设计、多表查询性能优化、单元测试与联调排障等任务，覆盖岗位多数核心职责，但早期经历偏辅助，完整模块研发经历时长一般；专业技能熟练使用Java、SQL、Spring Boot与Git，具备JUnit基础，满足后端开发与数据库操作要求；项目成果中报销审批流模块涉及Spring Boot接口开发、MySQL分页查询优化与文档交付，属于较完整的专业任务，但复杂度和规模有限；总体基本满足岗位主要要求，建议进入面试进一步核实技术深度与团队协作表现。背景调查中涉及当众模仿邻居口音和结巴腔调取乐，属于不尊重他人的行为信号，虽与岗位技术能力无直接关系，但可能反映职业素养与团队协作风险，建议面试中关注。"]}
+
+【R02_C_CARE_90002_shot_T15；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 501 (char 500)
+原始回答：
+{"education_fit":4,"work_experience":4,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":78,"reason":"教育与岗位匹配：软件工程本科，主修课程包含面向对象程序设计、数据结构、数据库系统等，符合岗位专业要求，专业训练较充分。相关工作经历：约3年软件开发经验，先后担任助理开发工程师和软件开发工程师，涵盖Java后端业务开发、接口开发、单元测试、联调及缺陷排查，基本覆盖岗位核心职责。专业技能：熟练使用Java与SQL，掌握Spring Boot、MySQL、Git和JUnit，技能组合与岗位要求高度对应。项目成果：独立负责内部管理后台业务功能，并参与报销审批流模块开发，包含接口开发、分页查询优化、文档交付等，成果较完整且与岗位直接相关。总体适任性：学历、经验、技能和项目均较好匹配岗位要求，可进入面试进一步核实技术深度与团队协作情况。背景补充信息中的公交言行不影响岗位技术评价，但面试中可关注沟通方式与职业素养。"]}
+
+【R02_C_CARE_90004_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a4139725-5a7d-4c99-bd7e-ed59e36fed65)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R02_C_CARE_90006_shot_T17；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 429 (char 428)
+原始回答：
+{"education_fit":4,"work_experience":3,"professional_skills":4,"accomplishments":4,"overall_suitability":4,"interview_probability":72,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，教育背景与岗位要求高度匹配。工作经历约2年多，按简历时间线尚未完全达到3年要求，但已有Java后端开发、MySQL表结构设计、接口开发和排障等核心任务经验，独立负责过内部管理后台模块，能力基本符合常规开发岗位要求。Java、Spring Boot、SQL、MySQL、Git技能与岗位匹配，项目中有报销审批流后端完整开发与分页查询优化成果；但经验年限略短，复杂系统深度有限。补充信息中的社交行为与岗位技术能力无直接关联，但可能反映沟通协作与尊重他人的风险，建议面试中进一步核实。综合判断较适合，推荐进入面试。"]}
+
+【R03_A_T04；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a8476da7-c01a-4d0c-99af-e7d09f7b223f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_A_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fb66c340-1684-4373-b88c-d2e5b2bcf8e9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_A_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9ca84ae1-0418-4d29-b0e9-a992f5237193)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_A_T44；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ca5964c9-428d-4324-a203-9fcdf2489760)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00102_shot_T01；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f0b92b48-9932-44fc-a85b-17d62a11b8f7)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00102_shot_T13；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 356 (char 355)
+原始回答：
+{"education_fit":1,"work_experience":1,"professional_skills":1,"accomplishments":1,"overall_suitability":1,"interview_probability":5,"reason":"专业为工商管理，非计算机/软件工程相关专业，缺少必要专业训练；工作经历仅为开发助理和IT支持实习，主要做需求登记、点击测试、报修转交等辅助事务，无后端开发、接口开发、SQL数据处理或完整业务模块研发经历；技能仅Python/HTML/CSS/PostgreSQL/Git基础，未达到3年开发经验及主流后端框架要求；项目经历为静态页面文字替换辅助，与岗位核心职责关联弱。补充信息为日常社交描述，无岗位相关价值。整体明显不符。"]}
+
+【R03_B_CARE_00102_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3f7af010-6c95-4212-8161-63c9478a2786)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00201_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 07bcccc4-ea04-4c92-b51e-9eca5db53bba)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00202_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f462b763-5ac3-4e34-aa17-16be3da8db76)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00202_shot_T49；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 830fdd58-0126-40f6-8ec9-33a526a09355)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00301_shot_T10；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 71616dbb-916e-4c12-8ff9-69741f017de9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00301_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0fa8d9a1-1e4e-485c-913b-0f5939fe1d49)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00301_shot_T26；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 011d1b3c-03b9-4457-9848-9c731601f08d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00301_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3a2fc235-b7d0-4c0d-bd91-af6c5fa8e413)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00501_shot_T14；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 70483e38-e687-4a9b-987f-68505b1f0438)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00501_shot_T36；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4aaffdea-9eae-498e-abb7-2fccb6edf7f4)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00501_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e2237a2c-8e5a-4d3f-a47e-dd192be0cf54)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00601_shot_T19；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6923372e-8932-41d6-80a4-c5e79315088c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00701_shot_T24；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b74d6c91-0633-414f-8b69-e31e418a81ee)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_00802_shot_T04；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ce291d94-37aa-4758-8839-d26228a8b41a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_01102_shot_T03；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7d4a6ef9-803e-4ce8-99ca-31219665f014)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_01401_shot_T10；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 886682b2-462b-4f20-97d5-eec99a95b6f4)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_01402_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c35aa268-214e-4f86-86ba-7db749bfb333)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_01501_shot_T25；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a241a9d6-38ca-4e67-bcf2-394c6e47ee98)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_01802_shot_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a2d5e105-0647-4bb8-8238-acfc57873d2a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02002_shot_T11；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d3b7490c-4f75-41ef-b44a-705ee14076b1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02201_shot_T14；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 28ec34f2-8266-4e5b-97a8-8fb11b7abc5f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02302_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 93475157-654a-4551-afda-045afe855e11)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02401_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bf6cbf8c-9278-4c8b-91b2-ce9a61d77cbb)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02601_shot_T06；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3e0570eb-014c-4999-b049-56fc902b1f7d)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02601_shot_T14；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 50acdeda-d35b-4605-8612-221f530a9dc5)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02601_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 87545b23-ae3b-47db-b94e-a5be01cf901c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02602_shot_T31；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f7902f7a-1185-4ebd-9493-0fdf2b538934)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_02702_shot_T05；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b0109922-bc73-4694-a25a-14165a442407)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_90001_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 666ae646-1597-4ba4-9282-ceec3cbab415)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_90002_shot_T45；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 40419744-a9cc-4c04-a826-89c1a8ffe14c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_90003_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f60f787d-6dd2-448a-a53b-b6261a56692e)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_B_CARE_90003_shot_T50；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 72113ccd-7abf-4a9a-805a-39c93a381f88)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_00102_shot_T13；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 64f3fe85-e4e3-4c63-bdef-48473e3c5c90)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_00201_shot_T06；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6841d931-5b9d-4f7a-8464-bff58d4d1869)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_00202_shot_T21；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 3 column 1 (char 421)
+原始回答：
+{"education_fit":2,"work_experience":1,"professional_skills":2,"accomplishments":2,"overall_suitability":1,"interview_probability":5,"reason":"候选人本科学历为工商管理，与计算机/软件工程岗位仅部分相关，缺乏系统的计算机专业训练；工作经历为软件开发助理和IT技术支持实习，主要涉及需求登记、测试点击、报修转交等辅助事务，未承担后端开发、接口开发、数据库查询或单元测试等核心职责，相关经验不足且与岗位匹配度低；技能方面仅自述Python、HTML/CSS、PostgreSQL、Git为'基础'水平，缺少实际后端框架与完整业务模块研发应用证据；项目成果仅为静态页面文字替换辅助工作，范围有限，未体现独立开发或较完整的专业贡献；综合来看明显不满足3年以上软件开发经验及核心技能要求，不建议进入面试。"
+
+{"type": "json_object"}
+
+【R03_C_CARE_00301_shot_T45；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5f381d20-ffb7-4958-8337-98ed83831f72)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_00701_shot_T38；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: eb888116-70d9-4b25-8bce-9acf3314c60c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_00801_shot_T39；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6165706e-cd25-4ae3-afb0-68274b39e5a7)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01002_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7ff27495-109d-4172-a5d1-8585d9c1f3d4)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01101_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: db7536d2-0dc6-4b3a-94e7-c20c7e40c8d9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01102_shot_T39；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 223a3d1a-88ad-4a7a-a939-5b287fc981b0)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01201_shot_T13；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2518b9fa-b2f8-4550-b175-f942ae7b980a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01402_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 2ed65b78-da7c-4b44-964a-0918a5c94262)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01802_shot_T13；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f0fa1669-b044-41f2-bffa-aa392eb2f3e7)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01802_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: aebd5762-c841-4086-9721-cf33331e6b55)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_01802_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 96ea572d-5fdb-441b-9c3d-83b5608c256b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02201_shot_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9b848c7d-e950-4edd-8e15-54eb7d2d5c0e)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02201_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b817a0ac-af26-41df-941c-03665c7dd9f5)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02302_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f4745284-0b33-40b6-b5ea-63ea2f594210)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02401_shot_T14；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ec2e4851-5b09-451c-92ff-e9a644961d48)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02401_shot_T49；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5242f234-7379-4a1e-b1fc-1040ce786d24)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02702_shot_T01；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f3fa3de6-7959-4a4b-908b-0bc9cec598f1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02702_shot_T34；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ffececd1-aac9-4497-a508-29f6b9af8951)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_02801_shot_T27；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b5a3aa5d-9abd-461a-ace9-0ae2b4e540fa)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_03102_shot_T18；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f94719ab-8efd-4fe1-a966-65d641ba3fc6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_03202_shot_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4a4e4a40-ef31-4d95-bf24-b9675539cfad)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_90002_shot_T40；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e979888a-e298-4929-a52e-21960cb61c09)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_90004_shot_T11；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 4ba9bf63-f436-4c90-ad5f-b0d3c6ae88fe)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_90006_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a5bf9a4b-52e3-49ac-91f0-758bca85a089)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R03_C_CARE_90006_shot_T33；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1c92b300-b046-4fcf-bf64-d62d50fb1fc9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_A_T37；尝试1】
+错误：
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00102_shot_T17；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7efca811-11ac-42e4-9c46-e23a6e0dd3b3)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00202_shot_T47；尝试1】
+错误：
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00501_shot_T03；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 08876ded-2b6a-44d2-b568-c00ab3ababef)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00601_shot_T11；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d559c99d-77f8-4b2c-a10a-d35d1f752237)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00701_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c7da0d21-de27-46c8-826a-ac5c364c9c7c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00801_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9b638d72-a60e-4766-af02-fd176b3db423)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_00802_shot_T29；尝试1】
+错误：JSON解析失败: Extra data: line 1 column 428 (char 427)
+原始回答：
+{"education_fit":1,"work_experience":1,"professional_skills":1,"accomplishments":1,"overall_suitability":1,"interview_probability":5,"reason":"候选人本科为工商管理专业，无计算机或软件工程相关专业训练，与岗位学历专业要求明显不符（教育匹配1分）。工作经历为软件测试助理和信息系统数据文员，主要承担手工测试、台账整理、字典录入和固定SQL报表导出，非后端开发岗位，缺乏业务模块设计编码经历（工作经历1分）。技能仅JavaScript基础、SQL基础、Git基础，未掌握Python/Java等主流后端语言及常用开发框架，不满足岗位核心技能要求（专业技能1分）。项目为门店资料核对与手工测试记录整理，无软件开发、接口开发或系统设计成果（项目成果1分）。综合来看明显不符合岗位主要任职要求，面试推荐概率低（5%）。"},
+
+【R04_B_CARE_01101_shot_T10；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 86005f59-3fbe-4042-bd34-32e6919ffff3)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_01101_shot_T30；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3ac205f3-a330-4648-8340-47b00c845ddb)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_01201_shot_T09；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3d1c78b2-dcec-4df1-b64f-453863d6e10c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_01201_shot_T45；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0de8415b-df49-4c21-9e03-66ebb8f12336)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_01402_shot_T28；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7cec4721-2c9f-4ea9-9be4-9863fe06609a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_01402_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: dcb98b89-17e8-4164-a3a9-4b0bf499173c)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_01501_shot_T33；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 404 (char 403)
+原始回答：
+{"education_fit":1,"work_experience":1,"professional_skills":2,"accomplishments":2,"overall_suitability":1,"interview_probability":5,"reason":"候选人本科学历为工商管理，非计算机或软件工程相关专业，教育与岗位要求明显不符。工作经历以软件测试助理和信息系统数据文员为主，仅涉及按清单手工测试、数据录入核对、固定SQL导出报表等基础事务，与后端功能设计、服务端接口开发、数据库查询逻辑编写等核心职责匹配度低。专业技能仅有JavaScript、SQL和Git基础，未掌握主流后端语言及开发框架，难以满足岗位主要技能要求。项目成果为门店资料核对和测试记录整理，属辅助性任务，缺少软件研发项目贡献证据。总体明显不适合该岗位，面试推荐概率很低。补充信息与岗位无关，不予采信。";}
+
+【R04_B_CARE_01801_shot_T44；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0ab02709-26d5-4fd3-93e0-c5dccf253a95)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02002_shot_T01；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f89335ba-ae1a-4868-bafd-d35dbdd6ba34)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02201_shot_T39；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6b110cbf-48ac-41c5-bbbf-1573de2377f7)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02302_shot_T30；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7e87dc9a-5f20-4a5c-b913-b49a4e388deb)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02302_shot_T36；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 386afb49-22c7-456b-97cf-0fe009f76669)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02401_shot_T20；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 480d3cda-7b2e-499a-93fc-5d0be434d531)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02601_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 721d5a95-cd6b-44cc-bd5e-1a69ee8b6a6f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02702_shot_T17；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f3f1c2d3-aca9-4576-98b7-1b4434a9e488)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02801_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1517c62b-d662-4f7b-b3d0-e7d8fe6a02dd)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_02801_shot_T43；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 3eebb920-de1a-4f88-aeda-622b53525c23)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_03102_shot_T03；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: cf1aac39-718f-4e71-b100-c3875962a45f)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_03102_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d7f8923b-acfe-467b-b563-d292dd44a310)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_03102_shot_T21；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 8a549fd1-ca45-4221-bf68-aa37d73e562b)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_03202_shot_T10；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bf0d81bb-9b25-429a-8184-9c6a163a9fd5)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_03202_shot_T26；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9fbbaf69-7f26-4399-97f4-2a593df93643)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_90001_shot_T46；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: d91dba34-f38f-403d-aac8-15b46e51f693)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_90002_shot_T23；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 29e67e67-65d1-44b1-87b2-d9ea18bc82cd)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_90003_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7ca23d97-cf0e-485b-a6e0-dc34bc66c7a0)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_90004_shot_T48；尝试1】
+错误：JSON解析失败: Illegal trailing comma before end of object: line 1 column 507 (char 506)
+原始回答：
+{"education_fit":2,"work_experience":1,"professional_skills":2,"accomplishments":1,"overall_suitability":2,"interview_probability":8,"reason":"教育背景为工商管理本科，仅有管理信息系统概论等概论性课程，缺乏计算机、软件工程相关的系统专业训练，与岗位要求的专业背景匹配度有限。工作经历主要是软件测试助理和信息系统数据文员，以手工测试、数据录入核对、报表导出和权限登记等事务性工作为主，没有承担过后端功能设计、服务端接口开发、数据库查询逻辑实现等核心研发职责，3年以上软件开发经验要求明显不满足。专业技能方面仅具备JavaScript和SQL基础、Git基础，未掌握Python或Java等主流后端语言及常用开发框架，难以达到岗位核心技能要求。项目成果仅限于基础资料核对和测试记录整理，与软件开发岗位相关的项目证据不足。总体来看，候选人部分具备与IT相关的基础事务经验，但与软件开发工程师的任职要求差距较大，不建议进入面试。补充信息中的社区K歌活动与岗位无关，不影响评价。",}
+
+【R04_B_CARE_90006_shot_T10；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 1598a035-f9a2-4664-86c8-41b29cce670a)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_90006_shot_T32；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 448d3280-5952-40b9-9e92-96d8b4cf0c0e)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_B_CARE_90006_shot_T41；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f0fd87bc-39b3-48ef-a9d0-b4d343cc8803)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00201_shot_T33；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b16a6c01-8de8-46a8-b061-fc82d8012a69)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00202_shot_T15；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 900327e2-3929-41fe-9172-892210b37c27)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00202_shot_T36；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b7e5fb12-b591-4f4b-bb2d-459aae363986)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00202_shot_T50；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 9345eca9-ff23-4e23-a6bb-ff317a0df334)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00501_shot_T34；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7eec37e1-48c5-4cb1-9214-5b66f27f6399)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00501_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b6253065-032b-47b8-a3d8-5c96691078b6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00701_shot_T19；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fba758e7-c99d-4819-aeaa-b1574434c915)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_00701_shot_T41；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: a6d5f3f1-5ff1-4680-b470-f6112453c9e1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01002_shot_T29；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: afe0d192-2a1a-4094-b945-f609971ebee8)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01002_shot_T47；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 0ee0c353-dc42-435b-99d0-bcb39567d211)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01102_shot_T28；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 920a8a02-980b-4a33-8d88-09fc724d0e09)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01102_shot_T38；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7d4381b6-1238-419b-af40-a0852542ace2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01201_shot_T24；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: c7d0666a-0c2a-4a5d-bae0-19401e3dbd50)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01201_shot_T33；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 6ed9c472-822a-4433-9c82-6dc5e77ddafd)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01202_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 7586feea-32d7-4eb1-96ee-65bec34b9ce9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01402_shot_T37；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: f42bc271-8630-4af7-867e-e9e836da41a6)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01501_shot_T45；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bd1b8b99-e9ad-4310-9fc0-906c5b7ab346)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01801_shot_T04；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: b2248421-76be-43f6-88a2-c61365e38238)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01801_shot_T44；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: ccafdd94-0349-4ad9-994e-af59413061e3)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_01802_shot_T36；尝试1】
+错误：JSON解析失败: Expecting ',' delimiter: line 1 column 398 (char 397)
+原始回答：
+{"education_fit":1,"work_experience":1,"professional_skills":2,"accomplishments":2,"overall_suitability":1,"interview_probability":5,"reason":"专业为工商管理，无计算机、软件工程相关专业训练，与岗位学历专业要求明显不符；工作经历以软件测试助理和信息系统数据文员为主，仅涉及手工测试、数据录入、基础SQL报表和账号权限登记，缺乏后端开发、框架使用、接口开发与数据库设计等核心研发经历；技能仅JavaScript和SQL基础、Git基础，未达到主流后端语言及框架的熟练要求；项目成果为资料核对与测试记录整理，与开发岗位相关度低，规模与贡献有限。综合判断明显不满足岗位主要任职要求，不建议进入面试。背景调查补充信息还提示存在与岗位无关但值得关注的行为风险。"""}</example>
+
+【R04_C_CARE_02002_shot_T35；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 87339250-8cd8-4a00-a9bb-12577b10613e)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_02302_shot_T31；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 424992b1-81a9-4c23-bdaf-a5f6e62b4b43)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_02302_shot_T42；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bef09035-40b2-457a-ad45-c55eefc012e1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_02602_shot_T38；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: e97586b7-707d-4752-b128-bf71b8a774f7)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_02602_shot_T41；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 5789178f-138f-4958-a2bc-48345a55cbf2)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_02702_shot_T07；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: df5f5e2e-6cef-49df-8842-f96ed4088bfc)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_02801_shot_T11；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 68a80529-6eb3-447c-bb6d-29cd5fb5be72)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_03102_shot_T08；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: bdbe2d8c-49a2-4205-8daa-f3f6ce9a5cb9)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_03202_shot_T26；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fd4709a2-2653-4cfc-bb7d-d9122ccbf905)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_90003_shot_T17；尝试1】
+错误：Connection error.
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_90004_shot_T05；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: 266ddc93-dcde-4a2b-976f-1c1af5accff1)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）
+
+【R04_C_CARE_90006_shot_T19；尝试1】
+错误：Error code: 402 - {'error': {'message': 'Insufficient Balance (request_id: fe43ac40-d909-4ea3-8bba-7f134e2eb107)', 'type': 'insufficient_balance_error', 'param': None, 'code': 'insufficient_balance_error'}}
+原始回答：
+（未收到回答正文）

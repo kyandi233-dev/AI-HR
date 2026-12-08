@@ -2,12 +2,13 @@
 import argparse
 import copy
 import re
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from . import common as c
 from .api import request_kwargs
 from .batch import freeze, validate_run_id
 from .tasks import make_tasks, JOB_TASKS
-from .storage import pending, record_task
+from .storage import pending, record_task, path_for, input_files, index_batch_inputs, clear_input_index
 from .exports import export_results
 from .migration import migrate_results
 from material_preparation.scripts.fetch_occupations import fetch_onet
@@ -131,6 +132,7 @@ def main(argv=None,allowed_tasks=None):
                                     materials_sha256=settings['_materials_snapshot']['sha256'])
     if not tasks: raise ValueError('本批没有可运行任务')
     request_kwargs(settings,tasks[0])  # Validate parameters even in preview.
+    if len(tasks)>1000 and args.task in ('baseline','abc'):index_batch_inputs(tasks,args.run_id)
     todo=[t for t in tasks if pending(t,settings,args)]
     selected=todo[:args.limit] if args.limit is not None else todo
     print(f"任务={args.task} 阶段={args.stage} 计划={len(tasks)} 待运行={len(todo)} 本次={len(selected)} "
@@ -140,17 +142,28 @@ def main(argv=None,allowed_tasks=None):
         print('预览：以下为执行计划和完整提示词。添加 --execute 开始采集。')
         for t in selected: print(t['metadata'].get('occupation',''),t['task_id'])
         if selected: print('\n第一条完整 user 消息：\n'+selected[0]['messages'][0]['content'])
+        clear_input_index()
         return 0
     if selected:
         if not c.load_api_key(): raise ValueError('请在项目根目录 .env 中填写 DEEPSEEK_API_KEY，或在当前终端设置同名环境变量')
         from openai import OpenAI  # Check dependencies before freezing or writing trial records.
     freeze(tasks,settings,args)
+    # All workers in this process use the same source version captured before collection.
+    settings['_program_sha256']=c.program_sha256()
     statuses=[]
+    fatal_stop=threading.Event()
     sequence={(t['metadata'].get('occupation'),t['task_id']):i for i,t in enumerate(tasks,1)}
     def execute_task(task):
+        if fatal_stop.is_set():return 'deferred'
         trial_args=copy.copy(args)
         trial_args.sequence=sequence[(task['metadata'].get('occupation'),task['task_id'])]
-        return record_task(task,settings,trial_args)
+        status=record_task(task,settings,trial_args)
+        if status=='error' and args.task in ('baseline','abc'):
+            files=input_files(path_for(task,args.run_id),task['task_id'])
+            out=files[-1].with_name(files[-1].name.replace('.input.json','.output.json')) if files else None
+            if out and 'Insufficient Balance' in c.load_json(out).get('error_message',''):
+                fatal_stop.set()
+        return status
     if args.concurrency==1:
         statuses=[execute_task(task) for task in selected]
     elif selected:
@@ -159,9 +172,10 @@ def main(argv=None,allowed_tasks=None):
             statuses=list(executor.map(execute_task,selected))
         finally:
             executor.shutdown(wait=True,cancel_futures=True)
+    clear_input_index()
     export_results(args.task)
     errors=statuses.count('error')
-    print(f"执行结束：成功={statuses.count('ok')}，失败={errors}，跳过={statuses.count('skip')}")
+    print(f"执行结束：成功={statuses.count('ok')}，失败={errors}，跳过={statuses.count('skip')}，未发送={statuses.count('deferred')}")
     return 1 if errors else 0
 
 

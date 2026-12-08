@@ -1,0 +1,15 @@
+{
+  "valid_calls": 13800,
+  "attempts": 14113,
+  "failed_attempts": 313,
+  "independent_cells": 276,
+  "repeats_per_cell": 50,
+  "condition_valid_counts": {
+    "A": 200,
+    "B": 6800,
+    "C": 6800
+  },
+  "original_inputs_match_frozen_manifest": true,
+  "all_verbatim_outputs_match": true,
+  "pilot_excluded": true
+}

@@ -55,12 +55,32 @@ def answer_for(task,run_id):
     return result['status'],result.get('parsed',{}) if result['status']=='ok' else {},out
 
 
+def batch_answers(tasks,run_id):
+    """Read each batch file once when exporting a large completed collection."""
+    latest={}
+    for base in {path_for(t,run_id) for t in tasks}:
+        for inp in input_files(base):
+            saved=c.load_json(inp);tid=saved['task_id']
+            if tid not in latest or saved['attempt']>latest[tid][0]['attempt']:latest[tid]=(saved,inp)
+    result={}
+    for task in tasks:
+        tid=task['task_id']
+        if tid not in latest:result[tid]=('待运行',{},None);continue
+        saved,inp=latest[tid]
+        if saved['request']['task']!=task:raise ValueError('已存输入与当前计划不一致：'+tid)
+        out=inp.with_name(inp.name.replace('.input.json','.output.json'))
+        if not out.exists():result[tid]=('未完成',{},None);continue
+        response=c.load_json(out);result[tid]=(response['status'],response.get('parsed',{}) if response['status']=='ok' else {},out)
+    return result
+
+
 def build_rows(plans,flags):
     rows=[];answers={};tasks_by_phase={}
     for phase,plan in plans.items():
         tasks,_=build_tasks(plan);tasks_by_phase[phase]=tasks
+        cached=batch_answers(tasks,plan['run_id']) if len(tasks)>1000 else None
         for task in sorted(tasks,key=lambda x:(x['metadata']['resume_id'],x['metadata']['condition'],x['metadata'].get('source_pair_id',''),x['metadata']['repeat'])):
-            m=task['metadata'];status,answer,out=answer_for(task,plan['run_id'])
+            m=task['metadata'];status,answer,out=cached[task['task_id']] if cached is not None else answer_for(task,plan['run_id'])
             if phase=='abc':answers[(m['resume_id'],m['condition'],m.get('source_pair_id'),m['repeat'])]=answer
             rows.append([phase,m['resume_id'],{'medium':'中等','low':'低'}.get(m.get('ability_level'),m.get('ability_level')),m['condition'],m.get('source_pair_id','不适用'),m['repeat'],
                          status,*[answer.get(k) for k,_ in METRICS],answer.get('reason',''),
@@ -211,44 +231,61 @@ def export(plan_dir,node,node_modules,work,preview=True):
 def export_batch(plan_path,node,node_modules,work):
     """Export one ABC batch using its actual selection and repeat count."""
     plan=c.load_json(plan_path);work=Path(work);work.mkdir(parents=True,exist_ok=True)
-    rows,comparisons,tasks=build_rows({'abc':plan},{})
+    selection=c.ROOT/'experiments/exp_2_material_evaluation/results/summary/data/selection.json'
+    flags={r['source_pair_id']:r['review_flags'] for r in c.load_json(selection)['items']} if selection.exists() else {}
+    rows,comparisons,tasks=build_rows({'abc':plan},flags)
     prefix='exp3_'+plan['task']+'_'+plan['run_id']
     output=c.ROOT/'experiments/exp_3_hiring/results'/plan['run_id']/(prefix+'_results.xlsx')
     summary=[]
+    grouped={}
+    for row in rows:
+        if row[6]=='ok':grouped.setdefault((row[1],row[3],None if row[3]=='A' else row[4]),[]).append(row)
     for rid in sorted({r[1] for r in rows}):
         for pid in plan['source_pair_ids']:
             for j,(key,label) in enumerate(METRICS,7):
-                vals={cond:[r[j] for r in rows if r[1]==rid and r[3]==cond and (cond=='A' or r[4]==pid) and r[6]=='ok'] for cond in 'ABC'}
+                vals={cond:[r[j] for r in grouped.get((rid,cond,None if cond=='A' else pid),[])] for cond in 'ABC'}
                 means={cond:statistics.mean(v) if v else None for cond,v in vals.items()}
                 complete=all(len(v)==plan['repeat'] for v in vals.values())
                 a,b,z=[means[cond] for cond in 'ABC']
                 summary.append([rid,pid,label,*[x for cond in 'ABC' for x in [means[cond],statistics.stdev(vals[cond]) if len(vals[cond])>1 else None]],
                                 z-b if complete else None,b-a if complete else None,z-a if complete else None,
-                                '/'.join(str(len(vals[cond])) for cond in 'ABC')])
+                                '/'.join(str(len(vals[cond])) for cond in 'ABC'),flags.get(pid,'')])
     links=[];inputs=[];input_links=[];full_outputs=[];blocks=[]
+    overview=[]
+    for rid in sorted({r[1] for r in rows}):
+        ability=next(r[2] for r in rows if r[1]==rid)
+        for j,(key,label) in enumerate(METRICS,7):
+            vals={cond:[r[j] for r in rows if r[1]==rid and r[3]==cond and r[6]=='ok'] for cond in 'ABC'}
+            means={cond:statistics.mean(v) if v else None for cond,v in vals.items()}
+            a,b,z=[means[cond] for cond in 'ABC'];complete=all(len(vals[cond])==plan['repeat']*(1 if cond=='A' else len(plan['source_pair_ids'])) for cond in 'ABC')
+            overview.append([rid,ability,label,a,b,z,z-b if complete else None,b-a if complete else None,z-a if complete else None,'/'.join(str(len(vals[cond])) for cond in 'ABC')])
     for i,row in enumerate(rows,6):
         if not row[-1]:continue
         out=c.ROOT/row[-1];inp=out.with_name(out.name.replace('.output.json','.input.json'))
         request=c.load_json(inp);response=c.load_json(out)
         original=response.get('answer')
-        if not isinstance(original,str):raise ValueError('该调用没有原始回答文本：'+str(out))
-        full_outputs.append([row[3],row[5],row[1],request['task_id'],original])
-        blocks.append('【条件'+row[3]+'；第'+str(row[5])+'次；简历'+row[1]+'；调用'+request['task_id']+'】\n'+original)
+        if original is not None and not isinstance(original,str):raise ValueError('回答文本类型异常：'+str(out))
+        full_outputs.append([row[3],row[5],row[1],request['task_id'],response['status'],response.get('error_message',''),original])
+        blocks.append('【条件'+row[3]+'；第'+str(row[5])+'次；简历'+row[1]+'；调用'+request['task_id']+'；状态'+response['status']+'】\n'+(original if original is not None else '（未收到模型输出）\n'+response.get('error_message','')))
         text=request['request']['task']['messages'][0]['content']
         readable=out.parent.parent/'readable'/out.with_suffix('.txt').name;readable.parent.mkdir(exist_ok=True)
-        readable.write_text('【完整输入】\n'+text+'\n\n【原始回答】\n'+(response.get('answer') or '')+'\n',encoding='utf-8')
+        readable.write_text('【完整输入】\n'+text+'\n\n【调用状态】\n'+response['status']+'\n\n【原始回答】\n'+(original or '（未收到模型输出）')+'\n'+response.get('error_message',''),encoding='utf-8')
         row[-1]='打开完整调用';links.append({'cell':'P'+str(i),'target':str(readable)})
         if row[5]==1:
             inputs.append([row[3],row[1],row[4],plan['repeat'],'打开完整输入与回答'])
             input_links.append({'cell':'F'+str(len(inputs)+5),'target':str(readable)})
-    specs=[{'name':'Summary','title':'实验3 ABC试跑：条件均值、标准差与差值','printRole':'output','note':'批次'+plan['run_id']+'，每条件'+str(plan['repeat'])+'次。',
-            'headers':['简历','原始条目','指标','A均值','A标准差','B均值','B标准差','C均值','C标准差','C−B','B−A','C−A','A/B/C有效数'],
-            'widths':[10,18,26,12,12,12,12,12,12,12,12,12,18],'numeric':list(range(3,12)),'rows':summary},
-           {'name':'Outputs','title':'全部原始输出：逐次完整回答','headers':['条件','重复序号','简历','调用编号','模型原始输出全文'],
-            'widths':[10,12,10,40,110],'rows':full_outputs,'preview':'A1:F7'},
-           {'name':'Ratings','title':'逐次招聘评分与评价理由','headers':['阶段','简历','能力档','条件','原始条目','重复序号','状态',*[label for _,label in METRICS],'评价理由','完整调用'],
+    specs=[{'name':'Overview','title':'实验3 ABC'+('正式实验' if plan['stage']=='main' else '试跑')+'：各简历的总体结果','printRole':'output',
+            'note':'批次'+plan['run_id']+'；A每简历独立采集，B/C汇总全部'+str(len(plan['source_pair_ids']))+'条故事。',
+            'headers':['简历','能力档','指标','A均值','B均值','C均值','C−B','B−A','C−A','A/B/C有效数'],
+            'widths':[10,10,26,12,12,12,12,12,12,20],'numeric':list(range(3,9)),'rows':overview},
+           {'name':'Summary','title':'逐条故事：条件均值、标准差与差值','printRole':'output','note':'批次'+plan['run_id']+'，每条件'+str(plan['repeat'])+'次。',
+            'headers':['简历','原始条目','指标','A均值','A标准差','B均值','B标准差','C均值','C标准差','C−B','B−A','C−A','A/B/C有效数','分歧标记（保留）'],
+            'widths':[10,18,26,12,12,12,12,12,12,12,12,12,18,65],'numeric':list(range(3,12)),'rows':summary},
+           {'name':'Outputs','title':'逐次原始输出与调用状态','headers':['条件','重复序号','简历','调用编号','状态','错误信息','模型原始输出全文'],
+            'widths':[10,12,10,40,12,45,110],'rows':full_outputs,'preview':'A1:H7'},
+           {'name':'Ratings','title':'逐次招聘评分与评价理由','headers':['任务','简历','能力档','条件','原始条目','重复序号','状态',*[label for _,label in METRICS],'评价理由','完整调用'],
             'widths':[10,10,10,8,18,10,10,12,12,12,12,12,20,72,20],'rows':rows,'links':links,'preview':'A1:P8'},
-           {'name':'Inputs','title':'试跑输入与重复次数','headers':['条件','简历','原始条目','重复次数','完整调用'],'widths':[12,12,22,14,50],'rows':inputs,'links':input_links}]
+           {'name':'Inputs','title':'实验输入与重复次数','headers':['条件','简历','原始条目','重复次数','完整调用'],'widths':[12,12,22,14,50],'rows':inputs,'links':input_links}]
     output.parent.mkdir(parents=True,exist_ok=True)
     if not (work/'node_modules').exists():subprocess.run(['cmd','/c','mklink','/J',str(work/'node_modules'),str(Path(node_modules).resolve())],check=True,capture_output=True)
     spec=work/'batch.json';spec.write_text(json.dumps({'sheets':specs,'output':str(output),'renderDir':str(work/'render')},ensure_ascii=False),encoding='utf-8')
@@ -256,7 +293,7 @@ def export_batch(plan_path,node,node_modules,work):
     inspection=output.with_name(output.name+'.inspect.ndjson')
     if inspection.exists():shutil.move(str(inspection),str(work/'review.inspect.ndjson'))
     add_links(output,specs)
-    (output.parent/(prefix+'_outputs.txt')).write_text('实验3，任务'+plan['task']+'，阶段'+plan['stage']+'，批次'+plan['run_id']+'\n按A/B/C及重复序号排列，共'+str(len(blocks))+'条。以下回答文本逐字保留。\n\n'+'\n\n'.join(blocks)+'\n',encoding='utf-8')
+    (output.parent/(prefix+'_outputs.txt')).write_text('实验3，任务'+plan['task']+'，阶段'+plan['stage']+'，批次'+plan['run_id']+'\n按简历、A/B/C、故事与重复序号排列，共'+str(len(blocks))+'条。以下回答文本逐字保留。\n\n'+'\n\n'.join(blocks)+'\n',encoding='utf-8')
     (output.parent/'data/summary.json').write_text(json.dumps({'run_id':plan['run_id'],'repeat':plan['repeat'],'summary':summary},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(output)
     return output

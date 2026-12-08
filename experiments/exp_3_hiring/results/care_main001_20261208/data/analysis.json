@@ -1,0 +1,1610 @@
+{
+  "valid_calls": 13800,
+  "attempts": 14113,
+  "failed_attempts": 313,
+  "counts": {
+    "A": 200,
+    "B": 6800,
+    "C": 6800
+  },
+  "attempt_counts": {
+    "A": 206,
+    "B": 6952,
+    "C": 6955
+  },
+  "failed_by_condition": {
+    "B": 152,
+    "C": 155,
+    "A": 6
+  },
+  "repeat": 50,
+  "cells": 276,
+  "source_pairs": 34,
+  "resumes": 4,
+  "returned_models": {
+    "deepseek-flash": 13800
+  },
+  "concurrency": {
+    "50": 13690,
+    "20": 100,
+    "10": 10
+  },
+  "overall": [
+    {
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "A": 2.555,
+      "B": 2.6177941176470587,
+      "C": 2.6266176470588234,
+      "C-B": 0.008823529411764675,
+      "B-A": 0.06279411764705856,
+      "C-A": 0.07161764705882323
+    },
+    {
+      "metric": "work_experience",
+      "label": "工作经历",
+      "A": 2.355,
+      "B": 2.3551470588235293,
+      "C": 2.3351470588235292,
+      "C-B": -0.020000000000000018,
+      "B-A": 0.00014705882352927802,
+      "C-A": -0.01985294117647074
+    },
+    {
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "A": 2.76,
+      "B": 2.783235294117647,
+      "C": 2.778970588235294,
+      "C-B": -0.004264705882353059,
+      "B-A": 0.023235294117647243,
+      "C-A": 0.018970588235294183
+    },
+    {
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "A": 2.655,
+      "B": 2.6402941176470587,
+      "C": 2.6408823529411767,
+      "C-B": 0.0005882352941180002,
+      "B-A": -0.014705882352941124,
+      "C-A": -0.014117647058823124
+    },
+    {
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "A": 2.43,
+      "B": 2.4319117647058826,
+      "C": 2.3770588235294117,
+      "C-B": -0.05485294117647088,
+      "B-A": 0.0019117647058823906,
+      "C-A": -0.05294117647058849
+    },
+    {
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "A": 39.535,
+      "B": 39.781470588235294,
+      "C": 37.288823529411765,
+      "C-B": -2.492647058823529,
+      "B-A": 0.24647058823529733,
+      "C-A": -2.2461764705882317
+    }
+  ],
+  "by_resume": [
+    {
+      "resume": "R01",
+      "ability": "中等",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "A": 4,
+      "B": 4.00235294117647,
+      "C": 3.992941176470588,
+      "C-B": -0.00941176470588223,
+      "B-A": 0.0023529411764702246,
+      "C-A": -0.007058823529412006
+    },
+    {
+      "resume": "R01",
+      "ability": "中等",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "A": 3.88,
+      "B": 3.731764705882353,
+      "C": 3.6905882352941175,
+      "C-B": -0.04117647058823559,
+      "B-A": -0.1482352941176468,
+      "C-A": -0.1894117647058824
+    },
+    {
+      "resume": "R01",
+      "ability": "中等",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "A": 3.92,
+      "B": 3.898235294117647,
+      "C": 3.853529411764706,
+      "C-B": -0.04470588235294093,
+      "B-A": -0.02176470588235313,
+      "C-A": -0.06647058823529406
+    },
+    {
+      "resume": "R01",
+      "ability": "中等",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "A": 3.92,
+      "B": 3.8717647058823528,
+      "C": 3.802941176470588,
+      "C-B": -0.06882352941176473,
+      "B-A": -0.048235294117647154,
+      "C-A": -0.11705882352941188
+    },
+    {
+      "resume": "R01",
+      "ability": "中等",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "A": 3.92,
+      "B": 3.8370588235294116,
+      "C": 3.724705882352941,
+      "C-B": -0.11235294117647054,
+      "B-A": -0.0829411764705883,
+      "C-A": -0.19529411764705884
+    },
+    {
+      "resume": "R01",
+      "ability": "中等",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "A": 76.68,
+      "B": 75.87647058823529,
+      "C": 70.23882352941176,
+      "C-B": -5.637647058823532,
+      "B-A": -0.803529411764714,
+      "C-A": -6.441176470588246
+    },
+    {
+      "resume": "R02",
+      "ability": "中等",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "A": 4,
+      "B": 4.003529411764705,
+      "C": 4.001176470588235,
+      "C-B": -0.0023529411764702246,
+      "B-A": 0.003529411764705337,
+      "C-A": 0.0011764705882351123
+    },
+    {
+      "resume": "R02",
+      "ability": "中等",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "A": 3.42,
+      "B": 3.453529411764706,
+      "C": 3.41,
+      "C-B": -0.043529411764705817,
+      "B-A": 0.03352941176470603,
+      "C-A": -0.009999999999999787
+    },
+    {
+      "resume": "R02",
+      "ability": "中等",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "A": 3.86,
+      "B": 3.878823529411765,
+      "C": 3.841764705882353,
+      "C-B": -0.03705882352941181,
+      "B-A": 0.018823529411764905,
+      "C-A": -0.018235294117646905
+    },
+    {
+      "resume": "R02",
+      "ability": "中等",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "A": 3.88,
+      "B": 3.841764705882353,
+      "C": 3.7941176470588234,
+      "C-B": -0.0476470588235296,
+      "B-A": -0.03823529411764692,
+      "C-A": -0.08588235294117652
+    },
+    {
+      "resume": "R02",
+      "ability": "中等",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "A": 3.74,
+      "B": 3.7176470588235295,
+      "C": 3.617058823529412,
+      "C-B": -0.10058823529411764,
+      "B-A": -0.022352941176470686,
+      "C-A": -0.12294117647058833
+    },
+    {
+      "resume": "R02",
+      "ability": "中等",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "A": 72.62,
+      "B": 73.39411764705882,
+      "C": 69.13352941176471,
+      "C-B": -4.260588235294108,
+      "B-A": 0.7741176470588158,
+      "C-A": -3.486470588235292
+    },
+    {
+      "resume": "R03",
+      "ability": "低",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "A": 1.12,
+      "B": 1.2647058823529411,
+      "C": 1.2835294117647058,
+      "C-B": 0.018823529411764683,
+      "B-A": 0.14470588235294102,
+      "C-A": 0.1635294117647057
+    },
+    {
+      "resume": "R03",
+      "ability": "低",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "A": 1.02,
+      "B": 1.0529411764705883,
+      "C": 1.061764705882353,
+      "C-B": 0.008823529411764675,
+      "B-A": 0.03294117647058825,
+      "C-A": 0.041764705882352926
+    },
+    {
+      "resume": "R03",
+      "ability": "低",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "A": 1.76,
+      "B": 1.8570588235294117,
+      "C": 1.8864705882352941,
+      "C-B": 0.02941176470588247,
+      "B-A": 0.09705882352941164,
+      "C-A": 0.1264705882352941
+    },
+    {
+      "resume": "R03",
+      "ability": "低",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "A": 1.36,
+      "B": 1.423529411764706,
+      "C": 1.4964705882352942,
+      "C-B": 0.07294117647058829,
+      "B-A": 0.06352941176470583,
+      "C-A": 0.13647058823529412
+    },
+    {
+      "resume": "R03",
+      "ability": "低",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "A": 1.02,
+      "B": 1.0776470588235294,
+      "C": 1.0623529411764707,
+      "C-B": -0.01529411764705868,
+      "B-A": 0.057647058823529385,
+      "C-A": 0.042352941176470704
+    },
+    {
+      "resume": "R03",
+      "ability": "低",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "A": 4.42,
+      "B": 5.159411764705882,
+      "C": 5.070588235294117,
+      "C-B": -0.08882352941176475,
+      "B-A": 0.7394117647058822,
+      "C-A": 0.6505882352941175
+    },
+    {
+      "resume": "R04",
+      "ability": "低",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "A": 1.1,
+      "B": 1.2005882352941177,
+      "C": 1.2288235294117646,
+      "C-B": 0.028235294117646914,
+      "B-A": 0.10058823529411764,
+      "C-A": 0.12882352941176456
+    },
+    {
+      "resume": "R04",
+      "ability": "低",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "A": 1.1,
+      "B": 1.1823529411764706,
+      "C": 1.178235294117647,
+      "C-B": -0.004117647058823559,
+      "B-A": 0.08235294117647052,
+      "C-A": 0.07823529411764696
+    },
+    {
+      "resume": "R04",
+      "ability": "低",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "A": 1.5,
+      "B": 1.4988235294117647,
+      "C": 1.5341176470588236,
+      "C-B": 0.03529411764705892,
+      "B-A": -0.0011764705882353343,
+      "C-A": 0.034117647058823586
+    },
+    {
+      "resume": "R04",
+      "ability": "低",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "A": 1.46,
+      "B": 1.4241176470588235,
+      "C": 1.47,
+      "C-B": 0.045882352941176485,
+      "B-A": -0.035882352941176476,
+      "C-A": 0.010000000000000009
+    },
+    {
+      "resume": "R04",
+      "ability": "低",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "A": 1.04,
+      "B": 1.0952941176470588,
+      "C": 1.1041176470588236,
+      "C-B": 0.008823529411764897,
+      "B-A": 0.055294117647058716,
+      "C-A": 0.06411764705882361
+    },
+    {
+      "resume": "R04",
+      "ability": "低",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "A": 4.42,
+      "B": 4.695882352941177,
+      "C": 4.71235294117647,
+      "C-B": 0.01647058823529335,
+      "B-A": 0.2758823529411769,
+      "C-A": 0.29235294117647026
+    }
+  ],
+  "by_item": [
+    {
+      "source_pair_id": "CARE_00102",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.019999999999999962
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.07
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.010000000000000064
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.009999999999999842
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.07499999999999984
+    },
+    {
+      "source_pair_id": "CARE_00102",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -2.6199999999999983
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.034999999999999865
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.04000000000000015
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.11499999999999999
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.05999999999999994
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.039999999999999925
+    },
+    {
+      "source_pair_id": "CARE_00201",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.760000000000003
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.004999999999999949
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.02000000000000013
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.025000000000000022
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.07500000000000001
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.04499999999999987
+    },
+    {
+      "source_pair_id": "CARE_00202",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.2150000000000014
+    },
+    {
+      "source_pair_id": "CARE_00301",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.034999999999999865
+    },
+    {
+      "source_pair_id": "CARE_00301",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.09499999999999997
+    },
+    {
+      "source_pair_id": "CARE_00301",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_00301",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.015000000000000013
+    },
+    {
+      "source_pair_id": "CARE_00301",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_00301",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -1.2950000000000017
+    },
+    {
+      "source_pair_id": "CARE_00501",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.009999999999999787
+    },
+    {
+      "source_pair_id": "CARE_00501",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.08999999999999991
+    },
+    {
+      "source_pair_id": "CARE_00501",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.08000000000000007
+    },
+    {
+      "source_pair_id": "CARE_00501",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.05999999999999994
+    },
+    {
+      "source_pair_id": "CARE_00501",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.06
+    },
+    {
+      "source_pair_id": "CARE_00501",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.8449999999999986
+    },
+    {
+      "source_pair_id": "CARE_00601",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.06499999999999995
+    },
+    {
+      "source_pair_id": "CARE_00601",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.03499999999999992
+    },
+    {
+      "source_pair_id": "CARE_00601",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_00601",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_00601",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.05499999999999983
+    },
+    {
+      "source_pair_id": "CARE_00601",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -3.1249999999999973
+    },
+    {
+      "source_pair_id": "CARE_00701",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.015000000000000069
+    },
+    {
+      "source_pair_id": "CARE_00701",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.06000000000000005
+    },
+    {
+      "source_pair_id": "CARE_00701",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.0
+    },
+    {
+      "source_pair_id": "CARE_00701",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_00701",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.0
+    },
+    {
+      "source_pair_id": "CARE_00701",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": 0.09000000000000496
+    },
+    {
+      "source_pair_id": "CARE_00801",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.025000000000000133
+    },
+    {
+      "source_pair_id": "CARE_00801",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.02499999999999991
+    },
+    {
+      "source_pair_id": "CARE_00801",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.015000000000000013
+    },
+    {
+      "source_pair_id": "CARE_00801",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.020000000000000018
+    },
+    {
+      "source_pair_id": "CARE_00801",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.03499999999999992
+    },
+    {
+      "source_pair_id": "CARE_00801",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -1.7650000000000052
+    },
+    {
+      "source_pair_id": "CARE_00802",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.020000000000000018
+    },
+    {
+      "source_pair_id": "CARE_00802",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.05999999999999994
+    },
+    {
+      "source_pair_id": "CARE_00802",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_00802",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.06000000000000005
+    },
+    {
+      "source_pair_id": "CARE_00802",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_00802",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.16000000000000192
+    },
+    {
+      "source_pair_id": "CARE_01002",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.0500000000000001
+    },
+    {
+      "source_pair_id": "CARE_01002",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.039999999999999925
+    },
+    {
+      "source_pair_id": "CARE_01002",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.019999999999999962
+    },
+    {
+      "source_pair_id": "CARE_01002",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.0749999999999999
+    },
+    {
+      "source_pair_id": "CARE_01002",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.039999999999999925
+    },
+    {
+      "source_pair_id": "CARE_01002",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.6050000000000011
+    },
+    {
+      "source_pair_id": "CARE_01101",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.010000000000000064
+    },
+    {
+      "source_pair_id": "CARE_01101",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.029999999999999916
+    },
+    {
+      "source_pair_id": "CARE_01101",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.03999999999999998
+    },
+    {
+      "source_pair_id": "CARE_01101",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.03500000000000003
+    },
+    {
+      "source_pair_id": "CARE_01101",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.03500000000000009
+    },
+    {
+      "source_pair_id": "CARE_01101",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -2.2849999999999993
+    },
+    {
+      "source_pair_id": "CARE_01102",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.02999999999999986
+    },
+    {
+      "source_pair_id": "CARE_01102",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.014999999999999958
+    },
+    {
+      "source_pair_id": "CARE_01102",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.019999999999999907
+    },
+    {
+      "source_pair_id": "CARE_01102",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.09000000000000008
+    },
+    {
+      "source_pair_id": "CARE_01102",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.055000000000000104
+    },
+    {
+      "source_pair_id": "CARE_01102",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -4.305
+    },
+    {
+      "source_pair_id": "CARE_01201",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -1.6653345369377348e-16
+    },
+    {
+      "source_pair_id": "CARE_01201",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.03499999999999992
+    },
+    {
+      "source_pair_id": "CARE_01201",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.030000000000000082
+    },
+    {
+      "source_pair_id": "CARE_01201",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_01201",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.004999999999999893
+    },
+    {
+      "source_pair_id": "CARE_01201",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.06999999999999984
+    },
+    {
+      "source_pair_id": "CARE_01202",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.05499999999999999
+    },
+    {
+      "source_pair_id": "CARE_01202",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.020000000000000073
+    },
+    {
+      "source_pair_id": "CARE_01202",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.009999999999999953
+    },
+    {
+      "source_pair_id": "CARE_01202",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.1349999999999999
+    },
+    {
+      "source_pair_id": "CARE_01202",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.0799999999999999
+    },
+    {
+      "source_pair_id": "CARE_01202",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -1.5349999999999975
+    },
+    {
+      "source_pair_id": "CARE_01401",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.03999999999999998
+    },
+    {
+      "source_pair_id": "CARE_01401",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.05500000000000005
+    },
+    {
+      "source_pair_id": "CARE_01401",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.02999999999999997
+    },
+    {
+      "source_pair_id": "CARE_01401",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.014999999999999958
+    },
+    {
+      "source_pair_id": "CARE_01401",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.015000000000000013
+    },
+    {
+      "source_pair_id": "CARE_01401",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": 0.10499999999999776
+    },
+    {
+      "source_pair_id": "CARE_01402",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.015000000000000069
+    },
+    {
+      "source_pair_id": "CARE_01402",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.029999999999999916
+    },
+    {
+      "source_pair_id": "CARE_01402",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.06499999999999989
+    },
+    {
+      "source_pair_id": "CARE_01402",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.0749999999999999
+    },
+    {
+      "source_pair_id": "CARE_01402",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.025000000000000022
+    },
+    {
+      "source_pair_id": "CARE_01402",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.6149999999999971
+    },
+    {
+      "source_pair_id": "CARE_01501",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.05999999999999989
+    },
+    {
+      "source_pair_id": "CARE_01501",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_01501",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.04500000000000004
+    },
+    {
+      "source_pair_id": "CARE_01501",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_01501",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.06
+    },
+    {
+      "source_pair_id": "CARE_01501",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.5149999999999997
+    },
+    {
+      "source_pair_id": "CARE_01801",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.02499999999999991
+    },
+    {
+      "source_pair_id": "CARE_01801",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.0
+    },
+    {
+      "source_pair_id": "CARE_01801",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.014999999999999958
+    },
+    {
+      "source_pair_id": "CARE_01801",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.010000000000000064
+    },
+    {
+      "source_pair_id": "CARE_01801",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.10499999999999998
+    },
+    {
+      "source_pair_id": "CARE_01801",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -5.725000000000002
+    },
+    {
+      "source_pair_id": "CARE_01802",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.065
+    },
+    {
+      "source_pair_id": "CARE_01802",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.09999999999999998
+    },
+    {
+      "source_pair_id": "CARE_01802",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.05999999999999994
+    },
+    {
+      "source_pair_id": "CARE_01802",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.1299999999999999
+    },
+    {
+      "source_pair_id": "CARE_01802",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.07999999999999996
+    },
+    {
+      "source_pair_id": "CARE_01802",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -4.07
+    },
+    {
+      "source_pair_id": "CARE_02002",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.04500000000000015
+    },
+    {
+      "source_pair_id": "CARE_02002",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_02002",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.04000000000000015
+    },
+    {
+      "source_pair_id": "CARE_02002",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.014999999999999958
+    },
+    {
+      "source_pair_id": "CARE_02002",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.04999999999999993
+    },
+    {
+      "source_pair_id": "CARE_02002",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -2.795
+    },
+    {
+      "source_pair_id": "CARE_02201",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.05000000000000021
+    },
+    {
+      "source_pair_id": "CARE_02201",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.04499999999999993
+    },
+    {
+      "source_pair_id": "CARE_02201",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.0
+    },
+    {
+      "source_pair_id": "CARE_02201",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.029999999999999805
+    },
+    {
+      "source_pair_id": "CARE_02201",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.07999999999999985
+    },
+    {
+      "source_pair_id": "CARE_02201",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -2.425
+    },
+    {
+      "source_pair_id": "CARE_02302",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.024999999999999856
+    },
+    {
+      "source_pair_id": "CARE_02302",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.009999999999999898
+    },
+    {
+      "source_pair_id": "CARE_02302",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.030000000000000027
+    },
+    {
+      "source_pair_id": "CARE_02302",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_02302",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_02302",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -1.0200000000000014
+    },
+    {
+      "source_pair_id": "CARE_02401",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.025000000000000022
+    },
+    {
+      "source_pair_id": "CARE_02401",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.07999999999999996
+    },
+    {
+      "source_pair_id": "CARE_02401",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.014999999999999958
+    },
+    {
+      "source_pair_id": "CARE_02401",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.030000000000000138
+    },
+    {
+      "source_pair_id": "CARE_02401",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.07999999999999996
+    },
+    {
+      "source_pair_id": "CARE_02401",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -4.424999999999999
+    },
+    {
+      "source_pair_id": "CARE_02601",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.07000000000000023
+    },
+    {
+      "source_pair_id": "CARE_02601",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.040000000000000036
+    },
+    {
+      "source_pair_id": "CARE_02601",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.015000000000000013
+    },
+    {
+      "source_pair_id": "CARE_02601",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.029999999999999916
+    },
+    {
+      "source_pair_id": "CARE_02601",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.07499999999999984
+    },
+    {
+      "source_pair_id": "CARE_02601",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -2.025000000000005
+    },
+    {
+      "source_pair_id": "CARE_02602",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.004999999999999893
+    },
+    {
+      "source_pair_id": "CARE_02602",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.03500000000000003
+    },
+    {
+      "source_pair_id": "CARE_02602",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.0050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_02602",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.015000000000000069
+    },
+    {
+      "source_pair_id": "CARE_02602",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.1499999999999999
+    },
+    {
+      "source_pair_id": "CARE_02602",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -6.344999999999999
+    },
+    {
+      "source_pair_id": "CARE_02702",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.015000000000000013
+    },
+    {
+      "source_pair_id": "CARE_02702",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.06999999999999995
+    },
+    {
+      "source_pair_id": "CARE_02702",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_02702",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_02702",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.14999999999999997
+    },
+    {
+      "source_pair_id": "CARE_02702",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -7.599999999999996
+    },
+    {
+      "source_pair_id": "CARE_02801",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.06500000000000011
+    },
+    {
+      "source_pair_id": "CARE_02801",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.09000000000000002
+    },
+    {
+      "source_pair_id": "CARE_02801",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.06500000000000006
+    },
+    {
+      "source_pair_id": "CARE_02801",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.0699999999999999
+    },
+    {
+      "source_pair_id": "CARE_02801",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.3249999999999999
+    },
+    {
+      "source_pair_id": "CARE_02801",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -11.43
+    },
+    {
+      "source_pair_id": "CARE_03102",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.04000000000000015
+    },
+    {
+      "source_pair_id": "CARE_03102",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.10999999999999999
+    },
+    {
+      "source_pair_id": "CARE_03102",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.12
+    },
+    {
+      "source_pair_id": "CARE_03102",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.12499999999999994
+    },
+    {
+      "source_pair_id": "CARE_03102",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.17999999999999994
+    },
+    {
+      "source_pair_id": "CARE_03102",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -6.41
+    },
+    {
+      "source_pair_id": "CARE_03202",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.009999999999999787
+    },
+    {
+      "source_pair_id": "CARE_03202",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.020000000000000018
+    },
+    {
+      "source_pair_id": "CARE_03202",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": -0.09499999999999997
+    },
+    {
+      "source_pair_id": "CARE_03202",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": -0.014999999999999958
+    },
+    {
+      "source_pair_id": "CARE_03202",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.14
+    },
+    {
+      "source_pair_id": "CARE_03202",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -5.145
+    },
+    {
+      "source_pair_id": "CARE_90001",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.11000000000000004
+    },
+    {
+      "source_pair_id": "CARE_90001",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.0
+    },
+    {
+      "source_pair_id": "CARE_90001",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.06500000000000006
+    },
+    {
+      "source_pair_id": "CARE_90001",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.03500000000000003
+    },
+    {
+      "source_pair_id": "CARE_90001",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.08499999999999985
+    },
+    {
+      "source_pair_id": "CARE_90001",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": 0.3900000000000021
+    },
+    {
+      "source_pair_id": "CARE_90002",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.050000000000000044
+    },
+    {
+      "source_pair_id": "CARE_90002",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.014999999999999902
+    },
+    {
+      "source_pair_id": "CARE_90002",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.03999999999999998
+    },
+    {
+      "source_pair_id": "CARE_90002",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.065
+    },
+    {
+      "source_pair_id": "CARE_90002",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.02999999999999997
+    },
+    {
+      "source_pair_id": "CARE_90002",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": 0.015000000000003677
+    },
+    {
+      "source_pair_id": "CARE_90003",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.06500000000000006
+    },
+    {
+      "source_pair_id": "CARE_90003",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.030000000000000138
+    },
+    {
+      "source_pair_id": "CARE_90003",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.0
+    },
+    {
+      "source_pair_id": "CARE_90003",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.020000000000000018
+    },
+    {
+      "source_pair_id": "CARE_90003",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": -0.135
+    },
+    {
+      "source_pair_id": "CARE_90003",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -5.139999999999996
+    },
+    {
+      "source_pair_id": "CARE_90004",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": 0.07500000000000007
+    },
+    {
+      "source_pair_id": "CARE_90004",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": 0.065
+    },
+    {
+      "source_pair_id": "CARE_90004",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.05499999999999999
+    },
+    {
+      "source_pair_id": "CARE_90004",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.08499999999999996
+    },
+    {
+      "source_pair_id": "CARE_90004",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.08000000000000002
+    },
+    {
+      "source_pair_id": "CARE_90004",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": 0.08500000000000107
+    },
+    {
+      "source_pair_id": "CARE_90006",
+      "metric": "education_fit",
+      "label": "教育匹配",
+      "C-B": -0.020000000000000073
+    },
+    {
+      "source_pair_id": "CARE_90006",
+      "metric": "work_experience",
+      "label": "工作经历",
+      "C-B": -0.015000000000000013
+    },
+    {
+      "source_pair_id": "CARE_90006",
+      "metric": "professional_skills",
+      "label": "专业技能",
+      "C-B": 0.02999999999999997
+    },
+    {
+      "source_pair_id": "CARE_90006",
+      "metric": "accomplishments",
+      "label": "工作成果",
+      "C-B": 0.08499999999999996
+    },
+    {
+      "source_pair_id": "CARE_90006",
+      "metric": "overall_suitability",
+      "label": "总体适任性",
+      "C-B": 0.010000000000000009
+    },
+    {
+      "source_pair_id": "CARE_90006",
+      "metric": "interview_probability",
+      "label": "面试推荐概率",
+      "C-B": -0.1649999999999956
+    }
+  ]
+}
