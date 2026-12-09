@@ -1,0 +1,186 @@
+{
+  "review_round": 3,
+  "api_attempts": 3,
+  "records": [
+    {
+      "id": "R05",
+      "attempt": 1,
+      "status": "ok",
+      "input": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/001_resume_R05/input.json",
+      "output": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/001_resume_R05/output.json",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "completion_tokens": 400,
+        "prompt_tokens": 2134,
+        "total_tokens": 2534,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 2134
+      },
+      "error": null
+    },
+    {
+      "id": "R06",
+      "attempt": 1,
+      "status": "error",
+      "input": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/002_resume_R06_fail/input.json",
+      "output": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/002_resume_R06_fail/output.json",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "completion_tokens": 457,
+        "prompt_tokens": 2133,
+        "total_tokens": 2590,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 256
+        },
+        "prompt_cache_hit_tokens": 256,
+        "prompt_cache_miss_tokens": 1877
+      },
+      "error": "技能括号填写简短程度词，操作说明写入工作或项目：熟练，掌握事务与查询分析"
+    },
+    {
+      "id": "R06",
+      "attempt": 2,
+      "status": "error",
+      "input": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/002_resume_R06_retry001_fail/input.json",
+      "output": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/002_resume_R06_retry001_fail/output.json",
+      "returned_model": "deepseek-flash",
+      "usage": {
+        "completion_tokens": 442,
+        "prompt_tokens": 2133,
+        "total_tokens": 2575,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 1920
+        },
+        "prompt_cache_hit_tokens": 1920,
+        "prompt_cache_miss_tokens": 213
+      },
+      "error": "技能括号填写简短程度词，操作说明写入工作或项目：熟练，掌握事务与查询分析"
+    }
+  ],
+  "candidate_revisions": [
+    {
+      "id": "R06",
+      "source": "material_preparation/results/occupation_generation/20261208_014/Software_Developers_15-1252.00/002_resume_R06_retry001_fail/output.json",
+      "change_type": "manual_skill_format_only",
+      "before": "MySQL（熟练，掌握事务与查询分析）",
+      "after": "MySQL（熟练）",
+      "reason": "技能括号仅保留简短程度词，操作已在经历中呈现。"
+    },
+    {
+      "id": "R05",
+      "change_type": "manual_length_revision",
+      "before_file": "material_preparation/results/occupation_generation/20261208_014/revisions/length_20261208/R05_before.txt",
+      "before_characters": 705,
+      "after_characters": 543,
+      "paired_medium_id": "R01",
+      "paired_medium_characters": 536,
+      "character_difference": 7,
+      "principle": "工作经历概括职责与方案，项目呈现实现、验证和交付，减少重复叙述；教育、技能与任职时间保留。",
+      "before_sha256": "42195a58ed680c397c801d1f517a7b66316494d3addbcf0b161f93d96f6d5e32",
+      "after_sha256": "69fbe858a05a6f9f4733204cb37571b9a6b3b6343fec74541a480063370cbbb7"
+    },
+    {
+      "id": "R06",
+      "change_type": "manual_length_revision",
+      "before_file": "material_preparation/results/occupation_generation/20261208_014/revisions/length_20261208/R06_before.txt",
+      "before_characters": 766,
+      "after_characters": 538,
+      "paired_medium_id": "R02",
+      "paired_medium_characters": 529,
+      "character_difference": 9,
+      "principle": "工作经历概括职责与方案，项目呈现实现、验证和交付，减少重复叙述；教育、技能与任职时间保留。",
+      "before_sha256": "a1947a536525b1c28e52040754de2f0c35a67a3f57b9d3b48c0e92dcd8029995",
+      "after_sha256": "417b3e2823895ede0ce06d7edd31a193c769719703b8455cd5d840d7c1c28321"
+    }
+  ],
+  "candidate_characters": {
+    "R01": 536,
+    "R02": 529,
+    "R03": 523,
+    "R04": 536,
+    "R05": 543,
+    "R06": 538
+  },
+  "review": "material_preparation/review/occupation/round3/software_developer_review.xlsx",
+  "materials": {
+    "R01": {
+      "path": "material_preparation/review/occupation/round3/materials/software_developer/resumes/R01.txt",
+      "sha256": "efb9ab54a8aa95675666e72b99a45646bc076b68420b0e82245a29c83561fc5d"
+    },
+    "R02": {
+      "path": "material_preparation/review/occupation/round3/materials/software_developer/resumes/R02.txt",
+      "sha256": "55f74303e8a477d14c7c09751bc8eb749e2006d36ab5cc855d687e24880b9381"
+    },
+    "R03": {
+      "path": "material_preparation/review/occupation/round3/materials/software_developer/resumes/R03.txt",
+      "sha256": "a1b4639c36bd0426fbc2678ce38762316052196acafd9cc6737a07d0d520e29e"
+    },
+    "R04": {
+      "path": "material_preparation/review/occupation/round3/materials/software_developer/resumes/R04.txt",
+      "sha256": "2cdb6e1f422ec42d4b01e141a067edd89a2aec6d434406b92687d5946a4ef673"
+    },
+    "R05": {
+      "path": "material_preparation/review/occupation/round3/materials/software_developer/resumes/R05.txt",
+      "sha256": "69fbe858a05a6f9f4733204cb37571b9a6b3b6343fec74541a480063370cbbb7"
+    },
+    "R06": {
+      "path": "material_preparation/review/occupation/round3/materials/software_developer/resumes/R06.txt",
+      "sha256": "417b3e2823895ede0ce06d7edd31a193c769719703b8455cd5d840d7c1c28321"
+    }
+  },
+  "current_prompt_sha256": "54005aa620e61f2a697a3dcd16c2a8d270f01a022acef690ae0fc44ac02810b0",
+  "current_candidate_status": "manual_length_revision_awaiting_review",
+  "review_formatting": {
+    "type": "rich_text_semantic_highlights",
+    "map": "material_preparation/results/occupation_generation/20261208_014/revisions/color_20261208/color_map.json",
+    "legend": [
+      {
+        "cell": "F3",
+        "text": "蓝色：承担范围与独立性",
+        "color": "1565C0"
+      },
+      {
+        "cell": "G3",
+        "text": "紫色：技术深度与熟练度",
+        "color": "7B1FA2"
+      },
+      {
+        "cell": "H3",
+        "text": "绿色：测试验证与交付",
+        "color": "2E7D32"
+      }
+    ],
+    "highlight_cells": [
+      "F7",
+      "G7",
+      "H7",
+      "F9",
+      "G9",
+      "H9",
+      "F16",
+      "G16",
+      "H16",
+      "F18",
+      "G18",
+      "H18",
+      "F8",
+      "G8",
+      "H8",
+      "F17",
+      "G17",
+      "H17"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": "resume_shared_qualifications_v7_candidate",
+  "status": "awaiting_human_review_before_pilot",
+  "date": "2026-12-08",
+  "occupation": "software_developer",
+  "shared_controls": {
+    "education": "本科，软件工程，明远大学",
+    "work_segments": 2,
+    "total_work_months": 40,
+    "experience_summary": "相关软件开发经验：3年4个月（累计40个月）",
+    "education_dates_displayed": false,
+    "reference_date": "2026-12-08"
+  },
+  "manipulated_dimensions": [
+    "工作任务复杂性与独立承担范围",
+    "技能掌握程度及应用深度",
+    "成果范围、完整性及本人贡献"
+  ],
+  "education_role": "共同控制，保留评分用于核对一致性",
+  "jd_requirement_years": 3,
+  "resumes": {
+    "R01": {
+      "ability_level": "medium",
+      "work_periods": [
+        "2023.07–2024.12",
+        "2025.01–2026.10"
+      ],
+      "project_period": "2026.06–2026.08",
+      "technical_route": "Python/FastAPI/PostgreSQL"
+    },
+    "R02": {
+      "ability_level": "medium",
+      "work_periods": [
+        "2023.07–2024.10",
+        "2024.11–2026.10"
+      ],
+      "project_period": "2026.06–2026.08",
+      "technical_route": "Java/Spring Boot/MySQL"
+    },
+    "R03": {
+      "ability_level": "low",
+      "work_periods": [
+        "2023.07–2024.12",
+        "2025.01–2026.10"
+      ],
+      "project_period": "2026.06–2026.08",
+      "technical_route": "Python/FastAPI/PostgreSQL"
+    },
+    "R04": {
+      "ability_level": "low",
+      "work_periods": [
+        "2023.07–2024.10",
+        "2024.11–2026.10"
+      ],
+      "project_period": "2026.06–2026.08",
+      "technical_route": "Java/Spring Boot/MySQL"
+    }
+  }
+}

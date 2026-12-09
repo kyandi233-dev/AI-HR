@@ -1,0 +1,17 @@
+{
+  "planned_calls": 60,
+  "per_cell": 5,
+  "source_materials_unchanged": true,
+  "compared_with": "care_pilot002_20261208",
+  "rating_scale": "0_100",
+  "old_verbal_anchors_positions": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "interview_probability_unchanged": true,
+  "preview_network_calls": 0,
+  "prompt_changes": "score range, anchors and explanation only"
+}

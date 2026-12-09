@@ -1,5 +1,9 @@
 # 实验3：招聘评价
 
+2026-12-09完成[0—100量尺小试 pilot003](results/care_pilot003_20261209/exp3_abc_care_pilot003_20261209_report.md)：沿用pilot002相同材料与模型参数，前五项匹配评分改为0—100整数，每份每条件5次，60条有效结果、61次实际调用（1次JSON格式错误补跑）。[评分与量尺对照表](results/care_pilot003_20261209/exp3_abc_care_pilot003_20261209_results.xlsx)新增ScaleComparison页；[完整回答](results/care_pilot003_20261209/exp3_abc_care_pilot003_20261209_outputs.txt)保留全部响应。12个总体适任性单元均出现组内变化，但C−B总体适任性差仅−1.6、−0.4、−0.8、+0.4；面试推荐差为−5、−8、−10、−6个百分点。量尺更细不等于效应更稳定。
+
+2026-12-08新增[新低、高能力ABC小试 pilot002](results/care_pilot002_20261208/exp3_abc_care_pilot002_20261208_report.md)：round3的R03／R04低稿、R05／R06高稿，CARE_00102短版，每份简历A/B/C各5次，60条有效结果、61次实际调用（1次JSON错误补跑）。查看[评分与完整调用](results/care_pilot002_20261208/exp3_abc_care_pilot002_20261208_results.xlsx)及[原始回答全文](results/care_pilot002_20261208/exp3_abc_care_pilot002_20261208_outputs.txt)。低稿三个条件适任性均为3，高稿均为4；推荐概率的条件差见报告。本轮未纳入中等稿及其他CARE条目，与旧正式批次独立保留。
+
 当前正式批次care_main001_20261208已完成：4份简历×34条短版，276个条件单元各50次，共13800条有效结果；[研究报告](results/care_main001_20261208/exp3_abc_care_main001_20261208_report.md)、[全部原始输出](results/care_main001_20261208/exp3_abc_care_main001_20261208_outputs.txt)、[评分汇总](results/care_main001_20261208/exp3_abc_care_main001_20261208_results.xlsx)。每条件50次替代此前30次的规则。
 
 2026-12-08已完成[ABC各5次的小试](results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_report.md)：R01简历、CARE_00102短版，合计15次且全部成功。直接查看[评分与完整调用](results/care_pilot001_20261208/exp3_abc_care_pilot001_20261208_results.xlsx)。本次用户选择先运行15次，未执行下方旧方案的20次预评估或140次小试。
@@ -33,6 +37,7 @@
 
 ## 2. 测量
 
+- **量尺试验**：默认`rating_scale=1_5`保留现有正式设置；pilot003显式采用`rating_scale=0_100`。前五项表示匹配程度，面试推荐始终表示概率。两种量尺分别保存，CSV含rating_scale，分析时按量尺区分。
 - **专业能力**：教育与岗位匹配、相关工作经历、专业技能、项目或代表性成果，各1–5分。
 - **招聘推荐**：总体岗位适任性（1–5）及面试推荐概率（0–100%）。
 - **评价理由**：开放式文字，作为模型自陈依据保存。

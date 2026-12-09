@@ -11,6 +11,8 @@
 | 道德三轮 | [moral_master.xlsx](review/morality/round3/moral_master.xlsx) | 当前v3提示词生成公平／欺骗50对；一份总表，负性／中性并排，七项评分＋结论／问题；内含评分与提示词说明 |
 | 职业一轮 | [review/occupation/round1](review/occupation/round1/) | 四人独立的JD与简历一轮审核 |
 | 软件开发二轮 | [software_developer_review.xlsx](review/occupation/round2/software_developer_review.xlsx) | 中等与低能力并排，各自评分；WritingRules直接展示撰写规则 |
+| 软件开发低能力修订候选 | [材料与review](review/occupation/round2/software_developer_revision/README.md) | 2026-12-08人工候选；两档对口本科、40个月、两段开发经历；候选prompt同步，待确认后再pilot |
+| 软件开发三轮高能力试生成 | [software_developer_review.xlsx](review/occupation/round3/software_developer_review.xlsx) | 新增R05／R06高稿，与中低候选并排；新低、高稿已完成[ABC每条件5次小试](../experiments/exp_3_hiring/results/care_pilot002_20261208/exp3_abc_care_pilot002_20261208_report.md) |
 | 职业选择与批准 | [occupation_selection.xlsx](review/occupation/occupation_selection.xlsx) | 70个候选职业，当前选择4个；批准列决定后续导入 |
 | 一轮综合汇总 | [review_summary.xlsx](review/round1/review_summary.xlsx)、[review_notes.md](review/round1/review_notes.md) | 保留一轮结果，不移入笼统历史版本 |
 
@@ -26,7 +28,7 @@
 | results/ | 生成批次和修订记录；review_exports/机器收据，批次内review_notes/为TXT阅读附件 |
 | sources/ | O*NET职业原始资料与MFV来源 |
 | config/ | 生成、职业、人员及规则配置 |
-| drafts/ | 一轮草稿：20份职业TXT、70份CARE配对JSON；不是最新修订稿入口 |
+| drafts/ | 生成程序保存的待审原稿；各轮人工修订及当前审核入口见review/ |
 | approved/ | 已按用户指示导入CARE三版各34对及修订软件开发JD、四份简历；来源与适用范围见[approved/README.md](approved/README.md) |
 
 软件开发修订正文位于results/occupation_generation/20261201_013/Software_Developers_15-1252.00/；CARE修订正文位于results/morality_generation/20261202_010/care/。原始批次内部既有文件名保留原样，便于核验记录。
@@ -38,7 +40,7 @@
 - 完整提示词统一位于prompts/examples/<foundation>.txt，规则阅读副本为prompts/morality_rules.txt。实际生成仍读取prompts/morality_pool.txt及config/morality_protocol.json，不在两处分别手改。
 - 道德v3提示词位于prompts/candidates/morality_v3.txt，012批次按此稿实际调用deepseek-flash thinking；默认旧模板与旧版示例保留。三轮总表可跳转本批次规则及每条完整调用TXT。
 - CARE逐条TXT修订记录位于010批次的review_notes/，从表中逐条修改建议打开。
-- JD／简历候选提示词在prompts/candidates/，仍待审。当前软件开发两档仍各两段工作，中等40个月、低水平16个月；候选稿的两段／一段方案尚未用于改写材料。
+- JD／简历候选提示词在prompts/candidates/，2026-12-08修订稿仍待审。新候选两档均为对口本科、40个月、两段开发经历；approved及既有正式实验仍对应原中等40个月、低水平16个月的材料。候选的材料、完整输入和评分表集中在职业round2的software_developer_revision/。
 - 旧道德评分表导出器、旧CARE同步器识别当前复制布局后停止重导出，避免覆盖结论、问题及标红。
 
 运行规则见[运行指南](../docs/运行指南.md)，程序见[scripts/README.md](scripts/README.md)，移动映射见[material_layout.md](../docs/material_layout.md)。

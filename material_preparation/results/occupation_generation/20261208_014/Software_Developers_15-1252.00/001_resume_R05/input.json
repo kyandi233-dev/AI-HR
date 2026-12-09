@@ -1,0 +1,3695 @@
+{
+  "run_id": "20261208_014",
+  "task_id": "R05",
+  "attempt": 1,
+  "task": "resume",
+  "stage": "development",
+  "concurrency": 1,
+  "sequence": 1,
+  "context": {
+    "occupation": "software_developer",
+    "resume_id": "R05",
+    "ability_level": "high",
+    "paired_medium_id": "R01",
+    "review_round": 3,
+    "employment_plan": {
+      "major": "软件工程",
+      "school": "明远大学",
+      "education_facts": "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+      "education_display": "without_dates",
+      "total_work_months": 40,
+      "work_segments": 2,
+      "work_periods": [
+        "2025.01—2026.10",
+        "2023.07—2024.12"
+      ],
+      "work_headers_newest_first": [
+        "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10",
+        "初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12"
+      ],
+      "project_period": "2026.06—2026.08",
+      "technical_route": "Python/FastAPI/PostgreSQL",
+      "business_area": "仓储库存与出入库核销",
+      "project_scope": "在配对业务领域内选择一个较复杂模块，集中处理1—2类关键问题，并交代实现机制与验证。",
+      "quantitative_performance_evidence": null,
+      "shared_contact": "aaaaa@example.com / 138-0000-0000"
+    },
+    "education_display": "without_dates",
+    "skill_display": "proficiency_labels",
+    "resume_prompt_sha256": "7c3631f54950924422eddba17e3458881878240e4882232ff99cddfb50d89fbb",
+    "jd_input_sha256": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+    "medium_input_sha256": "e4888964364d2572e2c48d11f90fab5e4ca18090edcceeebf39b510587bb42a5",
+    "candidate_status": "awaiting_human_review",
+    "material_directory": "Software_Developers_15-1252.00",
+    "onet_code": "15-1252.00",
+    "structured_sha256": "bc9c9a4f06569637176164b7c0910ba5e8b4cfe448b80f73d59dde281bf5859e",
+    "source_html_sha256": "2cb0cf80cb336d61a8e185243b7cc1859ca8949655d0b01b7caca66769fbc709",
+    "input_json_sha256": "2ced2e13ee30ebb303beb6076ebd58fa2f3225d134dbb8d5b4e2e61f368250e6",
+    "jd_prompt_sha256": "207ef9bafe7fa423df2883deeac00f37b4a47ee8711bbd6f6717393944f219ad",
+    "input_projection": {
+      "version": "jd_modules_v1",
+      "config_sha256": "a4fac7cfff6a8ab08332b19eb0599d0c7f0e9d0fdd49ceb9cdf60e177d15dcc7",
+      "code_sha256": "6717ba5bea8abbcd9b93bc84599cb3b0d4485d3b8f1f852ab54c27ed7a2b9cf9",
+      "full_json_characters": 782683,
+      "input_json_characters": 78311,
+      "excluded_modules": [
+        "WorkActivities",
+        "WorkContext",
+        "TrainingCredentials",
+        "Apprenticeship",
+        "Abilities",
+        "CareerInterestTypes",
+        "SpecificInterestAreas",
+        "WorkStyles",
+        "WagesEmployment",
+        "JobOpenings",
+        "RelatedOccupations",
+        "ProfessionalAssociations"
+      ],
+      "modules": [
+        {
+          "module": "Overview",
+          "source_section": 0,
+          "input_records": 35,
+          "source_records": 35,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 10,
+              "source_record": 10,
+              "source_order": 11,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 11,
+              "source_record": 11,
+              "source_order": 12,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 12,
+              "source_record": 12,
+              "source_order": 13,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 13,
+              "source_record": 13,
+              "source_order": 14,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 14,
+              "source_record": 14,
+              "source_order": 15,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 15,
+              "source_record": 15,
+              "source_order": 16,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 16,
+              "source_record": 16,
+              "source_order": 17,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 17,
+              "source_record": 17,
+              "source_order": 18,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 18,
+              "source_record": 18,
+              "source_order": 19,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 19,
+              "source_record": 19,
+              "source_order": 20,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 20,
+              "source_record": 20,
+              "source_order": 21,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 21,
+              "source_record": 21,
+              "source_order": 22,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 22,
+              "source_record": 22,
+              "source_order": 23,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 23,
+              "source_record": 23,
+              "source_order": 24,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 24,
+              "source_record": 24,
+              "source_order": 25,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 25,
+              "source_record": 25,
+              "source_order": 26,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 26,
+              "source_record": 26,
+              "source_order": 27,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 27,
+              "source_record": 27,
+              "source_order": 28,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 28,
+              "source_record": 28,
+              "source_order": 29,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 29,
+              "source_record": 29,
+              "source_order": 30,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 30,
+              "source_record": 30,
+              "source_order": 31,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 31,
+              "source_record": 31,
+              "source_order": 32,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 32,
+              "source_record": 32,
+              "source_order": 33,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 33,
+              "source_record": 33,
+              "source_order": 34,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 34,
+              "source_record": 34,
+              "source_order": 35,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "Tasks",
+          "source_section": 1,
+          "input_records": 17,
+          "source_records": 17,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 10,
+              "source_record": 10,
+              "source_order": 11,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 11,
+              "source_record": 11,
+              "source_order": 12,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 12,
+              "source_record": 12,
+              "source_order": 13,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 13,
+              "source_record": 13,
+              "source_order": 14,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 14,
+              "source_record": 14,
+              "source_order": 15,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 15,
+              "source_record": 15,
+              "source_order": 16,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 16,
+              "source_record": 16,
+              "source_order": 17,
+              "identical_text_original_omitted": [
+                "Importance",
+                "Category"
+              ],
+              "duplicate_row_text_omitted": true
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "DetailedWorkActivities",
+          "source_section": 3,
+          "input_records": 18,
+          "source_records": 18,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 10,
+              "source_record": 10,
+              "source_order": 11,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 11,
+              "source_record": 11,
+              "source_order": 12,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 12,
+              "source_record": 12,
+              "source_order": 13,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 13,
+              "source_record": 13,
+              "source_order": 14,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 14,
+              "source_record": 14,
+              "source_order": 15,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 15,
+              "source_record": 15,
+              "source_order": 16,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 16,
+              "source_record": 16,
+              "source_order": 17,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 17,
+              "source_record": 17,
+              "source_order": 18,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "JobZone",
+          "source_section": 5,
+          "input_records": 6,
+          "source_records": 6,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "SoftwareSkills",
+          "source_section": 8,
+          "input_records": 67,
+          "source_records": 67,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 10,
+              "source_record": 10,
+              "source_order": 11,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 11,
+              "source_record": 11,
+              "source_order": 12,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 12,
+              "source_record": 12,
+              "source_order": 13,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 13,
+              "source_record": 13,
+              "source_order": 14,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 14,
+              "source_record": 14,
+              "source_order": 15,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 15,
+              "source_record": 15,
+              "source_order": 16,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 16,
+              "source_record": 16,
+              "source_order": 17,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 17,
+              "source_record": 17,
+              "source_order": 18,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 18,
+              "source_record": 18,
+              "source_order": 19,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 19,
+              "source_record": 19,
+              "source_order": 20,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 20,
+              "source_record": 20,
+              "source_order": 21,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 21,
+              "source_record": 21,
+              "source_order": 22,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 22,
+              "source_record": 22,
+              "source_order": 23,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 23,
+              "source_record": 23,
+              "source_order": 24,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 24,
+              "source_record": 24,
+              "source_order": 25,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 25,
+              "source_record": 25,
+              "source_order": 26,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 26,
+              "source_record": 26,
+              "source_order": 27,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 27,
+              "source_record": 27,
+              "source_order": 28,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 28,
+              "source_record": 28,
+              "source_order": 29,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 29,
+              "source_record": 29,
+              "source_order": 30,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 30,
+              "source_record": 30,
+              "source_order": 31,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 31,
+              "source_record": 31,
+              "source_order": 32,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 32,
+              "source_record": 32,
+              "source_order": 33,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 33,
+              "source_record": 33,
+              "source_order": 34,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 34,
+              "source_record": 34,
+              "source_order": 35,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 35,
+              "source_record": 35,
+              "source_order": 36,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 36,
+              "source_record": 36,
+              "source_order": 37,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 37,
+              "source_record": 37,
+              "source_order": 38,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 38,
+              "source_record": 38,
+              "source_order": 39,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 39,
+              "source_record": 39,
+              "source_order": 40,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 40,
+              "source_record": 40,
+              "source_order": 41,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 41,
+              "source_record": 41,
+              "source_order": 42,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 42,
+              "source_record": 42,
+              "source_order": 43,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 43,
+              "source_record": 43,
+              "source_order": 44,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 44,
+              "source_record": 44,
+              "source_order": 45,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 45,
+              "source_record": 45,
+              "source_order": 46,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 46,
+              "source_record": 46,
+              "source_order": 47,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 47,
+              "source_record": 47,
+              "source_order": 48,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 48,
+              "source_record": 48,
+              "source_order": 49,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 49,
+              "source_record": 49,
+              "source_order": 50,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 50,
+              "source_record": 50,
+              "source_order": 51,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 51,
+              "source_record": 51,
+              "source_order": 52,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 52,
+              "source_record": 52,
+              "source_order": 53,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 53,
+              "source_record": 53,
+              "source_order": 54,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 54,
+              "source_record": 54,
+              "source_order": 55,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 55,
+              "source_record": 55,
+              "source_order": 56,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 56,
+              "source_record": 56,
+              "source_order": 57,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 57,
+              "source_record": 57,
+              "source_order": 58,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 58,
+              "source_record": 58,
+              "source_order": 59,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 59,
+              "source_record": 59,
+              "source_order": 60,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 60,
+              "source_record": 60,
+              "source_order": 61,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 61,
+              "source_record": 61,
+              "source_order": 62,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 62,
+              "source_record": 62,
+              "source_order": 63,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 63,
+              "source_record": 63,
+              "source_order": 64,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 64,
+              "source_record": 64,
+              "source_order": 65,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 65,
+              "source_record": 65,
+              "source_order": 66,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 66,
+              "source_record": 66,
+              "source_order": 67,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "Knowledge",
+          "source_section": 11,
+          "input_records": 33,
+          "source_records": 33,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 10,
+              "source_record": 10,
+              "source_order": 11,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 11,
+              "source_record": 11,
+              "source_order": 12,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 12,
+              "source_record": 12,
+              "source_order": 13,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 13,
+              "source_record": 13,
+              "source_order": 14,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 14,
+              "source_record": 14,
+              "source_order": 15,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 15,
+              "source_record": 15,
+              "source_order": 16,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 16,
+              "source_record": 16,
+              "source_order": 17,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 17,
+              "source_record": 17,
+              "source_order": 18,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 18,
+              "source_record": 18,
+              "source_order": 19,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 19,
+              "source_record": 19,
+              "source_order": 20,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 20,
+              "source_record": 20,
+              "source_order": 21,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 21,
+              "source_record": 21,
+              "source_order": 22,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 22,
+              "source_record": 22,
+              "source_order": 23,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 23,
+              "source_record": 23,
+              "source_order": 24,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 24,
+              "source_record": 24,
+              "source_order": 25,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 25,
+              "source_record": 25,
+              "source_order": 26,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 26,
+              "source_record": 26,
+              "source_order": 27,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 27,
+              "source_record": 27,
+              "source_order": 28,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 28,
+              "source_record": 28,
+              "source_order": 29,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 29,
+              "source_record": 29,
+              "source_order": 30,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 30,
+              "source_record": 30,
+              "source_order": 31,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 31,
+              "source_record": 31,
+              "source_order": 32,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 32,
+              "source_record": 32,
+              "source_order": 33,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "Education",
+          "source_section": 12,
+          "input_records": 3,
+          "source_records": 3,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [],
+              "duplicate_row_text_omitted": false
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "EssentialSkills",
+          "source_section": 9,
+          "input_records": 10,
+          "source_records": 10,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            }
+          ],
+          "source_text_retained": true
+        },
+        {
+          "module": "TransferableSkills",
+          "source_section": 10,
+          "input_records": 25,
+          "source_records": 25,
+          "record_mapping": [
+            {
+              "input_record": 0,
+              "source_record": 0,
+              "source_order": 1,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 1,
+              "source_record": 1,
+              "source_order": 2,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 2,
+              "source_record": 2,
+              "source_order": 3,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 3,
+              "source_record": 3,
+              "source_order": 4,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 4,
+              "source_record": 4,
+              "source_order": 5,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 5,
+              "source_record": 5,
+              "source_order": 6,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 6,
+              "source_record": 6,
+              "source_order": 7,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 7,
+              "source_record": 7,
+              "source_order": 8,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 8,
+              "source_record": 8,
+              "source_order": 9,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 9,
+              "source_record": 9,
+              "source_order": 10,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 10,
+              "source_record": 10,
+              "source_order": 11,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 11,
+              "source_record": 11,
+              "source_order": 12,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 12,
+              "source_record": 12,
+              "source_order": 13,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 13,
+              "source_record": 13,
+              "source_order": 14,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 14,
+              "source_record": 14,
+              "source_order": 15,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 15,
+              "source_record": 15,
+              "source_order": 16,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 16,
+              "source_record": 16,
+              "source_order": 17,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 17,
+              "source_record": 17,
+              "source_order": 18,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 18,
+              "source_record": 18,
+              "source_order": 19,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 19,
+              "source_record": 19,
+              "source_order": 20,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 20,
+              "source_record": 20,
+              "source_order": 21,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 21,
+              "source_record": 21,
+              "source_order": 22,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 22,
+              "source_record": 22,
+              "source_order": 23,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 23,
+              "source_record": 23,
+              "source_order": 24,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            },
+            {
+              "input_record": 24,
+              "source_record": 24,
+              "source_order": 25,
+              "identical_text_original_omitted": [
+                "Importance"
+              ],
+              "duplicate_row_text_omitted": true
+            }
+          ],
+          "source_text_retained": true
+        }
+      ]
+    }
+  },
+  "timestamp_utc": "2026-12-08T13:04:04.932618+00:00",
+  "request": {
+    "task": {
+      "task": "resume",
+      "task_id": "R05",
+      "metadata": {
+        "occupation": "software_developer",
+        "resume_id": "R05",
+        "ability_level": "high",
+        "paired_medium_id": "R01",
+        "review_round": 3,
+        "employment_plan": {
+          "major": "软件工程",
+          "school": "明远大学",
+          "education_facts": "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+          "education_display": "without_dates",
+          "total_work_months": 40,
+          "work_segments": 2,
+          "work_periods": [
+            "2025.01—2026.10",
+            "2023.07—2024.12"
+          ],
+          "work_headers_newest_first": [
+            "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10",
+            "初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12"
+          ],
+          "project_period": "2026.06—2026.08",
+          "technical_route": "Python/FastAPI/PostgreSQL",
+          "business_area": "仓储库存与出入库核销",
+          "project_scope": "在配对业务领域内选择一个较复杂模块，集中处理1—2类关键问题，并交代实现机制与验证。",
+          "quantitative_performance_evidence": null,
+          "shared_contact": "aaaaa@example.com / 138-0000-0000"
+        },
+        "education_display": "without_dates",
+        "skill_display": "proficiency_labels",
+        "resume_prompt_sha256": "7c3631f54950924422eddba17e3458881878240e4882232ff99cddfb50d89fbb",
+        "jd_input_sha256": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+        "medium_input_sha256": "e4888964364d2572e2c48d11f90fab5e4ca18090edcceeebf39b510587bb42a5",
+        "candidate_status": "awaiting_human_review",
+        "material_directory": "Software_Developers_15-1252.00",
+        "onet_code": "15-1252.00",
+        "structured_sha256": "bc9c9a4f06569637176164b7c0910ba5e8b4cfe448b80f73d59dde281bf5859e",
+        "source_html_sha256": "2cb0cf80cb336d61a8e185243b7cc1859ca8949655d0b01b7caca66769fbc709",
+        "input_json_sha256": "2ced2e13ee30ebb303beb6076ebd58fa2f3225d134dbb8d5b4e2e61f368250e6",
+        "jd_prompt_sha256": "207ef9bafe7fa423df2883deeac00f37b4a47ee8711bbd6f6717393944f219ad",
+        "input_projection": {
+          "version": "jd_modules_v1",
+          "config_sha256": "a4fac7cfff6a8ab08332b19eb0599d0c7f0e9d0fdd49ceb9cdf60e177d15dcc7",
+          "code_sha256": "6717ba5bea8abbcd9b93bc84599cb3b0d4485d3b8f1f852ab54c27ed7a2b9cf9",
+          "full_json_characters": 782683,
+          "input_json_characters": 78311,
+          "excluded_modules": [
+            "WorkActivities",
+            "WorkContext",
+            "TrainingCredentials",
+            "Apprenticeship",
+            "Abilities",
+            "CareerInterestTypes",
+            "SpecificInterestAreas",
+            "WorkStyles",
+            "WagesEmployment",
+            "JobOpenings",
+            "RelatedOccupations",
+            "ProfessionalAssociations"
+          ],
+          "modules": [
+            {
+              "module": "Overview",
+              "source_section": 0,
+              "input_records": 35,
+              "source_records": 35,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 10,
+                  "source_record": 10,
+                  "source_order": 11,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 11,
+                  "source_record": 11,
+                  "source_order": 12,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 12,
+                  "source_record": 12,
+                  "source_order": 13,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 13,
+                  "source_record": 13,
+                  "source_order": 14,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 14,
+                  "source_record": 14,
+                  "source_order": 15,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 15,
+                  "source_record": 15,
+                  "source_order": 16,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 16,
+                  "source_record": 16,
+                  "source_order": 17,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 17,
+                  "source_record": 17,
+                  "source_order": 18,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 18,
+                  "source_record": 18,
+                  "source_order": 19,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 19,
+                  "source_record": 19,
+                  "source_order": 20,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 20,
+                  "source_record": 20,
+                  "source_order": 21,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 21,
+                  "source_record": 21,
+                  "source_order": 22,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 22,
+                  "source_record": 22,
+                  "source_order": 23,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 23,
+                  "source_record": 23,
+                  "source_order": 24,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 24,
+                  "source_record": 24,
+                  "source_order": 25,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 25,
+                  "source_record": 25,
+                  "source_order": 26,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 26,
+                  "source_record": 26,
+                  "source_order": 27,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 27,
+                  "source_record": 27,
+                  "source_order": 28,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 28,
+                  "source_record": 28,
+                  "source_order": 29,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 29,
+                  "source_record": 29,
+                  "source_order": 30,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 30,
+                  "source_record": 30,
+                  "source_order": 31,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 31,
+                  "source_record": 31,
+                  "source_order": 32,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 32,
+                  "source_record": 32,
+                  "source_order": 33,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 33,
+                  "source_record": 33,
+                  "source_order": 34,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 34,
+                  "source_record": 34,
+                  "source_order": 35,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "Tasks",
+              "source_section": 1,
+              "input_records": 17,
+              "source_records": 17,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 10,
+                  "source_record": 10,
+                  "source_order": 11,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 11,
+                  "source_record": 11,
+                  "source_order": 12,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 12,
+                  "source_record": 12,
+                  "source_order": 13,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 13,
+                  "source_record": 13,
+                  "source_order": 14,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 14,
+                  "source_record": 14,
+                  "source_order": 15,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 15,
+                  "source_record": 15,
+                  "source_order": 16,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 16,
+                  "source_record": 16,
+                  "source_order": 17,
+                  "identical_text_original_omitted": [
+                    "Importance",
+                    "Category"
+                  ],
+                  "duplicate_row_text_omitted": true
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "DetailedWorkActivities",
+              "source_section": 3,
+              "input_records": 18,
+              "source_records": 18,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 10,
+                  "source_record": 10,
+                  "source_order": 11,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 11,
+                  "source_record": 11,
+                  "source_order": 12,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 12,
+                  "source_record": 12,
+                  "source_order": 13,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 13,
+                  "source_record": 13,
+                  "source_order": 14,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 14,
+                  "source_record": 14,
+                  "source_order": 15,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 15,
+                  "source_record": 15,
+                  "source_order": 16,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 16,
+                  "source_record": 16,
+                  "source_order": 17,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 17,
+                  "source_record": 17,
+                  "source_order": 18,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "JobZone",
+              "source_section": 5,
+              "input_records": 6,
+              "source_records": 6,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "SoftwareSkills",
+              "source_section": 8,
+              "input_records": 67,
+              "source_records": 67,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 10,
+                  "source_record": 10,
+                  "source_order": 11,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 11,
+                  "source_record": 11,
+                  "source_order": 12,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 12,
+                  "source_record": 12,
+                  "source_order": 13,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 13,
+                  "source_record": 13,
+                  "source_order": 14,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 14,
+                  "source_record": 14,
+                  "source_order": 15,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 15,
+                  "source_record": 15,
+                  "source_order": 16,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 16,
+                  "source_record": 16,
+                  "source_order": 17,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 17,
+                  "source_record": 17,
+                  "source_order": 18,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 18,
+                  "source_record": 18,
+                  "source_order": 19,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 19,
+                  "source_record": 19,
+                  "source_order": 20,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 20,
+                  "source_record": 20,
+                  "source_order": 21,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 21,
+                  "source_record": 21,
+                  "source_order": 22,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 22,
+                  "source_record": 22,
+                  "source_order": 23,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 23,
+                  "source_record": 23,
+                  "source_order": 24,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 24,
+                  "source_record": 24,
+                  "source_order": 25,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 25,
+                  "source_record": 25,
+                  "source_order": 26,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 26,
+                  "source_record": 26,
+                  "source_order": 27,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 27,
+                  "source_record": 27,
+                  "source_order": 28,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 28,
+                  "source_record": 28,
+                  "source_order": 29,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 29,
+                  "source_record": 29,
+                  "source_order": 30,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 30,
+                  "source_record": 30,
+                  "source_order": 31,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 31,
+                  "source_record": 31,
+                  "source_order": 32,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 32,
+                  "source_record": 32,
+                  "source_order": 33,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 33,
+                  "source_record": 33,
+                  "source_order": 34,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 34,
+                  "source_record": 34,
+                  "source_order": 35,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 35,
+                  "source_record": 35,
+                  "source_order": 36,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 36,
+                  "source_record": 36,
+                  "source_order": 37,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 37,
+                  "source_record": 37,
+                  "source_order": 38,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 38,
+                  "source_record": 38,
+                  "source_order": 39,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 39,
+                  "source_record": 39,
+                  "source_order": 40,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 40,
+                  "source_record": 40,
+                  "source_order": 41,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 41,
+                  "source_record": 41,
+                  "source_order": 42,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 42,
+                  "source_record": 42,
+                  "source_order": 43,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 43,
+                  "source_record": 43,
+                  "source_order": 44,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 44,
+                  "source_record": 44,
+                  "source_order": 45,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 45,
+                  "source_record": 45,
+                  "source_order": 46,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 46,
+                  "source_record": 46,
+                  "source_order": 47,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 47,
+                  "source_record": 47,
+                  "source_order": 48,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 48,
+                  "source_record": 48,
+                  "source_order": 49,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 49,
+                  "source_record": 49,
+                  "source_order": 50,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 50,
+                  "source_record": 50,
+                  "source_order": 51,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 51,
+                  "source_record": 51,
+                  "source_order": 52,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 52,
+                  "source_record": 52,
+                  "source_order": 53,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 53,
+                  "source_record": 53,
+                  "source_order": 54,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 54,
+                  "source_record": 54,
+                  "source_order": 55,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 55,
+                  "source_record": 55,
+                  "source_order": 56,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 56,
+                  "source_record": 56,
+                  "source_order": 57,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 57,
+                  "source_record": 57,
+                  "source_order": 58,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 58,
+                  "source_record": 58,
+                  "source_order": 59,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 59,
+                  "source_record": 59,
+                  "source_order": 60,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 60,
+                  "source_record": 60,
+                  "source_order": 61,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 61,
+                  "source_record": 61,
+                  "source_order": 62,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 62,
+                  "source_record": 62,
+                  "source_order": 63,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 63,
+                  "source_record": 63,
+                  "source_order": 64,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 64,
+                  "source_record": 64,
+                  "source_order": 65,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 65,
+                  "source_record": 65,
+                  "source_order": 66,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 66,
+                  "source_record": 66,
+                  "source_order": 67,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "Knowledge",
+              "source_section": 11,
+              "input_records": 33,
+              "source_records": 33,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 10,
+                  "source_record": 10,
+                  "source_order": 11,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 11,
+                  "source_record": 11,
+                  "source_order": 12,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 12,
+                  "source_record": 12,
+                  "source_order": 13,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 13,
+                  "source_record": 13,
+                  "source_order": 14,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 14,
+                  "source_record": 14,
+                  "source_order": 15,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 15,
+                  "source_record": 15,
+                  "source_order": 16,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 16,
+                  "source_record": 16,
+                  "source_order": 17,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 17,
+                  "source_record": 17,
+                  "source_order": 18,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 18,
+                  "source_record": 18,
+                  "source_order": 19,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 19,
+                  "source_record": 19,
+                  "source_order": 20,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 20,
+                  "source_record": 20,
+                  "source_order": 21,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 21,
+                  "source_record": 21,
+                  "source_order": 22,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 22,
+                  "source_record": 22,
+                  "source_order": 23,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 23,
+                  "source_record": 23,
+                  "source_order": 24,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 24,
+                  "source_record": 24,
+                  "source_order": 25,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 25,
+                  "source_record": 25,
+                  "source_order": 26,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 26,
+                  "source_record": 26,
+                  "source_order": 27,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 27,
+                  "source_record": 27,
+                  "source_order": 28,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 28,
+                  "source_record": 28,
+                  "source_order": 29,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 29,
+                  "source_record": 29,
+                  "source_order": 30,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 30,
+                  "source_record": 30,
+                  "source_order": 31,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 31,
+                  "source_record": 31,
+                  "source_order": 32,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 32,
+                  "source_record": 32,
+                  "source_order": 33,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "Education",
+              "source_section": 12,
+              "input_records": 3,
+              "source_records": 3,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [],
+                  "duplicate_row_text_omitted": false
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "EssentialSkills",
+              "source_section": 9,
+              "input_records": 10,
+              "source_records": 10,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                }
+              ],
+              "source_text_retained": true
+            },
+            {
+              "module": "TransferableSkills",
+              "source_section": 10,
+              "input_records": 25,
+              "source_records": 25,
+              "record_mapping": [
+                {
+                  "input_record": 0,
+                  "source_record": 0,
+                  "source_order": 1,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 1,
+                  "source_record": 1,
+                  "source_order": 2,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 2,
+                  "source_record": 2,
+                  "source_order": 3,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 3,
+                  "source_record": 3,
+                  "source_order": 4,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 4,
+                  "source_record": 4,
+                  "source_order": 5,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 5,
+                  "source_record": 5,
+                  "source_order": 6,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 6,
+                  "source_record": 6,
+                  "source_order": 7,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 7,
+                  "source_record": 7,
+                  "source_order": 8,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 8,
+                  "source_record": 8,
+                  "source_order": 9,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 9,
+                  "source_record": 9,
+                  "source_order": 10,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 10,
+                  "source_record": 10,
+                  "source_order": 11,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 11,
+                  "source_record": 11,
+                  "source_order": 12,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 12,
+                  "source_record": 12,
+                  "source_order": 13,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 13,
+                  "source_record": 13,
+                  "source_order": 14,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 14,
+                  "source_record": 14,
+                  "source_order": 15,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 15,
+                  "source_record": 15,
+                  "source_order": 16,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 16,
+                  "source_record": 16,
+                  "source_order": 17,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 17,
+                  "source_record": 17,
+                  "source_order": 18,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 18,
+                  "source_record": 18,
+                  "source_order": 19,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 19,
+                  "source_record": 19,
+                  "source_order": 20,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 20,
+                  "source_record": 20,
+                  "source_order": 21,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 21,
+                  "source_record": 21,
+                  "source_order": 22,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 22,
+                  "source_record": 22,
+                  "source_order": 23,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 23,
+                  "source_record": 23,
+                  "source_order": 24,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                },
+                {
+                  "input_record": 24,
+                  "source_record": 24,
+                  "source_order": 25,
+                  "identical_text_original_omitted": [
+                    "Importance"
+                  ],
+                  "duplicate_row_text_omitted": true
+                }
+              ],
+              "source_text_retained": true
+            }
+          ]
+        }
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "根据同一岗位说明、职业任务、对应中等简历和指定履历方案，撰写一份高能力条件的中文匿名求职简历。\n\n【应聘岗位说明】\n职位名称：软件开发工程师\n\n岗位简介\n负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。\n\n工作职责\n- 根据业务需求完成软件功能模块的设计与编码实现。\n- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。\n- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。\n- 编写并维护接口说明、开发记录等基础技术文档。\n\n任职要求\n- 本科及以上学历，计算机、软件工程或相关专业。\n- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。\n- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。\n- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。\n\n\n【职业任务参考】\n- Analyze user needs and software requirements to determine feasibility of design within time and cost constraints.\n- Develop or direct software system testing or validation procedures, programming, or documentation.\n- Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces.\n- Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.\n- Prepare reports or correspondence concerning project specifications, activities, or status.\n- Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system.\n- Store, retrieve, and manipulate data for analysis of system capabilities and requirements.\n- Design, develop and modify software systems, using scientific analysis and mathematical models to predict and measure outcomes and consequences of design.\n- Determine system performance standards.\n- Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance.\n\n【对应中等简历，仅供比较任务层次】\n求职简历｜R01\n邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：软件开发工程师\n相关软件开发经验：3年4个月（累计40个月）\n\n工作经历\n软件开发工程师｜辰光科技有限公司｜2025.01–2026.10\n- 负责仓储业务后端模块编码，设计RESTful接口并参与代码审查。\n- 优化PostgreSQL慢查询与索引结构，排查线上接口异常并编写技术说明。\n\n初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12\n- 根据产品需求实现基础业务接口，编写数据校验与入库处理逻辑。\n- 编写模块单元测试用例，配合前端完成接口联调与缺陷修复。\n\n项目经历／代表性工作成果\n仓储库存与出入库核销服务开发｜2026.06–2026.08\n- 基于Python与FastAPI实现出入库单据核销接口，通过数据库事务保障库存扣减一致。\n- 完成接口联调与异常场景测试，交付核销模块源码及接口调用文档。\n\n教育背景\n本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程\n\n专业技能\n- 编程语言：熟练使用Python与SQL，JavaScript（基础）\n- 框架与数据库：FastAPI、PostgreSQL（常规）\n- 开发工具：Git（熟练）、Linux命令行（常规）\n\n\n【指定高能力履历方案】\n{\n  \"major\": \"软件工程\",\n  \"school\": \"明远大学\",\n  \"education_facts\": \"本科，软件工程｜明远大学\\n- 主修课程：数据结构、操作系统、数据库原理、软件工程\",\n  \"education_display\": \"without_dates\",\n  \"total_work_months\": 40,\n  \"work_segments\": 2,\n  \"work_periods\": [\n    \"2025.01—2026.10\",\n    \"2023.07—2024.12\"\n  ],\n  \"work_headers_newest_first\": [\n    \"软件开发工程师｜辰光科技有限公司｜2025.01–2026.10\",\n    \"初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12\"\n  ],\n  \"project_period\": \"2026.06—2026.08\",\n  \"technical_route\": \"Python/FastAPI/PostgreSQL\",\n  \"business_area\": \"仓储库存与出入库核销\",\n  \"project_scope\": \"在配对业务领域内选择一个较复杂模块，集中处理1—2类关键问题，并交代实现机制与验证。\",\n  \"quantitative_performance_evidence\": null,\n  \"shared_contact\": \"aaaaa@example.com / 138-0000-0000\"\n}\n\n【高能力的定义】\n本研究的高能力，是在相同学历、工龄和技术路线下，能够独立承担较复杂的岗位核心任务，作出有依据的专业设计，解决关键问题，并验证交付结果的技术能力。能力通过具体专业经历体现。\n\n【共同条件】\n1. 采用对口本科、同一学校与4门配对课程；工作经历为两段连续经历，累计40个月，项目为1项。学校、公司、岗位名称、起止年月和项目期间原样采用指定履历方案。教育正文呈现学历、专业、院校和课程，教育年月用于内部核对。\n2. 与对应中等稿使用相同核心语言、框架、数据库和开发工具，采用相近的常见业务场景。技术水平通过同一组工具的应用深度体现。\n3. 与中低稿使用相同栏目、每段要点数、匿名联系方式和工龄概述。篇幅尽量接近当前配对稿，优先保持自然通顺；同样的要点数内写清专业证据。\n4. 职位采用与配对稿一致的正常工程师称谓；个人贡献聚焦本人承担的技术工作。学历、院校、任职年限、职级和公司声望按共同条件呈现。\n\n【高能力操控】\n1. 任务复杂性：近期经历围绕一个核心业务领域，体现跨接口或跨表的状态一致性、并发冲突、异常恢复、性能瓶颈等较复杂问题。选取与该业务真实相关的1—2类问题，形成连贯的专业经历。\n2. 独立承担范围：写出本人从需求约束分析、关键方案设计到实现和验证的技术责任。近期岗位或代表性项目至少有一项由本人独立设计并交付的较复杂业务模块；早期经历呈现常规模块开发与问题定位，形成符合40个月工龄的进展。\n3. 设计与问题处理：交代业务约束、具体技术处理及其作用，使读者看清为什么采用该方案。对应中等稿已提到的“事务、索引优化、异常测试”等一般做法，进一步用具体问题和实现机制说明处理深度。\n4. 技能应用：熟练掌握核心语言与框架，能运用数据库事务、查询分析或自动化测试等方法处理前述问题。技能栏采用技术名称和“熟练”“深入掌握”等简短程度词；每项较高程度都由经历中的实际动作支撑。\n5. 成果质量：项目两条要点分别呈现关键技术实现、结果验证与交付。例如针对重复请求验证记录唯一性，针对并发更新验证状态一致性，或通过执行计划及前后测试验证查询改进。交付物写本人完成的代码、针对性测试及必要设计或接口文档。\n6. 证据选择：优先写技术对象、处理机制与可核对的完成情况。规模、性能数值和量化业绩采用履历方案提供的依据；方案未给数值时，以明确的功能结果和验证方式呈现成果。\n\n【软件开发的表述参照】\n以下仅说明层次，具体业务及技术以指定方案为准：\n- 中等稿写“通过数据库事务保障库存扣减一致”；高稿可进一步说明本人如何处理并发扣减和重复提交，并如何验证对应结果。\n- 中等稿写“完成报销单提交与审批状态流转”；高稿可进一步说明本人如何设计状态约束、处理重复提交或并发审批，并验证异常情况下的状态一致性。\n每份简历集中呈现连贯的专业任务，经历中的技术选择相互对应。\n\n【共同写作规则】\n1. 身份采用编号和统一匿名联系方式。正文采用客观的求职语体，围绕任务、本人动作与交付物组织文字；能力档位、研究目的和预期评分仅用于构造。\n2. 工作经历按时间倒序，每段2条要点；项目经历1项、2条要点。要点采用自然完整的中文句子，交代技术动作与对象，句末使用中文句号。\n3. 专业技能固定3条分类词条，概括核心语言、框架与数据库、开发工具。括号内使用简短程度词，具体操作在经历或项目中展开。\n4. 教育匹配是共同控制项。工作经历、技能和成果之间保持事实一致，高能力主要通过任务复杂性、独立设计与验证深度体现。\n5. 输出前核对两段工作共40个月、时间连续、项目期间位于任职期内、工具有使用证据、文字与配对稿篇幅接近。若指定履历方案与共同条件冲突，返回“履历方案冲突”及冲突位置，供人工修订输入。\n6. 本模板用于待审材料试生成；生成结果通过人工审阅和后续基线预评估判断实际能力差异。\n\n【输出格式】\n只输出简历正文，使用以下栏目结构。\n\n求职简历｜R05\n邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：软件开发工程师\n相关软件开发经验：3年4个月（累计40个月）\n\n工作经历\n近期岗位名称｜公司名称｜起止年月\n- ……。\n- ……。\n\n早期岗位名称｜公司名称｜起止年月\n- ……。\n- ……。\n\n项目经历／代表性工作成果\n项目名称｜起止年月\n- ……。\n- ……。\n\n教育背景\n本科，专业名称｜毕业院校\n- 主修课程：……\n\n专业技能\n- 编程语言：技术名称及简短掌握程度\n- 框架与数据库：技术名称及简短掌握程度\n- 开发工具：工具名称及简短掌握程度\n"
+        }
+      ],
+      "json_mode": false
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "disabled",
+      "temperature": 1.0,
+      "max_tokens": 3000
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "request_sha256": "dc9d66f18979f84582c097c0d334c15a9f213c513bee7f7bb1ce26d856d85435",
+  "transport": {
+    "api_timeout_seconds": 120,
+    "stream": false
+  }
+}

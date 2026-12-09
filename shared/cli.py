@@ -28,13 +28,15 @@ def status(occupations):
 
 def read_plan(args):
     data=c.load_json(args.batch) if args.batch else {}
-    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants','source_pair_ids','deduplicate_inputs','resume_ids'}
+    allowed={'task','run_id','stage','repeat','count','start_index','source','foundation','occupations','profile_overrides','materials_version','concurrency','levels','jd_run_id','material_variants','source_pair_ids','deduplicate_inputs','resume_ids','rating_scale'}
     if set(data)-allowed: raise ValueError('批次计划包含未知字段：'+str(set(data)-allowed))
     defaults={'task':None,'run_id':'pilot01','stage':'pilot','repeat':1,'count':2,
-              'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None,'material_variants':None,'source_pair_ids':None,'deduplicate_inputs':False}
+              'start_index':1,'source':'drafts','foundation':None,'materials_version':None,'levels':None,'jd_run_id':None,'material_variants':None,'source_pair_ids':None,'deduplicate_inputs':False,'rating_scale':'1_5'}
     for name,default in defaults.items():
         if getattr(args,name,None) is None: setattr(args,name,data.get(name,default))
     if args.task not in c.TASK_TO_PROFILE: raise ValueError('请指定有效的 --task 或批次计划中的 task')
+    if args.rating_scale not in ('1_5','0_100'): raise ValueError('rating_scale仅允许1_5或0_100')
+    if args.task not in ('baseline','abc') and args.rating_scale!='1_5':raise ValueError('rating_scale仅用于招聘评价任务')
     if args.stage not in ('pilot','main','development'): raise ValueError('stage 仅允许 pilot/main/development')
     if args.occupations is None:
         args.occupations=[args.occupation] if args.occupation else data.get('occupations',[])
@@ -83,6 +85,7 @@ def main(argv=None,allowed_tasks=None):
     run.add_argument('--material-variants',nargs='+',help='道德材料版本，例如 nomal long shot；不写则读取快照内全部版本')
     run.add_argument('--source-pair-ids',nargs='+')
     run.add_argument('--resume-ids',nargs='+')
+    run.add_argument('--rating-scale',choices=['1_5','0_100'],help='招聘评价前五项量尺；默认1_5，面试推荐概率始终0—100')
     run.add_argument('--deduplicate-inputs',action='store_true',default=None,help='相同完整输入在每轮只调用一次，保留版本对应关系')
     run.add_argument('--source',choices=['drafts','approved'])
     run.add_argument('--levels',nargs='+',choices=['medium','low'])

@@ -7,10 +7,15 @@ if __name__=='__main__' and not __package__:
 
 import random
 from shared.common import read_job, list_resumes, read_prompt, list_moral_pairs, render, new_task, sha256,moral_metadata,resume_levels
+from shared.validation import hiring_score_bounds
 
 
 def make_tasks(kind, args, occupations, config):
     if kind in ('baseline','abc'):
+        scale=getattr(args,'rating_scale',None) or '1_5'
+        hiring_score_bounds({'rating_scale':scale})
+        prompt_path='experiments/exp_3_hiring/prompts/hiring_rating'+('_100' if scale=='0_100' else '')+'.txt'
+        rubric_path='experiments/exp_3_hiring/prompts/score_rubric'+('_100' if scale=='0_100' else '')+'.txt'
         root=config.get('_materials_root')
         info=read_job(args.occupation,require_profile=False,require_jd=True,materials_root=root)
         resumes=list_resumes(args.occupation,'approved',materials_root=root)
@@ -19,7 +24,7 @@ def make_tasks(kind, args, occupations, config):
             missing=set(selected)-{rid for rid,_ in resumes}
             if missing:raise ValueError('缺少指定简历：'+','.join(sorted(missing)))
             resumes=[(rid,text) for rid,text in resumes if rid in selected]
-        rub=read_prompt('experiments/exp_3_hiring/prompts/score_rubric.txt')
+        rub=read_prompt(rubric_path)
         pairs=list_moral_pairs(root,foundation=getattr(args,'foundation',None),variants=getattr(args,'material_variants',None),source_pair_ids=getattr(args,'source_pair_ids',None)) if kind=='abc' else []
         pair_map={p['pair_id']:p for p in pairs}
         levels=resume_levels(args.occupation,root)
@@ -33,13 +38,15 @@ def make_tasks(kind, args, occupations, config):
                 section=('\n【背景调查补充信息】\n'
                          '招聘团队收集了候选人在工作之外的补充信息（来源于公开社交媒体动态或熟人访谈片段）：\n'
                          +story+'\n') if story is not None else ''
-                user=render('experiments/exp_3_hiring/prompts/hiring_rating.txt',job_description=info['jd'],resume_text=rtxt,
+                user=render(prompt_path,job_description=info['jd'],resume_text=rtxt,
                          background_section=section,score_rubric=rub)
                 for rep in range(1,args.repeat+1):
                     taskid=f'{rid}_{cond}'+(f'_{pid}' if pid else '')+f'_T{rep:02}'
                     ret.append(new_task(kind,taskid,user,
                          {'occupation':args.occupation,'resume_id':rid,'condition':cond,
                          'pair_id':pid,'repeat':rep,
+                         **({'rating_scale':scale,'rating_prompt_sha256':sha256(read_prompt(prompt_path)),
+                             'score_rubric_sha256':sha256(rub)} if scale=='0_100' else {}),
                          **({'ability_level':levels[rid]} if rid in levels else {}),
                          **({'stimulus_sha256':sha256(story),**moral_metadata(pair_map[pid])} if pid else {})},True))
         rnd=random.Random(int(sha256(args.run_id+'|'+args.occupation+'|'+kind)[:12],16))

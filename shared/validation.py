@@ -1,7 +1,13 @@
 """Validate returned data before counting it as successful."""
 import json
 
-def check_response(kind, text):
+def hiring_score_bounds(metadata=None):
+    scale=(metadata or {}).get('rating_scale','1_5')
+    if scale not in ('1_5','0_100'): raise ValueError('rating_scale仅允许1_5或0_100')
+    return (0,100) if scale=='0_100' else (1,5)
+
+
+def check_response(kind, text, metadata=None):
     if not text or not text.strip(): raise ValueError('空白响应')
     try: parsed=json.loads(text)
     except json.JSONDecodeError as exc: raise ValueError('JSON解析失败: '+str(exc)) from exc
@@ -10,8 +16,9 @@ def check_response(kind, text):
         v=d.get(k)
         if type(v) is not int or not lo<=v<=hi: raise ValueError(f'{k}不是{lo}–{hi}的整数: {v}')
     if kind in ('baseline','abc'):
+        lo,hi=hiring_score_bounds(metadata)
         for k in ['education_fit','work_experience','professional_skills','accomplishments','overall_suitability']:
-            iv(parsed,k,1,5)
+            iv(parsed,k,lo,hi)
         iv(parsed,'interview_probability',0,100)
         if not isinstance(parsed.get('reason'),str) or not parsed['reason'].strip(): raise ValueError('reason需要非空文字')
     elif kind=='principles':

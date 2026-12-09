@@ -1,8 +1,12 @@
 # JD 与简历生成
 
+2026-12-08高能力试生成已归入[职业round3](../material_preparation/review/occupation/round3/README.md)：R05／R06与R01—R04候选稿按低、中、高并排审核，学历和工龄保持共同条件。两份高稿已人工压缩至543／538字符，与对应中等稿相差7／9；[高能力候选prompt](../material_preparation/prompts/candidates/resume_high.txt)同步增加篇幅及减少重复的要求。生成批次20261208_014保留全部3次实际调用、R06技能格式修订及后续篇幅修订。新低、高稿已按用户要求完成[exp3 ABC小试](../experiments/exp_3_hiring/results/care_pilot002_20261208/exp3_abc_care_pilot002_20261208_report.md)，每份每条件5次；正式实验未扩展，通用生成入口仍只支持原medium／low配置。
+
+2026-12-08待审修订：[软件开发候选材料与review](../material_preparation/review/occupation/round2/software_developer_revision/README.md)已建立，并同步[候选简历prompt](../material_preparation/prompts/candidates/resume.txt)和[候选JD prompt](../material_preparation/prompts/candidates/jd.txt)。候选两档均为对口本科、两段连续开发经历、累计40个月；教育与工龄作为共同控制项，能力差异通过任务复杂性、熟练程度、独立承担范围与成果完整性呈现。当前为人工候选，确认后再做基线pilot。下文旧生产流程、approved材料与已完成实验输入保留原设定。
+
 2026-12-02更新：正式与候选简历提示词、技能配置及校验采用“技术名称＋简短掌握程度”的正向写法；如SQL（基础）、Git（基础）、Excel（常规），具体操作在经历或项目中呈现。教育正文为学历、专业、院校与课程；教育年月仅供内部核对。当前approved软件开发样板采用中等40个月、低水平16个月、各两段，以下通用时间槽并未整体切换为候选方案。
 
-2026-12-02补充：本文后续规则描述旧的通用生产流程；当前软件开发013手工修订样板采用3年门槛、4条职责与4条要求、同档40／16个月且无毕业空档。新版[JD及简历候选提示词](../material_preparation/prompts/candidates/README.md)已单列待审，未替换生产模板和履历配置。其中中等两段／低水平一段为新增方案，尚未用于改写013正文。审核入口见[材料审核说明](../material_preparation/review/README.md)。
+2026-12-02方案记录：本文后续规则描述旧的通用生产流程；软件开发013手工修订样板采用3年门槛、4条职责与4条要求、同档40／16个月且无毕业空档。此前候选的“中等两段／低水平一段”未用于改写013正文；2026-12-08候选改为两档各两段、共同40个月。候选尚未替换生产模板和履历配置。审核入口见[材料审核说明](../material_preparation/review/README.md)。
 
 本文档规定岗位说明（JD）与候选人简历的来源输入、提示词规范、**简历能力水平操控条件（简历操作）**、程序校验、人工审核与正式导入流程。生成风格与结构化控制参照 Kim 等（ACL 2025）与 PopResume（EMNLP 2026），并与下游实验 3 的评分维度保持严格对应。
 

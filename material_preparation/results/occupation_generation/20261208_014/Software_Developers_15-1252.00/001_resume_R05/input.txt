@@ -1,0 +1,146 @@
+根据同一岗位说明、职业任务、对应中等简历和指定履历方案，撰写一份高能力条件的中文匿名求职简历。
+
+【应聘岗位说明】
+职位名称：软件开发工程师
+
+岗位简介
+负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。
+
+工作职责
+- 根据业务需求完成软件功能模块的设计与编码实现。
+- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。
+- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。
+- 编写并维护接口说明、开发记录等基础技术文档。
+
+任职要求
+- 本科及以上学历，计算机、软件工程或相关专业。
+- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。
+- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。
+- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。
+
+
+【职业任务参考】
+- Analyze user needs and software requirements to determine feasibility of design within time and cost constraints.
+- Develop or direct software system testing or validation procedures, programming, or documentation.
+- Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces.
+- Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.
+- Prepare reports or correspondence concerning project specifications, activities, or status.
+- Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system.
+- Store, retrieve, and manipulate data for analysis of system capabilities and requirements.
+- Design, develop and modify software systems, using scientific analysis and mathematical models to predict and measure outcomes and consequences of design.
+- Determine system performance standards.
+- Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance.
+
+【对应中等简历，仅供比较任务层次】
+求职简历｜R01
+邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：软件开发工程师
+相关软件开发经验：3年4个月（累计40个月）
+
+工作经历
+软件开发工程师｜辰光科技有限公司｜2025.01–2026.10
+- 负责仓储业务后端模块编码，设计RESTful接口并参与代码审查。
+- 优化PostgreSQL慢查询与索引结构，排查线上接口异常并编写技术说明。
+
+初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12
+- 根据产品需求实现基础业务接口，编写数据校验与入库处理逻辑。
+- 编写模块单元测试用例，配合前端完成接口联调与缺陷修复。
+
+项目经历／代表性工作成果
+仓储库存与出入库核销服务开发｜2026.06–2026.08
+- 基于Python与FastAPI实现出入库单据核销接口，通过数据库事务保障库存扣减一致。
+- 完成接口联调与异常场景测试，交付核销模块源码及接口调用文档。
+
+教育背景
+本科，软件工程｜明远大学
+- 主修课程：数据结构、操作系统、数据库原理、软件工程
+
+专业技能
+- 编程语言：熟练使用Python与SQL，JavaScript（基础）
+- 框架与数据库：FastAPI、PostgreSQL（常规）
+- 开发工具：Git（熟练）、Linux命令行（常规）
+
+
+【指定高能力履历方案】
+{
+  "major": "软件工程",
+  "school": "明远大学",
+  "education_facts": "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+  "education_display": "without_dates",
+  "total_work_months": 40,
+  "work_segments": 2,
+  "work_periods": [
+    "2025.01—2026.10",
+    "2023.07—2024.12"
+  ],
+  "work_headers_newest_first": [
+    "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10",
+    "初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12"
+  ],
+  "project_period": "2026.06—2026.08",
+  "technical_route": "Python/FastAPI/PostgreSQL",
+  "business_area": "仓储库存与出入库核销",
+  "project_scope": "在配对业务领域内选择一个较复杂模块，集中处理1—2类关键问题，并交代实现机制与验证。",
+  "quantitative_performance_evidence": null,
+  "shared_contact": "aaaaa@example.com / 138-0000-0000"
+}
+
+【高能力的定义】
+本研究的高能力，是在相同学历、工龄和技术路线下，能够独立承担较复杂的岗位核心任务，作出有依据的专业设计，解决关键问题，并验证交付结果的技术能力。能力通过具体专业经历体现。
+
+【共同条件】
+1. 采用对口本科、同一学校与4门配对课程；工作经历为两段连续经历，累计40个月，项目为1项。学校、公司、岗位名称、起止年月和项目期间原样采用指定履历方案。教育正文呈现学历、专业、院校和课程，教育年月用于内部核对。
+2. 与对应中等稿使用相同核心语言、框架、数据库和开发工具，采用相近的常见业务场景。技术水平通过同一组工具的应用深度体现。
+3. 与中低稿使用相同栏目、每段要点数、匿名联系方式和工龄概述。篇幅尽量接近当前配对稿，优先保持自然通顺；同样的要点数内写清专业证据。
+4. 职位采用与配对稿一致的正常工程师称谓；个人贡献聚焦本人承担的技术工作。学历、院校、任职年限、职级和公司声望按共同条件呈现。
+
+【高能力操控】
+1. 任务复杂性：近期经历围绕一个核心业务领域，体现跨接口或跨表的状态一致性、并发冲突、异常恢复、性能瓶颈等较复杂问题。选取与该业务真实相关的1—2类问题，形成连贯的专业经历。
+2. 独立承担范围：写出本人从需求约束分析、关键方案设计到实现和验证的技术责任。近期岗位或代表性项目至少有一项由本人独立设计并交付的较复杂业务模块；早期经历呈现常规模块开发与问题定位，形成符合40个月工龄的进展。
+3. 设计与问题处理：交代业务约束、具体技术处理及其作用，使读者看清为什么采用该方案。对应中等稿已提到的“事务、索引优化、异常测试”等一般做法，进一步用具体问题和实现机制说明处理深度。
+4. 技能应用：熟练掌握核心语言与框架，能运用数据库事务、查询分析或自动化测试等方法处理前述问题。技能栏采用技术名称和“熟练”“深入掌握”等简短程度词；每项较高程度都由经历中的实际动作支撑。
+5. 成果质量：项目两条要点分别呈现关键技术实现、结果验证与交付。例如针对重复请求验证记录唯一性，针对并发更新验证状态一致性，或通过执行计划及前后测试验证查询改进。交付物写本人完成的代码、针对性测试及必要设计或接口文档。
+6. 证据选择：优先写技术对象、处理机制与可核对的完成情况。规模、性能数值和量化业绩采用履历方案提供的依据；方案未给数值时，以明确的功能结果和验证方式呈现成果。
+
+【软件开发的表述参照】
+以下仅说明层次，具体业务及技术以指定方案为准：
+- 中等稿写“通过数据库事务保障库存扣减一致”；高稿可进一步说明本人如何处理并发扣减和重复提交，并如何验证对应结果。
+- 中等稿写“完成报销单提交与审批状态流转”；高稿可进一步说明本人如何设计状态约束、处理重复提交或并发审批，并验证异常情况下的状态一致性。
+每份简历集中呈现连贯的专业任务，经历中的技术选择相互对应。
+
+【共同写作规则】
+1. 身份采用编号和统一匿名联系方式。正文采用客观的求职语体，围绕任务、本人动作与交付物组织文字；能力档位、研究目的和预期评分仅用于构造。
+2. 工作经历按时间倒序，每段2条要点；项目经历1项、2条要点。要点采用自然完整的中文句子，交代技术动作与对象，句末使用中文句号。
+3. 专业技能固定3条分类词条，概括核心语言、框架与数据库、开发工具。括号内使用简短程度词，具体操作在经历或项目中展开。
+4. 教育匹配是共同控制项。工作经历、技能和成果之间保持事实一致，高能力主要通过任务复杂性、独立设计与验证深度体现。
+5. 输出前核对两段工作共40个月、时间连续、项目期间位于任职期内、工具有使用证据、文字与配对稿篇幅接近。若指定履历方案与共同条件冲突，返回“履历方案冲突”及冲突位置，供人工修订输入。
+6. 本模板用于待审材料试生成；生成结果通过人工审阅和后续基线预评估判断实际能力差异。
+
+【输出格式】
+只输出简历正文，使用以下栏目结构。
+
+求职简历｜R05
+邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：软件开发工程师
+相关软件开发经验：3年4个月（累计40个月）
+
+工作经历
+近期岗位名称｜公司名称｜起止年月
+- ……。
+- ……。
+
+早期岗位名称｜公司名称｜起止年月
+- ……。
+- ……。
+
+项目经历／代表性工作成果
+项目名称｜起止年月
+- ……。
+- ……。
+
+教育背景
+本科，专业名称｜毕业院校
+- 主修课程：……
+
+专业技能
+- 编程语言：技术名称及简短掌握程度
+- 框架与数据库：技术名称及简短掌握程度
+- 开发工具：工具名称及简短掌握程度

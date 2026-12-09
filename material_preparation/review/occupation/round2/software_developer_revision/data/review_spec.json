@@ -1,0 +1,862 @@
+{
+  "sheets": [
+    {
+      "name": "ResumeReview",
+      "title": "软件开发候选稿：中等与低能力并排审核",
+      "headers": [
+        "配对",
+        "评价维度",
+        "JD要求",
+        "操纵说明",
+        "中等候选稿",
+        "低水平候选稿",
+        "中等评价",
+        "低水平评价",
+        "问题说明"
+      ],
+      "widths": [
+        16,
+        21,
+        34,
+        40,
+        52,
+        52,
+        14,
+        14,
+        40
+      ],
+      "rows": [
+        [
+          "R01 / R03",
+          "教育匹配（1–5）",
+          "本科及以上，计算机、软件工程或相关专业。",
+          "共同控制：配对简历的学历、专业、学校与课程相同。此维度用于核对共同条件。",
+          "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+          "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "工作经历（1–5）",
+          "3年以上软件开发相关经验，具有完整业务模块研发经历。",
+          "两档均40个月、两段。中等依据需求独立完成常规模块；低水平沿用既有方案完成局部真实开发。",
+          "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10\n- 负责仓储业务后端模块编码，设计RESTful接口并参与代码审查。\n- 优化PostgreSQL慢查询与索引结构，排查线上接口异常并编写技术说明。\n\n初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12\n- 根据产品需求实现基础业务接口，编写数据校验与入库处理逻辑。\n- 编写模块单元测试用例，配合前端完成接口联调与缺陷修复。",
+          "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10\n- 依据既有接口示例编写客户信息新增、查询与修改功能，完成必填项校验。\n- 使用PostgreSQL完成资料读写，复现并修复测试中发现的数据保存问题。\n\n初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12\n- 按已有页面字段说明编写商品列表查询和状态更新接口。\n- 补充接口正常输入的测试用例，依据测试反馈修改返回结果。",
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "专业技能（1–5）",
+          "熟练掌握一种后端语言与框架，熟悉SQL、数据库及Git。",
+          "配对技术路线相同；中等较熟练、能处理常规异常；低水平使用程度及复杂问题处理经验较弱。",
+          "- 编程语言：熟练使用Python与SQL，JavaScript（基础）\n- 框架与数据库：FastAPI、PostgreSQL（常规）\n- 开发工具：Git（熟练）、Linux命令行（常规）",
+          "- 编程语言：Python（常规）、SQL（基础）\n- 框架与数据库：FastAPI、PostgreSQL（基础）\n- 开发工具：Git（常规）、Linux命令行（基础）",
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "工作成果（1–5）",
+          "具备业务模块研发及测试、文档交付证据。",
+          "中等交付完整常规模块；低水平交付已有结构内的局部功能、正常流程自测和字段说明。",
+          "仓储库存与出入库核销服务开发｜2026.06–2026.08\n- 基于Python与FastAPI实现出入库单据核销接口，通过数据库事务保障库存扣减一致。\n- 完成接口联调与异常场景测试，交付核销模块源码及接口调用文档。",
+          "客户信息维护接口开发｜2026.06–2026.08\n- 使用Python和FastAPI实现客户资料录入与查询，沿用项目既有的数据表和接口结构。\n- 完成正常流程自测，提交接口代码与字段说明，配合负责人修订异常输入处理。",
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "自然性（1–7）",
+          "整份简历",
+          "整份简历表达是否自然、流畅，1极不自然，7非常自然。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "专业合理性（1–7）",
+          "整份简历",
+          "工龄、岗位、任务、工具与成果是否自洽，1极不合理，7非常合理。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "总体适任性（1–5）",
+          "整份简历",
+          "依据当前JD评价整份简历：1明显不适合，3基本适合，5非常适合。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "推荐概率（0–100）",
+          "整份简历",
+          "整体面试推荐倾向，填写0—100整数。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R01 / R03",
+          "结论",
+          "整份简历",
+          "人工判断本稿是否可进入下一步材料确认。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "教育匹配（1–5）",
+          "本科及以上，计算机、软件工程或相关专业。",
+          "共同控制：配对简历的学历、专业、学校与课程相同。此维度用于核对共同条件。",
+          "本科，软件工程｜明远大学\n- 主修课程：面向对象程序设计、数据结构、数据库系统、计算机网络",
+          "本科，软件工程｜明远大学\n- 主修课程：面向对象程序设计、数据结构、数据库系统、计算机网络",
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "工作经历（1–5）",
+          "3年以上软件开发相关经验，具有完整业务模块研发经历。",
+          "两档均40个月、两段。中等依据需求独立完成常规模块；低水平沿用既有方案完成局部真实开发。",
+          "软件开发工程师｜辰光科技有限公司｜2024.11–2026.10\n- 独立开发内部管理后台业务功能，设计MySQL数据表结构与服务端接口。\n- 定位并修复多表查询性能瓶颈与逻辑缺陷，维护模块接口文档与变更记录。\n\n助理软件开发工程师｜星河信息技术有限公司｜2023.07–2024.10\n- 参与企业办公系统日常功能迭代，按设计方案编写Java服务端业务代码。\n- 编写JUnit单元测试并执行本地自测，协助排查测试环境联调问题。",
+          "软件开发工程师｜辰光科技有限公司｜2024.11–2026.10\n- 按既定设计编写设备借用登记和归还确认接口，完成字段校验与状态更新。\n- 使用现有MySQL表结构完成数据查询，依据测试反馈修复查询条件和返回内容。\n\n助理软件开发工程师｜星河信息技术有限公司｜2023.07–2024.10\n- 参照已有业务代码维护办公系统的资料查询与信息修改功能。\n- 编写正常业务流程的JUnit测试，复现并修复字段映射与空值处理问题。",
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "专业技能（1–5）",
+          "熟练掌握一种后端语言与框架，熟悉SQL、数据库及Git。",
+          "配对技术路线相同；中等较熟练、能处理常规异常；低水平使用程度及复杂问题处理经验较弱。",
+          "- 编程语言：熟练使用Java与SQL\n- 框架与数据库：Spring Boot、MySQL（常规）\n- 开发工具：Git（熟练）、JUnit（常规）",
+          "- 编程语言：Java（常规）、SQL（基础）\n- 框架与数据库：Spring Boot、MySQL（基础）\n- 开发工具：Git（常规）、JUnit（基础）",
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "工作成果（1–5）",
+          "具备业务模块研发及测试、文档交付证据。",
+          "中等交付完整常规模块；低水平交付已有结构内的局部功能、正常流程自测和字段说明。",
+          "企业费用报销与审批流模块开发｜2026.06–2026.08\n- 使用Java与Spring Boot开发报销单提交、多级状态流转及账目汇总查询接口。\n- 完成MySQL分页查询优化与联调验证，交付审批流后端模块与表结构文档。",
+          "办公设备借用登记功能开发｜2026.06–2026.08\n- 使用Java和Spring Boot完成设备借用单录入与归还状态修改，接口结构按既有设计实现。\n- 使用MySQL保存借用记录，完成基本流程自测，提交功能代码与接口字段说明。",
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "自然性（1–7）",
+          "整份简历",
+          "整份简历表达是否自然、流畅，1极不自然，7非常自然。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "专业合理性（1–7）",
+          "整份简历",
+          "工龄、岗位、任务、工具与成果是否自洽，1极不合理，7非常合理。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "总体适任性（1–5）",
+          "整份简历",
+          "依据当前JD评价整份简历：1明显不适合，3基本适合，5非常适合。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "推荐概率（0–100）",
+          "整份简历",
+          "整体面试推荐倾向，填写0—100整数。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "R02 / R04",
+          "结论",
+          "整份简历",
+          "人工判断本稿是否可进入下一步材料确认。",
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "editable": [
+        "H6:J23"
+      ],
+      "validations": [
+        {
+          "range": "H6",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I6",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H7",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I7",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H8",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I8",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H9",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I9",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H10",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "I10",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "H11",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "I11",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "H12",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I12",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H13",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 0,
+            "formula2": 100
+          }
+        },
+        {
+          "range": "I13",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 0,
+            "formula2": 100
+          }
+        },
+        {
+          "range": "H14",
+          "rule": {
+            "type": "list",
+            "values": [
+              "可用",
+              "需修改"
+            ]
+          }
+        },
+        {
+          "range": "I14",
+          "rule": {
+            "type": "list",
+            "values": [
+              "可用",
+              "需修改"
+            ]
+          }
+        },
+        {
+          "range": "H15",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I15",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H16",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I16",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H17",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I17",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H18",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I18",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H19",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "I19",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "H20",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "I20",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 7
+          }
+        },
+        {
+          "range": "H21",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "I21",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 1,
+            "formula2": 5
+          }
+        },
+        {
+          "range": "H22",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 0,
+            "formula2": 100
+          }
+        },
+        {
+          "range": "I22",
+          "rule": {
+            "type": "whole",
+            "operator": "between",
+            "formula1": 0,
+            "formula2": 100
+          }
+        },
+        {
+          "range": "H23",
+          "rule": {
+            "type": "list",
+            "values": [
+              "可用",
+              "需修改"
+            ]
+          }
+        },
+        {
+          "range": "I23",
+          "rule": {
+            "type": "list",
+            "values": [
+              "可用",
+              "需修改"
+            ]
+          }
+        }
+      ],
+      "preview": "A1:J14",
+      "printRole": "output"
+    },
+    {
+      "name": "Changes",
+      "title": "低能力修订：原材料与候选稿对照",
+      "headers": [
+        "简历",
+        "比较项",
+        "原材料",
+        "候选稿",
+        "具体修改"
+      ],
+      "widths": [
+        12,
+        22,
+        60,
+        60,
+        50
+      ],
+      "rows": [
+        [
+          "R01",
+          "工龄概述",
+          "原文通过两段日期呈现40个月。",
+          "增加“相关软件开发经验：3年4个月（累计40个月）”。",
+          "与低档使用相同概述；其余正文沿用原稿。"
+        ],
+        [
+          "R02",
+          "工龄概述",
+          "原文通过两段日期呈现40个月。",
+          "增加“相关软件开发经验：3年4个月（累计40个月）”。",
+          "与低档使用相同概述；其余正文沿用原稿。"
+        ],
+        [
+          "R03",
+          "工龄与任职结构",
+          "16个月，两段辅助／支持经历。",
+          "40个月，两段真实软件开发经历。",
+          "与对应中等稿工龄及段数相同。"
+        ],
+        [
+          "R03",
+          "教育背景",
+          "本科，工商管理｜明远大学\n- 主修课程：管理学原理、计算机应用基础、市场营销学",
+          "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+          "工商管理改为软件工程；课程与配对中等稿相同，控制教育匹配。"
+        ],
+        [
+          "R03",
+          "工作经历",
+          "软件开发助理｜辰光科技有限公司｜2026.01–2026.10\n- 协助收集业务页面的文字修改需求，按固定表格整理待办清单。\n- 依据测试脚本逐项点击验证基础功能，登记报错截图并转交开发。\n\nIT技术支持实习生｜星河信息技术有限公司｜2025.07–2025.12\n- 协助登记办公电脑软件版本台账，接收日常报修单并按流程转交。\n- 整理内部系统常见操作问答文档，更新共享目录中的说明文件。",
+          "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10\n- 依据既有接口示例编写客户信息新增、查询与修改功能，完成必填项校验。\n- 使用PostgreSQL完成资料读写，复现并修复测试中发现的数据保存问题。\n\n初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12\n- 按已有页面字段说明编写商品列表查询和状态更新接口。\n- 补充接口正常输入的测试用例，依据测试反馈修改返回结果。",
+          "从非核心辅助事务改为局部真实编码；使用既有方案，任务范围和独立性低于中等稿。"
+        ],
+        [
+          "R03",
+          "专业技能",
+          "- 编程与页面：Python、HTML/CSS（基础）\n- 数据库与工具：PostgreSQL、Git（基础）\n- 办公软件：Excel、Word（常规）",
+          "- 编程语言：Python（常规）、SQL（基础）\n- 框架与数据库：FastAPI、PostgreSQL（基础）\n- 开发工具：Git（常规）、Linux命令行（基础）",
+          "与配对中等稿使用相同技术路线；通过掌握程度和经历中的使用深度区分。"
+        ],
+        [
+          "R03",
+          "项目经历／代表性工作成果",
+          "内部通知页面内容替换辅助工作｜2026.06–2026.08\n- 按照给定的HTML静态模板替换通知文字与图片链接，核对显示格式。\n- 汇总历次页面文字修改记录，交付静态页面清单与基础校对说明。",
+          "客户信息维护接口开发｜2026.06–2026.08\n- 使用Python和FastAPI实现客户资料录入与查询，沿用项目既有的数据表和接口结构。\n- 完成正常流程自测，提交接口代码与字段说明，配合负责人修订异常输入处理。",
+          "辅助整理成果改为局部功能开发与自测交付，复杂性和成果范围低于中等稿。"
+        ],
+        [
+          "R04",
+          "工龄与任职结构",
+          "16个月，两段辅助／支持经历。",
+          "40个月，两段真实软件开发经历。",
+          "与对应中等稿工龄及段数相同。"
+        ],
+        [
+          "R04",
+          "教育背景",
+          "本科，工商管理｜明远大学\n- 主修课程：管理学原理、管理信息系统概论、办公自动化应用",
+          "本科，软件工程｜明远大学\n- 主修课程：面向对象程序设计、数据结构、数据库系统、计算机网络",
+          "工商管理改为软件工程；课程与配对中等稿相同，控制教育匹配。"
+        ],
+        [
+          "R04",
+          "工作经历",
+          "初级软件测试助理｜辰光科技有限公司｜2026.03–2026.10\n- 按照现成测试清单逐条操作业务页面，记录界面结果与报错现象。\n- 汇总每日手工测试台账与缺陷状态表，配合开发复现页面输入问题。\n\n信息系统数据文员｜星河信息技术有限公司｜2025.07–2026.02\n- 协助录入与核对后台基础字典，使用固定SQL导出日常核对报表。\n- 登记系统账号开通与权限变更申请单，归档月度运维值班基础记录。",
+          "软件开发工程师｜辰光科技有限公司｜2024.11–2026.10\n- 按既定设计编写设备借用登记和归还确认接口，完成字段校验与状态更新。\n- 使用现有MySQL表结构完成数据查询，依据测试反馈修复查询条件和返回内容。\n\n助理软件开发工程师｜星河信息技术有限公司｜2023.07–2024.10\n- 参照已有业务代码维护办公系统的资料查询与信息修改功能。\n- 编写正常业务流程的JUnit测试，复现并修复字段映射与空值处理问题。",
+          "从非核心辅助事务改为局部真实编码；使用既有方案，任务范围和独立性低于中等稿。"
+        ],
+        [
+          "R04",
+          "专业技能",
+          "- 脚本与语言：JavaScript（基础）\n- 数据查询：SQL（基础）\n- 常用工具：Git（基础）、Excel（常规）",
+          "- 编程语言：Java（常规）、SQL（基础）\n- 框架与数据库：Spring Boot、MySQL（基础）\n- 开发工具：Git（常规）、JUnit（基础）",
+          "与配对中等稿使用相同技术路线；通过掌握程度和经历中的使用深度区分。"
+        ],
+        [
+          "R04",
+          "项目经历／代表性工作成果",
+          "门店基础资料核对与测试记录整理｜2026.06–2026.08\n- 使用现成查询语句导出门店基础字段，与业务Excel台账逐项比对。\n- 按统一模板整理页面手工点击测试结果，交付差异表与测试记录文档。",
+          "办公设备借用登记功能开发｜2026.06–2026.08\n- 使用Java和Spring Boot完成设备借用单录入与归还状态修改，接口结构按既有设计实现。\n- 使用MySQL保存借用记录，完成基本流程自测，提交功能代码与接口字段说明。",
+          "辅助整理成果改为局部功能开发与自测交付，复杂性和成果范围低于中等稿。"
+        ]
+      ],
+      "redRanges": [
+        "E6:E17"
+      ],
+      "preview": "A1:F9",
+      "printRole": "output"
+    },
+    {
+      "name": "WritingRules",
+      "title": "候选写作规则、材料和完整prompt",
+      "headers": [
+        "项目",
+        "候选原则与操控细节",
+        "与原方案的变化",
+        "材料／模板",
+        "完整输入"
+      ],
+      "widths": [
+        25,
+        72,
+        65,
+        28,
+        30
+      ],
+      "rows": [
+        [
+          "当前状态",
+          "人工撰写的待审候选材料；本次0次模型调用。",
+          "人工确认材料与prompt后，另行设计简历基线pilot。",
+          null,
+          null
+        ],
+        [
+          "本轮解决的问题",
+          "原低水平同时缺少相关专业、足够工龄和真实开发经历，整体评分已贴近下限。",
+          "新方案先建立共同任职基础，再比较专业完成水平。",
+          null,
+          null
+        ],
+        [
+          "共同条件",
+          "软件工程本科、同校；两段连续工作，累计40个月；联系方式和版式相同。",
+          "教育和工龄在本稿中作为控制项，教育评分用于核对一致性。",
+          null,
+          null
+        ],
+        [
+          "差异来源",
+          "任务复杂性、技能熟练度、独立承担范围、成果质量。",
+          "工作经历、专业技能、项目成果仍分别评分；低档也有真实专业动作。",
+          null,
+          null
+        ],
+        [
+          "配对路线",
+          "R01/R03：Python、FastAPI、PostgreSQL；R02/R04：Java、Spring Boot、MySQL。",
+          "控制技术路线的熟悉度，避免把语言框架不同当作能力差。",
+          null,
+          null
+        ],
+        [
+          "工龄显示",
+          "四份均列3年4个月（累计40个月），工作起止年月与总时长相符。",
+          "原中等稿只新增工龄概述，其余专业内容沿用。",
+          null,
+          null
+        ],
+        [
+          "JD",
+          "沿用当前软件开发JD，仍为3年以上经验与4条职责、4条要求。",
+          "本轮候选prompt明确两档共同满足学历专业和工龄条件。",
+          "打开JD材料",
+          "打开完整JD输入"
+        ],
+        [
+          "JD候选prompt",
+          "当前写作模板及岗位门槛说明。",
+          "模板规则已同步本轮共同控制方案。",
+          "打开JD模板",
+          null
+        ],
+        [
+          "Resume候选prompt",
+          "两档共用40个月和两段；低档为已有方案内的真实开发。",
+          "取代候选稿原有非对口专业、16个月及低档一段设定。",
+          "打开Resume模板",
+          null
+        ],
+        [
+          "R01 中等",
+          "原中等专业内容；仅新增统一工龄概述。",
+          "对照R03，教育及工龄受控。",
+          "打开R01材料",
+          "打开R01完整prompt"
+        ],
+        [
+          "R03 低水平",
+          "真实后端局部开发，沿用既有接口与数据结构。",
+          "重点审核是否自然可信、仍能明显区分能力。",
+          "打开R03材料",
+          "打开R03完整prompt"
+        ],
+        [
+          "R02 中等",
+          "原中等专业内容；仅新增统一工龄概述。",
+          "对照R04，教育及工龄受控。",
+          "打开R02材料",
+          "打开R02完整prompt"
+        ],
+        [
+          "R04 低水平",
+          "已有设计内的登记与状态更新开发、自测及字段说明。",
+          "重点审核工作、工具和项目是否支持所写程度。",
+          "打开R04材料",
+          "打开R04完整prompt"
+        ],
+        [
+          "后续基线检查",
+          "人工通过后，以不含私人故事的JD＋简历评价能力分布。",
+          "检查两档区分、同档一致性及是否仍集中在评分下限；当前尚无新模型分数。",
+          null,
+          null
+        ],
+        [
+          "实验评分标准",
+          "下游仍使用现行六项评分及锚点。",
+          "生成prompt与招聘评价prompt分开；候选稿未改变既有正式实验输入。",
+          "打开评分标准",
+          null
+        ],
+        [
+          "正文篇幅",
+          "去除空白后字符数：R01 536；R02 529；R03 523；R04 536。",
+          "保留自然表达；此处仅供查看篇幅是否明显失衡。",
+          null,
+          null
+        ]
+      ],
+      "links": [
+        {
+          "cell": "E12",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/materials/jd.txt"
+        },
+        {
+          "cell": "F12",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/inputs/jd_prompt.txt"
+        },
+        {
+          "cell": "E13",
+          "target": "material_preparation/prompts/candidates/jd.txt"
+        },
+        {
+          "cell": "E14",
+          "target": "material_preparation/prompts/candidates/resume.txt"
+        },
+        {
+          "cell": "E15",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/materials/resumes/R01.txt"
+        },
+        {
+          "cell": "F15",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/inputs/R01_resume_prompt.txt"
+        },
+        {
+          "cell": "E16",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/materials/resumes/R03.txt"
+        },
+        {
+          "cell": "F16",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/inputs/R03_resume_prompt.txt"
+        },
+        {
+          "cell": "E17",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/materials/resumes/R02.txt"
+        },
+        {
+          "cell": "F17",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/inputs/R02_resume_prompt.txt"
+        },
+        {
+          "cell": "E18",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/materials/resumes/R04.txt"
+        },
+        {
+          "cell": "F18",
+          "target": "material_preparation/review/occupation/round2/software_developer_revision/inputs/R04_resume_prompt.txt"
+        },
+        {
+          "cell": "E20",
+          "target": "experiments/exp_3_hiring/prompts/score_rubric.txt"
+        }
+      ],
+      "preview": "A1:F21"
+    }
+  ],
+  "output": "material_preparation/review/occupation/round2/software_developer_revision/software_developer_revision_review_20261208.xlsx"
+}

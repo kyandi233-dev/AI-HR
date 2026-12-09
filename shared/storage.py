@@ -190,7 +190,7 @@ def record_task(task, settings, args):
         if task['task']=='resume' and task['metadata'].get('employment_plan'):
             from material_preparation.scripts.resume_inputs import validate_resume_text
             validate_resume_text(content,task['metadata'])
-        parsed=check_response(task['task'],content) if task['json_mode'] else None
+        parsed=check_response(task['task'],content,task.get('metadata')) if task['json_mode'] else None
         if task['task']=='principles':
             returned_order=[key for key in parsed if key in ('task1','task2')]
             if returned_order!=list(task['metadata']['task_order']):

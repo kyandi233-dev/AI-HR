@@ -9,6 +9,8 @@
 | 道德三轮试生成总表 | [moral_master.xlsx](morality/round3/moral_master.xlsx)；公平／欺骗，暂不分成员 |
 | 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
 | 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
+| 软件开发低能力修订候选 | [software_developer_revision/README.md](occupation/round2/software_developer_revision/README.md)；新旧材料、中低并排评分与候选prompt |
+| 软件开发三轮高能力试生成 | [software_developer_review.xlsx](occupation/round3/software_developer_review.xlsx)；低、中、高并排，完整评分及prompt说明 |
 | 职业选择与批准 | [occupation_selection.xlsx](occupation/occupation_selection.xlsx) |
 | 跨材料一轮综合结果 | [review_summary.xlsx](round1/review_summary.xlsx)、[review_notes.md](round1/review_notes.md) |
 
@@ -36,6 +38,8 @@ ScoringRules页列出评分锚点和判断依据；PromptNotes页列出本轮v3�
 
 ## Occupation round2
 
+2026-12-08新增[低能力修订候选](occupation/round2/software_developer_revision/README.md)，保留在本轮。候选两档均为对口本科、40个月、两段连续开发经历；中等与低能力正文并排评分，原稿另作修订对照。配套候选prompt及逐份完整输入可从表内打开。当前待人工确认，未进行pilot；下文原审核表仍对应此前材料。
+
 JDReview：岗位简介、职责、要求、加分项逐行比较原稿和修订稿，底部填写JD整体评价。
 
 ResumeReview：R01（中等）与R03（低）、R02（中等）与R04（低）并排。C列为JD要求，D列操控差异，E、F列分别是两档正文，G、H列分别评分，I、J列分别写问题；每组下方按简历编号独立填写整体评价。
@@ -45,6 +49,8 @@ WritingRules：直接列出JD、简历当前写作规则、待审变化、提示
 当前四份简历教育背景不展示入学／毕业年份或年月，专业与课程保持原有操控；内部时间槽仍用于核对毕业与工作衔接。技能栏概括技术名称和简短掌握程度（基础／常规／熟练等），具体操作由工作或项目经历呈现；较高熟练程度须有经历支撑。正式和候选简历提示词已同步更新这两项，原API记录保持原样。
 
 职业二轮的布局入口为`python -m material_preparation.scripts.occupation_round2_review --execute`。后续生成或更新表格后使用此入口：主表保持JD要求、操控差异、中等／低能力的顺序；下方整体评价独立连续排布，问题栏为H:J，具体表格保持框线。不要通过整列搬移处理不同结构的子表。
+
+职业round3新增R05、R06高能力候选，配对中低稿沿用上一候选版。入口及本轮生成记录见[round3说明](occupation/round3/README.md)。当前仅材料生成与人工审核，未开展能力基线pilot。
 
 机器收据和CSV在../results/review_exports/，提示词在../prompts/，TXT修订记录在对应生成批次；审核目录不再分散保存一套阅读附件。
 

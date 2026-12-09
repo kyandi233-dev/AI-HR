@@ -44,6 +44,7 @@ def batch_rows(base):
              'concurrency':inp.get('concurrency'),
              'validation_warnings':'; '.join(out.get('validation_warnings',[])),**meta,
              **{k:usage.get(k) for k in ['prompt_tokens','completion_tokens','total_tokens']}}
+        if task['task'] in ('baseline','abc'):row['rating_scale']=meta.get('rating_scale','1_5')
         if 'material_memberships' in row:
             row['material_memberships']=json.dumps(row['material_memberships'],ensure_ascii=False)
         # Only validated successful answers enter analysis columns.

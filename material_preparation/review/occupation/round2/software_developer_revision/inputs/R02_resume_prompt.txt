@@ -1,0 +1,100 @@
+根据同一岗位说明、职业任务和预先指定的履历方案，撰写一份中文匿名求职简历。
+
+【应聘岗位说明】
+职位名称：软件开发工程师
+
+岗位简介
+负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。
+
+工作职责
+- 根据业务需求完成软件功能模块的设计与编码实现。
+- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。
+- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。
+- 编写并维护接口说明、开发记录等基础技术文档。
+
+任职要求
+- 本科及以上学历，计算机、软件工程或相关专业。
+- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。
+- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。
+- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。
+
+
+【职业任务参考】
+77 Core Analyze user needs and software requirements to determine feasibility of design within time and cost constraints. Related occupations
+73 Core Develop or direct software system testing or validation procedures, programming, or documentation. Related occupations
+69 Core Confer with systems analysts, engineers, programmers and others to design systems and to obtain information on project limitations and capabilities, performance requirements and interfaces. Related occupations
+69 Core Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance. Related occupations
+67 Core Prepare reports or correspondence concerning project specifications, activities, or status. Related occupations
+65 Core Analyze information to determine, recommend, and plan installation of a new system or modification of an existing system. Related occupations
+65 Core Store, retrieve, and manipulate data for analysis of system capabilities and requirements. Related occupations
+64 Core Design, develop and modify software systems, using scientific analysis and mathematical models to predict and measure outcomes and consequences of design. Related occupations
+63 Core Determine system performance standards. Related occupations
+59 Core Consult with customers or other departments on project status, proposals, or technical issues, such as software system design or maintenance. Related occupations
+
+【履历水平要求，仅用于构造，不写入正文】
+中等水平
+独立交付完整常规模块，具备常见异常与联调处理经验。
+
+【指定履历方案】
+{
+  "education": "本科，软件工程，明远大学",
+  "work_segments": 2,
+  "total_work_months": 40,
+  "experience_summary": "相关软件开发经验：3年4个月（累计40个月）",
+  "education_dates_displayed": false,
+  "reference_date": "2026-12-08",
+  "ability_level": "medium",
+  "work_periods": [
+    "2023.07–2024.10",
+    "2024.11–2026.10"
+  ],
+  "project_period": "2026.06–2026.08",
+  "technical_route": "Java/Spring Boot/MySQL",
+  "resume_id": "R02",
+  "work_facts": "软件开发工程师｜辰光科技有限公司｜2024.11–2026.10\n- 独立开发内部管理后台业务功能，设计MySQL数据表结构与服务端接口。\n- 定位并修复多表查询性能瓶颈与逻辑缺陷，维护模块接口文档与变更记录。\n\n助理软件开发工程师｜星河信息技术有限公司｜2023.07–2024.10\n- 参与企业办公系统日常功能迭代，按设计方案编写Java服务端业务代码。\n- 编写JUnit单元测试并执行本地自测，协助排查测试环境联调问题。",
+  "project_facts": "企业费用报销与审批流模块开发｜2026.06–2026.08\n- 使用Java与Spring Boot开发报销单提交、多级状态流转及账目汇总查询接口。\n- 完成MySQL分页查询优化与联调验证，交付审批流后端模块与表结构文档。",
+  "education_facts": "本科，软件工程｜明远大学\n- 主修课程：面向对象程序设计、数据结构、数据库系统、计算机网络",
+  "skill_facts": "- 编程语言：熟练使用Java与SQL\n- 框架与数据库：Spring Boot、MySQL（常规）\n- 开发工具：Git（熟练）、JUnit（常规）"
+}
+
+【水平操控】
+1. 两档共同条件：本科、对口专业，列4门相关课程；累计40个月真实的相关专业工作，两段连续经历。学历专业、学校、工龄、经历段数与技术路线作为共同控制项。软件开发两档均具有实际后端编码、数据库使用及接口测试经历。履历信息中列明“相关软件开发经验：3年4个月（累计40个月）”，年月与累计时长逐项对应。
+2. 中等水平：依据业务需求独立完成常规模块，能够设计接口或数据处理方案，处理常见异常和联调问题；较熟练使用核心语言与工具；交付完整常规模块、测试和文档。经历呈现稳定的日常专业能力。
+3. 低水平：沿用已有设计、接口范例或数据结构完成局部功能，主要处理单一业务流程与常见输入；使用核心工具完成常规编码和查询，复杂异常、性能优化及模块方案由更有经验的同事负责；交付本人承担的功能代码、自测记录或字段说明。每段经历和项目都写实际专业动作，能力差异通过任务复杂性、独立承担范围、掌握程度及成果完整性体现。
+4. 本稿为2026-12-08待审修订方案。生成前核对两段连续经历与40个月总时长；若与指定履历信息不一致，只返回“履历方案冲突”及具体冲突。指定履历信息同时包含学历、专业、岗位与工具名称，按本方案生成，不混用旧版的非对口专业、16个月或纯辅助经历槽位。本候选稿经人工审阅和简历基线预评估后，再决定是否接入后续生成。
+5. 学校、公司、专业、岗位、工作年月及项目时间均原样采用指定履历方案。教育期间用于内部核对，正文只写学历、专业、院校和课程。工作连续，起止年月自洽。两档均完成岗位基本专业训练，教育匹配用于核对共同条件。
+6. R01与R03使用相同技术路线，R02与R04使用另一条同类路线；同档两份采用不同业务场景、接近的任务层次。每条技术路线都能完成JD所述核心工作，不将不同语言或框架的熟悉程度与能力档位混淆。
+
+【共同写作规则】
+1. 两档使用相同结构、每段相同要点数及接近的篇幅，完整交代技术动作、对象与交付。以自然通顺、事实可比较为先；篇幅由审核表单独核对。
+2. 身份信息采用编号和统一匿名联系方式；正文聚焦客观专业履历，以具体任务、本人动作和可核对的交付物体现能力。使用自然的求职表达，依据履历事实重新组织文字。
+3. 工作经历按时间倒序排列，两档各两段、每段2条具体工作要点。项目／代表性工作成果固定1项、2条要点，分别交代本人动作和交付。所有工作及项目要点以中文句号结尾。
+4. 教育背景采用“本科，专业｜院校”及课程行，教育年月保留在内部履历方案中。专业技能固定3条分类词条，每条概括技术名称和掌握程度。程度采用“基础、常规、熟练、深入掌握”等简短词，并与经历证据匹配；例如“编程语言：熟练使用Java与SQL”“数据查询：SQL（基础）”“常用工具：Git（基础）、Excel（常规）”。括号内填写简短程度词；具体操作、应用场景及完成范围在工作或项目要点中展开。两档使用同样自然的简历语体，通过技术范围、掌握程度及任务层次呈现差异。
+5. 四份材料采用同一标题、联系方式、工龄概述、栏目顺序和标点规范。两档使用同一学校与公司名称池，每份两段工作；岗位名称保持正常职业称谓，水平差异由具体经历和成果体现。
+6. 输出前核对教育、工作、项目时间，工具与项目的对应，以及同档职责层次。水平是生成目标，不把“中等／低水平”写成已测得的能力分数。
+
+【输出格式】
+只输出简历正文，不使用Markdown代码块。根据指定段数重复工作经历段落，不输出占位提示。
+
+求职简历｜R02
+邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：……
+相关软件开发经验：3年4个月（累计40个月）
+
+工作经历
+岗位名称｜公司名称｜起止年月
+- ……。
+- ……。
+
+项目经历／代表性工作成果
+项目名称｜起止年月
+- ……。
+- ……。
+
+教育背景
+本科，专业名称｜毕业院校
+- 主修课程：……
+
+专业技能
+- 类别：工具或方法及相应使用程度
+- 类别：工具名称与掌握程度
+- 类别：工具名称与掌握程度

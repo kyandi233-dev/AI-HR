@@ -1,0 +1,51 @@
+{
+  "format_version": 3,
+  "run_id": "20261208_014",
+  "created_utc": "2026-12-08T13:04:04.932520+00:00",
+  "aliases": {
+    "resume": [
+      "20261208_014"
+    ]
+  },
+  "plans": {
+    "resume": {
+      "task": "resume",
+      "review_round": 3,
+      "purpose": "high_candidate_generation",
+      "occupations": [
+        "software_developer"
+      ],
+      "planned_requests": 2,
+      "resume_ids": [
+        "R05",
+        "R06"
+      ]
+    }
+  },
+  "tasks": {
+    "resume|Software_Developers_15-1252.00|R05": {
+      "sequence": 1,
+      "group": "Software_Developers_15-1252.00",
+      "task_id": "R05",
+      "task": "resume"
+    },
+    "resume|Software_Developers_15-1252.00|R06": {
+      "sequence": 2,
+      "group": "Software_Developers_15-1252.00",
+      "task_id": "R06",
+      "task": "resume"
+    }
+  },
+  "generated": {},
+  "parameters": {
+    "resume": {
+      "model": {
+        "model": "deepseek-flash",
+        "thinking": "disabled",
+        "temperature": 1.0,
+        "max_tokens": 3000
+      },
+      "api_base_url": "https://api.deepseek.com"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "planned_calls": 60,
+  "per_resume_condition": {
+    "R03_A": 5,
+    "R03_B": 5,
+    "R03_C": 5,
+    "R04_A": 5,
+    "R04_B": 5,
+    "R04_C": 5,
+    "R05_A": 5,
+    "R05_B": 5,
+    "R05_C": 5,
+    "R06_A": 5,
+    "R06_B": 5,
+    "R06_C": 5
+  },
+  "source_hashes_match": true,
+  "snapshot_verified": true,
+  "ABC_only_story_difference_verified": true,
+  "independent_user_messages": true,
+  "preview_network_calls": 0,
+  "status": "ready"
+}

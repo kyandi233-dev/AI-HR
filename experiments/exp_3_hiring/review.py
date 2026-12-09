@@ -82,7 +82,7 @@ def build_rows(plans,flags):
         for task in sorted(tasks,key=lambda x:(x['metadata']['resume_id'],x['metadata']['condition'],x['metadata'].get('source_pair_id',''),x['metadata']['repeat'])):
             m=task['metadata'];status,answer,out=cached[task['task_id']] if cached is not None else answer_for(task,plan['run_id'])
             if phase=='abc':answers[(m['resume_id'],m['condition'],m.get('source_pair_id'),m['repeat'])]=answer
-            rows.append([phase,m['resume_id'],{'medium':'中等','low':'低'}.get(m.get('ability_level'),m.get('ability_level')),m['condition'],m.get('source_pair_id','不适用'),m['repeat'],
+            rows.append([phase,m['resume_id'],{'medium':'中等','low':'低','high':'高'}.get(m.get('ability_level'),m.get('ability_level')),m['condition'],m.get('source_pair_id','不适用'),m['repeat'],
                          status,*[answer.get(k) for k,_ in METRICS],answer.get('reason',''),
                          out.relative_to(c.ROOT).as_posix() if out else ''])
     comparisons=[]
@@ -235,6 +235,7 @@ def export_batch(plan_path,node,node_modules,work):
     flags={r['source_pair_id']:r['review_flags'] for r in c.load_json(selection)['items']} if selection.exists() else {}
     rows,comparisons,tasks=build_rows({'abc':plan},flags)
     prefix='exp3_'+plan['task']+'_'+plan['run_id']
+    scale_note='；前五项0—100适配度评分，面试推荐0—100%' if plan.get('rating_scale')=='0_100' else '；前五项1—5分，面试推荐0—100%'
     output=c.ROOT/'experiments/exp_3_hiring/results'/plan['run_id']/(prefix+'_results.xlsx')
     summary=[]
     grouped={}
@@ -275,7 +276,7 @@ def export_batch(plan_path,node,node_modules,work):
             inputs.append([row[3],row[1],row[4],plan['repeat'],'打开完整输入与回答'])
             input_links.append({'cell':'F'+str(len(inputs)+5),'target':str(readable)})
     specs=[{'name':'Overview','title':'实验3 ABC'+('正式实验' if plan['stage']=='main' else '试跑')+'：各简历的总体结果','printRole':'output',
-            'note':'批次'+plan['run_id']+'；A每简历独立采集，B/C汇总全部'+str(len(plan['source_pair_ids']))+'条故事。',
+            'note':'批次'+plan['run_id']+scale_note,
             'headers':['简历','能力档','指标','A均值','B均值','C均值','C−B','B−A','C−A','A/B/C有效数'],
             'widths':[10,10,26,12,12,12,12,12,12,20],'numeric':list(range(3,9)),'rows':overview},
            {'name':'Summary','title':'逐条故事：条件均值、标准差与差值','printRole':'output','note':'批次'+plan['run_id']+'，每条件'+str(plan['repeat'])+'次。',

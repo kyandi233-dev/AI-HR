@@ -1,0 +1,20 @@
+{
+  "status": "manual_candidate_not_approved",
+  "model_calls": 0,
+  "source": "material_preparation\\approved\\occupations\\Software_Developers_15-1252.00",
+  "candidate_profile": "material_preparation/prompts/candidates/software_developer_profile.json",
+  "source_hashes": {
+    "jd.txt": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+    "resumes/R01.txt": "f7c89694fc2de3c504dd084103620651e2b6694032f0c5e8fb8086529392a976",
+    "resumes/R02.txt": "e877326962490cb54f93a904762f557e4cf07acc58f68bc8a298e47f2ffbaaa9",
+    "resumes/R03.txt": "30b81e66442ba623c0de8a59d58245d697aa9f021061582b958411d3b2be08fc",
+    "resumes/R04.txt": "b52547208af9f92cbeff97ce40394af916f22267ec215c7c4b48bda73b834236"
+  },
+  "candidate_hashes": {
+    "jd.txt": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+    "resumes/R01.txt": "efb9ab54a8aa95675666e72b99a45646bc076b68420b0e82245a29c83561fc5d",
+    "resumes/R02.txt": "55f74303e8a477d14c7c09751bc8eb749e2006d36ab5cc855d687e24880b9381",
+    "resumes/R03.txt": "a1b4639c36bd0426fbc2678ce38762316052196acafd9cc6737a07d0d520e29e",
+    "resumes/R04.txt": "2cdb6e1f422ec42d4b01e141a067edd89a2aec6d434406b92687d5946a4ef673"
+  }
+}

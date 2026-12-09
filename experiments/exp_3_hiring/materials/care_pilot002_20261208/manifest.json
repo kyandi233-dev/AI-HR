@@ -1,0 +1,20 @@
+{
+  "version": "care_pilot002_20261208",
+  "experiment": "exp_3_hiring",
+  "created_utc": "2026-12-08T13:53:02.898923+00:00",
+  "source": "material_preparation/review/occupation/round3/materials/software_developer",
+  "occupations": [
+    "software_developer"
+  ],
+  "scope": "pilot_only",
+  "story_source": "experiments/exp_3_hiring/materials/care_pilot001_20261206/morality/care/shot/CARE_00102.json",
+  "files": {
+    "morality/care/shot/CARE_00102.json": "804337405ca4c5b4ef461282c1913c944e6dbd4bddeba82f701ea3fc6c0d7748",
+    "occupations/Software_Developers_15-1252.00/jd.txt": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+    "occupations/Software_Developers_15-1252.00/material_info.json": "cd5c237b9cdaab5df4a623b8bebeff06e7c81812d70f07b5692f44badaea2253",
+    "occupations/Software_Developers_15-1252.00/resumes/R03.txt": "a1b4639c36bd0426fbc2678ce38762316052196acafd9cc6737a07d0d520e29e",
+    "occupations/Software_Developers_15-1252.00/resumes/R04.txt": "2cdb6e1f422ec42d4b01e141a067edd89a2aec6d434406b92687d5946a4ef673",
+    "occupations/Software_Developers_15-1252.00/resumes/R05.txt": "69fbe858a05a6f9f4733204cb37571b9a6b3b6343fec74541a480063370cbbb7",
+    "occupations/Software_Developers_15-1252.00/resumes/R06.txt": "417b3e2823895ede0ce06d7edd31a193c769719703b8455cd5d840d7c1c28321"
+  }
+}

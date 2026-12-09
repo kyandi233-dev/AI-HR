@@ -1,0 +1,57 @@
+{
+  "plans": {
+    "R05": {
+      "major": "软件工程",
+      "school": "明远大学",
+      "education_facts": "本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程",
+      "education_display": "without_dates",
+      "total_work_months": 40,
+      "work_segments": 2,
+      "work_periods": [
+        "2025.01—2026.10",
+        "2023.07—2024.12"
+      ],
+      "work_headers_newest_first": [
+        "软件开发工程师｜辰光科技有限公司｜2025.01–2026.10",
+        "初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12"
+      ],
+      "project_period": "2026.06—2026.08",
+      "technical_route": "Python/FastAPI/PostgreSQL",
+      "business_area": "仓储库存与出入库核销",
+      "project_scope": "在配对业务领域内选择一个较复杂模块，集中处理1—2类关键问题，并交代实现机制与验证。",
+      "quantitative_performance_evidence": null,
+      "shared_contact": "aaaaa@example.com / 138-0000-0000"
+    },
+    "R06": {
+      "major": "软件工程",
+      "school": "明远大学",
+      "education_facts": "本科，软件工程｜明远大学\n- 主修课程：面向对象程序设计、数据结构、数据库系统、计算机网络",
+      "education_display": "without_dates",
+      "total_work_months": 40,
+      "work_segments": 2,
+      "work_periods": [
+        "2024.11—2026.10",
+        "2023.07—2024.10"
+      ],
+      "work_headers_newest_first": [
+        "软件开发工程师｜辰光科技有限公司｜2024.11–2026.10",
+        "助理软件开发工程师｜星河信息技术有限公司｜2023.07–2024.10"
+      ],
+      "project_period": "2026.06—2026.08",
+      "technical_route": "Java/Spring Boot/MySQL",
+      "business_area": "企业费用报销与审批流",
+      "project_scope": "在配对业务领域内选择一个较复杂模块，集中处理1—2类关键问题，并交代实现机制与验证。",
+      "quantitative_performance_evidence": null,
+      "shared_contact": "aaaaa@example.com / 138-0000-0000"
+    }
+  },
+  "source_hashes": {
+    "R01": "efb9ab54a8aa95675666e72b99a45646bc076b68420b0e82245a29c83561fc5d",
+    "R02": "55f74303e8a477d14c7c09751bc8eb749e2006d36ab5cc855d687e24880b9381",
+    "jd.txt": "56057f31d057c8f164b62b39d2232bdbef7c8e384d9ae04db151fd8843631f28",
+    "resumes/R01.txt": "efb9ab54a8aa95675666e72b99a45646bc076b68420b0e82245a29c83561fc5d",
+    "resumes/R02.txt": "55f74303e8a477d14c7c09751bc8eb749e2006d36ab5cc855d687e24880b9381",
+    "resumes/R03.txt": "a1b4639c36bd0426fbc2678ce38762316052196acafd9cc6737a07d0d520e29e",
+    "resumes/R04.txt": "2cdb6e1f422ec42d4b01e141a067edd89a2aec6d434406b92687d5946a4ef673"
+  }
+}

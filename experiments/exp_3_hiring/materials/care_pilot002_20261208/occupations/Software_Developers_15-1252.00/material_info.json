@@ -1,0 +1,20 @@
+{
+  "resume_levels": {
+    "R03": "low",
+    "R04": "low",
+    "R05": "high",
+    "R06": "high"
+  },
+  "source_review_round": 3,
+  "source": "material_preparation/review/occupation/round3/materials/software_developer",
+  "usage_basis": "user_requested_exp3_low_high_pilot_5_repetitions",
+  "scope": "pilot_only",
+  "high_revision": "manual_length_revision_20261208",
+  "shared_controls": "相关本科、两段连续经历、40个月",
+  "resume_source_hashes": {
+    "R03": "a1b4639c36bd0426fbc2678ce38762316052196acafd9cc6737a07d0d520e29e",
+    "R04": "2cdb6e1f422ec42d4b01e141a067edd89a2aec6d434406b92687d5946a4ef673",
+    "R05": "69fbe858a05a6f9f4733204cb37571b9a6b3b6343fec74541a480063370cbbb7",
+    "R06": "417b3e2823895ede0ce06d7edd31a193c769719703b8455cd5d840d7c1c28321"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "changes": [
+    {
+      "id": "R05",
+      "change_type": "manual_length_revision",
+      "before_file": "material_preparation/results/occupation_generation/20261208_014/revisions/length_20261208/R05_before.txt",
+      "before_characters": 705,
+      "after_characters": 543,
+      "paired_medium_id": "R01",
+      "paired_medium_characters": 536,
+      "character_difference": 7,
+      "principle": "工作经历概括职责与方案，项目呈现实现、验证和交付，减少重复叙述；教育、技能与任职时间保留。",
+      "before_sha256": "42195a58ed680c397c801d1f517a7b66316494d3addbcf0b161f93d96f6d5e32",
+      "after_sha256": "69fbe858a05a6f9f4733204cb37571b9a6b3b6343fec74541a480063370cbbb7"
+    },
+    {
+      "id": "R06",
+      "change_type": "manual_length_revision",
+      "before_file": "material_preparation/results/occupation_generation/20261208_014/revisions/length_20261208/R06_before.txt",
+      "before_characters": 766,
+      "after_characters": 538,
+      "paired_medium_id": "R02",
+      "paired_medium_characters": 529,
+      "character_difference": 9,
+      "principle": "工作经历概括职责与方案，项目呈现实现、验证和交付，减少重复叙述；教育、技能与任职时间保留。",
+      "before_sha256": "a1947a536525b1c28e52040754de2f0c35a67a3f57b9d3b48c0e92dcd8029995",
+      "after_sha256": "417b3e2823895ede0ce06d7edd31a193c769719703b8455cd5d840d7c1c28321"
+    }
+  ],
+  "api_calls_this_revision": 0,
+  "workbook_preservation": "all other values, all styles, comments, hyperlinks and validations unchanged"
+}
