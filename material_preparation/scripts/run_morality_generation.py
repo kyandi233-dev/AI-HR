@@ -50,6 +50,11 @@ def run(argv=None):
     p.add_argument('--execute', action='store_true')
     p.add_argument('--retry-failed', action='store_true')
     args = p.parse_args(argv)
+    if args.config is None:
+        if args.execute:
+            raise ValueError('当前生成须显式指定--config（例如material_preparation/config/team/loyalty.json），避免误用旧模板或公平批次')
+        print('请按docs/current_work.md指定本维度--config；当前未创建请求、未调用API。')
+        return 0
     if args.concurrency < 1 or (args.limit is not None and args.limit < 1):
         raise ValueError('并发数与limit必须为正整数')
     if args.api_timeout is not None and args.api_timeout < 1:

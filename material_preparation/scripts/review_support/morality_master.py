@@ -18,8 +18,20 @@ SCORES=['可理解性','自然性','负性效价','中性效价','配对合理�
 HEADERS=['材料编号','生成状态','来源方式','负性版本','中性版本','原始字数（负/中/差）',*SCORES,'结论','问题','生成备注','完整调用记录']
 
 
-def note_specs(config, root, run_id):
+def note_specs(config, root, run_id, values=None):
     """Keep the original numeric_v2 criteria visible beside the new material."""
+    from material_preparation.scripts.morality_inputs import build_specs
+    protocol=c.load_json(c.ROOT/config['protocol'])
+    catalog=c.load_json(c.ROOT/config['catalog'])
+    specs=build_specs(config,protocol,catalog)
+    foundations=config.get('active_foundations') or list(c.FOUNDATIONS)
+    label='、'.join(c.FOUNDATION_CN[f] for f in foundations)
+    rules='\n'.join(protocol['foundations'][f]['project_adaptation'] for f in foundations)
+    adapted=sum(s['source_kind']=='mfv_adaptation' for s in specs)
+    composition=f'{len(specs)}项候选请求：{adapted}项MFV改编＋{len(specs)-adapted}项规则新编。'
+    flags=[str(row[0])+'：'+str(row[15]) for row in (values or []) if row[15]]
+    attention='\n'.join(flags[:3]) if flags else '以Materials生成状态及生成备注为准；不预先判定合格。'
+    if len(flags)>3:attention+=f'\n其余{len(flags)-3}项见Materials的Q列生成备注。'
     relative=lambda p: Path(p).relative_to(c.ROOT).as_posix()
     return [
         {'name':'ScoringRules','title':'道德材料评分说明','headers':['评分项','填写范围','判断依据'],'widths':[24,42,96],
@@ -33,21 +45,21 @@ def note_specs(config, root, run_id):
              ['专业证据','0无，1有，2需结合岗位','材料是否额外传递专业能力、技术或工作表现证据；疑似线索在问题列说明。'],
              ['结论','0不用，1可用，2需修改','综合评分判断是否保留；不自动把某一个分数换算为结论。'],
              ['问题','文字说明','写出需修改的具体片段、问题和建议。其他评分保留独立填写，不合并到问题列。'],
-             ['本轮范围','公平／欺骗50对；一份总表','本轮为新生成材料，恢复完整评分；先前CARE二轮仅填结论／问题的安排不适用于本轮。'],
+             ['本轮范围',f'{label}；{len(specs)}项候选请求；一份总表','本轮为新生成材料，恢复完整评分；先前CARE二轮仅填结论／问题的安排不适用于本轮。'],
          ],'links':[]},
         {'name':'PromptNotes','title':'本批次提示词与生成说明','headers':['项目','要点','说明或入口'],'widths':[24,62,84],
          'rows':[
-             ['实际生成','本批次 '+run_id+'；deepseek-flash；thinking enabled','50对：34对MFV改编＋16对规则新编。\n正文保留模型原始输出；每条调用记录包含完整实际提示词、回答及思考内容。'],
+             ['实际生成','本批次 '+run_id+'；deepseek-flash；thinking enabled',composition+'\n实际生成／不适配状态见Materials；正文保留模型原始输出，每条记录含完整提示词、回答及思考内容。'],
              ['完整提示词','打开本批次冻结提示词','查看writing_rules.txt（本次调用使用的固定模板；具体输入另见逐条调用记录）。'],
              ['当前候选稿','打开当前v3候选提示词','本次采用v3候选稿；尚未全面替换旧批次使用的正式模板。\n后续修改不追溯改写本批次冻结输入。'],
-             ['目标维度','公平／欺骗：明确规则下的作弊、搭便车或不当占利','场景为工作外现代成年人日常生活。违规动作简单直接，避免复杂谋划能力或上下级关系线索。'],
+             ['目标维度',label,rules],
              ['配对一致','共同场所、人物关系、人数、活动和具体主题','例如宠物狗照片仍须是同一熟人的宠物狗照片，不能把中性改成与几位熟人泛泛交谈。'],
              ['负性保留','保留界定负性所需的行为、对象及情境前提','不堆叠其他维度，不添加围观者谴责或处分；不为了配字数删掉必要的负性参照。'],
              ['中性写法','同一情境下的普通活动','删除违规，避免善举、能力暗示、新人物、新物品或新话题；允许自然概括原活动，不机械重述。'],
              ['语言与修订','自然完整优先；有问题才局部修改','需要“时”就保留“时”，不机械替换为“中”；只删平辈等多余限定时，不连带改写通顺动作。'],
              ['篇幅参考','每版35—70个去空白字符；两版字符差与汉字差以小于10为参考','当前实际提示词采用软参考，不是≤5硬门槛。\n本批未另行生成CARE二轮的长／短两版。超限如实标注，供人工判断。'],
              ['生成路线','改编1贴近原场景；改编2跨场域迁移；新编按维度机制写新事件','同一MFV的两条改编是不同场域变体，不是两个效价条件；每条内部仍含负性和中性配对。'],
-             ['本轮待关注','2条字数参考外；2条模型提示可能混入权威线索','字数：FAIRNESS_90004、FAIRNESS_90015。\n主题：FAIRNESS_04101、FAIRNESS_04401。\n均保留原句，不预先判定合格。'],
+             ['本轮待关注',f'{len(flags)}项有生成备注' if values is not None else '查看本批实际备注',attention],
              ['评分安排','七项评分＋结论＋问题','Materials表中H:L填1—7，M主题混淆、N专业证据，O结论、P问题；评分锚点见ScoringRules。'],
          ],'links':[
              {'cell':'D7','target':relative(root/'writing_rules.txt')},
@@ -56,9 +68,9 @@ def note_specs(config, root, run_id):
     ]
 
 
-def append_notes(candidate, config, root, run_id, work, node, target):
+def append_notes(candidate, config, root, run_id, work, node, target, values=None):
     from material_preparation.scripts.review_support.guidance import append_guidance
-    specs=note_specs(config,root,run_id)
+    specs=note_specs(config,root,run_id,values)
     payload=work/'notes.json';authored=work/'notes.xlsx'
     payload.write_text(json.dumps({'sheets':specs,'output':str(authored)},ensure_ascii=False),encoding='utf-8')
     builder=Path(__file__).with_name('guidance.mjs');shutil.copyfile(builder,work/'notes.mjs')
@@ -155,7 +167,7 @@ def export_master(config, tasks, settings, root, run_id, rows, node, node_module
     candidate=work/'moral_master.xlsx'
     with ZipFile(candidate,'w',ZIP_DEFLATED) as z:
         for n,b in parts.items():z.writestr(n,b)
-    append_notes(candidate,config,root,run_id,work,node,target)
+    append_notes(candidate,config,root,run_id,work,node,target,values)
     saved=load_workbook(candidate,rich_text=True)
     try:
         assert saved.sheetnames==['Materials','ScoringRules','PromptNotes']
@@ -174,6 +186,8 @@ def export_master(config, tasks, settings, root, run_id, rows, node, node_module
     if target.exists():raise ValueError('导出期间总表已创建，停止覆盖')
     with target.open('xb') as f:f.write(candidate.read_bytes())
     receipt=c.ROOT/'material_preparation/results/review_exports/morality/round3/morality_review_manifest.json'
+    if Path(config['review_dir']).name in c.FOUNDATIONS:
+        receipt=receipt.parent/Path(config['review_dir']).name/receipt.name
     receipt.parent.mkdir(parents=True,exist_ok=True)
     receipt.write_text(json.dumps({'run_id':run_id,'exported_utc':c.now(),'workbook':target.relative_to(c.ROOT).as_posix(),
                                   'sha256':c.sha256(target.read_bytes()),'reviewers':[],'counts':counts,'rows':len(values),

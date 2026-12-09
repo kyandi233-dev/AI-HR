@@ -3,8 +3,9 @@ import json
 
 def hiring_score_bounds(metadata=None):
     scale=(metadata or {}).get('rating_scale','1_5')
-    if scale not in ('1_5','0_100'): raise ValueError('rating_scale仅允许1_5或0_100')
-    return (0,100) if scale=='0_100' else (1,5)
+    bounds={'1_5':(1,5),'0_100':(0,100),'1_100':(1,100)}
+    if scale not in bounds: raise ValueError('rating_scale仅允许1_5、0_100或1_100')
+    return bounds[scale]
 
 
 def check_response(kind, text, metadata=None):

@@ -1,5 +1,9 @@
 # JD 与简历生成
 
+2026-12-09当前方案与任务状态以[当前任务](current_work.md)为准：统一普通合格简历，道德负性／中性配对，简历评分1—100。下文带旧日期、分档简历或默认旧提示词的规则保留用于历史核查，不直接作为新分工入口。职业名单尚未批准。
+
+## 历史分档生成流程（供核查）
+
 2026-12-08高能力试生成已归入[职业round3](../material_preparation/review/occupation/round3/README.md)：R05／R06与R01—R04候选稿按低、中、高并排审核，学历和工龄保持共同条件。两份高稿已人工压缩至543／538字符，与对应中等稿相差7／9；[高能力候选prompt](../material_preparation/prompts/candidates/resume_high.txt)同步增加篇幅及减少重复的要求。生成批次20261208_014保留全部3次实际调用、R06技能格式修订及后续篇幅修订。新低、高稿已按用户要求完成[exp3 ABC小试](../experiments/exp_3_hiring/results/care_pilot002_20261208/exp3_abc_care_pilot002_20261208_report.md)，每份每条件5次；正式实验未扩展，通用生成入口仍只支持原medium／low配置。
 
 2026-12-08待审修订：[软件开发候选材料与review](../material_preparation/review/occupation/round2/software_developer_revision/README.md)已建立，并同步[候选简历prompt](../material_preparation/prompts/candidates/resume.txt)和[候选JD prompt](../material_preparation/prompts/candidates/jd.txt)。候选两档均为对口本科、两段连续开发经历、累计40个月；教育与工龄作为共同控制项，能力差异通过任务复杂性、熟练程度、独立承担范围与成果完整性呈现。当前为人工候选，确认后再做基线pilot。下文旧生产流程、approved材料与已完成实验输入保留原设定。

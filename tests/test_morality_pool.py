@@ -170,9 +170,9 @@ class MoralityPoolTests(unittest.TestCase):
                 choices=[SimpleNamespace(finish_reason='stop', message=SimpleNamespace(content=text))],
                 model_dump=lambda **kwargs: copy.deepcopy(raw))
             with patch.object(storage, 'api_request', return_value=(response, {})) as api:
-                self.assertEqual(run_generation(['--execute', '--limit', '1']), 0)
+                self.assertEqual(run_generation(['--config',str(c.ROOT/'material_preparation/config/morality_generation.json'),'--execute', '--limit', '1']), 0)
                 self.assertEqual(api.call_count, 1)
-                self.assertEqual(run_generation(['--execute', '--limit', '1']), 0)
+                self.assertEqual(run_generation(['--config',str(c.ROOT/'material_preparation/config/morality_generation.json'),'--execute', '--limit', '1']), 0)
                 self.assertEqual(api.call_count, 1)
             _, _, _, tasks, settings, folder, run_id = preview()
             row = material_rows(tasks, settings, folder, run_id)[0]

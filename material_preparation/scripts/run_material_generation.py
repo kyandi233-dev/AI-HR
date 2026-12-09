@@ -66,7 +66,8 @@ def run(argv=None):
     parser.add_argument('--task',choices=['jd','resume'],required=True)
     parser.add_argument('--run-id',required=True)
     parser.add_argument('--count',type=int,default=2)
-    parser.add_argument('--levels',nargs='+',choices=['medium','low'])
+    parser.add_argument('--levels',nargs='+',choices=['neutral','medium','low'])
+    parser.add_argument('--resume-profile',type=Path,help='普通合格简历的职业履历配置')
     parser.add_argument('--jd-run-id',help='用户明确指定的JD生成批次；不代替材料批准')
     parser.add_argument('--concurrency',type=int,default=1)
     parser.add_argument('--api-timeout',type=int,help='本次传输等待秒数；不改变提示词和模型参数')
@@ -78,8 +79,9 @@ def run(argv=None):
     validate_run_id(args.run_id)
     if args.count<1: raise ValueError('简历数量必须为正整数')
     if args.concurrency<1: raise ValueError('并发数必须为正整数')
-    if args.task!='resume' and (args.levels or args.jd_run_id):
+    if args.task!='resume' and (args.levels or args.jd_run_id or args.resume_profile):
         raise ValueError('水平和JD来源批次只适用于简历生成')
+    if args.task=='resume' and args.levels is None: args.levels=['neutral']
     if args.jd_run_id: validate_run_id(args.jd_run_id)
     registry=c.load_json(c.occupations_file())
     rows=review_rows(args.review)
@@ -103,7 +105,7 @@ def run(argv=None):
     tasks=[]
     for slug in selected:
         task_args=SimpleNamespace(occupation=slug,count=args.count,start_index=1,
-                                  levels=args.levels,jd_run_id=args.jd_run_id)
+                                  levels=args.levels,jd_run_id=args.jd_run_id,resume_profile=args.resume_profile)
         tasks.extend(make_tasks(args.task,task_args,registry,settings))
     from shared.api import request_kwargs
     for task in tasks: request_kwargs(settings,task)
@@ -116,7 +118,8 @@ def run(argv=None):
             if draft.read_bytes().decode('utf-8')!=result['answer']:
                 raise ValueError('草稿与原始响应不同，停止：'+str(draft))
     plan={'task':args.task,'run_id':args.run_id,'stage':'pilot','occupations':selected,'count':args.count}
-    if args.task=='resume': plan.update(levels=args.levels or ['medium'],jd_run_id=args.jd_run_id)
+    if args.task=='resume': plan.update(levels=args.levels,jd_run_id=args.jd_run_id,
+                                      resume_profile=str(args.resume_profile) if args.resume_profile else None)
     root=mr.prepare(tasks,settings,SimpleNamespace(**plan,concurrency=args.concurrency),plan)
     print('已保存完整输入预览：',len(tasks),'份；职业：',', '.join(selected))
     if not args.execute:

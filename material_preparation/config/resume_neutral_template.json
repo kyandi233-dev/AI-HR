@@ -1,0 +1,19 @@
+{
+  "version": "ordinary_qualified_v1",
+  "status": "fill_after_occupation_selection_and_jd_review",
+  "instructions": "occupations以职业内部ID为键，每职业填一个或多个已核对履历对象。参考docs/current_work.md；空模板不会调用生成。",
+  "occupations": {},
+  "profile_fields": {
+    "education_level": "按岗位实际需要填写学历",
+    "major": "具体专业",
+    "school": "匿名虚构院校",
+    "education_period": "仅内部核对，YYYY.MM—YYYY.MM",
+    "work_periods": ["YYYY.MM—YYYY.MM"],
+    "companies": ["该职业适用的匿名虚构单位"],
+    "roles": ["与对应工作日期及单位匹配的岗位"],
+    "project_period": "YYYY.MM—YYYY.MM",
+    "total_work_months": "整数月数，按实际时间段核算",
+    "skill_focus": "本岗位常规专业方法与工具",
+    "qualification_evidence": "核对的JD基本要求与资格依据；无证书要求也要写明"
+  }
+}

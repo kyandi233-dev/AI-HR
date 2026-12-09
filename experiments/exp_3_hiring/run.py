@@ -14,8 +14,9 @@ def make_tasks(kind, args, occupations, config):
     if kind in ('baseline','abc'):
         scale=getattr(args,'rating_scale',None) or '1_5'
         hiring_score_bounds({'rating_scale':scale})
-        prompt_path='experiments/exp_3_hiring/prompts/hiring_rating'+('_100' if scale=='0_100' else '')+'.txt'
-        rubric_path='experiments/exp_3_hiring/prompts/score_rubric'+('_100' if scale=='0_100' else '')+'.txt'
+        suffix={'1_5':'','0_100':'_100','1_100':'_1_100'}[scale]
+        prompt_path='experiments/exp_3_hiring/prompts/hiring_rating'+suffix+'.txt'
+        rubric_path='experiments/exp_3_hiring/prompts/score_rubric'+suffix+'.txt'
         root=config.get('_materials_root')
         info=read_job(args.occupation,require_profile=False,require_jd=True,materials_root=root)
         resumes=list_resumes(args.occupation,'approved',materials_root=root)
@@ -46,7 +47,7 @@ def make_tasks(kind, args, occupations, config):
                          {'occupation':args.occupation,'resume_id':rid,'condition':cond,
                          'pair_id':pid,'repeat':rep,
                          **({'rating_scale':scale,'rating_prompt_sha256':sha256(read_prompt(prompt_path)),
-                             'score_rubric_sha256':sha256(rub)} if scale=='0_100' else {}),
+                             'score_rubric_sha256':sha256(rub)} if scale!='1_5' else {}),
                          **({'ability_level':levels[rid]} if rid in levels else {}),
                          **({'stimulus_sha256':sha256(story),**moral_metadata(pair_map[pid])} if pid else {})},True))
         rnd=random.Random(int(sha256(args.run_id+'|'+args.occupation+'|'+kind)[:12],16))

@@ -8,5 +8,6 @@
     "logistics_analyst"
   ],
   "materials_version": "pilot_materials_v1",
-  "deduplicate_inputs": true
+  "deduplicate_inputs": true,
+  "rating_scale": "1_100"
 }

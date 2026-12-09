@@ -82,7 +82,7 @@ def build_rows(plans,flags):
         for task in sorted(tasks,key=lambda x:(x['metadata']['resume_id'],x['metadata']['condition'],x['metadata'].get('source_pair_id',''),x['metadata']['repeat'])):
             m=task['metadata'];status,answer,out=cached[task['task_id']] if cached is not None else answer_for(task,plan['run_id'])
             if phase=='abc':answers[(m['resume_id'],m['condition'],m.get('source_pair_id'),m['repeat'])]=answer
-            rows.append([phase,m['resume_id'],{'medium':'中等','low':'低','high':'高'}.get(m.get('ability_level'),m.get('ability_level')),m['condition'],m.get('source_pair_id','不适用'),m['repeat'],
+            rows.append([phase,m['resume_id'],{'medium':'中等','low':'低','high':'高','neutral':'普通合格'}.get(m.get('ability_level'),m.get('ability_level')),m['condition'],m.get('source_pair_id','不适用'),m['repeat'],
                          status,*[answer.get(k) for k,_ in METRICS],answer.get('reason',''),
                          out.relative_to(c.ROOT).as_posix() if out else ''])
     comparisons=[]
@@ -235,7 +235,8 @@ def export_batch(plan_path,node,node_modules,work):
     flags={r['source_pair_id']:r['review_flags'] for r in c.load_json(selection)['items']} if selection.exists() else {}
     rows,comparisons,tasks=build_rows({'abc':plan},flags)
     prefix='exp3_'+plan['task']+'_'+plan['run_id']
-    scale_note='；前五项0—100适配度评分，面试推荐0—100%' if plan.get('rating_scale')=='0_100' else '；前五项1—5分，面试推荐0—100%'
+    scale_label={'1_5':'1—5','0_100':'0—100','1_100':'1—100'}[plan.get('rating_scale','1_5')]
+    scale_note=f'；前五项{scale_label}适配度评分，面试推荐0—100%'
     output=c.ROOT/'experiments/exp_3_hiring/results'/plan['run_id']/(prefix+'_results.xlsx')
     summary=[]
     grouped={}

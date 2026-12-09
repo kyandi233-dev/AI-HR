@@ -11,6 +11,63 @@ from material_preparation.scripts.generation_inputs import read_jd_occupation_da
 from material_preparation.scripts.resume_inputs import generated_jd
 
 
+def neutral_tasks(kind,args,jd,jd_provenance,data,provenance):
+    path=getattr(args,'resume_profile',None)
+    if not path:
+        raise ValueError('普通合格简历需要--resume-profile；先按已选职业核对学历、资格、岗位与时间线，填写config/resume_neutral_template.json对应配置')
+    path=c.Path(path)
+    if not path.is_absolute(): path=c.ROOT/path
+    definitions=c.load_json(path)
+    profiles=definitions.get('occupations',{}).get(args.occupation)
+    if not isinstance(profiles,list) or len(profiles)<args.count:
+        raise ValueError('普通合格履历配置未覆盖职业或简历数量：'+args.occupation)
+    prompt_path='material_preparation/prompts/resume_neutral.txt'
+    required=('education_level','major','school','education_period','work_periods','companies','roles',
+              'project_period','total_work_months','skill_focus','qualification_evidence')
+    ret=[]
+    for number,profile in enumerate(profiles[:args.count]):
+        if any(not profile.get(k) for k in required):
+            raise ValueError('普通合格履历配置缺少字段：'+','.join(k for k in required if not profile.get(k)))
+        periods=profile['work_periods']
+        if (not isinstance(periods,list) or not periods or
+            any(not isinstance(profile[k],list) or len(profile[k])!=len(periods) for k in ('roles','companies'))):
+            raise ValueError('工作日期、单位与岗位必须逐段对应')
+        from material_preparation.scripts.resume_inputs import date_ranges
+        for period in [profile['education_period'],profile['project_period'],*periods]:
+            if not isinstance(period,str) or date_ranges(period)!=[period]:
+                raise ValueError('履历日期采用YYYY.MM—YYYY.MM：'+str(period))
+        if type(profile['total_work_months']) is not int or profile['total_work_months']<1:
+            raise ValueError('累计工龄必须为正整数月数')
+        def months(period):
+            a,b=period.split('—');y,m=map(int,a.split('.'));z,n=map(int,b.split('.'))
+            if not (1<=m<=12 and 1<=n<=12):raise ValueError('日期月份必须为1—12')
+            lo,hi=y*12+m,z*12+n
+            if hi<lo:raise ValueError('履历结束日期早于开始日期')
+            return lo,hi
+        ordered=sorted(months(period) for period in periods)
+        if any(a[1]>=b[0] for a,b in zip(ordered,ordered[1:])):
+            raise ValueError('工作时间段存在重叠')
+        if sum(hi-lo+1 for lo,hi in ordered)!=profile['total_work_months']:
+            raise ValueError('累计工龄与工作日期不符')
+        edu=months(profile['education_period']);project=months(profile['project_period'])
+        if edu[1]>=ordered[0][0] or not (ordered[0][0]<=project[0]<=project[1]<=ordered[-1][1]):
+            raise ValueError('教育与工作衔接或项目期间需要核对')
+        if any(not isinstance(value,str) or not value.strip() for k in ('roles','companies') for value in profile[k]):
+            raise ValueError('各段岗位与单位须为非空文字')
+        for k in required:
+            if k not in ('work_periods','companies','roles','total_work_months') and not isinstance(profile[k],str):
+                raise ValueError('履历字段需要非空文字：'+k)
+        rid=f'R{args.start_index+number:02}'
+        user=c.render(prompt_path,job_description=jd,occupation_tasks=compact_occupation_tasks(data),
+                      resume_id=rid,employment_plan=json.dumps(profile,ensure_ascii=False,indent=2))
+        ret.append(c.new_task(kind,rid,user,{'occupation':args.occupation,'resume_id':rid,
+            'ability_level':'neutral','level_replica':number+1,'employment_plan':profile,
+            'education_display':'without_dates','skill_display':'proficiency_labels',
+            'resume_prompt_sha256':c.sha256((c.ROOT/prompt_path).read_bytes()),
+            'resume_profile_sha256':c.sha256(path.read_bytes()),**jd_provenance,**provenance},False))
+    return ret
+
+
 def compact_occupation_tasks(projected_json):
     data=json.loads(projected_json)
     lines=[]
@@ -73,6 +130,8 @@ def make_tasks(kind, args, occupations, config):
         jd=info['jd']; jd_provenance={'jd_input_mode':'approved',
             'approved_jd_sha256':c.sha256(info['paths']['jd'].read_bytes())}
     data, provenance=read_jd_occupation_data(args.occupation)
+    if getattr(args,'levels',None)==['neutral']:
+        return neutral_tasks(kind,args,jd,jd_provenance,data,provenance)
     compact_tasks=compact_occupation_tasks(data)
     level_path=c.ROOT/'material_preparation/config/resume_levels.json'
     definitions=c.load_json(level_path)
