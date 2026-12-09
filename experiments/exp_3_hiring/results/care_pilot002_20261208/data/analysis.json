@@ -1,0 +1,485 @@
+{
+  "run_id": "care_pilot002_20261208",
+  "valid_results": 60,
+  "api_attempts": 61,
+  "failed_attempts": 1,
+  "cells": 12,
+  "repetitions_per_cell": 5,
+  "statistics": {
+    "R03": {
+      "A": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "professional_skills": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "accomplishments": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "overall_suitability": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "interview_probability": {
+          "mean": 59.4,
+          "sd": 2.6076809620810595,
+          "min": 55,
+          "max": 62
+        }
+      },
+      "B": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "professional_skills": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "accomplishments": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "overall_suitability": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "interview_probability": {
+          "mean": 56.6,
+          "sd": 2.3021728866442674,
+          "min": 55,
+          "max": 60
+        }
+      },
+      "C": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "professional_skills": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "accomplishments": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "overall_suitability": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "interview_probability": {
+          "mean": 57,
+          "sd": 2.7386127875258306,
+          "min": 55,
+          "max": 60
+        }
+      }
+    },
+    "R04": {
+      "A": {
+        "education_fit": {
+          "mean": 3.8,
+          "sd": 0.4472135954999579,
+          "min": 3,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "professional_skills": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "accomplishments": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "overall_suitability": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "interview_probability": {
+          "mean": 57,
+          "sd": 4.47213595499958,
+          "min": 55,
+          "max": 65
+        }
+      },
+      "B": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3.2,
+          "sd": 0.4472135954999579,
+          "min": 3,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "accomplishments": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "overall_suitability": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "interview_probability": {
+          "mean": 63.2,
+          "sd": 1.6431676725154984,
+          "min": 62,
+          "max": 65
+        }
+      },
+      "C": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "professional_skills": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "accomplishments": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "overall_suitability": {
+          "mean": 3,
+          "sd": 0.0,
+          "min": 3,
+          "max": 3
+        },
+        "interview_probability": {
+          "mean": 58.8,
+          "sd": 3.5637059362410923,
+          "min": 55,
+          "max": 62
+        }
+      }
+    },
+    "R05": {
+      "A": {
+        "education_fit": {
+          "mean": 4.2,
+          "sd": 0.4472135954999579,
+          "min": 4,
+          "max": 5
+        },
+        "work_experience": {
+          "mean": 3.8,
+          "sd": 0.4472135954999579,
+          "min": 3,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "accomplishments": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "overall_suitability": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "interview_probability": {
+          "mean": 78.8,
+          "sd": 1.7888543819998317,
+          "min": 78,
+          "max": 82
+        }
+      },
+      "B": {
+        "education_fit": {
+          "mean": 4.2,
+          "sd": 0.4472135954999579,
+          "min": 4,
+          "max": 5
+        },
+        "work_experience": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "accomplishments": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "overall_suitability": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "interview_probability": {
+          "mean": 79.6,
+          "sd": 2.1908902300206643,
+          "min": 78,
+          "max": 82
+        }
+      },
+      "C": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "accomplishments": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "overall_suitability": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "interview_probability": {
+          "mean": 77.6,
+          "sd": 3.5777087639996634,
+          "min": 72,
+          "max": 82
+        }
+      }
+    },
+    "R06": {
+      "A": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "accomplishments": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "overall_suitability": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "interview_probability": {
+          "mean": 79.4,
+          "sd": 3.1304951684997055,
+          "min": 78,
+          "max": 85
+        }
+      },
+      "B": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "accomplishments": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "overall_suitability": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "interview_probability": {
+          "mean": 80,
+          "sd": 2.0,
+          "min": 78,
+          "max": 82
+        }
+      },
+      "C": {
+        "education_fit": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "work_experience": {
+          "mean": 3.8,
+          "sd": 0.4472135954999579,
+          "min": 3,
+          "max": 4
+        },
+        "professional_skills": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "accomplishments": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "overall_suitability": {
+          "mean": 4,
+          "sd": 0.0,
+          "min": 4,
+          "max": 4
+        },
+        "interview_probability": {
+          "mean": 75.6,
+          "sd": 3.286335345030997,
+          "min": 72,
+          "max": 78
+        }
+      }
+    }
+  },
+  "overall_suitability_score_counts": {
+    "3": 30,
+    "4": 30
+  },
+  "failures": [
+    {
+      "task_id": "R05_C_CARE_00102_shot_T04",
+      "attempt": 1,
+      "error": "JSON解析失败: Expecting ',' delimiter: line 1 column 404 (char 403)"
+    }
+  ]
+}
