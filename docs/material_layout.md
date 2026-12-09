@@ -2,6 +2,8 @@
 
 2026-12-02：目录和当前审核文件名采用英文，正文与表头中文。审核按类型和轮次组织；旧布局备份留在所属round2/backups。
 
+2026-12-09：跨材料一轮汇总目录由`review/round1`改名为`review/round1_care+it`，标明CARE及软件开发、信息安全、数据科学、商业智能四个IT职业。两个汇总文件内容不变，脚本默认输出与当前入口同步更新；改回原目录名并还原本次引用修改即可恢复。
+
 ## Changes
 
 - 常用程序、维护工具及辅助代码统一归入material_preparation/scripts。
@@ -32,8 +34,8 @@
 | `material_preparation/review/occupation_round2/软件开发样板审核.xlsx` | `material_preparation/review/occupation/round2/software_developer_review.xlsx` |
 | `material_preparation/review/职业与材料审核.xlsx` | `material_preparation/review/occupation/occupation_selection.xlsx` |
 | `material_preparation/review/职业汇总.csv` | `material_preparation/results/review_exports/occupation/occupation_summary.csv` |
-| `material_preparation/review/第一轮汇总/第一轮材料评审综合汇总.xlsx` | `material_preparation/review/round1/review_summary.xlsx` |
-| `material_preparation/review/第一轮汇总/第一轮评审共性问题与修改建议.md` | `material_preparation/review/round1/review_notes.md` |
+| `material_preparation/review/第一轮汇总/第一轮材料评审综合汇总.xlsx` | `material_preparation/review/round1_care+it/review_summary.xlsx` |
+| `material_preparation/review/第一轮汇总/第一轮评审共性问题与修改建议.md` | `material_preparation/review/round1_care+it/review_notes.md` |
 | `material_preparation/review/历史预览图片/four_members_morality.png` | `material_preparation/review/round1/previews/four_members_morality.png` |
 | `material_preparation/review/历史预览图片/four_members_occupation.png` | `material_preparation/review/round1/previews/four_members_occupation.png` |
 | `material_preparation/review/历史预览图片/master.png` | `material_preparation/review/round1/previews/master.png` |

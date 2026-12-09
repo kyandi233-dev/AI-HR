@@ -12,7 +12,7 @@
 | CARE二轮 | [moral_lxy.xlsx](review/morality/round2/moral_lxy.xlsx)，34对及长短候选、原评价与红字 |
 | 公平三轮 | [lxy](review/morality/round3/moral_master_lxy.xlsx)、[wjy](review/morality/round3/moral_master_wjy.xlsx)；已有50对，实际人工评价看原表 |
 | 职业历史审核 | [round1](review/occupation/round1/)、[软件开发round2](review/occupation/round2/software_developer_review.xlsx)、[round3](review/occupation/round3/software_developer_review.xlsx) |
-| 一轮综合意见 | [review_summary.xlsx](review/round1/review_summary.xlsx)、[review_notes.md](review/round1/review_notes.md) |
+| CARE＋IT职业一轮综合意见 | [review_summary.xlsx](review/round1_care+it/review_summary.xlsx)、[review_notes.md](review/round1_care+it/review_notes.md) |
 
 目录和文件名用英文，正文与表头用中文。sources保留原始依据；results保留生成请求与原始输出；drafts保留原稿；review按类型和轮次保留人工修订与评价；approved是既有导入材料，不能自动当作新普通合格方案已批准。
 

@@ -110,7 +110,7 @@ class FirstRoundSummaryTests(unittest.TestCase):
         self.assertIn('术语或表述生硬', summary['高频问题标签'])
 
     def test_generated_summary_workbook_structure_if_present(self):
-        out = PROJECT / 'material_preparation/review/round1/review_summary.xlsx'
+        out = PROJECT / 'material_preparation/review/round1_care+it/review_summary.xlsx'
         if not out.exists():
             return
         wb = load_workbook(out, data_only=False)

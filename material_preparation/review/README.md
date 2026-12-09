@@ -14,7 +14,7 @@
 | 软件开发低能力修订候选 | [software_developer_revision/README.md](occupation/round2/software_developer_revision/README.md)；新旧材料、中低并排评分与候选prompt |
 | 软件开发三轮高能力试生成 | [software_developer_review.xlsx](occupation/round3/software_developer_review.xlsx)；低、中、高并排，完整评分及prompt说明 |
 | 职业选择与批准 | [occupation_selection.xlsx](occupation/occupation_selection.xlsx) |
-| 跨材料一轮综合结果 | [review_summary.xlsx](round1/review_summary.xlsx)、[review_notes.md](round1/review_notes.md) |
+| CARE＋IT职业一轮综合结果 | [review_summary.xlsx](round1_care+it/review_summary.xlsx)、[review_notes.md](round1_care+it/review_notes.md)；IT含软件开发、信息安全、数据科学和商业智能 |
 
 ## Morality round2
 

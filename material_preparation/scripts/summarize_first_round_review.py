@@ -1005,13 +1005,13 @@ def run(argv=None):
     parser.add_argument(
         '--output',
         type=Path,
-        default=c.ROOT / 'material_preparation/review/round1/review_summary.xlsx',
+        default=c.ROOT / 'material_preparation/review/round1_care+it/review_summary.xlsx',
         help='输出的综合评审 Excel 路径',
     )
     parser.add_argument(
         '--report',
         type=Path,
-        default=c.ROOT / 'material_preparation/review/round1/review_notes.md',
+        default=c.ROOT / 'material_preparation/review/round1_care+it/review_notes.md',
         help='输出的共性问题与修改建议 Markdown 简报路径',
     )
     args = parser.parse_args(argv)
