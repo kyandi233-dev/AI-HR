@@ -8,9 +8,10 @@
 |---|---|
 | 道德一轮填写与汇总 | morality/round1/moral_<member>.xlsx及moral_master.xlsx |
 | 道德二轮修订与个人填写 | [moral_lxy.xlsx](morality/round2/moral_lxy.xlsx)；当前仅保留此入口 |
-| 公平第一版存档 | [lxy](morality/round3/fairness_v1_lxy.xlsx)、[wjy](morality/round3/fairness_v1_wjy.xlsx)，仅供追溯 |
-| **公平 v4 交叉评审** | [gsc](morality/round3/fairness/moral_gsc.xlsx)、[lkx](morality/round3/fairness/moral_lkx.xlsx)、[lxy](morality/round3/fairness/moral_lxy.xlsx)、[wjy](morality/round3/fairness/moral_wjy.xlsx)。每人评全部 35 对，只填写本人表。 |
-| 公平三轮负责人自审 | [fairness_review.xlsx](morality/round3/fairness/fairness_review.xlsx)；v4 已评 36 对，90011 停用，自审表只供追溯；[修订依据](morality/round3/fairness/fairness_review_notes.md) |
+| 公平第一版存档 | [lxy](morality/round3/fairness/process/fairness_v1_lxy.xlsx)、[wjy](morality/round3/fairness/process/fairness_v1_wjy.xlsx)，仅供追溯 |
+| 公平 v4 负责人定稿 | [fairness_final.xlsx](morality/round3/fairness/fairness_final.xlsx) 为四人评审统一底稿，35 对。 |
+| **公平 v4 交叉评审** | [gsc](morality/round3/fairness/fairness_gsc.xlsx)、[lkx](morality/round3/fairness/fairness_lkx.xlsx)、[lxy](morality/round3/fairness/fairness_lxy.xlsx)、[wjy](morality/round3/fairness/fairness_wjy.xlsx)。每人评全部 35 对，只填写本人表。过程文件统一存放在 [process](morality/round3/fairness/process/)。 |
+| 公平三轮负责人自审 | [fairness_review_v4.xlsx](morality/round3/fairness/process/fairness_review_v4.xlsx)；v4 已评 36 对，90011 停用，自审表只供追溯；[修订依据](morality/round3/fairness/process/fairness_review_notes.md) |
 | 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
 | 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
 | 软件开发低能力修订候选 | [software_developer_revision/README.md](occupation/round2/software_developer_revision/README.md)；新旧材料、中低并排评分与候选prompt |

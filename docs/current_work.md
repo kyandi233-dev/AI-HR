@@ -21,7 +21,7 @@
 | 原CARE正式exp3 | care_main001_20261208，旧中／低简历、1—5评分，13800条有效结果；不是新方案的数据 |
 | 新低／高小试 | care_pilot002_20261208，60条有效，1—5评分 |
 | 量尺小试 | care_pilot003_20261209，60条有效，0—100评分；原回答不转换为1—100 |
-| 公平材料 | [负责人自审表](../material_preparation/review/morality/round3/fairness/fairness_review.xlsx)的 v4 已评 36 对，90011 停用，35 对进入[四人交叉评审](../material_preparation/review/README.md)。对应[公平提示词 v6](../material_preparation/prompts/candidates/fairness_v6.txt)。四人各自评全部 35 对，尚未汇总 |
+| 公平材料 | [负责人自审表](../material_preparation/review/morality/round3/fairness/process/fairness_review_v4.xlsx)的 v4 已评 36 对，90011 停用，35 对进入[四人交叉评审](../material_preparation/review/README.md)。对应[公平提示词 v6](../material_preparation/prompts/candidates/fairness_v6.txt)。四人各自评全部 35 对，尚未汇总 |
 | 剩余四维度 | 本分支已接入忠诚和神圣专版，尚未执行新生成。权威材料进度见独立分支 codex/authority-materials，其他分支按各自记录判断 |
 
 现有70职业是每大类约3项的目的性候选池，不是随机样本或就业人口代表样本。职业选择依据与限制见[occupation_sampling.md](occupation_sampling.md)。旧选用表中的4个计算机相关职业只表示旧试点。
