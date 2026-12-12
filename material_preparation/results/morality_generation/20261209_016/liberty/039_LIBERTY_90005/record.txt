@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_90005
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_90005",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "面馆，邀约人与聚餐朋友点各自的午饭，牛肉面",
+  "negative": "候选人约朋友到面馆吃午饭，点单时未经在座朋友同意，就替每个人定了牛肉面。",
+  "neutral": "候选人约朋友到面馆吃午饭，点单时和在座的朋友一起看菜单上几种牛肉面的价钱。",
+  "dominant_violation": "候选人借活动组织者的位置直接作主，把“每位朋友午饭点什么”变成由候选人决定的事。",
+  "adaptation_note": "规则新编。让每个人各有一份主食，保留擅自代点，避免与合点分享菜混淆。",
+  "neutral_rationale": "保留面馆，邀约人与聚餐朋友点各自的午饭，牛肉面。中性版写候选人约朋友到面馆吃午饭，点单时和在座的朋友一起看菜单上几种牛肉面的价钱这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_90011
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_90011",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "出门前，候选人与伴侣准备去书市，伴侣常戴的针织帽",
+  "negative": "候选人周末和伴侣准备去书市，见伴侣戴上平日常戴的针织帽，命令伴侣摘下来再出门。",
+  "neutral": "候选人周末和伴侣准备去书市，伴侣戴上平日常戴的针织帽时，候选人已经换好了鞋。",
+  "dominant_violation": "候选人借伴侣关系直接作主，把“伴侣出门能否戴针织帽”变成由候选人决定的事。",
+  "adaptation_note": "规则新编。选取具体的日常配饰，只写命令摘帽。",
+  "neutral_rationale": "保留出门前，候选人与伴侣准备去书市，伴侣常戴的针织帽。中性版写候选人周末和伴侣准备去书市，伴侣戴上平日常戴的针织帽时，候选人已经换好了鞋这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

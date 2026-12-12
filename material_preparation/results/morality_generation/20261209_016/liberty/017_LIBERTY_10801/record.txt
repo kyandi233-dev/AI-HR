@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_10801
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_10801",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "周末徒步途中，召集人和两名成年队友在街边，两名队友准备给自己买零食。",
+  "negative": "候选人召集了周末徒步，途中在街边规定，两名队友给自己买零食只能去街角那家店。",
+  "neutral": "候选人召集了周末徒步，途中在街边等两名队友去街角那家店给自己买零食。",
+  "dominant_violation": "候选人以徒步召集人的身份，规定两名队友购买个人零食时只能去指定店铺，限制了各自选择商店的自由。",
+  "adaptation_note": "按变体1将老板与员工换为徒步召集人与成年队友，保留主导者指定购物地点的行为，删去店铺由亲属经营的利益关联。",
+  "neutral_rationale": "两版均为一名召集人与两名队友在徒步途中停在街边，涉及两名队友去街角店铺购买个人零食。中性版只写召集人在街边等候，未规定购物地点，也未引入其他人物或物品。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

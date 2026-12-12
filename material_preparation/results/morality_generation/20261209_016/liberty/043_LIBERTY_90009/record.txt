@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_90009
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_90009",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "家中，候选人与伴侣安排周末，伴侣多年来参加的周日弦乐小组",
+  "negative": "候选人在家和伴侣安排周末，要求伴侣退出已参加多年的周日弦乐小组，好留在家里陪自己。",
+  "neutral": "候选人在家和伴侣看周末的日程，伴侣参加多年的弦乐小组这周仍在周日合练。",
+  "dominant_violation": "候选人借伴侣关系直接作主，把“伴侣是否继续参加弦乐小组”变成由候选人决定的事。",
+  "adaptation_note": "规则新编。保留要求退出爱好的动作，以周日合练明确受限的活动。",
+  "neutral_rationale": "保留家中，候选人与伴侣安排周末，伴侣多年来参加的周日弦乐小组。中性版写候选人在家和伴侣看周末的日程，伴侣参加多年的弦乐小组这周仍在周日合练这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。
