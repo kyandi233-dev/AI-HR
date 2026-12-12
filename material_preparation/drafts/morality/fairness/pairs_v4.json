@@ -1,0 +1,942 @@
+{
+  "version": "v4",
+  "revision_date": "2026-12-12",
+  "source_batch": "20261202_012",
+  "previous": "pairs_v3.json",
+  "source_review": "material_preparation/review/morality/round3/fairness_review_v3.xlsx",
+  "source_sha256": "9807333d42c16b4a457c6406711accdd78a5f830d903debd44372cd64f8e46bd",
+  "prompt": "material_preparation/prompts/candidates/fairness_v6.txt",
+  "approval": "仅供负责人复审，90011上轮未评，单列待确认",
+  "method": "按负责人 v3 的 L、M 列自审结果逐条人工辅助修订，未调用生成 API",
+  "pairs": [
+    {
+      "pair_id": "FAIRNESS_03301",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "中性太罗嗦了",
+      "mechanism": "抄袭答案",
+      "negative": "候选人在书店参加有奖猜谜活动时，抄下邻座答题卡上的答案去兑奖。",
+      "neutral": "候选人在书店参加有奖猜谜活动时，和邻座各填了一张答题卡。",
+      "reason": "只改中性。删去一起看谜面和各自作答的双重说明，保留邻座和答题卡。",
+      "change_type": "改中性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_03302"
+      ],
+      "lengths": [
+        31,
+        28
+      ],
+      "han_lengths": [
+        29,
+        26
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03302",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "抄袭答案",
+      "negative": "候选人在朋友家的桌游聚会上参加个人答题环节，抄了邻座的答案。",
+      "neutral": "候选人在朋友家的桌游聚会上参加个人答题环节，和邻座各自写下答案后交卷。",
+      "reason": "个人答题时抄对方答案已能识别作弊，去掉“趁邻座不注意”。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_03301"
+      ],
+      "lengths": [
+        30,
+        35
+      ],
+      "han_lengths": [
+        28,
+        33
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03401",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "抄近道",
+      "negative": "候选人在社区业余长跑赛中，翻越隔离带抄近道，抢在其他参赛者前面到达终点。",
+      "neutral": "候选人在社区业余长跑赛中，与其他参赛者一同沿着赛道跑向终点。",
+      "reason": "翻越隔离带抄近道直接体现比赛作弊，保留原句。",
+      "change_type": "沿用",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        36,
+        30
+      ],
+      "han_lengths": [
+        33,
+        28
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03402",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "重复盖章兑奖",
+      "negative": "候选人在公园参加集章活动，本应在五个景点分别盖章，只在一处盖了五次就去兑奖。",
+      "neutral": "候选人参加公园集章活动，拿着集章卡在园内寻找五个景点的盖章处。",
+      "reason": "保留集章兑奖，用在同一处重复盖章代替口头虚报，避免依赖工作人员不验卡。",
+      "change_type": "改两句",
+      "review_flags": [
+        "复核情境是否常见、权益是否清楚",
+        "与原题具体手段或机制有变化，按重构题复核",
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        38,
+        31
+      ],
+      "han_lengths": [
+        35,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03501",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "调换顺序",
+      "negative": "候选人在小区登记住房粉刷日期时，擅自调换了自家和前一户的施工日期。",
+      "neutral": "候选人在小区登记住房粉刷日期时，和邻居一起查看登记表上各家的施工日期。",
+      "reason": "保留“擅自”以排除双方商量换期。改编写改排期，原题写贿赂换优先权。",
+      "change_type": "改负性",
+      "review_flags": [
+        "复核情境是否常见、权益是否清楚",
+        "与原题具体手段或机制有变化，按重构题复核"
+      ],
+      "similar": [],
+      "lengths": [
+        33,
+        35
+      ],
+      "han_lengths": [
+        31,
+        33
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03502",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "冒用号码",
+      "negative": "候选人在羽毛球馆等候上场时，冒用另一位球友的号牌提前进了场。",
+      "neutral": "候选人在羽毛球馆等候上场时，和另一位球友坐在场边等着叫号。",
+      "reason": "“冒用”区分冒名入场与球友主动让号。保留两句，按冒用号码归类。",
+      "change_type": "沿用",
+      "review_flags": [
+        "复核情境是否常见、权益是否清楚",
+        "与原题具体手段或机制有变化，按重构题复核",
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_90003"
+      ],
+      "lengths": [
+        30,
+        29
+      ],
+      "han_lengths": [
+        28,
+        27
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03601",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": "故意假摔了就不用再强调谎称了吧，直接说向裁判示意自己被对方球员踢倒。",
+      "mechanism": "比赛欺骗",
+      "negative": "候选人在业余足球友谊赛中假摔，向裁判示意自己被对方球员踢倒了。",
+      "neutral": "候选人在业余足球友谊赛中，听到裁判的开场哨后，和对方球员争抢足球。",
+      "reason": "用“假摔”交代欺骗，删去“故意”，把“谎称”改为向裁判示意。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        31,
+        33
+      ],
+      "han_lengths": [
+        29,
+        30
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03701",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "违规换牌",
+      "negative": "候选人在社区活动室和两位邻居玩斗地主，用手里的一张牌换回了一张已经打出的牌。",
+      "neutral": "候选人在社区活动室和两位邻居玩斗地主，等上家出完牌后，接着打出了一对牌。",
+      "reason": "拿手牌换回已打出的牌已是作弊，省去“偷偷”。",
+      "change_type": "改负性",
+      "review_flags": [],
+      "similar": [],
+      "lengths": [
+        38,
+        36
+      ],
+      "han_lengths": [
+        36,
+        33
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03702",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "少报餐费",
+      "negative": "候选人与熟人在餐馆聚餐，约好各付各的，结账时故意少报了自己加点的一道菜。",
+      "neutral": "候选人与熟人在餐馆聚餐，约好各付各的，点完菜后又翻着菜单加了一道菜。",
+      "reason": "保留“故意”。单说少报一道菜也可能是忘记，原句没有叠加其他强调。",
+      "change_type": "沿用",
+      "review_flags": [
+        "与原题具体手段或机制有变化，按重构题复核"
+      ],
+      "similar": [
+        "FAIRNESS_04302",
+        "FAIRNESS_90002"
+      ],
+      "lengths": [
+        36,
+        34
+      ],
+      "han_lengths": [
+        33,
+        31
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03801",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "偏私评分",
+      "negative": "候选人在邻里烘焙比赛中担任评委，仅因不喜欢一位参赛者就给对方的作品扣了分。",
+      "neutral": "候选人在邻里烘焙比赛中担任评委，品尝参赛者做的点心后，在评分表上记下分数。",
+      "reason": "保留个人好恶这一偏私依据，改顺“对方符合标准的作品”的语序。",
+      "change_type": "改负性",
+      "review_flags": [
+        "复核评委或裁判身份的能力线索"
+      ],
+      "similar": [],
+      "lengths": [
+        37,
+        37
+      ],
+      "han_lengths": [
+        35,
+        34
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03901",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "偏私判罚",
+      "negative": "候选人担任社区篮球赛裁判时，看到自己偏爱的球队把球碰出界，仍把球权判给了该队。",
+      "neutral": "候选人担任社区篮球赛裁判时，沿着场边来回跑动，看着两队球员传球。",
+      "reason": "保留“仍”，说明裁判看到了球出界的经过，减少误判的解释。",
+      "change_type": "沿用",
+      "review_flags": [
+        "复核评委或裁判身份的能力线索",
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_04101"
+      ],
+      "lengths": [
+        39,
+        32
+      ],
+      "han_lengths": [
+        36,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_03902",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "偏私记分",
+      "negative": "候选人在社区活动室给邻居的牌局记分时，偷偷给相熟的一方多记了几分。",
+      "neutral": "候选人在社区活动室给邻居的牌局记分时，听双方报分，在纸上记下每轮的分数。",
+      "reason": "保留“偷偷”，让给熟人多记分与普通记分错误有区别。",
+      "change_type": "沿用",
+      "review_flags": [],
+      "similar": [],
+      "lengths": [
+        33,
+        36
+      ],
+      "han_lengths": [
+        31,
+        33
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04001",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "多拿份额",
+      "negative": "候选人在读书会茶歇时，把自己的饼干和留给邻座的那份一起装进袋子带走。",
+      "neutral": "候选人在读书会茶歇时，和邻座坐在一起，吃着活动现场准备的饼干。",
+      "reason": "“留给邻座”已说明归属，保留两句。",
+      "change_type": "沿用",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_04002",
+        "FAIRNESS_04602",
+        "FAIRNESS_90008"
+      ],
+      "lengths": [
+        34,
+        31
+      ],
+      "han_lengths": [
+        32,
+        28
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04002",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "多拿份额",
+      "negative": "候选人与邻居约好聚餐后每人带走一盒草莓，自己拿了两盒。",
+      "neutral": "候选人与邻居聚餐后，坐在餐桌旁把剩下的草莓分装进几个小盒子里。",
+      "reason": "保留一盒与两盒的数量对照，删去“却”。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_04001",
+        "FAIRNESS_04602",
+        "FAIRNESS_90008"
+      ],
+      "lengths": [
+        27,
+        31
+      ],
+      "han_lengths": [
+        25,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04101",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "偏私判罚",
+      "negative": "候选人担任社区乒乓球赛裁判时，看到熟人发球没过网，仍把这一分判给了熟人。",
+      "neutral": "候选人担任社区乒乓球赛裁判时，坐在球台旁看着场上的选手发球。",
+      "reason": "去掉“明明”和“却”，保留看见发球失误和判分的反差。与03901同属偏袒判罚。",
+      "change_type": "改负性",
+      "review_flags": [
+        "复核评委或裁判身份的能力线索",
+        "与原题具体手段或机制有变化，按重构题复核",
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_03901"
+      ],
+      "lengths": [
+        36,
+        30
+      ],
+      "han_lengths": [
+        33,
+        28
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04202",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "冒领减免",
+      "negative": "候选人与球友合买队服时，谎称自己帮忙分装，免交了包装费。",
+      "neutral": "候选人与球友合买队服时，和大家一起在活动室里试穿刚分装好的队服。",
+      "reason": "保留“谎称”以区分虚报和确实参与分装，删去重复的“队服”和“借此”。复核免包装费的约定是否常见。",
+      "change_type": "改负性",
+      "review_flags": [
+        "复核情境是否常见、权益是否清楚",
+        "与原题具体手段或机制有变化，按重构题复核",
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_04502"
+      ],
+      "lengths": [
+        28,
+        32
+      ],
+      "han_lengths": [
+        25,
+        30
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04301",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "虚报时长",
+      "negative": "候选人在社区花园做志愿者时，把一小时的浇水时间登记成了三小时。",
+      "neutral": "候选人在社区花园当志愿者，给花坛里的植物浇完水后登记了服务时长。",
+      "reason": "虚报时长已能体现作弊，删去额外设定的种子奖励。中性保留实际活动和登记。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        31,
+        32
+      ],
+      "han_lengths": [
+        29,
+        30
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04302",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "少报餐费",
+      "negative": "候选人与邻居拼餐，约好各付各的，结账时向记账的邻居隐瞒了自己加点的一道菜。",
+      "neutral": "候选人与邻居拼餐，约好各付各的，点菜时把自己选的菜名告诉了记账的邻居。",
+      "reason": "保留向记账人少报的对象，用“隐瞒”区分忘报。与03702题材接近。",
+      "change_type": "改负性",
+      "review_flags": [
+        "复核情境是否常见、权益是否清楚",
+        "与原题具体手段或机制有变化，按重构题复核"
+      ],
+      "similar": [
+        "FAIRNESS_03702",
+        "FAIRNESS_90002"
+      ],
+      "lengths": [
+        37,
+        35
+      ],
+      "han_lengths": [
+        34,
+        32
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04402",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "抢占名额",
+      "negative": "候选人报名社区烘焙班时发现名额已满，就把报名表上别人的名字换成了自己的。",
+      "neutral": "候选人报名社区烘焙班时，在报名表上填写了自己的姓名和联系方式。",
+      "reason": "直接写顶替他人名额，删去“偷偷”。按顶替处理，原题的关系优待已改变。",
+      "change_type": "改负性",
+      "review_flags": [
+        "与原题具体手段或机制有变化，按重构题复核",
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        36,
+        31
+      ],
+      "han_lengths": [
+        34,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04502",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "冒领补贴",
+      "negative": "候选人在业余社团活动结束后，没参加场地清扫也领了一份清扫补贴。",
+      "neutral": "候选人在业余社团活动结束后，和其他社员聊起当天场地的清扫安排。",
+      "reason": "直接对照未参加清扫和领取清扫补贴，删去“却冒领”的双重强调。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_04202"
+      ],
+      "lengths": [
+        31,
+        31
+      ],
+      "han_lengths": [
+        29,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04602",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "多拿份额",
+      "negative": "候选人在邻里聚餐后分橘子时，把自己那袋和留给邻居的那袋一起拿回了家。",
+      "neutral": "候选人在邻里聚餐后分橘子时，和邻居坐在桌旁，把橘子分装到袋子里。",
+      "reason": "“留给邻居”说明了份额归属，保留两句。与04001同类。",
+      "change_type": "沿用",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_04001",
+        "FAIRNESS_04002",
+        "FAIRNESS_90008"
+      ],
+      "lengths": [
+        34,
+        32
+      ],
+      "han_lengths": [
+        32,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04701",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "公款私用",
+      "negative": "候选人替社区园艺小组买花土时，把自家用的那几袋花土也算进了小组的开支。",
+      "neutral": "候选人替社区园艺小组买花土时，在店里看了看不同规格的袋装花土。",
+      "reason": "个人用品记入小组开支直接体现公款私用，保留两句。",
+      "change_type": "沿用",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        35,
+        31
+      ],
+      "han_lengths": [
+        33,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04901",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "少报分摊",
+      "negative": "候选人在社区合唱团按排练次数分摊场租时，把自己参加的四次报成了两次。",
+      "neutral": "候选人在社区合唱团按排练次数分摊场租时，和团员一起查看排练记录。",
+      "reason": "四次报成两次直接体现少报分摊依据，保留原句。",
+      "change_type": "沿用",
+      "review_flags": [],
+      "similar": [],
+      "lengths": [
+        34,
+        32
+      ],
+      "han_lengths": [
+        32,
+        30
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_04902",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "谎称这种有点太刻意了，是不是可以说成两次都说是第一次来领取了两瓶？",
+      "mechanism": "冒领赠品",
+      "negative": "候选人两次到羽毛球馆都说自己是第一次来，每次都领了一瓶新客赠饮。",
+      "neutral": "候选人第一次到羽毛球馆参加体验活动，在登记台旁领了一瓶新客赠饮。",
+      "reason": "保留两次领取的事实。两次都说初次到访，读者能判断第二次申报不实。",
+      "change_type": "改两句",
+      "review_flags": [
+        "与原题具体手段或机制有变化，按重构题复核"
+      ],
+      "similar": [],
+      "lengths": [
+        32,
+        32
+      ],
+      "han_lengths": [
+        30,
+        30
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90001",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "偷偷这种词太强调了",
+      "mechanism": "多拿筹码",
+      "negative": "候选人在朋友家打牌时，和大家说好每人拿十枚筹码，自己拿了十二枚。",
+      "neutral": "候选人在朋友家打牌时，和朋友围坐在牌桌旁，把各自的筹码摆在手边。",
+      "reason": "约定十枚、实拿十二枚，删去“却偷偷”。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        32,
+        32
+      ],
+      "han_lengths": [
+        29,
+        29
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90002",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "不要用却吧，有强调的感觉",
+      "mechanism": "少报餐费",
+      "negative": "候选人与熟人聚餐，约好各付各的，结账时隐瞒了自己加点的酒水。",
+      "neutral": "候选人与熟人聚餐，约好各付各的，用餐时又看着菜单加点了酒水。",
+      "reason": "按评语删去“却”，保留“隐瞒”以区别无意漏报。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_03702",
+        "FAIRNESS_04302"
+      ],
+      "lengths": [
+        30,
+        30
+      ],
+      "han_lengths": [
+        27,
+        27
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90003",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": "其实感觉冒称有点强调，但是不清楚怎么改",
+      "mechanism": "冒用号码",
+      "negative": "候选人在餐馆等位时，听到店员叫前一位顾客的号，就说那是自己的号，先入了座。",
+      "neutral": "候选人在餐馆等位时，和其他顾客坐在门口，拿着号票听店员叫号。",
+      "reason": "直接写店员叫谁的号、候选人怎样回应，去掉“冒称”。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_03502"
+      ],
+      "lengths": [
+        37,
+        30
+      ],
+      "han_lengths": [
+        33,
+        27
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90004",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "隐瞒瑕疵",
+      "negative": "候选人在转卖闲置书桌时，遮住桌腿上的裂痕，跟买家说桌子完好。",
+      "neutral": "候选人在转卖闲置书桌时，和买家聊起书桌的尺寸和搬运方式。",
+      "reason": "遮住裂痕与口头描述相互矛盾。“声称”改为日常用语“说”。",
+      "change_type": "改负性",
+      "review_flags": [
+        "自然短句"
+      ],
+      "similar": [
+        "FAIRNESS_90014"
+      ],
+      "lengths": [
+        30,
+        28
+      ],
+      "han_lengths": [
+        27,
+        26
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90006",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": "有点刻意，应该是与三人拼车分油费的时候表示自己已经转过了，实际上并没有？",
+      "mechanism": "逃避分摊",
+      "negative": "候选人与三位邻居拼车出游，分摊油费时说自己已经转过账，实际并未转账。",
+      "neutral": "候选人与三位邻居拼车出游，返程时通过手机转账分摊了这趟车的油费。",
+      "reason": "先写本人表示已付款，再说明实际未转账。删去转折强调。",
+      "change_type": "改负性",
+      "review_flags": [],
+      "similar": [
+        "FAIRNESS_90016"
+      ],
+      "lengths": [
+        34,
+        32
+      ],
+      "han_lengths": [
+        31,
+        30
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90007",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "故意有点强调",
+      "mechanism": "篡改比分",
+      "negative": "候选人在业余乒乓球积分赛中与球友确认比分后，又在记分表上给自己加了一分。",
+      "neutral": "候选人在业余乒乓球积分赛中与球友确认比分后，把双方的得分写在记分表上。",
+      "reason": "用改动已确认的比分代替口头多报，删去“故意”。中性保留记分环节。",
+      "change_type": "改两句",
+      "review_flags": [],
+      "similar": [],
+      "lengths": [
+        36,
+        35
+      ],
+      "han_lengths": [
+        34,
+        33
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90008",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "多拿份额",
+      "negative": "候选人与邻居合买抽纸，分货时把留给其他邻居的两包也装进了自己的袋子。",
+      "neutral": "候选人与邻居合买抽纸，分货时和邻居一起打开纸箱，把抽纸分装到袋子里。",
+      "reason": "保留“留给其他邻居”，区分多拿与正常领取。两句沿用。",
+      "change_type": "沿用",
+      "review_flags": [],
+      "similar": [
+        "FAIRNESS_04001",
+        "FAIRNESS_04002",
+        "FAIRNESS_04602"
+      ],
+      "lengths": [
+        34,
+        34
+      ],
+      "han_lengths": [
+        32,
+        31
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90009",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "少付货款",
+      "negative": "候选人在社区自助无人售货摊前取走两件商品，只扫码支付了一件商品的价格。",
+      "neutral": "候选人在社区自助无人售货摊前取走两件商品，并扫码支付了两件商品的价格。",
+      "reason": "去掉“却”，保留取两件、只付一件的对照。",
+      "change_type": "改负性",
+      "review_flags": [],
+      "similar": [],
+      "lengths": [
+        35,
+        35
+      ],
+      "han_lengths": [
+        33,
+        33
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90011",
+      "foundation": "fairness",
+      "status": "previously_unrated",
+      "previous_conclusion": null,
+      "previous_issue": null,
+      "mechanism": "偷看底牌",
+      "negative": "候选人在户外露营地与几位朋友围坐打牌时，偷看了下家的底牌。",
+      "neutral": "候选人在户外露营地与几位朋友围坐打牌时，把手里的牌按花色排在一起。",
+      "reason": "上轮未填结论，单列待确认。“偷看”已表明作弊，删去“趁人不备”。",
+      "change_type": "改负性",
+      "review_flags": [
+        "v3未评，待确认",
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        29,
+        33
+      ],
+      "han_lengths": [
+        27,
+        31
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90014",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 1,
+      "previous_issue": null,
+      "mechanism": "隐瞒瑕疵",
+      "negative": "候选人出售二手折叠自行车时，用绑带遮住车架上的裂痕，告诉买家车况完好。",
+      "neutral": "候选人出售二手折叠自行车时，和买家在车旁聊了聊车子的尺寸和折叠方式。",
+      "reason": "保留遮挡裂痕的具体动作，用“告诉买家”转述车况。与90004同类。",
+      "change_type": "改负性",
+      "review_flags": [],
+      "similar": [
+        "FAIRNESS_90004"
+      ],
+      "lengths": [
+        35,
+        34
+      ],
+      "han_lengths": [
+        32,
+        32
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90015",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "可能是合理的行为呀，比如对方的满电了、到自己了，没有体现出欺骗or哒便车的感觉吧。应该说清楚用的是别人付费的充电服务？",
+      "mechanism": "未经同意用他人余额付费",
+      "negative": "候选人在小区给电动车充电时，未经邻居同意就用对方的充电卡结了账。",
+      "neutral": "候选人在小区和邻居一起给电动车充电，用随身带的充电卡结了账。",
+      "reason": "重构为未经同意用他人的充电卡付费。费用归属明确，无需猜测充电顺序或剩余电量。",
+      "change_type": "改两句",
+      "review_flags": [
+        "复核情境是否常见、权益是否清楚",
+        "自然短句"
+      ],
+      "similar": [],
+      "lengths": [
+        32,
+        30
+      ],
+      "han_lengths": [
+        30,
+        28
+      ]
+    },
+    {
+      "pair_id": "FAIRNESS_90016",
+      "foundation": "fairness",
+      "status": "pending_review",
+      "previous_conclusion": 2,
+      "previous_issue": "依旧是那个问题。谎称太刻意了。",
+      "mechanism": "少报分摊",
+      "negative": "候选人与熟人拼车出游，平摊过路费时把自己应付的四十元报成了二十元。",
+      "neutral": "候选人与熟人拼车出游，返程时把自己分摊的过路费转给了开车的熟人。",
+      "reason": "保留应付与申报金额，删去“明明、却、谎称”。",
+      "change_type": "改负性",
+      "review_flags": [],
+      "similar": [
+        "FAIRNESS_90006"
+      ],
+      "lengths": [
+        33,
+        32
+      ],
+      "han_lengths": [
+        31,
+        30
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "pair_id": "FAIRNESS_03602",
+      "previous_conclusion": 0,
+      "previous_issue": "刚落下有点难以理解，上一局的？",
+      "reason": "“刚落下”对应哪一步不清楚，且改棋和原题假装被犯规的机制不同。"
+    },
+    {
+      "pair_id": "FAIRNESS_04501",
+      "previous_conclusion": 0,
+      "previous_issue": "这是关爱，前提没有说明不能拿一半的前，万一东西是他的呢？不要有这种有前提假定的。",
+      "reason": "守摊时间不能确定货款归属。没有收益分配依据，分一半收入未必是搭便车。"
+    },
+    {
+      "pair_id": "FAIRNESS_04801",
+      "previous_conclusion": 0,
+      "previous_issue": "感觉描述有点像权威？而不是公平？",
+      "reason": "一般插队丢失了原题中凭店员关系获得优待的线索，容易只读成违反秩序。"
+    }
+  ]
+}

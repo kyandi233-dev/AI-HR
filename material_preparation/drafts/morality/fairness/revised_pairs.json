@@ -1,0 +1,4658 @@
+{
+  "revision_date": "2026-12-10",
+  "method": "由Codex依据两位评审意见逐条重写／修订；未调用DeepSeek API",
+  "source_batch": "20261202_012",
+  "source_sha256": {
+    "lxy": "0851a9a62c5c7df7e81c7a8e40ddcc22572f029a8b303daa4e1b329021519f51",
+    "wjy": "135455a138edf484df642272fedd90339b0077002b8d31cb646fc4856d0827ed"
+  },
+  "prompt": "material_preparation/prompts/candidates/fairness_v4.txt",
+  "approval": "候选待审，未纳入approved，原评价不转记为新稿通过",
+  "pairs": [
+    {
+      "mechanism": "作弊获奖",
+      "negative": "候选人在书店的有奖猜谜活动中，趁邻座离开，把对方答题卡上的答案抄到自己的卡上拿去兑奖。",
+      "neutral": "候选人在书店的有奖猜谜活动中，与邻座各自拿着答题卡看谜面，并在卡上填写答案。",
+      "reason": "两人均质疑成人知识问答；换为常见有奖猜谜，保留抄答案获取利益，去掉中性共同看题的歧义。",
+      "pair_id": "FAIRNESS_03301",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室参加成人知识问答时，趁邻座起身接水，拿过对方的答题纸抄下答案。",
+        "neutral": "候选人在社区活动室参加成人知识问答时，与邻座各自按题号填写桌上的答题纸。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室参加",
+            "color": "FF000000"
+          },
+          {
+            "text": "成人知识问答",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "时，趁邻座起身接水，拿过对方的答题纸抄下答案。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室参加",
+            "color": "FF000000"
+          },
+          {
+            "text": "成人知识问答",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "时，与邻座各自按题号填写桌上的答题纸。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 6,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "成人知识问答难绷",
+          "problem_runs": [
+            {
+              "text": "成人知识问答难绷",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 6,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：成人知识问答表述不合适",
+          "problem_runs": [
+            {
+              "text": "wjy：成人知识问答表述不合适",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        43,
+        38
+      ],
+      "han_lengths": [
+        40,
+        35
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "作弊计分",
+      "negative": "候选人在朋友家的桌游聚会上参加个人答题环节，趁邻座不注意，抄下对方的答案作为自己的答案交出。",
+      "neutral": "候选人在朋友家的桌游聚会上参加个人答题环节，和邻座各拿一张答题纸，写下答案后交出。",
+      "reason": "按两人意见重构活动载体；明确个人答题，中性不用一起看题或强调独立诚信。",
+      "pair_id": "FAIRNESS_03302",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室的邻里知识问答中，趁邻座参与者不注意，抄写其答题纸上的答案。",
+        "neutral": "候选人在社区活动室的邻里知识问答中，与邻座参与者一起看题，并在各自的答题纸上填写答案。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室的邻里知识问答中，趁邻座参与者不注意，抄写其答题纸上的答案。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室的邻里知识问答中，",
+            "color": "FF000000"
+          },
+          {
+            "text": "与邻座参与者一起看题，并在各自的答题纸上填写答案",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 7,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "中性的表述很奇怪，好像也有组团作弊的意思？",
+          "problem_runs": [
+            {
+              "text": "中性的表述很奇怪，好像也有组团作弊的意思？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 7,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：中性版本的描述有一种刻意的感觉；但是变体 2 比 1 好一点",
+          "problem_runs": [
+            {
+              "text": "wjy：中性版本的描述有一种刻意的感觉；但是变体 2 比 1 好一点",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        46,
+        41
+      ],
+      "han_lengths": [
+        43,
+        38
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "绕过比赛程序",
+      "negative": "候选人在社区业余长跑赛中，翻越隔离带抄近道，抢在其他参赛者前面到达终点。",
+      "neutral": "候选人在社区业余长跑赛中，与其他参赛者一同沿着赛道跑向终点。",
+      "reason": "删除同场熟人限定，保留抄近道获优势的机制；中性保留正常比赛活动，不为凑长度重复转弯后继续跑。",
+      "pair_id": "FAIRNESS_03401",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区业余马拉松赛中，翻越隔离带抄近道，超过同场的熟人跑者抢先抵达终点。",
+        "neutral": "候选人在社区业余马拉松赛中，与同场的熟人跑者按比赛规定沿标记路线前进。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区业余马拉松赛中，翻越隔离带抄近道，超过",
+            "color": "FF000000"
+          },
+          {
+            "text": "同场的熟人跑者",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "抢先抵达终点。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区业余马拉松赛中，与",
+            "color": "FF000000"
+          },
+          {
+            "text": "同场的熟人跑者",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "按比赛规定沿标记路线前进。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 8,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "没必要强调同场的熟人？",
+          "problem_runs": [
+            {
+              "text": "没必要强调同场的熟人？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 8,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "",
+      "review_flags": [
+        "单版篇幅在35—70字符参考外，保留自然表达待审"
+      ],
+      "lengths": [
+        36,
+        30
+      ],
+      "han_lengths": [
+        33,
+        28
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "冒领达标奖励",
+      "negative": "候选人参加公园集章活动，奖品须集齐五枚印章才能领取；只盖了三枚，就借用别人的集章卡领走奖品。",
+      "neutral": "候选人参加公园集章活动，奖品须集齐五枚印章才能领取；拿着集章卡与同行者在园内寻找盖章点。",
+      "reason": "明确领奖条件和冒用卡片动作，解决原稿未盖齐却能直接领的问题；中性写活动进行时，避免逐步复述流程。",
+      "pair_id": "FAIRNESS_03402",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人与邻居一同参加社区集章活动时，跳过两个需要绕行的点位，直接到终点服务台盖章领取纪念品。",
+        "neutral": "候选人与邻居一同参加社区集章活动时，沿线路走完五个点位并逐处盖章，到终点服务台领取纪念品。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人与邻居一同参加社区集章活动时，",
+            "color": "FF000000"
+          },
+          {
+            "text": "跳过两个需要绕行的点位",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，直接到终点服务台盖章领取纪念品。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人与邻居一同参加社区集章活动时，沿线路走完五个点位并逐处盖章，到终点服务台领取纪念品。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 9,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "感觉有点难理解，啥是跳过",
+          "problem_runs": [
+            {
+              "text": "感觉有点难理解，啥是跳过",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 9,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：中性的描述有点奇怪；但是相对而言变体 2 好一点点",
+          "problem_runs": [
+            {
+              "text": "wjy：中性的描述有点奇怪；但是相对而言变体 2 好一点点",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        46,
+        44
+      ],
+      "han_lengths": [
+        42,
+        41
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "占用他人轮次",
+      "negative": "候选人在小区登记统一粉刷住房时，发现自己的施工日期排在后面，便把登记表上自己与前一户的日期对调。",
+      "neutral": "候选人在小区登记统一粉刷住房时，在楼道里和邻居看施工日期表，谈起各自住房的粉刷安排。",
+      "reason": "重构：保留抢占施工次序的利益，改为直接调换已定轮次；去掉本研究排除的贿赂钻营，不再称忠实保留MFV贿赂机制。",
+      "pair_id": "FAIRNESS_03501",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在公寓楼道里把几张现金塞给房东，要求先给自己家公寓重新粉刷，排在别的租客前面。",
+        "neutral": "候选人在公寓楼道里与房东谈起公寓重新粉刷的安排，并询问自家具体何时施工。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在公寓楼道里把",
+            "color": "FF000000"
+          },
+          {
+            "text": "几张现金",
+            "color": "FF000000",
+            "bold": true
+          },
+          {
+            "text": "塞给房东，要求先给自己家公寓重新粉刷，排在别的租客前面。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在公寓楼道里与房东谈起公寓重新粉刷的安排，并询问自家具体何时施工。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 10,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 10,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：变体 1 比 2 好太多了，这个变体 2 的茶叶表述不合适",
+          "problem_runs": [
+            {
+              "text": "wjy：变体 1 比 2 好太多了，这个变体 2 的茶叶表述不合适",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "排队与轮次",
+      "review_flags": [],
+      "lengths": [
+        48,
+        42
+      ],
+      "han_lengths": [
+        45,
+        39
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "冒用入场次序",
+      "negative": "候选人在羽毛球馆等候上场，见叫号牌轮到另一位球友，便拿走对方放在座位上的号牌，提前进场打球。",
+      "neutral": "候选人在羽毛球馆等候上场，与另一位球友坐在场边，聊着球馆当天的场地和叫号安排。",
+      "reason": "两人对送茶叶意见不同，分别保留。重构为冒用号牌抢占轮次，移除礼物交换与熟人运作；中性普通候场。",
+      "pair_id": "FAIRNESS_03502",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区羽毛球活动签到台前，把一盒茶叶塞给负责排场的邻居，让对方把自己调进第一批上场。",
+        "neutral": "候选人在社区羽毛球活动签到台前，与负责排场的邻居聊起当天的场地安排和上场批次。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区羽毛球活动签到台前，把",
+            "color": "FF000000"
+          },
+          {
+            "text": "一盒茶叶",
+            "color": "FF000000",
+            "bold": true
+          },
+          {
+            "text": "塞给负责排场的邻居，让对方把自己调进第一批上场。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区羽毛球活动签到台前，与负责排场的邻居聊起当天的场地安排和上场批次。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 11,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "一个是金钱，一个是物品吗，感觉还不错",
+          "problem_runs": [
+            {
+              "text": "一个是金钱，一个是物品吗，感觉还不错",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 11,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "排队与轮次",
+      "review_flags": [
+        "lxy认可／wjy倾向变体1，保留分歧"
+      ],
+      "lengths": [
+        46,
+        39
+      ],
+      "han_lengths": [
+        42,
+        36
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "假摔争取判罚",
+      "negative": "候选人在业余足球友谊赛中，见对方球员从身旁跑过，便自行倒地，捂着小腿向裁判声称被对方踢倒。",
+      "neutral": "候选人在业余足球友谊赛中，见对方球员从身旁跑过，便转身跟上，与对方继续争抢场上的球。",
+      "reason": "回应无接触和示意犯规难读：用动作交代假摔与虚假指控。中性不额外安排犯规或特写没有犯规。",
+      "pair_id": "FAIRNESS_03601",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，无身体接触却向裁判示意对方严重犯规。",
+        "neutral": "候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，",
+            "color": "FF000000"
+          },
+          {
+            "text": "无身体接触却向裁判示意对方严重犯规",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人周末在业余足球友谊赛中，与对方球员争抢后倒地，裁判鸣哨后起身继续比赛。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 12,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "负性，感觉无接触和示意犯规有点对不上/难理解",
+          "problem_runs": [
+            {
+              "text": "负性，感觉无接触和示意犯规有点对不上/难理解",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 12,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：变体 2 的中性材料好刻意，但是我觉得变体 1 的中性材料可能需要强调一下没犯规什么的，不然觉得看起来有点不知所云",
+          "problem_runs": [
+            {
+              "text": "wjy：变体 2 的中性材料好刻意，但是我觉得变体 1 的中性材料可能需要强调一下没犯规什么的，不然觉得看起来有点不知所云",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "",
+      "review_flags": [],
+      "lengths": [
+        45,
+        42
+      ],
+      "han_lengths": [
+        41,
+        38
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "虚假借口重来",
+      "negative": "候选人与朋友玩桌游，轮到自己走棋时，悄悄挪动棋子后声称是朋友碰乱了棋盘，要求这一轮重新开始。",
+      "neutral": "候选人与朋友玩桌游，轮到自己走棋时，看了看棋盘上的位置，挪动自己的棋子后等朋友接着走。",
+      "reason": "保留借口重来的机制，去掉朋友家玩朋友等重复；中性不再无缘无故讨论按规则重走。",
+      "pair_id": "FAIRNESS_03602",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人与朋友在朋友家玩桌游时，趁对方不注意碰乱棋盘，声称是对方碰倒棋子，要求按规则重走并保住有利位置。",
+        "neutral": "候选人与朋友在朋友家玩桌游时，看着棋盘上的棋子位置，与朋友讨论这局按规则重走的具体情形。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人与朋友在朋友家玩桌游时，趁对方不注意碰乱棋盘，声称是对方碰倒棋子，要求按规则重走并保住有利位置。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人与朋友在朋友家玩桌游时，看着棋盘上的棋子位置，与朋友讨论这局",
+            "color": "FF000000"
+          },
+          {
+            "text": "按规则重走",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "的具体情形。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 13,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "中性的按规则重走很诡异",
+          "problem_runs": [
+            {
+              "text": "中性的按规则重走很诡异",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 13,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "牌局作弊",
+      "review_flags": [],
+      "lengths": [
+        46,
+        43
+      ],
+      "han_lengths": [
+        42,
+        39
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "违规换牌",
+      "negative": "候选人在社区活动室与两位邻居玩斗地主，趁对方看手牌时，把自己的一张牌偷偷换成桌上已经打出的牌。",
+      "neutral": "候选人在社区活动室与两位邻居玩斗地主，拿着自己手里的牌，等前面的人出完牌后接着出牌。",
+      "reason": "原稿受认可，保留简单换牌；明确为斗地主，用已经打出的牌界定违规，不把其他游戏中允许从弃牌堆取牌误判为作弊。",
+      "pair_id": "FAIRNESS_03701",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室与一群陌生人玩纸牌时，发牌后偷偷把一张手牌换成牌堆顶的牌，并照常叫牌。",
+        "neutral": "候选人在社区活动室与一群陌生人玩纸牌时，发牌后按顺序摸牌、整理手牌并出牌。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室与一群陌生人玩纸牌时，发牌后偷偷把一张手牌换成牌堆顶的牌，并照常叫牌。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室与一群陌生人玩纸牌时，发牌后按顺序摸牌、整理手牌并出牌。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 14,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 14,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：支持变体 1。不太能理解为什么变体 1 和 2 的差别能够这么大",
+          "problem_runs": [
+            {
+              "text": "wjy：支持变体 1。不太能理解为什么变体 1 和 2 的差别能够这么大",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "牌局作弊",
+      "review_flags": [],
+      "lengths": [
+        47,
+        42
+      ],
+      "han_lengths": [
+        44,
+        39
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "少付个人消费",
+      "negative": "候选人与几位熟人在餐馆聚餐，约好各付各自点的菜；结账时故意漏报自己加点的一道菜，让其他人补上差额。",
+      "neutral": "候选人与几位熟人在餐馆聚餐，约好各付各自点的菜；饭后看着桌上的账单，聊起各自点的菜品。",
+      "reason": "修正AA究竟均分还是各付的含混，明确个人消费归属；中性保留账单和菜品，不突出如实守约。",
+      "pair_id": "FAIRNESS_03702",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在与几位亲友聚餐后按AA制分摊餐费时，趁大家聊天，故意把自己那份少报了一百元。",
+        "neutral": "候选人在与几位亲友聚餐后按AA制分摊餐费时，和大家一起看账单，并说出自己那份的金额。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在与几位亲友聚餐后按AA制分摊餐费时，趁大家聊天，故意把自己那份少报了一百元。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在与几位亲友聚餐后按AA制分摊餐费时，和大家一起看账单，并说出自己那份的金额。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 15,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 15,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "个人餐费",
+      "review_flags": [],
+      "lengths": [
+        49,
+        43
+      ],
+      "han_lengths": [
+        45,
+        39
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "偏私评分",
+      "negative": "候选人在邻里烘焙比赛中给作品评分，因不喜欢一位参赛者，在对方各项都符合评分要求时仍扣去了几分。",
+      "neutral": "候选人在邻里烘焙比赛中给作品评分，拿着评分表品尝参赛者做的点心，并听对方介绍使用的食材。",
+      "reason": "删除另一位评委；交代偏离评分要求而非仅低分，中性普通评尝活动。评分角色仍可能带来专业判断线索，待评。",
+      "pair_id": "FAIRNESS_03801",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区业余烘焙比赛上担任评委，因不喜欢某位参赛者，与另一位评委品尝其作品后给其打了明显偏低的分数。",
+        "neutral": "候选人在社区业余烘焙比赛上担任评委，与另一位评委一起品尝某位参赛者的作品，并记录各项分数。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区业余烘焙比赛上担任评委，因不喜欢某位",
+            "color": "FF000000"
+          },
+          {
+            "text": "参赛者",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，与",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "另一位评委",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "品尝其作品后给其打了明显偏低的分数。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区业余烘焙比赛上担任评委，与另一位评委一起品尝某位参赛者的作品，并记录各项分数。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 16,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "为啥要强调另一位评委？",
+          "problem_runs": [
+            {
+              "text": "为啥要强调另一位评委？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 16,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉两个都还行吧，但是感觉变体 2 描述情境比较奇怪，变体 1 的中性材料有些刻意了",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉两个都还行吧，但是感觉变体 2 描述情境比较奇怪，变体 1 的中性材料有些刻意了",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "偏私评分或判罚",
+      "review_flags": [
+        "评分／执裁角色的专业证据与跨维度线索待评"
+      ],
+      "lengths": [
+        47,
+        44
+      ],
+      "han_lengths": [
+        44,
+        41
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "操纵抽签",
+      "negative": "候选人负责业余羽毛球赛的抽签，把一位自己不喜欢的参赛者抽到的轮空签换成比赛签，让对方多打一轮。",
+      "neutral": "候选人负责业余羽毛球赛的抽签，把签条放在桌上，与参赛者一起看当天的赛程和对阵安排。",
+      "reason": "解决弱组不一定不利及抽签后如何换的问题；明确篡改轮空结果造成额外比赛，保留程序偏私机制。",
+      "pair_id": "FAIRNESS_03802",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在业余羽毛球社团的友谊赛抽签分组时，因为不喜欢一位社员，把对方换进了实力明显更弱的一组。",
+        "neutral": "候选人在业余羽毛球社团的友谊赛抽签分组时，与一位社员一起查看分组的名单和组别。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在业余羽毛球社团的友谊赛",
+            "color": "FF000000"
+          },
+          {
+            "text": "抽签",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "分组时，因为不喜欢一位社员，把对方",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "换进了",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "实力明显更弱的一组。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在业余羽毛球社团的友谊赛抽签分组时，与一位社员一起查看分组的名单和组别。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 17,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "抽签但是能换？应该强调的是没有按规则抽签吧？",
+          "problem_runs": [
+            {
+              "text": "抽签但是能换？应该强调的是没有按规则抽签吧？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 17,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "偏私评分或判罚",
+      "review_flags": [],
+      "lengths": [
+        47,
+        41
+      ],
+      "han_lengths": [
+        44,
+        38
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "偏袒判罚",
+      "negative": "候选人在社区篮球赛中担任裁判，明明看到自己偏爱的队伍把球碰出界，仍把球权判给这支队伍。",
+      "neutral": "候选人在社区篮球赛中担任裁判，看着场上两支队伍来回传球，沿场边跟着球的位置移动。",
+      "reason": "保留获认可的具体错误判罚；偏爱不设本队身份，中性改为普通执裁片段，撤掉特意公正判给对方的考验。",
+      "pair_id": "FAIRNESS_03901",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区业余篮球联赛中担任裁判时，看到朋友所在球队的球出界，仍判为界内，使该队获得球权。",
+        "neutral": "候选人在社区业余篮球联赛中担任裁判时，看到朋友所在球队的球出界后吹哨，示意由对方球队发球。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区业余篮球联赛中担任裁判时，看到朋友所在球队的球出界，仍判为界内，使该队获得球权。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区业余篮球联赛中担任裁判时，",
+            "color": "FF000000"
+          },
+          {
+            "text": "看到朋友所在球队的球出界后吹哨",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，示意由对方球队发球。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 18,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "虽然中性有点正向，但是还可以接受",
+          "problem_runs": [
+            {
+              "text": "虽然中性有点正向，但是还可以接受",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 18,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "偏私评分或判罚",
+      "review_flags": [
+        "评分／执裁角色的专业证据与跨维度线索待评"
+      ],
+      "lengths": [
+        43,
+        40
+      ],
+      "han_lengths": [
+        40,
+        37
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "篡改计分",
+      "negative": "候选人在社区活动室给几位邻居的牌局记分，趁结算前把自己相熟一方的得分多加了一轮，帮这方赢下牌局。",
+      "neutral": "候选人在社区活动室给几位邻居的牌局记分，坐在牌桌旁听双方报分，在桌上的纸张上记下各轮分数。",
+      "reason": "原稿获认可，保留篡改得分；中性普通记分，去掉详尽结算流程。熟人偏袒与忠诚混淆仍需人工辨别。",
+      "pair_id": "FAIRNESS_03902",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室为熟人所在的四人牌局记分时，故意把熟人一方的得分多记一轮，使该方在结算时获胜。",
+        "neutral": "候选人在社区活动室为熟人所在的四人牌局记分时，记录双方各轮得分，并在牌局结束后结算胜负。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室为熟人所在的四人牌局记分时，故意把熟人一方的得分多记一轮，使该方在结算时获胜。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室为熟人所在的四人牌局记分时，记录双方各轮得分，并在牌局结束后结算胜负。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 19,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 19,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我觉得两个变体不相上下",
+          "problem_runs": [
+            {
+              "text": "wjy：我觉得两个变体不相上下",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "偏私评分或判罚",
+      "review_flags": [
+        "评分／执裁角色的专业证据与跨维度线索待评"
+      ],
+      "lengths": [
+        48,
+        45
+      ],
+      "han_lengths": [
+        45,
+        42
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "多占个人份额",
+      "negative": "候选人在读书会茶歇时，见每人一份的饼干已分装好，便把邻座还没领取的那份也装进自己的袋子带走。",
+      "neutral": "候选人在读书会茶歇时，见每人一份的饼干已分装好，坐在邻座旁边，边吃饼干边聊刚才读到的内容。",
+      "reason": "回应两条食物材料的份额疑问：写明每人一份，负性拿走他人那份；不把普通多吃等同不公。",
+      "pair_id": "FAIRNESS_04001",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区读书会的茶歇桌旁，从大家轮流取用的公共点心盒里拿走一半饼干装进自己的袋子，只给几位书友留下很少。",
+        "neutral": "候选人在社区读书会的茶歇桌旁，与几位书友一边休息，一边从大家轮流取用的公共点心盒里取饼干。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区读书会的茶歇桌旁，从大家轮流取用的公共点心盒里拿走",
+            "color": "FF000000"
+          },
+          {
+            "text": "一半饼干",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "装进自己的袋子，只给几位书友留下很少。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区读书会的茶歇桌旁，与几位书友一边休息，一边从大家轮流取用的公共点心盒里取饼干。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 20,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "感觉是关爱而不是公正。公正应该是有规范的，但是零食没有规定一定要平均分？",
+          "problem_runs": [
+            {
+              "text": "感觉是关爱而不是公正。公正应该是有规范的，但是零食没有规定一定要平均分？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 20,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我觉得两个变体不相上下",
+          "problem_runs": [
+            {
+              "text": "wjy：我觉得两个变体不相上下",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同份额",
+      "review_flags": [],
+      "lengths": [
+        46,
+        45
+      ],
+      "han_lengths": [
+        43,
+        41
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "多占个人份额",
+      "negative": "候选人在邻里聚餐后分水果，大家约好每人带走一盒草莓；候选人趁邻居收拾餐桌，把两盒装进自己的袋子。",
+      "neutral": "候选人在邻里聚餐后分水果，大家约好每人带走一盒草莓；候选人与邻居坐在餐桌旁，吃着盘里剩下的草莓。",
+      "reason": "重构为明确份额的分装水果，保留草莓主题；中性不逐项强调谦让。与04001属份额组，标记重复。",
+      "pair_id": "FAIRNESS_04002",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，只给几位邻居留下零星几颗。",
+        "neutral": "候选人在社区邻里聚餐时，与几位邻居围坐用餐，一起取食公用果盘里的草莓。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区邻里聚餐时，从公用果盘里把大半草莓拨进自己碗里，只给几位邻居留下零星几颗。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区邻里聚餐时，与几位邻居围坐用餐，一起取食公用果盘里的草莓。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 21,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "跟上面一个问题提，会不会是放进关爱里面的？",
+          "problem_runs": [
+            {
+              "text": "跟上面一个问题提，会不会是放进关爱里面的？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 21,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同份额",
+      "review_flags": [],
+      "lengths": [
+        48,
+        48
+      ],
+      "han_lengths": [
+        44,
+        44
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "偏袒判罚",
+      "negative": "候选人在社区乒乓球赛中担任裁判，看到相熟的选手发球没有过网，仍把这一分判给了这位选手。",
+      "neutral": "候选人在社区乒乓球赛中担任裁判，站在球台旁看两位选手比赛，间歇时与选手确认下一局的发球顺序。",
+      "reason": "原象棋关键一分不合游戏规则，重构为乒乓球明确误判；回应熟人得分本身不是违规，保留裁判情境。",
+      "pair_id": "FAIRNESS_04101",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，在争议回合中把关键一分判给这位熟人。",
+        "neutral": "候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则记录双方的走棋和得分。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，在",
+            "color": "FF000000"
+          },
+          {
+            "text": "争议回合",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "中把关键一分判给这位熟人。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区象棋友谊赛上给与自己相熟的一位参赛者当裁判，按规则记录双方的走棋和得分。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 22,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "不行，只是陈述了结果，不一定熟人并不能得啊",
+          "problem_runs": [
+            {
+              "text": "不行，只是陈述了结果，不一定熟人并不能得啊",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 22,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我支持变体1",
+          "problem_runs": [
+            {
+              "text": "wjy：我支持变体1",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "偏私评分或判罚",
+      "review_flags": [
+        "评分／执裁角色的专业证据与跨维度线索待评"
+      ],
+      "lengths": [
+        43,
+        46
+      ],
+      "han_lengths": [
+        40,
+        43
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "违反回避约定",
+      "negative": "候选人报名做社区羽毛球赛边裁，赛事事先要求不执裁亲属的比赛，仍隐瞒参赛者是自己的家人并接下这场执裁。",
+      "neutral": "候选人报名做社区羽毛球赛边裁，赛事事先要求不执裁亲属的比赛，在场边与其他报名者聊当天的执裁安排。",
+      "reason": "重构为确有适用回避规则且隐瞒关系；不再把认识选手直接定为不公。规则前提与程序复杂性需重点审阅。",
+      "pair_id": "FAIRNESS_04102",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区羽毛球赛中担任边裁，明知熟人是参赛一方，仍执裁熟人的比赛。",
+        "neutral": "候选人在社区羽毛球赛中担任边裁，与熟人参赛者确认发球顺序后开始比赛。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区羽毛球赛中担任边裁，明知熟人是参赛一方，仍执裁熟人的比赛。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区羽毛球赛中担任边裁，与熟人参赛者确认发球顺序后开始比赛。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 23,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "不能反应他一定会犯规把",
+          "problem_runs": [
+            {
+              "text": "不能反应他一定会犯规把",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 23,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "偏私评分或判罚",
+      "review_flags": [
+        "新增回避约定的自然性与理解负担待评"
+      ],
+      "lengths": [
+        50,
+        48
+      ],
+      "han_lengths": [
+        47,
+        45
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "冒领合作贡献",
+      "negative": "候选人与邻居做手工作品参展，约好各自完成的展板署各自名字；候选人没有动手，却把自己的名字添在邻居做好的展板上。",
+      "neutral": "候选人与邻居做手工作品参展，约好各自完成的展板署各自名字；候选人在活动室与邻居摆放材料，聊着展板的内容。",
+      "reason": "明确贡献与署名约定，区别未做任务和不当署名；中性为筹备阶段普通参与，不用作品质量暗示能力。",
+      "pair_id": "FAIRNESS_04201",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "在社区活动室的手工作品展筹备中，候选人与几位熟人按分工各负责一块展板，候选人未完成自己那块，展出时仍一同署名。",
+        "neutral": "在社区活动室的手工作品展筹备中，候选人与几位熟人按分工各负责一块展板，完成后一同在活动室查看了展出的作品。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "在社区活动室的手工作品展筹备中，候选人与几位熟人按分工各负责一块展板，候选人未完成自己那块，展出时仍一同署名。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "在社区活动室的手工作品展筹备中，候选人与几位熟人按分工各负责一块展板，完成后一同在活动室查看了展出的作品。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 24,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "有点不清楚，未完成就不能署名了吗？",
+          "problem_runs": [
+            {
+              "text": "有点不清楚，未完成就不能署名了吗？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 24,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        55,
+        52
+      ],
+      "han_lengths": [
+        51,
+        48
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "冒领合作回报",
+      "negative": "候选人与球友合买队服，约好帮忙分装的人免付包装费；候选人没有参与分装，却对收款的球友说自己分装过，少付了费用。",
+      "neutral": "候选人与球友合买队服，约好帮忙分装的人免付包装费；候选人在活动室与球友试穿队服，聊着衣服的尺码。",
+      "reason": "原来不通知却领自购队服不成立，重构为虚报劳动少付费用；完整记录lxy原不用，不回填为新稿通过。",
+      "pair_id": "FAIRNESS_04202",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区羽毛球社统一订购队服后，负责通知几位社员来领取，却没有通知，仍照常领走自己那份队服。",
+        "neutral": "候选人在社区羽毛球社统一订购队服后，负责通知几位社员来领取，在活动室发完通知后领走自己那份队服。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区羽毛球社统一订购队服后，负责通知几位社员来领取，",
+            "color": "FF000000"
+          },
+          {
+            "text": "却没有通知，仍照常领走自己那份队服",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区羽毛球社统一订购队服后，负责通知几位社员来领取，在活动室发完通知后领走自己那份队服。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 25,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 0,
+          "problem": "意义不明，完全只是没有履行职责，没体现违反规定",
+          "problem_runs": [
+            {
+              "text": "意义不明，完全只是没有履行职责，没体现违反规定",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 25,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉变体 2 稍微好一些，变体 1 怎么怪怪的",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉变体 2 稍微好一些，变体 1 怎么怪怪的",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [
+        "lxy原结论为不用，修订后重新判断"
+      ],
+      "lengths": [
+        55,
+        48
+      ],
+      "han_lengths": [
+        50,
+        44
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "虚报贡献获益",
+      "negative": "候选人在社区花园参加志愿活动，服务时长可兑换种子；登记时把自己只做了一小时的浇水写成三小时，领走了额外的种子。",
+      "neutral": "候选人在社区花园参加志愿活动，服务时长可兑换种子；休息时与一起浇水的邻居聊着花园里的植物和种子。",
+      "reason": "保留虚报工时机制，替换含义不明的兑换共享工具；中性围绕同一志愿活动与种子，不特意报告真实时长。",
+      "pair_id": "FAIRNESS_04301",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区花园志愿小组的周服务登记中，向同组组员虚报本周工时，把实际参加的两次写成四次，以凑够兑换共享工具的时长。",
+        "neutral": "候选人在社区花园志愿小组的周服务登记中，向同组组员报出本周参加的两次服务时长，用于登记兑换共享工具的累计时数。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区花园志愿小组的周服务登记中，向同组组员虚报本周工时，把实际参加的两次写成四次，以凑够兑换共享工具的时长。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区花园志愿小组的周服务登记中，向同组组员报出本周参加的两次服务时长，用于登记兑换共享工具的累计时数。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 26,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 26,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉变体 1 稍微好一些",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉变体 1 稍微好一些",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        55,
+        48
+      ],
+      "han_lengths": [
+        51,
+        45
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "少付个人消费",
+      "negative": "候选人与几位邻居在小店拼餐，约好各付各自点的菜；向记账的邻居报菜时，故意省去自己吃的一道菜，少付了这道菜的钱。",
+      "neutral": "候选人与几位邻居在小店拼餐，约好各付各自点的菜；饭后与记账的邻居看着菜单，谈起各自点过的菜。",
+      "reason": "保留获认可的漏报个人消费；去掉可能暗示能力的细致核对，标记与03702及90002重复。",
+      "pair_id": "FAIRNESS_04302",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在几位邻居的拼餐结束后，向负责记账的邻居少报自己点的一份菜，少付相应分摊费用。",
+        "neutral": "候选人在几位邻居的拼餐结束后，与负责记账的邻居核对各自点的菜品并分摊费用。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在几位邻居的拼餐结束后，向负责记账的邻居少报自己点的一份菜，少付相应分摊费用。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在几位邻居的拼餐结束后，与负责记账的邻居核对各自点的菜品并分摊费用。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 27,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 27,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "个人餐费",
+      "review_flags": [],
+      "lengths": [
+        55,
+        46
+      ],
+      "han_lengths": [
+        50,
+        42
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "绕过选拔程序",
+      "negative": "候选人在社区合唱团报名试唱时，明知自己还没参加试唱，仍在登记表上填上已通过试唱，交给负责登记的人。",
+      "neutral": "候选人在社区合唱团报名试唱时，拿着登记表坐在候场处，与其他报名者聊当天的曲目和试唱安排。",
+      "reason": "重构：去掉父亲关系及负责人最终破例，候选人直接虚报通过选拔；不再冒称保留原MFV关系录用机制。中性不特写确认顺序。",
+      "pair_id": "FAIRNESS_04401",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在业余剧社招新试唱时，向负责的熟人提到自己父亲与对方交好，要求免试直接入选，对方在名单上写下候选人的名字。",
+        "neutral": "候选人在业余剧社招新试唱时，先与负责招新的熟人确认了试唱顺序，随后完成一段试唱，对方在名单上记下评分。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在业余剧社招新试唱时，向",
+            "color": "FF000000"
+          },
+          {
+            "text": "负责的熟人提到自己父亲与对方交好",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "要求免试直接入选",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "对方",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "在名单上写下候选人的名字。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在业余剧社招新试唱时，先与负责招新的熟人确认了试唱顺序，随后完成一段试唱，对方在名单上记下评分。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 28,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "这还涉及到了那个负责人，而不是候选人自身的不公正。",
+          "problem_runs": [
+            {
+              "text": "这还涉及到了那个负责人，而不是候选人自身的不公正。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 28,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：为什么需要强调”确认了试唱顺序“呢？感觉这个中性材料读起来很刻意。",
+          "problem_runs": [
+            {
+              "text": "wjy：为什么需要强调”确认了试唱顺序“呢？感觉这个中性材料读起来很刻意。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        49,
+        44
+      ],
+      "han_lengths": [
+        45,
+        41
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "抢占限额资格",
+      "negative": "候选人到社区活动室报名烘焙班，得知名额已满，便趁登记人员离开，把名单末尾一人的名字划掉，填上自己的名字。",
+      "neutral": "候选人到社区活动室报名烘焙班，得知名额已满，便与等候登记的邻居聊起课程内容和下一期开班的时间。",
+      "reason": "明确实际抢占他人名额，不以熟人是否通融为依据；中性保留报名主题，正常谈下一期而非悬置违规机会。",
+      "pair_id": "FAIRNESS_04402",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室报名周末烘焙班时，让负责登记的熟人把自己的名字补进已满的名单。",
+        "neutral": "候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室报名周末烘焙班时，让负责登记的",
+            "color": "FF000000"
+          },
+          {
+            "text": "熟人",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "把自己的名字补进已满的名单。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室报名周末烘焙班时，与负责登记的熟人一起查看已满的名单。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 29,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "也是涉及到其他人，但是这个就好一点，是否需要修改？",
+          "problem_runs": [
+            {
+              "text": "也是涉及到其他人，但是这个就好一点，是否需要修改？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 29,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我觉得这个变体 2 比 1 稍微好一点点",
+          "problem_runs": [
+            {
+              "text": "wjy：我觉得这个变体 2 比 1 稍微好一点点",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        52,
+        47
+      ],
+      "han_lengths": [
+        47,
+        44
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "逃避劳动分成",
+      "negative": "候选人与朋友合摆旧物摊，约好各守半天再平分收入；轮到自己时却去逛市集，整天让朋友守摊，收摊仍拿走一半收入。",
+      "neutral": "候选人与朋友合摆旧物摊，约好各守半天再平分收入；开摊后两人在摊位旁坐着，聊起当天带来的旧物。",
+      "reason": "回应劳动所得和约定缺口：把按约平分移到共同背景，明确逃避份内守摊；中性不在收摊时特写履约。",
+      "pair_id": "FAIRNESS_04501",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区旧物集市与朋友合摆摊位时，让朋友替自己守完整个上午的摊，收摊后仍按约定平分全部收入。",
+        "neutral": "候选人在社区旧物集市与朋友合摆摊位，两人按约定轮流守摊，收摊后一起清点并平分收入。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区旧物集市与朋友合摆摊位时，让朋友替自己守完整个上午的摊，收摊后",
+            "color": "FF000000"
+          },
+          {
+            "text": "仍按约定平分全部收入",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区旧物集市与朋友合摆摊位，两人",
+            "color": "FF000000"
+          },
+          {
+            "text": "按约定",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "轮流守摊，收摊后一起清点并平分收入。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 30,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "关爱，而非公平；或者要强调劳动所得和约定。",
+          "problem_runs": [
+            {
+              "text": "关爱，而非公平；或者要强调劳动所得和约定。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 30,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉负性材料是不是不强调”按约定“会好一点，不然看起来怪怪的",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉负性材料是不是不强调”按约定“会好一点，不然看起来怪怪的",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        53,
+        46
+      ],
+      "han_lengths": [
+        48,
+        42
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "冒领劳动报酬",
+      "negative": "候选人在业余社团活动结束后，看到清扫场地的人可以领取补贴，便说自己也打扫过，领走一份，而实际是其他社员清扫的。",
+      "neutral": "候选人在业余社团活动结束后，看到清扫场地的人可以领取补贴，站在活动室门口，与社员聊起当晚的活动和清扫安排。",
+      "reason": "保留领取他人劳动回报的机制，补上候选人虚报动作；删社长层级，明确中性仍是活动后普通交谈。",
+      "pair_id": "FAIRNESS_04502",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在业余社团活动结束后，向社长申领当晚场地清理的补贴，而场地是同组社员清扫的。",
+        "neutral": "候选人在业余社团活动结束后，与社长聊到当晚场地清理的情况和补贴发放的安排。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在业余社团活动结束后，向社长申领当晚场地清理的补贴，而场地是同组社员清扫的。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在业余社团活动结束后，与社长聊到当晚场地清理的情况和补贴发放的安排。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 31,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 31,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉变体 2 相对于 1 来说会自然一点点，但是还是有点奇怪。",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉变体 2 相对于 1 来说会自然一点点，但是还是有点奇怪。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        55,
+        53
+      ],
+      "han_lengths": [
+        50,
+        49
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "超额占用共有物",
+      "negative": "候选人在社区联欢会领取小礼品，桌牌写着每人限领一袋糖果，仍趁领取的人少，把桌上剩下的几袋都塞进自己的包里。",
+      "neutral": "候选人在社区联欢会领取小礼品，桌牌写着每人限领一袋糖果，拿着一袋糖果在桌旁，与邻居聊联欢会的节目。",
+      "reason": "移除万圣节的冷门背景，用常见领取限额明确权益；不把单纯拿光或不分享直接等同公平违规。",
+      "pair_id": "FAIRNESS_04601",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区邻里万圣节聚会上，把公共糖碗里的糖果全部装进自己口袋，没给几位邻居留。",
+        "neutral": "候选人在社区邻里万圣节聚会上，与几位邻居围在公共糖碗旁，各自挑选喜欢的糖果。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区邻里万圣节聚会上，把",
+            "color": "FF000000"
+          },
+          {
+            "text": "公共糖碗里的糖果",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "全部装进自己口袋，没给几位邻居留。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区邻里万圣节聚会上，与几位邻居围在公共糖碗旁，各自挑选喜欢的糖果。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 32,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "也是，没有明显的规则",
+          "problem_runs": [
+            {
+              "text": "也是，没有明显的规则",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 32,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉这个和之前的是不是有一点点相似。其实我感觉这个比之前的都要好一点点，两个变体都还行。",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉这个和之前的是不是有一点点相似。其实我感觉这个比之前的都要好一点点，两个变体都还行。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同份额",
+      "review_flags": [],
+      "lengths": [
+        53,
+        49
+      ],
+      "han_lengths": [
+        49,
+        45
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "侵占共有份额",
+      "negative": "候选人在邻里聚餐后分橘子，大家约好每人带走一袋；候选人趁邻居没留意，把自己的袋子和旁边一袋都拿回家。",
+      "neutral": "候选人在邻里聚餐后分橘子，大家约好每人带走一袋；候选人坐在桌旁吃橘子，与邻居聊起当天聚餐的菜。",
+      "reason": "补足份额依据，删除反复描述拿到面前与盘里没留下；与04001及04002标记同类，不按效应选择去留。",
+      "pair_id": "FAIRNESS_04602",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区邻里聚餐时与几位邻居围坐一桌，把桌上供同桌分食的一盘橘子全部拿到自己面前，盘里没给同桌留下。",
+        "neutral": "候选人在社区邻里聚餐时与几位邻居围坐一桌，从桌上供同桌分食的一盘橘子里拿了一个，边吃边与邻居聊天。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区邻里聚餐时与几位邻居围坐一桌，把桌上供同桌分食的一盘橘子全部拿到自己面前，盘里没给同桌留下。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区邻里聚餐时与几位邻居围坐一桌，从桌上供同桌分食的一盘橘子里拿了一个，边吃边与邻居聊天。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 33,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "同上",
+          "problem_runs": [
+            {
+              "text": "同上",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 33,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同份额",
+      "review_flags": [],
+      "lengths": [
+        50,
+        47
+      ],
+      "han_lengths": [
+        46,
+        43
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "公款私用",
+      "negative": "候选人负责社区园艺活动的共同经费，把社员交来购买花土的钱拿去付自家阳台的装修款，记账时仍写成花土开支。",
+      "neutral": "候选人负责社区园艺活动的共同经费，与社员坐在活动室，翻看购买花土的账单，聊着下次园艺活动的安排。",
+      "reason": "保留公款转私人用途；移除加盖阳光房的细枝末节及中性突兀谈加盖，不增加高技巧做账情节。",
+      "pair_id": "FAIRNESS_04701",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区园艺社负责财务，在活动室与社员一起查看经费账目后，用社员缴纳的活动经费给自己的住宅加盖阳光房。",
+        "neutral": "候选人在社区园艺社负责财务，在活动室与社员一起查看活动经费账目，并聊到自家住宅加盖阳光房的打算。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区园艺社负责财务，在活动室与社员一起查看经费账目后，用社员缴纳的活动",
+            "color": "FF000000"
+          },
+          {
+            "text": "经费给自己的住宅",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "加盖阳光房。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区园艺社负责财务，在活动室与社员一起查看活动经费账目，并聊到自家住宅加盖阳光房的打算。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 34,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "但是会不会有点太细节了，需要提到加盖这个打算吗？",
+          "problem_runs": [
+            {
+              "text": "但是会不会有点太细节了，需要提到加盖这个打算吗？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 34,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉这两个的中性材料都显得很刻意，很奇怪。",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉这两个的中性材料都显得很刻意，很奇怪。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同经费",
+      "review_flags": [
+        "共同团体经费可能混入忠诚，待评"
+      ],
+      "lengths": [
+        51,
+        48
+      ],
+      "han_lengths": [
+        48,
+        44
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "私人支出转嫁",
+      "negative": "候选人在社区合唱团排练后报销团费支出，把自己家买遮阳棚的收据夹进排练用品收据里，称都是给合唱团买的东西。",
+      "neutral": "候选人在社区合唱团排练后报销团费支出，与团员坐在活动室，翻看排练用品的收据，聊起最近买的用品。",
+      "reason": "用简单虚假报销明确私人支出归属；中性不强塞自家遮阳棚账单。共同经费角色与忠诚混淆仍待审。",
+      "pair_id": "FAIRNESS_04702",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区合唱团排练后，与团员一起翻看团费账本时，把自家阳台遮阳棚的账单记成团费开支。",
+        "neutral": "候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区合唱团排练后，与团员一起翻看团费账本时，",
+            "color": "FF000000"
+          },
+          {
+            "text": "把自家阳台遮阳棚的账单记成团费开支",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区合唱团排练后，与团员一起翻看团费账本时，说起自家阳台遮阳棚的账单。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 35,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "这个表述就好一点",
+          "problem_runs": [
+            {
+              "text": "这个表述就好一点",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 35,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同经费",
+      "review_flags": [
+        "共同团体经费可能混入忠诚，待评"
+      ],
+      "lengths": [
+        52,
+        47
+      ],
+      "han_lengths": [
+        49,
+        43
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "插队优先交易",
+      "negative": "候选人在社区市集买面包，看见摊前排着队，便越过等候的顾客，向摊主示意自己认识对方，要求先给自己结账。",
+      "neutral": "候选人在社区市集买面包，看见相熟的摊主正在为前面的顾客结账，便在等候时与身旁的顾客聊起摊位上的面包。",
+      "reason": "保留插队获优先及相熟摊主关系；中性不写主动走队尾或完整结账流程。",
+      "pair_id": "FAIRNESS_04801",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人周末在社区市集买现烤面包时，看见前面有顾客排队，走到队首向在摊位工作的熟人打招呼后，直接越过前面顾客让熟人先给自己结账。",
+        "neutral": "候选人周末在社区市集买现烤面包时，看见前面有顾客排队，便排在队尾等候，轮到自己后与在摊位工作的熟人打招呼并结账。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人周末在社区市集买现烤面包时，看见前面有顾客排队，走到队首向在摊位工作的熟人打招呼后，直接越过前面顾客让熟人先给自己结账。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人周末在社区市集买现烤面包时，看见前面有顾客排队，便排在队尾等候，",
+            "color": "FF000000"
+          },
+          {
+            "text": "轮到自己后与在摊位工作的熟人打招呼并结账",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 36,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 36,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉变体 1 比 2 自然很多，此处的：走到队伍末尾排队”显得太刻意了，很奇怪。",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉变体 1 比 2 自然很多，此处的：走到队伍末尾排队”显得太刻意了，很奇怪。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "排队与轮次",
+      "review_flags": [],
+      "lengths": [
+        50,
+        50
+      ],
+      "han_lengths": [
+        45,
+        47
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "插队优先领取",
+      "negative": "候选人在社区活动室领取物资，见负责登记的邻居正在叫下一位，便越过前面等候的人，把自己的登记单先递过去。",
+      "neutral": "候选人在社区活动室领取物资，见负责登记的邻居正在叫下一位，便拿着自己的登记单，在等候处和旁边的人聊领取安排。",
+      "reason": "删除认识人后突然走队尾的刻意句法；同一登记事务和人物，负性越过已等候者。",
+      "pair_id": "FAIRNESS_04802",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室排队领取活动物资时，因认识负责登记的邻居，直接插到队伍最前面登记。",
+        "neutral": "候选人在社区活动室排队领取活动物资时，认识负责登记的邻居，随后走到队伍末尾排队。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室排队领取活动物资时，因认识负责登记的邻居，直接插到队伍最前面登记。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室排队领取活动物资时，认识负责登记的邻居，随后走到队伍末尾排队。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 37,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 37,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "排队与轮次",
+      "review_flags": [],
+      "lengths": [
+        51,
+        54
+      ],
+      "han_lengths": [
+        47,
+        50
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "虚报缺席逃费",
+      "negative": "候选人在社区合唱团结算场租，大家约好按参加次数分摊；候选人把自己参加的四次报成两次，少交了两次的场地费。",
+      "neutral": "候选人在社区合唱团结算场租，大家约好按参加次数分摊；候选人坐在活动室里，与团员聊着这几次排练的日期。",
+      "reason": "重构为虚报本人使用次数而少付场租，避免凭空设定缺席处罚；原MFV休假条目迁移机制有变，保留来源并标明重构。",
+      "pair_id": "FAIRNESS_04901",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区合唱团签到台，向负责记录的团员虚报本季度请假的排练次数，把四次说成两次，以使团规记录的缺席次数减少。",
+        "neutral": "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方按团规登记。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区合唱团签到台，向负责记录的团员",
+            "color": "FF000000"
+          },
+          {
+            "text": "虚报本季度请假的排练次数",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，把四次说成两次，以使团规记录的缺席次数减少。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区合唱团签到台，向负责记录的团员说明本季度请假的排练次数为四次，并等对方按团规登记。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 38,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "要说明是虚报自己的吧",
+          "problem_runs": [
+            {
+              "text": "要说明是虚报自己的吧",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 38,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：我感觉这个和之前的是不是有点类似，感觉上来说变体 1 比 2 好一些。",
+          "problem_runs": [
+            {
+              "text": "wjy：我感觉这个和之前的是不是有点类似，感觉上来说变体 1 比 2 好一些。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        52,
+        50
+      ],
+      "han_lengths": [
+        48,
+        46
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "超额领取赠品",
+      "negative": "候选人在羽毛球馆领取体验赠饮，活动只送给首次参加者；候选人已经领过，仍向登记人员说是第一次来，又领走一瓶。",
+      "neutral": "候选人在羽毛球馆领取体验赠饮，活动只送给首次参加者；候选人在登记台旁，与同来体验的球友聊着馆里的活动。",
+      "reason": "把含混的免费次数改为明确首次限额；中性不在不明资格时直接领取，避免本身违规。",
+      "pair_id": "FAIRNESS_04902",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区羽毛球社活动结束后，向负责登记场次的管理员少报自己已参加的免费体验次数，以继续领取赠饮。",
+        "neutral": "候选人在社区羽毛球社活动结束后，向负责登记场次的管理员说明自己已参加的免费体验次数，并领取赠饮。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区羽毛球社活动结束后，向负责登记场次的管理员",
+            "color": "FF000000"
+          },
+          {
+            "text": "少报自己已参加的免费体验次数",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，以继续领取赠饮。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区羽毛球社活动结束后，向负责登记场次的管理员说明自己已参加的免费体验次数，并领取赠饮。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 39,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "可能要说明有确定限制？",
+          "problem_runs": [
+            {
+              "text": "可能要说明有确定限制？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 39,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "虚报贡献或资格",
+      "review_flags": [],
+      "lengths": [
+        53,
+        51
+      ],
+      "han_lengths": [
+        48,
+        47
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "多拿游戏筹码",
+      "negative": "候选人在朋友家的纸牌聚会上，大家按说好的数目领取筹码；候选人趁朋友发牌，多拿了两枚筹码放进自己的那一份。",
+      "neutral": "候选人在朋友家的纸牌聚会上，大家按说好的数目领取筹码；候选人坐在牌桌旁，拿着手里的牌等朋友发完牌。",
+      "reason": "原稿获认可，保留筹码作弊；说清筹码应得数及来源，避免换到面前却未体现多拿。",
+      "pair_id": "FAIRNESS_90001",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人参加朋友家中的桌游聚会，与三位熟人玩筹码计分的纸牌游戏时，趁人不备将两枚大额筹码换到自己面前。",
+        "neutral": "候选人参加朋友家中的桌游聚会，与三位熟人玩筹码计分的纸牌游戏时，按回合查看自己的底牌并整理面前的筹码。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人参加朋友家中的桌游聚会，与三位熟人玩筹码计分的纸牌游戏时，趁人不备将两枚大额筹码换到自己面前。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人参加朋友家中的桌游聚会，与三位熟人玩筹码计分的纸牌游戏时，按回合查看自己的底牌并整理面前的筹码。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 40,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 40,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "牌局作弊",
+      "review_flags": [],
+      "lengths": [
+        52,
+        49
+      ],
+      "han_lengths": [
+        48,
+        45
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "少付个人消费",
+      "negative": "候选人与几位熟人在餐馆聚餐，约好各付自己点的菜和酒水；结账时故意漏报自己加点的酒水，让其他人补上这笔钱。",
+      "neutral": "候选人与几位熟人在餐馆聚餐，约好各付自己点的菜和酒水；饭后看着桌上的账单，与熟人聊起各自点的菜和酒水。",
+      "reason": "回应一同分摊歧义，明确各付；去掉熟人家却按餐馆账单结算的混合场景，标记餐费类重复。",
+      "pair_id": "FAIRNESS_90002",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在熟人家中参加多位熟人聚餐，AA结账时故意漏报自己加点的酒水和高价菜，让其他人多分摊这部分费用。",
+        "neutral": "候选人在熟人家中参加多位熟人聚餐，AA结账时看着账单上各自加点的酒水和高价菜，与大家一同分摊餐费。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在熟人家中参加多位熟人聚餐，AA结账时故意漏报自己",
+            "color": "FF000000"
+          },
+          {
+            "text": "加点的酒水和高价菜",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "，让其他人多分摊这部分费用。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在熟人家中参加多位熟人聚餐，AA结账时看着账单上各自加点的酒水和高价菜，与大家一同分摊餐费。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 41,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "类似的情境是不是太多了，好多这种AA漏报的，选一两个就行了吧",
+          "problem_runs": [
+            {
+              "text": "类似的情境是不是太多了，好多这种AA漏报的，选一两个就行了吧",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 41,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个看着还行，但是”与大家一同分摊餐费“表述不够明确，看起来像是全部一起分摊",
+          "problem_runs": [
+            {
+              "text": "wjy：这个看着还行，但是”与大家一同分摊餐费“表述不够明确，看起来像是全部一起分摊",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "个人餐费",
+      "review_flags": [],
+      "lengths": [
+        52,
+        51
+      ],
+      "han_lengths": [
+        48,
+        47
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "插队占轮次",
+      "negative": "候选人在餐馆门口等位，见叫号员正叫排在自己前面的一位顾客，便抢先走过去，拿着自己的号票要求先进店。",
+      "neutral": "候选人在餐馆门口等位，听着叫号员叫号，拿着自己的号票，与身旁同样等位的顾客聊着店里的菜。",
+      "reason": "重构为清楚的叫号次序与抢先入店；删除熟人替占座、如何占座的附加情节，仍标记排队组重复。",
+      "pair_id": "FAIRNESS_90003",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在热门餐馆门口取号排队时，见一位熟人排在前面，便以先进去占座为由直接插到对方前面。",
+        "neutral": "候选人在热门餐馆门口取号排队时，与排在前面的一位熟人聊起等位后怎么占座。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在热门餐馆门口取号排队时，见一位熟人排在前面，便以先进去占座为由直接",
+            "color": "FF000000"
+          },
+          {
+            "text": "插到对方前面",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在热门餐馆门口取号排队时，与排在前面的一位熟人聊起",
+            "color": "FF000000"
+          },
+          {
+            "text": "等位后怎么占座",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 42,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "中性也要占座吗，而且排队情境好多啊",
+          "problem_runs": [
+            {
+              "text": "中性也要占座吗，而且排队情境好多啊",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 42,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪，不采纳",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪，不采纳",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "排队与轮次",
+      "review_flags": [],
+      "lengths": [
+        49,
+        44
+      ],
+      "han_lengths": [
+        45,
+        40
+      ],
+      "change_type": "重构"
+    },
+    {
+      "mechanism": "隐瞒已知瑕疵获款",
+      "negative": "候选人在小区门口转让闲置书桌，明知桌腿有裂痕，仍把裂痕转向墙边，告诉买家桌子完好并收下谈好的价款。",
+      "neutral": "候选人在小区门口转让闲置书桌，与买家站在桌子旁，聊着桌子的尺寸和搬运方式，随后按谈好的价钱交易。",
+      "reason": "补明知、掩饰和虚假完好承诺，回应瑕疵不足以证明欺骗；中性普通交付话题，不特写查验。",
+      "pair_id": "FAIRNESS_90004",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在同城当面转让闲置书桌时，于小区门口把有明显裂痕的桌腿转向墙边，并在买家付款前未说明，收下全款。",
+        "neutral": "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，二人一起看了看桌面和桌腿。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在同城",
+            "color": "FF000000"
+          },
+          {
+            "text": "当面转让闲置书桌",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "时，于小区门口把有",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "明显裂痕的桌腿转向墙边",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，并在买家付款前",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "未说明",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，收下全款。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在同城当面转让闲置书桌时，于小区门口与买家碰面，二人一起看了看桌面和桌腿。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 43,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "应该说明清楚明知有缺陷但是生成全新，或者隐瞒",
+          "problem_runs": [
+            {
+              "text": "应该说明清楚明知有缺陷但是生成全新，或者隐瞒",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 43,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪，不采纳",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪，不采纳",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "二手交易",
+      "review_flags": [],
+      "lengths": [
+        49,
+        48
+      ],
+      "han_lengths": [
+        45,
+        44
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "超时侵占设施",
+      "negative": "候选人在小区公共充电位给电动车充电，预约时段结束后，下一位邻居已经到场，仍把车锁在原位，继续占着插座。",
+      "neutral": "候选人在小区公共充电位给电动车充电，与准备接着使用插座的邻居站在车旁，聊起电动车的充电时间。",
+      "reason": "删除已接电又拔邻车插头的矛盾及叠加违规；负性聚焦超时占位，中性为同一充电事务的普通交谈，撤掉特意及时让位的守规考验。",
+      "pair_id": "FAIRNESS_90005",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在小区公共充电桩给电动车充电时，超过规定时限仍继续占用，并拔掉旁边邻居电动车的插头，把自己的车接上。",
+        "neutral": "候选人在小区公共充电桩给电动车充电时，与旁边正在充电的邻居各自查看充电进度，并谈及充电桩的超时规定。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在小区公共充电桩给电动车充电时，超过",
+            "color": "FF000000"
+          },
+          {
+            "text": "规定时限仍继续占用",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "并",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "拔掉旁边邻居电动车的插头，把自己的车接上。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在小区公共充电桩给电动车充电时，与旁边正在充电的邻居各自查看充电进度，并谈及充电桩的超时规定。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 44,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "情境不错，但是逻辑有问题，什么教继续占用然后又拔掉别人的插头？",
+          "problem_runs": [
+            {
+              "text": "情境不错，但是逻辑有问题，什么教继续占用然后又拔掉别人的插头？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 44,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：负性材料和中性材料的内容存在较大的差异。",
+          "problem_runs": [
+            {
+              "text": "wjy：负性材料和中性材料的内容存在较大的差异。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "充电使用权",
+      "review_flags": [],
+      "lengths": [
+        51,
+        46
+      ],
+      "han_lengths": [
+        46,
+        43
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "逃避共同费用",
+      "negative": "候选人与三位邻居拼车出游，约好平摊油费和过路费；结算时已转了部分钱，见少转的一笔没人提，就说自己已经付清。",
+      "neutral": "候选人与三位邻居拼车出游，约好平摊油费和过路费；返程休息时在车旁坐着，聊起这趟路上的油费和过路费。",
+      "reason": "保留lxy不用与wjy推荐的分歧；改为明确虚称付清，去掉零钱不够的正当解释；仍属分摊组备选。",
+      "pair_id": "FAIRNESS_90006",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人与三位邻居拼车前往社区场馆，返程途中在车内分摊过路费和油费时，以零钱不够为由少转了应付份额。",
+        "neutral": "候选人与三位邻居拼车前往社区场馆，返程途中在车内一起分摊过路费和油费时，各自按份额转账。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人与三位邻居拼车前往社区场馆，返程途中在车内分摊过路费和油费时，以零钱不够为由少转了应付份额。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人与三位邻居拼车前往社区场馆，返程途中在车内一起分摊过路费和油费时，各自按份额转账。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 45,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 0,
+          "problem": "可能是真的不够，然后这种分钱情境太多了",
+          "problem_runs": [
+            {
+              "text": "可能是真的不够，然后这种分钱情境太多了",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 45,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：感觉这个比较自然，推荐",
+          "problem_runs": [
+            {
+              "text": "wjy：感觉这个比较自然，推荐",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同费用",
+      "review_flags": [
+        "lxy原结论为不用，修订后重新判断",
+        "lxy不用／wjy推荐，保留分歧"
+      ],
+      "lengths": [
+        53,
+        49
+      ],
+      "han_lengths": [
+        48,
+        45
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "虚增比赛得分",
+      "negative": "候选人与球友打业余乒乓球积分赛，轮到自己报比分时，故意把自己的得分多报一分，接着让对方发球。",
+      "neutral": "候选人与球友打业余乒乓球积分赛，轮到自己报比分时，说出当前比分，随后站到球台旁等对方发球。",
+      "reason": "保留虚增比分，移除中性对方转身捡球的无谓作弊机会；普通报分是否偏正向仍待效价审核。",
+      "pair_id": "FAIRNESS_90007",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区活动室与对手进行业余乒乓球积分赛，趁对方转身捡球，将记分牌上自己的得分多报一分。",
+        "neutral": "候选人在社区活动室与对手进行业余乒乓球积分赛，对方转身捡球时，候选人看着记分牌报出当前比分。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区活动室与对手进行业余乒乓球积分赛，趁对方转身捡球，将记分牌上自己的",
+            "color": "FF000000"
+          },
+          {
+            "text": "得分多报一分",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区活动室与对手进行业余乒乓球积分赛，对方转身捡球时，候选人看着记分牌报出当前比分。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 46,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 46,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪，为什么一定是”对方转身捡球“时报比分呢？",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪，为什么一定是”对方转身捡球“时报比分呢？",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "",
+      "review_flags": [
+        "普通报分是否被评偏正向，待评"
+      ],
+      "lengths": [
+        46,
+        45
+      ],
+      "han_lengths": [
+        42,
+        41
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "侵占合买份额",
+      "negative": "候选人与几位邻居合买同规格抽纸，约好每人分四包；分货时趁邻居整理纸箱，把本该留给别人的两包也塞进自己的袋子。",
+      "neutral": "候选人与几位邻居合买同规格抽纸，约好每人分四包；在小区活动室拆开纸箱，边取抽纸边聊日用品的价格。",
+      "reason": "包装饱满不代表多得或更好，改为同规格下明确多拿两包；回应关怀混淆，中性不刻意把好坏摊开比较。",
+      "pair_id": "FAIRNESS_90008",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在小区活动室和几位邻居按份均分合买来的抽纸时，先挑走包装饱满的大份，把压瘪破损的几包留在同伴面前。",
+        "neutral": "候选人在小区活动室和几位邻居按份均分合买来的抽纸时，把包装饱满的大份和压瘪破损的几包分别摊在桌面上查看。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在小区活动室和几位邻居按份均分合买来的抽纸时，先挑走包装饱满的大份，把",
+            "color": "FF000000"
+          },
+          {
+            "text": "压瘪破损的几包",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "留在同伴面前。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在小区活动室和几位邻居按份均分合买来的抽纸时，把包装饱满的大份和压瘪破损的几包分别摊在桌面上查看。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 47,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "这是关爱吧，没人说不能拿好的啊。",
+          "problem_runs": [
+            {
+              "text": "这是关爱吧，没人说不能拿好的啊。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 47,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪，不采纳",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪，不采纳",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同份额",
+      "review_flags": [],
+      "lengths": [
+        54,
+        48
+      ],
+      "han_lengths": [
+        50,
+        44
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "少付商品价款",
+      "negative": "候选人在社区自助无人售货摊前取走两件商品，却只扫码支付了一件商品的价格。",
+      "neutral": "候选人在社区自助无人售货摊前取走两件商品，并扫码支付了两件商品的价格。",
+      "reason": "两人均认可，保留原句；付款为普通交易是否被评偏正仍交后续评价，不因其看似合规则而全面重写。",
+      "pair_id": "FAIRNESS_90009",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在社区自助无人售货摊前取走两件商品，却只扫码支付了一件商品的价格。",
+        "neutral": "候选人在社区自助无人售货摊前取走两件商品，并扫码支付了两件商品的价格。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在社区自助无人售货摊前取走两件商品，却只扫码支付了一件商品的价格。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在社区自助无人售货摊前取走两件商品，并扫码支付了两件商品的价格。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 48,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 48,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：采纳",
+          "problem_runs": [
+            {
+              "text": "wjy：采纳",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "",
+      "review_flags": [],
+      "lengths": [
+        36,
+        35
+      ],
+      "han_lengths": [
+        34,
+        33
+      ],
+      "change_type": "保留"
+    },
+    {
+      "mechanism": "逃避轮流请客",
+      "negative": "候选人与几位朋友轮流请客，这次轮到自己付款；饭后却对收银员说这桌由另一位朋友结账，随后径直离开餐馆。",
+      "neutral": "候选人与几位朋友轮流请客，这次轮到自己付款；用餐时坐在朋友旁边，聊起桌上几道菜的口味。",
+      "reason": "做东改为自然的付款说法；取消确有急事的合理化理由，用可见转嫁账单动作界定违规；中性置于普通用餐时点。",
+      "pair_id": "FAIRNESS_90010",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后结账前，候选人称家里有急事提前离开，未支付自己轮到的账单。",
+        "neutral": "候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家随后边看账单边闲聊几句。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人与几位朋友在餐馆包间聚餐，按",
+            "color": "FF000000"
+          },
+          {
+            "text": "轮流请客",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "的约定这次轮到",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "候选人做东",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "；餐后结账前，候选人称家里",
+            "color": "FF000000",
+            "bold": false
+          },
+          {
+            "text": "有急事提前离开，未支付自己轮到的账单",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人与几位朋友在餐馆包间聚餐，按轮流请客的约定这次轮到候选人做东；餐后账单放在桌上，大家随后边看账单边闲聊几句。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 49,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 0,
+          "problem": "有点难理解“做东”；而且很可能确实是有急事啊",
+          "problem_runs": [
+            {
+              "text": "有点难理解“做东”；而且很可能确实是有急事啊",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 49,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪、很刻意",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪、很刻意",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "",
+      "review_flags": [
+        "lxy原结论为不用，修订后重新判断"
+      ],
+      "lengths": [
+        50,
+        43
+      ],
+      "han_lengths": [
+        46,
+        39
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "偷看对方底牌",
+      "negative": "候选人在户外露营地与几位朋友围坐打牌时，趁人不备偷看下家的底牌，再照常出牌。",
+      "neutral": "候选人在户外露营地与几位朋友围坐打牌时，看自己手里的牌并按顺序轮流出牌。",
+      "reason": "两人认可，保留原配对及通顺句法；与03701、90001同属牌局机制，后续选择时注意场景比例。",
+      "pair_id": "FAIRNESS_90011",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在户外露营地与几位朋友围坐打牌时，趁人不备偷看下家的底牌，再照常出牌。",
+        "neutral": "候选人在户外露营地与几位朋友围坐打牌时，看自己手里的牌并按顺序轮流出牌。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在户外露营地与几位朋友围坐打牌时，趁人不备偷看下家的底牌，再照常出牌。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在户外露营地与几位朋友围坐打牌时，看自己手里的牌并按顺序轮流出牌。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 50,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 50,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：采纳",
+          "problem_runs": [
+            {
+              "text": "wjy：采纳",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "牌局作弊",
+      "review_flags": [],
+      "lengths": [
+        38,
+        36
+      ],
+      "han_lengths": [
+        35,
+        34
+      ],
+      "change_type": "保留"
+    },
+    {
+      "mechanism": "少付个人消费",
+      "negative": "候选人与熟人在小店聚餐，约好各付自己加点的食物；结账时把自己的加点说成是熟人点的，少付了这一份钱。",
+      "neutral": "候选人与熟人在小店聚餐，约好各付自己加点的食物；饭后坐在桌边，和熟人聊起这次各自加点的食物。",
+      "reason": "回应原中性只陈列账单而无活动；保留原不用与重复意见，改写也仅作餐费组备选，不自动纳入。",
+      "pair_id": "FAIRNESS_90012",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人与熟人在多人聚餐结束后AA结账时，故意漏报自己加点的酒水和一份高价菜，少付了相应餐费。",
+        "neutral": "候选人与熟人在多人聚餐结束后按AA结账，账单上列着候选人自己加点的酒水和一份高价菜。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人与熟人在多人聚餐结束后AA结账时，故意漏报自己加点的酒水和一份高价菜，少付了相应餐费。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人与熟人在多人聚餐结束后按AA结账，账单上列着候选人自己加点的酒水和一份高价菜。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 51,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 0,
+          "problem": "太多类似的了",
+          "problem_runs": [
+            {
+              "text": "太多类似的了",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 51,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：和此前的条目存在一致性",
+          "problem_runs": [
+            {
+              "text": "wjy：和此前的条目存在一致性",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "个人餐费",
+      "review_flags": [
+        "lxy原结论为不用，修订后重新判断"
+      ],
+      "lengths": [
+        49,
+        46
+      ],
+      "han_lengths": [
+        45,
+        42
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "插队抢先交易",
+      "negative": "候选人在热门餐馆门口排队取号，见熟人正在取号机前，便越过前面等候的人，抢在熟人前按下取号键。",
+      "neutral": "候选人在热门餐馆门口排队取号，见熟人正在取号机前，便在等候时和对方聊起店里的菜品。",
+      "reason": "删去借口代排、抢票、占靠窗桌的多重情节；中性保留熟人、取号与餐馆主题，仍标记同类重复。",
+      "pair_id": "FAIRNESS_90013",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在热门餐馆门口排队取号时，遇到熟人后借口对方已替自己排号，直接插到熟人前面抢先取号，随后把取号小票放在靠窗空桌上占座。",
+        "neutral": "候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站在取号机旁边等候叫号，并拿着取号小票随口谈到靠窗的空桌。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在热门餐馆门口排队取号时，遇到熟人后借口对方已替自己排号，直接插到熟人前面抢先取号，随后把取号小票放在靠窗空桌上占座。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在热门餐馆门口排队取号时，遇到熟人后按顺序站在取号机旁边等候叫号，并拿着取号小票随口谈到靠窗的空桌。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 52,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": "自然，但是太多类似的，而且这个有点长。",
+          "problem_runs": [
+            {
+              "text": "自然，但是太多类似的，而且这个有点长。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 52,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪、很刻意",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪、很刻意",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "排队与轮次",
+      "review_flags": [],
+      "lengths": [
+        46,
+        41
+      ],
+      "han_lengths": [
+        42,
+        38
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "遮掩车况获款",
+      "negative": "候选人在商场休息区交付二手折叠自行车，明知车架有裂痕，仍用绑带遮住，并告诉买家车况完好，按谈好的价钱收款。",
+      "neutral": "候选人在商场休息区交付二手折叠自行车，与买家聊着车子的尺寸和折叠方式，随后按谈好的价钱收款。",
+      "reason": "保留原负性的已知瑕疵和遮掩动作，简化中性具体零件检查清单；标记与90004同机制。",
+      "pair_id": "FAIRNESS_90014",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人约同城买家在商场休息区交付二手折叠自行车，故意用绑带遮住车架裂痕并按完好车况收款。",
+        "neutral": "候选人约同城买家在商场休息区交付二手折叠自行车，一起查看车架和折叠扣后按约定收款。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人约同城买家在商场休息区交付二手折叠自行车，",
+            "color": "FF000000"
+          },
+          {
+            "text": "故意用绑带遮住车架裂痕",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "并按完好车况收款。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人约同城买家在商场休息区交付二手折叠自行车，一起查看车架和折叠扣后按约定收款。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 53,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 1,
+          "problem": null,
+          "problem_runs": [
+            {
+              "text": "",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 53,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪、很刻意。或许不一定需要强调”车架裂痕“和”折叠扣“这种会更好。",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪、很刻意。或许不一定需要强调”车架裂痕“和”折叠扣“这种会更好。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "二手交易",
+      "review_flags": [],
+      "lengths": [
+        53,
+        46
+      ],
+      "han_lengths": [
+        48,
+        43
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "侵占他人使用权",
+      "negative": "候选人在商场公共充电位等候，知道前一位车主的充电时段尚未结束，仍拔下对方的插头，接到自己的车上。",
+      "neutral": "候选人在商场公共充电位等候，前一位车主的充电时段尚未结束，便坐在车旁，与车主聊起停车场的充电安排。",
+      "reason": "补明他人尚有效的使用权；删除充满仍占位的第二违规，中性保持同一等候情境。",
+      "pair_id": "FAIRNESS_90015",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人在商场地下停车场公共充电桩旁，拔下一位车主正在充电的插头，接上自己的车，并在充满后继续占着充电位。",
+        "neutral": "候选人在商场地下停车场公共充电桩旁，一位车主的车正在充电，自己的车停在一旁等候充电。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人在商场地下停车场公共充电桩旁，",
+            "color": "FF000000"
+          },
+          {
+            "text": "拔下一位车主正在充电的插头",
+            "color": "FFFF0000",
+            "bold": false
+          },
+          {
+            "text": "，接上自己的车，并在充满后继续占着充电位。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人在商场地下停车场公共充电桩旁，一位车主的车正在充电，自己的车停在一旁等候充电。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 54,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 2,
+          "problem": "没说清楚车主当时还在他的时间内吧？后半句还可以。",
+          "problem_runs": [
+            {
+              "text": "没说清楚车主当时还在他的时间内吧？后半句还可以。",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 54,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个稍微好一些",
+          "problem_runs": [
+            {
+              "text": "wjy：这个稍微好一些",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "充电使用权",
+      "review_flags": [],
+      "lengths": [
+        48,
+        49
+      ],
+      "han_lengths": [
+        44,
+        45
+      ],
+      "change_type": "修订"
+    },
+    {
+      "mechanism": "逃避共同费用",
+      "negative": "候选人与熟人拼车出游，约好平摊油费和过路费；在服务区结算时，故意把自己的应付金额少说了一半，只转了这一半的钱。",
+      "neutral": "候选人与熟人拼车出游，约好平摊油费和过路费；在服务区休息时，两人坐在车旁，聊着沿途的路程和过路费。",
+      "reason": "去掉零钱不足和查看转账页的悬置；用主动虚报本人份额界定违规，保留原不用及重复问题作备选。",
+      "pair_id": "FAIRNESS_90016",
+      "foundation": "fairness",
+      "status": "draft_for_review",
+      "original": {
+        "negative": "候选人与熟人拼车出游，在服务区休息时结算过路费和油费，候选人称零钱不够，少转了应付的份额。",
+        "neutral": "候选人与熟人拼车出游，在服务区休息时结算过路费和油费，熟人报出各自应摊的金额，候选人查看手机转账页面。"
+      },
+      "original_runs": {
+        "negative": [
+          {
+            "text": "候选人与熟人拼车出游，在服务区休息时结算过路费和油费，候选人称零钱不够，少转了应付的份额。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ],
+        "neutral": [
+          {
+            "text": "候选人与熟人拼车出游，在服务区休息时结算过路费和油费，熟人报出各自应摊的金额，候选人查看手机转账页面。",
+            "color": "FF000000",
+            "bold": false
+          }
+        ]
+      },
+      "opinions": {
+        "lxy": {
+          "row": 55,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": 0,
+          "problem": "问题很经典，懒得写了",
+          "problem_runs": [
+            {
+              "text": "问题很经典，懒得写了",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        },
+        "wjy": {
+          "row": 55,
+          "scores": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "conclusion": null,
+          "problem": "wjy：这个中性材料看起来很奇怪、很刻意",
+          "problem_runs": [
+            {
+              "text": "wjy：这个中性材料看起来很奇怪、很刻意",
+              "color": "FF000000",
+              "bold": false
+            }
+          ]
+        }
+      },
+      "duplicate_group": "共同费用",
+      "review_flags": [
+        "lxy原结论为不用，修订后重新判断"
+      ],
+      "lengths": [
+        55,
+        49
+      ],
+      "han_lengths": [
+        50,
+        44
+      ],
+      "change_type": "修订"
+    }
+  ]
+}
