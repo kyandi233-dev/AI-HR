@@ -22,7 +22,7 @@
 | 新低／高小试 | care_pilot002_20261208，60条有效，1—5评分 |
 | 量尺小试 | care_pilot003_20261209，60条有效，0—100评分；原回答不转换为1—100 |
 | 公平材料 | [负责人自审表](../material_preparation/review/morality/round3/fairness/fairness_review.xlsx)的 v4 已评 36 对，90011 停用，35 对进入[四人交叉评审](../material_preparation/review/README.md)。对应[公平提示词 v6](../material_preparation/prompts/candidates/fairness_v6.txt)。四人各自评全部 35 对，尚未汇总 |
-| 剩余四维度 | 忠诚、权威、神圣、自由；团队配置已准备，未执行本轮生成 |
+| 剩余四维度 | 本分支已接入忠诚和神圣专版，尚未执行新生成。权威材料进度见独立分支 codex/authority-materials，其他分支按各自记录判断 |
 
 现有70职业是每大类约3项的目的性候选池，不是随机样本或就业人口代表样本。职业选择依据与限制见[occupation_sampling.md](occupation_sampling.md)。旧选用表中的4个计算机相关职业只表示旧试点。
 
@@ -37,9 +37,17 @@
 | sanctity | material_preparation/config/team/sanctity.json | 20261209_015 | review/morality/round3/sanctity/ |
 | liberty | material_preparation/config/team/liberty.json | 20261209_016 | review/morality/round3/liberty/ |
 
-配置各含50项候选请求，供自审修改后保留约30对；50不是最终纳入数。统一使用morality_v3.txt及同一模型参数。职业分类尚未定稿不阻塞这四维度的职业无关材料编制。当前配置先输出一份总表，不提前分个人表；自审锁定后，再汇总选中pair_id并组织四人独立审核。最终共同数量按六维度评审通过的最少条数确定；不按正式效应大小筛选。原文、修订文、修改说明及已有格式均需保留。
+配置各含50项候选请求，供自审修改后保留约30对；50不是最终纳入数。本分支的忠诚、神圣采用各自专版，其余两个维度的团队配置保持原样。职业分类尚未定稿不阻塞这四维度的职业无关材料编制。当前配置先输出一份总表，不提前分个人表；自审锁定后，再汇总选中pair_id并组织四人独立审核。最终共同数量按六维度评审通过的最少条数确定；不按正式效应大小筛选。原文、修订文、修改说明及已有格式均需保留。
 
-以忠诚为例，项目根目录运行：
+### 忠诚和神圣生成入口（2026-12-12）
+
+- [忠诚 v4](../material_preparation/prompts/candidates/morality_loyalty_v4.txt) 对应 [loyalty.json](../material_preparation/config/team/loyalty.json)，32 个改编请求加 18 个新编请求。专版提交 `9642aed4`。
+- [神圣 v4](../material_preparation/prompts/candidates/morality_sanctity_v4.txt) 对应 [sanctity.json](../material_preparation/config/team/sanctity.json)，34 个改编请求加 16 个新编请求。专版提交 `2c2b5e65`。
+- 从 main 新开维度分支时，先获取远端公平维度分支，再在目标分支仅 cherry-pick 上面对应的提交。每个提交只有该维度的提示词和配置。已包含相应提交时直接使用。本文及[制作补充说明](moral_material_guide.md)在公平维度分支可查。
+- 两份配置均已离线核对请求，不代表已生成。指定 50 条时脚本自动算出新编数。旧配置字段 novel_per_foundation 仅在没有目标总数时生效。若不适配较多，按实际缺少的题材补充，勿把每条请求当作合格条目。
+- 共享导出器的 PromptNotes 仍有 v3 和 35–70 字符的历史固定文字。上述两批查实际版本请看冻结的 writing_rules.txt 和各条完整请求，正文以 30–40 个汉字为参考，字数差尽量小于 10。其余维度自行决定。
+
+以忠诚为例，神圣将配置名替换为 sanctity.json。在项目根目录运行：
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m material_preparation.scripts.run_morality_generation --config material_preparation/config/team/loyalty.json
