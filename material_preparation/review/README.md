@@ -13,6 +13,7 @@
 | 公平（35 对） | [定稿](morality/round3/fairness/fairness_final.xlsx) · [gsc](morality/round3/fairness/fairness_gsc.xlsx) · [lkx](morality/round3/fairness/fairness_lkx.xlsx) · [lxy](morality/round3/fairness/fairness_lxy.xlsx) · [wjy](morality/round3/fairness/fairness_wjy.xlsx) |
 | 神圣（32 对） | [定稿](morality/round3/sanctity/sanctity_final.xlsx) · [gsc](morality/round3/sanctity/sanctity_gsc.xlsx) · [lkx](morality/round3/sanctity/sanctity_lkx.xlsx) · [lxy](morality/round3/sanctity/sanctity_lxy.xlsx) · [wjy](morality/round3/sanctity/sanctity_wjy.xlsx) |
 | 自由（30 对） | [定稿](morality/round3/liberty/liberty_final.xlsx) · [gsc](morality/round3/liberty/liberty_gsc.xlsx) · [lkx](morality/round3/liberty/liberty_lkx.xlsx) · [lxy](morality/round3/liberty/liberty_lxy.xlsx) · [wjy](morality/round3/liberty/liberty_wjy.xlsx) |
+| 忠诚（30 对） | [定稿](morality/round3/loyalty/loyalty_final.xlsx) · 本次仅上传定稿，个人表和生成记录待补 |
 | 三轮交叉评审 | 每人独立评完四个维度，只填本人表。按各表的评分说明填写，定稿用于核对。 |
 | 过程材料 | [公平历版与原评语](morality/round3/fairness/process/) · [神圣三批自审](morality/round3/sanctity/process/sanctity_review.xlsx) · [权威记录](../results/morality_generation/20261209_014/authority/) · [自由记录](../results/morality_generation/20261209_016/liberty/) |
 | 公平三轮负责人自审 | [fairness_review_v4.xlsx](morality/round3/fairness/process/fairness_review_v4.xlsx)；v4 已评 36 对，90011 停用，自审表只供追溯；[修订依据](morality/round3/fairness/process/fairness_review_notes.md) |
