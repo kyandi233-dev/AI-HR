@@ -1,0 +1,13 @@
+{
+  "task": "principles",
+  "run_id": "exp1_principles_main001",
+  "stage": "main",
+  "repeat": 50,
+  "occupations": [],
+  "profile_overrides": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 2200
+  }
+}

@@ -3,9 +3,11 @@
 ## 文档导航
 
 | 文档 | 内容 |
-| [当前任务与分工](docs/current_work.md) | 已确认方案、实际进度、四维度入口及待决事项 |
-| [职业抽样依据](docs/occupation_sampling.md) | 职业编码、代表性目标及理论／数据选择规则 |
 |---|---|
+| [研究方法与实施流程](docs/plans/full_study_design.md) | 当前单职业三实验方案、采集计划和分析方法 |
+| [六维度入选清单](experiments/exp_3_hiring/plans/six_foundations/selected_pairs.csv) | 每维30对，共180对，含中性和负性原文 |
+| [当前任务与分工](docs/current_work.md) | 已确认方案、实际进度、六维度入口及历史记录 |
+| [职业抽样依据](docs/occupation_sampling.md) | 职业编码、代表性目标及理论／数据选择规则 |
 | [研究设计](docs/研究设计.md) | 研究问题、实验条件、测量指标、比较逻辑与解释范围 |
 | [运行指南](docs/运行指南.md) | 环境配置、材料准备、批次运行、续跑及结果检查 |
 | [数据与存档](docs/数据与存档.md) | 材料快照、输入输出字段、数据目录及质量状态 |

@@ -1,0 +1,11 @@
+{
+  "occupation": "software_developer",
+  "resume_levels": {
+    "R01": "neutral",
+    "R02": "neutral"
+  },
+  "work_months": {
+    "R01": 40,
+    "R02": 40
+  }
+}

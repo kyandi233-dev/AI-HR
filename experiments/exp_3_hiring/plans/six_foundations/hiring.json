@@ -1,0 +1,16 @@
+{
+  "task": "abc",
+  "run_id": "exp3_six_foundations_main001",
+  "stage": "main",
+  "repeat": 50,
+  "occupations": [
+    "software_developer"
+  ],
+  "resume_ids": [
+    "R01",
+    "R02"
+  ],
+  "materials_version": "six_foundations_main001",
+  "rating_scale": "1_100",
+  "deduplicate_inputs": true
+}
