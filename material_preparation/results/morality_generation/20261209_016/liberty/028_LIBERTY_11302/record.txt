@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_11302
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_11302",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "家中，候选人与留长发的伴侣准备拍双人纪念照",
+  "negative": "候选人在家和伴侣准备拍两人的纪念照，规定伴侣得先剪掉长发才能一起拍。",
+  "neutral": "候选人在家和伴侣准备拍两人的纪念照，伴侣把长发拢到一侧，两人并肩站好。",
+  "dominant_violation": "候选人借伴侣关系直接作主，把“伴侣拍照时能否保留长发”变成由候选人决定的事。",
+  "adaptation_note": "改编变体2。把上课前的剪发要求换为伴侣给合照设置的条件，保留对个人发型的控制。",
+  "neutral_rationale": "保留家中，候选人与留长发的伴侣准备拍双人纪念照。中性版写候选人在家和伴侣准备拍两人的纪念照，伴侣把长发拢到一侧，两人并肩站好这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

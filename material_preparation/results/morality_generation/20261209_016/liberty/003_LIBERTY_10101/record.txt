@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_10101
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_10101",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "候选人与已成年的儿子两人在家查看周末航模活动的报名页面，涉及儿子要报的项目。",
+  "negative": "候选人在家和成年的儿子看周末航模报名页面时，规定儿子只能和自己一样报固定翼项目。",
+  "neutral": "候选人在家和成年的儿子一起看周末航模活动的报名页面，翻到固定翼项目的介绍。",
+  "dominant_violation": "候选人以家长身份直接规定成年儿子只能报与自己相同的项目，限制了儿子选择周末爱好项目的自由。",
+  "adaptation_note": "采用改编变体1，保留家长要求儿子作出与自己相同选择的机制。将成为民航飞行员的职业选择迁移为航空模型爱好中的项目选择，并明确儿子已成年。",
+  "neutral_rationale": "两版均为候选人与成年儿子两人在家查看同一类周末航模报名页面，具体对象都是固定翼项目。中性版仅写翻看项目介绍，省去对儿子报名的限定，未增加人物或道具。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

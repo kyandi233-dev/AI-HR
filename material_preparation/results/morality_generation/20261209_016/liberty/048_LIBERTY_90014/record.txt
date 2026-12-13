@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_90014
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_90014",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "家中，候选人与同住的成年弟弟，弟弟已报名的周末素描课",
+  "negative": "候选人在家替同住的成年弟弟取消了周末的素描课，取消前没有问过已经报好名的弟弟。",
+  "neutral": "候选人和同住的成年弟弟在家看周末素描课的时间表，弟弟报的是下午那一节。",
+  "dominant_violation": "候选人借家人关系直接作主，把“弟弟能否按自己的报名去上素描课”变成由候选人决定的事。",
+  "adaptation_note": "规则新编。用取消报名直接体现代替家人决定，不增加在家陪伴的要求。",
+  "neutral_rationale": "保留家中，候选人与同住的成年弟弟，弟弟已报名的周末素描课。中性版写候选人和同住的成年弟弟在家看周末素描课的时间表，弟弟报的是下午那一节这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_11202
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_11202",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "家中，负责相册的候选人与成年弟弟整理家庭照片",
+  "negative": "候选人负责整理家里的老相册，成年弟弟说不想接手，候选人仍指定以后每年由弟弟整理。",
+  "neutral": "候选人负责整理家里的老相册，和成年弟弟坐在桌前，翻看按年份排好的几本相册。",
+  "dominant_violation": "候选人借家人关系直接作主，把“弟弟是否长期接手整理相册”变成由候选人决定的事。",
+  "adaptation_note": "改编变体2。把接手家族生意换为接手家庭纪念活动，保留现任负责人指定家人继任的机制。",
+  "neutral_rationale": "保留家中，负责相册的候选人与成年弟弟整理家庭照片。中性版写候选人负责整理家里的老相册，和成年弟弟坐在桌前，翻看按年份排好的几本相册这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

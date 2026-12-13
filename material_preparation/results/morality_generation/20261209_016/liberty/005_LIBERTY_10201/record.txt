@@ -1,0 +1,21 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_10201
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_10201",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "周六下午，候选人和伴侣两人在家门口，伴侣准备出门见约好的朋友。",
+  "negative": "候选人周六下午在家门口对准备出门的伴侣说：“你今天不准去见约好的朋友。”",
+  "neutral": "候选人周六下午站在家门口，伴侣正在一旁换鞋，准备出门去见约好的朋友。",
+  "dominant_violation": "候选人在伴侣关系中单方面给对方下禁令，以“不准去见”直接限制成年伴侣赴约见朋友的选择。",
+  "adaptation_note": "采用改编变体1，将夫妻改称为不标明性别的伴侣，保留出门与他人来往的活动，并用一句禁令具体呈现原题中的阻止行为。",
+  "neutral_rationale": "两版在场的都是候选人和伴侣，时间、地点及伴侣要见的朋友一致。中性版删去禁令，只写候选人站在门口和伴侣出门前换鞋的动作，没有增加人物或另一项安排。",
+  "other_foundations": [],
+  "review_flags": [],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。

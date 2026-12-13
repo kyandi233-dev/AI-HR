@@ -1,0 +1,23 @@
+编制方式：Codex直接编制并经自审筛选；无DeepSeek API调用
+批次：20261209_016
+材料：LIBERTY_10902
+理论依据：Iyer et al. (2012); Clifford et al. (2015), DOI:10.3758/s13428-014-0551-2, Liberty operationalization
+提示词版本：morality_liberty_v4.txt
+【配对材料与初审说明】
+{
+  "pair_id": "LIBERTY_10902",
+  "foundation": "liberty",
+  "status": "generated",
+  "scene_summary": "周末歌会报名处，候选人与伴侣查看独唱报名安排",
+  "negative": "候选人陪伴侣去看周末歌会的报名表，伴侣说只想听歌，候选人坚持要伴侣报名独唱。",
+  "neutral": "候选人和伴侣站在周末歌会的报名处，一起看表上列出的独唱时段。",
+  "dominant_violation": "候选人借伴侣关系直接作主，把“伴侣是否报名独唱”变成由候选人决定的事。",
+  "adaptation_note": "改编变体2。把家长对子女的表演期待移到伴侣之间，保留对方只想旁观却被推去表演的压力。",
+  "neutral_rationale": "保留周末歌会报名处，候选人与伴侣查看独唱报名安排。中性版写候选人和伴侣站在周末歌会的报名处，一起看表上列出的独唱时段这一普通情景，未对他人的选择作出要求。",
+  "other_foundations": [],
+  "review_flags": [
+    "两版分别为35、28个汉字，保留了交代关系、活动和具体选择所需的自然表述。"
+  ],
+  "rejection_reason": ""
+}
+初步质量审查：角色关系、自由/压迫机制、中性无考验、配对一致、字数与题材分布均已自查；尚待四人独立盲评。
