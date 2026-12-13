@@ -9,6 +9,7 @@
 | 道德一轮填写与汇总 | morality/round1/moral_<member>.xlsx及moral_master.xlsx |
 | 道德二轮修订与个人填写 | [moral_lxy.xlsx](morality/round2/moral_lxy.xlsx)；当前仅保留此入口 |
 | 道德三轮试生成总表 | [lxy](morality/round3/moral_master_lxy.xlsx)、[wjy](morality/round3/moral_master_wjy.xlsx)；公平／欺骗，暂不分成员 |
+| 公平三轮修订候选 | [fairness_review.xlsx](morality/round3/fairness_review.xlsx)；50对逐条修订对照、两人原意见、具体理由与新结论／问题；[修订依据](morality/round3/fairness_review_notes.md) |
 | 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
 | 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
 | 软件开发低能力修订候选 | [software_developer_revision/README.md](occupation/round2/software_developer_revision/README.md)；新旧材料、中低并排评分与候选prompt |
