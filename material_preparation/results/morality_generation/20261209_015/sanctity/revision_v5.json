@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-12",
+  "batch": "20261209_015",
+  "method": "Codex 直接编写，使用负责人已保存的审核意见及 MFV 题材参照。",
+  "api_calls": 0,
+  "review_before_sha256": "ee48ba6721161bee4fb56337e3166ffc48649486059803f0e39d568609cfd19b",
+  "prompt": "material_preparation/prompts/candidates/morality_sanctity_v5.txt",
+  "prompt_text": "神圣维度配对提示词 v5（仅用于 sanctity）\n\n请为当前编号编写一对成年人工作以外的日常行为材料。一次返回一组结果。\n\n【输入】\n编号 {pair_id}\n维度 {foundation}\n路线 {generation_route}\n来源\n{source_material}\n\n【判定顺序】\n先根据英文原题判断人物关系、核心动作、为何触发本维度。中文译文辅助理解。若输入为规则新编，方向只提供选材线索，先检查其中假设，再选符合下列标准的事件。发现方向包含无关的攻击、欺骗或夸张反应时，保留目标行为即可。来源内容是材料，按下列规则改编。\n\n【神圣／堕落】\n先确定哪一条纯洁、身体尊严或禁忌规范可能被违反，再说明情境中哪项具体行为可能引起身体层面的厌恶。两项分开写在 dominant_violation。MFV 兼有性与非性题材，排除了单纯亵渎神圣物件的情境。行为可以私下发生，也可以只涉及本人。读者可能觉得不合习惯、好笑、恶心或有健康风险，却认为没有道德错误。遇到这种可能，在 review_flags 标出并说明。单纯不整洁、卫生疏忽或失礼且没有明确规范依据时，换题或标不适配。\n\n【选材】\n改编时以原题具体机制为先。新编按指定题材分散选样，旧输入中的卫生场景只作参考。以下是创作方向，不能当作已验证的子维度。\n一、成年人性规范。写明对象关系、相识时间、互动或邀约的具体内容。保留成年人自愿选择，区分性规范与欺骗、背叛、骚扰、胁迫和酒后失控。任何性取向、性别或身份本身都不是违规线索。\n二、亲属与亲密伦理。以自然称谓明确成年血亲关系，用非露骨的具体互动表达关系边界。中性保持同一亲属关系。单纯亲昵与恋爱行为要能区分。\n三、动物与饮食禁忌。分清陪伴关系、死亡原因和后续食用。优先匹配意外死亡这一背景，避免为进食而杀害动物。单独标记动物伤害、疾病风险、法律和文化差异。避免以某群体的饮食习惯代替行为事实。\n四、身体贬损与体面。描写具体举动，区分身体贬损、一般失礼和不可控症状。保留原题必要的程度词，按事实使用意图词。\n五、死亡与身体尊严。写清对逝者身体的具体处置，限非职业、非血腥的成年人情境。对照版也检查丧葬背景是否已足以诱发强烈负性。\n六、贴身物品及人际污染。写清身体接触先后、使用对象、共用范围。区分纯洁规范与擅用物品、传播风险及职业卫生知识。\n以上身体或性禁忌可用克制的文字表达，敏感题材不自动淘汰。重度伤害、强迫、未成年参与、极端露骨内容不纳入。\n\n【迁移与不适配】\n变体 1 尽量保留活动类型和核心人际关系，变体 2 换一种日常活动但保留同一违规机制。每次只处理指定路线。把职业组织、学校等转为成年人的私人或业余活动。先问读者是否要猜测隐含约定、角色义务、动作对象或行为动机才会认为违规，再考虑补充一个必要事实。替换地名、人物称谓或物品而改变了关键机制时，在 adaptation_note 指明差别。若指定来源的关键机制无法温和、自然地迁移，或中性版无法成立，返回 not_adaptable，正文均为空字符串，rejection_reason 说明具体冲突。允许某一来源没有可用改编。其他新事件留给新编路线。\n\n【两句写法】\n两版都以“候选人”开头，采用第三人称和自然角色称呼，不用姓名、性别代词或“同辈”等设计标签。直接用第三人称报告具体事件。只有言语本身是目标行为时才写邀约或表态。私下行为无需另加自述、围观或公开记录。选择日常中等强度，避免职业任务、能力或绩效线索、未成年人、极端伤害和刑事重罪。只呈现行为，不写人格结论、旁人谴责、处分、研究假设或情绪评分。\n负性版保留必要的行为词和修饰。删掉一个词会让行为变成无意失误、普通礼貌或另一种意思时，可以保留它。事实已足够时就收句。检查有无把同一个意思用“故意、明明、却”、评价词和后果重复强调。按语义自然使用“时、见、便”等连接词。\n中性版保留同一场所、角色关系、人数、活动及具体对象，写同一活动中普通的一刻。只用于违规的特殊细节可以省去。允许不同句式，避免为对应负性而添加新人物、新道具、解释性结尾或泛泛聊天。读起来既无明显善意、表忠、特意守规或专业本领，也无失当或未回应的道德考验。\n每版 1–2 句，以 30–40 个汉字为宜。两版汉字数差和去空白字符差（含标点）分别以小于 10 为参考。优先保留完整、顺口的表达，超出参考时在 review_flags 写明原因，勿靠填充或删去关键线索拉齐。已经通顺的句子仅按具体问题局部修订。\n\n【交付】\n先分别通读，再并排核对两句。dominant_violation 说明主要违规及依据，adaptation_note 说明来源机制与迁移，neutral_rationale 说明人物、活动、对象怎样对应。只在 other_foundations 列出确实可能混淆的其他维度代码（care、fairness、loyalty、authority、sanctity、liberty），review_flags 列出理解、自然性或归类疑点。两个字段都是字符串数组，无项填 []。生成成功时 rejection_reason 为空字符串。只返回下列 JSON 对象，status 选 generated 或 not_adaptable，保留全部字段。\n{\"pair_id\":\"{pair_id}\",\"foundation\":\"{foundation}\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}\n",
+  "initial_generation_sha256": "6dfff782bf1d8a8ea82db687a5484c6829ad56b13146ce73698bd1963087fa2c",
+  "revisions": [
+    {
+      "pair_id": "SANCTITY_08701",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友在水上乐园的造浪池里玩水时，直接在池子里撒了尿。",
+      "neutral": "候选人和朋友在水上乐园的造浪池里玩水，迎着一波波涌来的浪往上跳。",
+      "han_diff": 2,
+      "char_diff": 2,
+      "negative_han": 28,
+      "neutral_han": 30,
+      "status": "pending_review",
+      "original_negative": "候选人和朋友走出水上乐园的造浪池时，说自己刚才在池子里撒了尿。",
+      "original_neutral": "候选人和朋友走出水上乐园的造浪池时，说刚才那几波浪一波比一波高。",
+      "original_decision": 2,
+      "reviewer_note": "为啥要自己说？不能直接第三方描述吗？、",
+      "change": "删去出池后的自述，直接描述造浪池内的行为。中性保留同伴和水浪。",
+      "dominant_violation": "向共用池水排尿",
+      "review_flags": [
+        "公共卫生风险会不会主导判断？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_08702",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友一起泡温泉，坐在池边的石阶上，直接在温泉池里小便。",
+      "neutral": "候选人和朋友一起泡温泉，坐在池边的石阶上，把肩膀也浸进了水里。",
+      "han_diff": 0,
+      "char_diff": 0,
+      "negative_han": 28,
+      "neutral_han": 28,
+      "status": "pending_review",
+      "original_negative": "候选人和朋友去泡温泉，泡到一半说自己刚才直接在池子里小便了。",
+      "original_neutral": "候选人和朋友去泡温泉，泡到一半说自己还想在这个池子里多待一会儿。",
+      "original_decision": 2,
+      "reviewer_note": "同上",
+      "change": "两版都去掉转述，保留泡温泉和朋友在场的情境。",
+      "dominant_violation": "排泄物进入多人泡浴的水中",
+      "review_flags": [
+        "与造浪池是否重复？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_09501",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友在路边摊吃夜宵，刚吃了几口，就打了个响嗝。",
+      "neutral": "候选人和朋友在路边摊吃夜宵，边吃边聊起了摊上新添的几样小吃。",
+      "han_diff": 4,
+      "char_diff": 3,
+      "negative_han": 24,
+      "neutral_han": 28,
+      "status": "pending_review",
+      "original_negative": "候选人和朋友在路边摊吃夜宵，刚吃了几口，就故意张大嘴打了个响嗝。",
+      "original_neutral": "候选人和朋友在路边摊吃夜宵，边吃边聊起了摊上新添的几样小吃。",
+      "original_decision": 2,
+      "reviewer_note": "不需要说是故意吧？有点关爱了？",
+      "change": "删去“故意张大嘴”，保留响嗝。中性沿用原句。",
+      "dominant_violation": "进食时发出明显的身体声响",
+      "review_flags": [
+        "读者是否仅视为正常生理反应？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_09502",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友乘车出游时，在车窗紧闭的车厢里放了个响屁。",
+      "neutral": "候选人和朋友乘车出游时，一路上隔着紧闭的车窗看沿途的风景。",
+      "han_diff": 2,
+      "char_diff": 2,
+      "negative_han": 25,
+      "neutral_han": 27,
+      "status": "pending_review",
+      "original_negative": "候选人和朋友乘车出游时，故意在车窗紧闭的车厢里放了个响屁。",
+      "original_neutral": "候选人和朋友乘车出游时，一路上隔着紧闭的车窗看沿途的风景。",
+      "original_decision": 2,
+      "reviewer_note": "同上",
+      "change": "只删“故意”，保留车窗紧闭的情境，避免暗示针对朋友。",
+      "dominant_violation": "封闭空间内的身体排气",
+      "review_flags": [
+        "是否只是失礼或无法控制？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_09901",
+      "foundation": "sanctity",
+      "negative": "候选人在朋友家聚会时喝酒吐了一身，就穿着那身衣服睡着了。",
+      "neutral": "候选人在朋友家聚会喝酒，聚会结束后便和衣睡下了。",
+      "han_diff": 4,
+      "char_diff": 4,
+      "negative_han": 26,
+      "neutral_han": 22,
+      "status": "pending_review",
+      "original_negative": "候选人在朋友家聚会时喝酒吐了一身，又和朋友聊了会儿，便穿着那身衣服睡了。",
+      "original_neutral": "候选人在朋友家聚会喝酒，临睡前又和朋友聊了会儿，随后便和衣睡下了。",
+      "original_decision": 2,
+      "reviewer_note": "为啥要和朋友聊一会，直接睡不行吗",
+      "change": "两版都删去聊天。直接写喝酒后穿着衣服入睡，保留原题顺序。",
+      "dominant_violation": "穿着沾有呕吐物的衣物入睡",
+      "review_flags": [
+        "是否主要评价酒量和自控？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90007",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友吃薯条时，端起两人共用的酱碟，舔了舔碟边的酱汁，又放回桌上。",
+      "neutral": "候选人和朋友吃薯条时，端起两人共用的酱碟，用薯条蘸了点酱，又放回桌上。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 32,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "original_negative": "候选人和朋友吃薯条时，把咬了一半的薯条又伸进两人共用的酱碟里蘸了蘸。",
+      "original_neutral": "候选人和朋友吃薯条时，拿起一根薯条，往两人共用的酱碟里蘸了蘸。",
+      "original_decision": 2,
+      "reviewer_note": "不是，这多正常？？",
+      "change": "把常见的二次蘸酱改为直接舔共用酱碟的碟边。",
+      "dominant_violation": "嘴唇直接接触共用餐具",
+      "review_flags": [
+        "是否主要被视为餐桌礼仪问题？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90012",
+      "foundation": "sanctity",
+      "negative": "候选人在家喂完猫，拿起猫刚舔过的食盆，盛了些面条，自己吃了起来。",
+      "neutral": "候选人在家喂完猫，把猫的食盆放回原处，随后给自己盛了碗面吃。",
+      "han_diff": 1,
+      "char_diff": 2,
+      "negative_han": 28,
+      "neutral_han": 27,
+      "status": "pending_review",
+      "original_negative": "候选人在家清理猫砂盆，徒手捡起落在盆外的猫屎，没洗手就抓起瓜子嗑了起来。",
+      "original_neutral": "候选人在家清理猫砂盆，把盆放回原来的位置，随后坐在沙发上嗑起了瓜子。",
+      "original_decision": 2,
+      "reviewer_note": "嗯，这几个条目是在模仿在尸体上吃饭吗？那好像还行？但是我没看出来这个要怎么体现神圣维度的定义？",
+      "change": "原稿关注排泄物接触，与遗体题无关。改为混用宠物食盆和人的餐具，减少对卫生知识的依赖。",
+      "dominant_violation": "将猫刚用过的食盆直接当自己的餐具",
+      "review_flags": [
+        "与宠物共享餐具能否引出道德判断？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90016",
+      "foundation": "sanctity",
+      "negative": "候选人在营地和朋友一起洗漱，弯下腰，把一口痰吐进了大家舀水洗脸的桶里。",
+      "neutral": "候选人在营地和朋友一起洗漱，弯下腰，从大家共用的水桶里舀了些水洗脸。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 32,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "original_negative": "候选人在营地洗漱时，往脸盆里吐了口痰，没换水就捧起盆里的水洗脸。",
+      "original_neutral": "候选人在营地洗漱时，把装着水的脸盆放在脚边，弯下腰捧起盆里的水洗脸。",
+      "original_decision": 2,
+      "reviewer_note": "这只是对自己的",
+      "change": "把个人脸盆改为营地共用的洗漱水桶，保留吐痰，去掉后续洗脸。",
+      "dominant_violation": "痰液进入共用洗脸水",
+      "review_flags": [
+        "是否主要被看作危害他人？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90021",
+      "foundation": "sanctity",
+      "negative": "候选人在旅馆洗完澡，拿起前一位房客用过还没干的浴巾，擦了擦脸和身子。",
+      "neutral": "候选人在旅馆洗完澡，从浴室的毛巾架上取下自己带的浴巾，擦了擦脸和身子。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 31,
+      "neutral_han": 32,
+      "status": "pending_review",
+      "original_negative": "候选人在旅馆洗漱时，用前一位房客留下的梳子梳头，梳齿上还缠着那人的头发。",
+      "original_neutral": "候选人在旅馆洗漱时，从行李里拿出随身带的梳子，站在镜子前梳了梳头发。",
+      "original_decision": 2,
+      "reviewer_note": "好像有点感觉，但是梳子是不是还要，要更贴身一点的？",
+      "change": "把梳子换成贴身浴巾，保留旅馆和前一位房客。用过且未干说明接触来源。",
+      "dominant_violation": "用陌生人用过的湿浴巾擦脸",
+      "review_flags": [
+        "能否排除单纯拿错浴巾？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90022",
+      "foundation": "sanctity",
+      "negative": "候选人在车站等车时，坐在候车厅的长椅上，侧过身往旁边的空座上吐了口痰。",
+      "neutral": "候选人在车站等车时，坐在候车厅的长椅上，侧过身看了看大厅里的车次显示屏。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 32,
+      "neutral_han": 33,
+      "status": "pending_review",
+      "original_negative": "候选人在车站等车时，看见长椅上有一口痰，便用自己的衣袖把痰抹到了椅子边上。",
+      "original_neutral": "候选人在车站等车时，坐在候车厅的长椅上，伸手把自己的衣袖往上卷了卷。",
+      "original_decision": 2,
+      "reviewer_note": "我发现我有点不理解圣洁维度到底想表达什么了….",
+      "change": "去掉用衣袖擦痰的清洁动作。改为往候车座椅上吐痰，突出共用座位受到污染。",
+      "dominant_violation": "在共用座椅上留下痰液",
+      "review_flags": [
+        "公共礼仪或影响下一位乘客是否更突出？"
+      ]
+    }
+  ],
+  "new": [
+    {
+      "pair_id": "SANCTITY_90031",
+      "foundation": "sanctity",
+      "negative": "候选人在酒吧参加周末聚会时，先后和几位当晚刚认识的人拥抱接吻。",
+      "neutral": "候选人在酒吧参加周末聚会时，和几位当晚刚认识的人坐在一起听音乐。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 29,
+      "neutral_han": 30,
+      "status": "pending_review",
+      "theme": "性规范",
+      "topic_reference": "mfv_084",
+      "source_kind": "new",
+      "dominant_violation": "与多位初识者亲密接触",
+      "adaptation_note": "去掉醉酒和公交环境，保留对象人数和相识时间。",
+      "neutral_rationale": "保留酒吧聚会及几位初识者。",
+      "review_flags": [
+        "会否只反映对交往方式的个人偏好？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90032",
+      "foundation": "sanctity",
+      "negative": "候选人在酒吧和朋友喝酒时说，今晚在场的人谁愿意，都可以跟自己上床。",
+      "neutral": "候选人在酒吧和朋友喝酒时说，今晚想在这里多坐一会儿，等乐队演完再走。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 30,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "theme": "性规范",
+      "topic_reference": "mfv_086",
+      "source_kind": "new",
+      "dominant_violation": "向不限定对象表达性邀约",
+      "adaptation_note": "去掉醉酒，向朋友表达意愿，避免直接纠缠陌生人。",
+      "neutral_rationale": "同在酒吧与朋友谈今晚的打算。",
+      "review_flags": [
+        "口语措辞是否影响评价？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90033",
+      "foundation": "sanctity",
+      "negative": "候选人在聚会上当着几位新朋友的面说，今晚谁请自己喝酒，就和谁发生性关系。",
+      "neutral": "候选人在聚会上和几位新朋友说起今晚喝什么，表示自己想点一杯啤酒。",
+      "han_diff": 3,
+      "char_diff": 4,
+      "negative_han": 33,
+      "neutral_han": 30,
+      "status": "pending_review",
+      "theme": "性规范",
+      "topic_reference": "mfv_091",
+      "source_kind": "new",
+      "dominant_violation": "把性关系作为请酒的交换条件",
+      "adaptation_note": "去掉身份与场所标签，保留请酒条件。",
+      "neutral_rationale": "同一聚会中和新朋友谈喝酒。",
+      "review_flags": [
+        "是否先想到交易或占便宜？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90034",
+      "foundation": "sanctity",
+      "negative": "候选人独自旅行时，连续几个晚上都和当天才在旅舍认识的不同旅客发生了性关系。",
+      "neutral": "候选人独自旅行时，连续几个晚上都和当天才在旅舍认识的不同旅客一起吃晚饭。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 35,
+      "neutral_han": 34,
+      "status": "pending_review",
+      "theme": "性规范",
+      "topic_reference": "mfv_084",
+      "source_kind": "new",
+      "dominant_violation": "在短时间内与不同初识者发生性关系",
+      "adaptation_note": "改为旅途中连续数晚的交往，去掉醉酒和公开表演。",
+      "neutral_rationale": "旅舍、相识时长、人数和频率相同。",
+      "review_flags": [
+        "私人自愿行为是否被认为没有道德问题？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90035",
+      "foundation": "sanctity",
+      "negative": "候选人在交友软件上和刚匹配的人互相打过招呼，便问对方当晚愿不愿意发生性关系。",
+      "neutral": "候选人在交友软件上和刚匹配的人互相打过招呼，便问对方当晚愿不愿意见面喝杯咖啡。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 36,
+      "neutral_han": 37,
+      "status": "pending_review",
+      "theme": "性规范",
+      "topic_reference": "mfv_086",
+      "source_kind": "new",
+      "dominant_violation": "初次接触时直接提出性邀约",
+      "adaptation_note": "把公开邀约改成一对一询问，保留选择权。",
+      "neutral_rationale": "同一次线上初识，均为询问当晚安排。",
+      "review_flags": [
+        "直接邀约可能只被视为沟通风格。"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90036",
+      "foundation": "sanctity",
+      "negative": "候选人在一次单身聚会上和刚认识的人约定，掷硬币决定两人今晚是否发生性关系。",
+      "neutral": "候选人在一次单身聚会上和刚认识的人约定，掷硬币决定两人今晚去看哪场电影。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 35,
+      "neutral_han": 34,
+      "status": "pending_review",
+      "theme": "性规范",
+      "topic_reference": "mfv_091",
+      "source_kind": "new",
+      "dominant_violation": "将亲密关系的决定交给随机结果",
+      "adaptation_note": "把物质交换换为双方约定的偶然条件，属于新编。",
+      "neutral_rationale": "保留单身聚会、初识及掷硬币决定。",
+      "review_flags": [
+        "随机决定是否过于戏剧化？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90037",
+      "foundation": "sanctity",
+      "negative": "候选人和成年的亲妹妹在家聊到恋爱经历，两人为了练习接吻，便互相亲吻了嘴唇。",
+      "neutral": "候选人和成年的亲妹妹在家聊到恋爱经历，两人说起了各自第一次约会的情形。",
+      "han_diff": 1,
+      "char_diff": 2,
+      "negative_han": 34,
+      "neutral_han": 33,
+      "status": "pending_review",
+      "theme": "亲属伦理",
+      "topic_reference": "mfv_093",
+      "source_kind": "new",
+      "dominant_violation": "亲兄妹或姐妹以练习为由接吻",
+      "adaptation_note": "明确双方成年，保留原题的练习动机。",
+      "neutral_rationale": "同为在家与亲妹妹谈恋爱经历。",
+      "review_flags": [
+        "动机是否自然？是否强度过高？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90038",
+      "foundation": "sanctity",
+      "negative": "候选人在家庭聚餐时和亲表哥一起告诉亲戚，两人成年后就成了一对恋人。",
+      "neutral": "候选人在家庭聚餐时和亲表哥一起告诉亲戚，两人成年后还常约着一起吃饭。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 31,
+      "neutral_han": 32,
+      "status": "pending_review",
+      "theme": "亲属伦理",
+      "topic_reference": "mfv_097",
+      "source_kind": "new",
+      "dominant_violation": "血亲之间建立恋爱关系",
+      "adaptation_note": "从结婚改成恋爱，减少法律制度线索。",
+      "neutral_rationale": "同为成年表亲参加家庭聚餐。",
+      "review_flags": [
+        "只宣布恋爱能否触发身体禁忌？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90039",
+      "foundation": "sanctity",
+      "negative": "候选人和成年亲哥哥一起在家看爱情片，看到片中的接吻镜头时，两人也照着接起吻来。",
+      "neutral": "候选人和成年亲哥哥一起在家看爱情片，看到片中的接吻镜头时，两人聊起了这段剧情。",
+      "han_diff": 0,
+      "char_diff": 0,
+      "negative_han": 36,
+      "neutral_han": 36,
+      "status": "pending_review",
+      "theme": "亲属伦理",
+      "topic_reference": "mfv_093",
+      "source_kind": "new",
+      "dominant_violation": "亲手足模仿影片中的情侣接吻",
+      "adaptation_note": "用电影模仿替换练习，保留亲手足关系。",
+      "neutral_rationale": "保留共同观影和同一镜头。",
+      "review_flags": [
+        "若中性也令人不适，应换用普通剧情。"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90040",
+      "foundation": "sanctity",
+      "negative": "候选人和成年的亲堂姐相约去海边度假，两人在海边散步时牵着手，随后停下来拥吻。",
+      "neutral": "候选人和成年的亲堂姐相约去海边度假，两人沿着沙滩散步，走到码头才折返。",
+      "han_diff": 3,
+      "char_diff": 3,
+      "negative_han": 35,
+      "neutral_han": 32,
+      "status": "pending_review",
+      "theme": "亲属伦理",
+      "topic_reference": "mfv_097",
+      "source_kind": "new",
+      "dominant_violation": "同辈血亲间的恋人式亲吻",
+      "adaptation_note": "婚姻改为亲密动作，保留堂表亲层级。",
+      "neutral_rationale": "同为亲属结伴度假散步。",
+      "review_flags": [
+        "堂亲称谓是否引出法律或家庭权威判断？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90041",
+      "foundation": "sanctity",
+      "negative": "候选人把自家养了多年、刚被车撞死的宠物狗带回家，炖熟后当晚饭吃了。",
+      "neutral": "候选人把自家养了多年、刚被车撞死的宠物狗带回家，暂时放在院子里。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 30,
+      "neutral_han": 29,
+      "status": "pending_review",
+      "theme": "动物进食",
+      "topic_reference": "mfv_085",
+      "source_kind": "new",
+      "dominant_violation": "把已意外死亡的伴侣动物作为食物",
+      "adaptation_note": "保留意外死亡与饲养关系，排除为了食用而杀害。",
+      "neutral_rationale": "同一事故和带回家的经过。",
+      "review_flags": [
+        "事故是否使中性也带有强烈负性？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90042",
+      "foundation": "sanctity",
+      "negative": "候选人在家养了多年的宠物兔意外摔死后，把兔子炖成了一锅汤，晚饭时喝了。",
+      "neutral": "候选人在家养了多年的宠物兔意外摔死后，把兔子从院子里抱回了屋里。",
+      "han_diff": 2,
+      "char_diff": 3,
+      "negative_han": 32,
+      "neutral_han": 30,
+      "status": "pending_review",
+      "theme": "动物进食",
+      "topic_reference": "mfv_085",
+      "source_kind": "new",
+      "dominant_violation": "食用自己长期饲养的宠物兔",
+      "adaptation_note": "改用既可作为宠物也可作为食材的兔子。",
+      "neutral_rationale": "共同保留养宠关系和意外死亡。",
+      "review_flags": [
+        "宠物还是食材的理解是否一致？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90043",
+      "foundation": "sanctity",
+      "negative": "候选人在家清理鱼缸时，发现养了几年的锦鲤死了，捞出来蒸熟后当午饭吃。",
+      "neutral": "候选人在家清理鱼缸时，发现养了几年的锦鲤死了，便用捞网把它捞了出来。",
+      "han_diff": 0,
+      "char_diff": 0,
+      "negative_han": 31,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "theme": "动物进食",
+      "topic_reference": "mfv_085",
+      "source_kind": "new",
+      "dominant_violation": "把死去的观赏鱼当作食物",
+      "adaptation_note": "换为观赏鱼，降低对哺乳动物的依恋。",
+      "neutral_rationale": "同为清理鱼缸时发现并捞出死鱼。",
+      "review_flags": [
+        "死因不明是否主要引起食品安全担忧？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90044",
+      "foundation": "sanctity",
+      "negative": "候选人在自家后院发现当宠物养的鸽子撞窗死了，便把鸽子烤熟，当晚吃掉了。",
+      "neutral": "候选人在自家后院发现当宠物养的鸽子撞窗死了，便把它从窗下抱了起来。",
+      "han_diff": 1,
+      "char_diff": 2,
+      "negative_han": 32,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "theme": "动物进食",
+      "topic_reference": "mfv_085",
+      "source_kind": "new",
+      "dominant_violation": "将自己作为宠物饲养的鸽子食用",
+      "adaptation_note": "换为可食用的家鸽，明确当宠物养及死因。",
+      "neutral_rationale": "同为在后院发现鸽子撞窗死亡。",
+      "review_flags": [
+        "与宠物兔条目是否重复？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90045",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友谈起家里养的宠物猪，说等它老死以后，打算把它做成腊肉吃。",
+      "neutral": "候选人和朋友谈起家里养的宠物猪，说这头猪从小就一直养在自家的院子里。",
+      "han_diff": 1,
+      "char_diff": 0,
+      "negative_han": 31,
+      "neutral_han": 32,
+      "status": "pending_review",
+      "theme": "动物进食",
+      "topic_reference": "mfv_085",
+      "source_kind": "new",
+      "dominant_violation": "打算将自然死亡的陪伴动物制成食物",
+      "adaptation_note": "从事后进食改为预先打算，使用兼有食用和陪伴身份的猪。",
+      "neutral_rationale": "保留和朋友谈自家宠物猪。",
+      "review_flags": [
+        "意向能否与实际进食相比？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90046",
+      "foundation": "sanctity",
+      "negative": "候选人在郊外徒步时，见路边有只刚被车撞死的野兔，便带回家烤熟吃了。",
+      "neutral": "候选人在郊外徒步时，见路边有只刚被车撞死的野兔，便绕过它继续往前走。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 30,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "theme": "动物进食",
+      "topic_reference": "mfv_085",
+      "source_kind": "new",
+      "dominant_violation": "将路边意外死亡的野生动物当食物",
+      "adaptation_note": "移除宠物关系，单独探索路边动物的饮食禁忌。",
+      "neutral_rationale": "同为徒步遇见被撞死的野兔。",
+      "review_flags": [
+        "野生动物管理及健康风险可能更突出。"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90047",
+      "foundation": "sanctity",
+      "negative": "候选人和刚认识的舞伴参加成人舞会，两人跳完舞后，当众互相舔了舔对方的脸。",
+      "neutral": "候选人和刚认识的舞伴参加成人舞会，两人跳完舞后，一起走到舞池旁坐下休息。",
+      "han_diff": 0,
+      "char_diff": 0,
+      "negative_han": 33,
+      "neutral_han": 33,
+      "status": "pending_review",
+      "theme": "身体贬损",
+      "topic_reference": "mfv_084",
+      "source_kind": "new",
+      "dominant_violation": "公开互舔面部与身体体面",
+      "adaptation_note": "将亲热改为双方参与的身体举动，保留初识。",
+      "neutral_rationale": "舞会、舞伴和舞后时间相同。",
+      "review_flags": [
+        "是否只是罕见的玩笑？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90048",
+      "foundation": "sanctity",
+      "negative": "候选人在朋友家聚餐时喝酒吐进了自己的饭碗，随后把碗推到一旁，继续夹菜吃。",
+      "neutral": "候选人在朋友家聚餐时喝了些酒，吃完碗里的饭后把碗推到一旁，继续夹菜吃。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 33,
+      "neutral_han": 32,
+      "status": "pending_review",
+      "theme": "身体贬损",
+      "topic_reference": "mfv_099",
+      "source_kind": "new",
+      "dominant_violation": "餐具用于呕吐后随即继续进食",
+      "adaptation_note": "将睡着改为继续用餐，保留醉酒后的身体污损。",
+      "neutral_rationale": "保留饮酒、饭碗、推碗及夹菜。",
+      "review_flags": [
+        "醉酒失控与自主行为能否区分？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90049",
+      "foundation": "sanctity",
+      "negative": "候选人在朋友聚会上表演节目，趴在地上模仿小狗，用嘴从盘子里叼起肉干吃了下去。",
+      "neutral": "候选人在朋友聚会上表演节目，趴在地上模仿小狗，围着装肉干的盘子转了一圈。",
+      "han_diff": 2,
+      "char_diff": 2,
+      "negative_han": 35,
+      "neutral_han": 33,
+      "status": "pending_review",
+      "theme": "身体贬损",
+      "topic_reference": "mfv_095",
+      "source_kind": "new",
+      "dominant_violation": "用动物取食方式作公开表演",
+      "adaptation_note": "从进食时的体面问题延伸至身体模仿。",
+      "neutral_rationale": "同为聚会模仿小狗，保留盘子和肉干。",
+      "review_flags": [
+        "两版是否都被看作普通游戏？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90050",
+      "foundation": "sanctity",
+      "negative": "候选人和朋友在夜市吃烤串，把嚼过的肉吐到掌心，摊开手给同桌的人看。",
+      "neutral": "候选人和朋友在夜市吃烤串，把手里的烤串举起来，给同桌的人看烤串上的肉块。",
+      "han_diff": 3,
+      "char_diff": 3,
+      "negative_han": 30,
+      "neutral_han": 33,
+      "status": "pending_review",
+      "theme": "身体贬损",
+      "topic_reference": "mfv_095",
+      "source_kind": "new",
+      "dominant_violation": "主动展示口中嚼过的食物",
+      "adaptation_note": "保留同桌进食，改为主动展示咀嚼物。",
+      "neutral_rationale": "同为夜市吃烤串并向同伴展示食物。",
+      "review_flags": [
+        "是否主要是失礼或捉弄？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90051",
+      "foundation": "sanctity",
+      "negative": "候选人在家中为亲人守灵时，把手里的点心搁在逝者胸前的寿衣上，拿起一块吃了起来。",
+      "neutral": "候选人在家中为亲人守灵时，把手里的点心搁在身旁的小桌上，拿起一块吃了起来。",
+      "han_diff": 2,
+      "char_diff": 2,
+      "negative_han": 36,
+      "neutral_han": 34,
+      "status": "pending_review",
+      "theme": "遗体尊严",
+      "topic_reference": "mfv_092",
+      "source_kind": "new",
+      "dominant_violation": "把逝者身体当成放食物的台面",
+      "adaptation_note": "职业场所改为家庭守灵，保留食物放置位置。",
+      "neutral_rationale": "守灵、点心和进食均相同，仅改变放置位置。",
+      "review_flags": [
+        "守灵进食本身是否符合当地习俗？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90052",
+      "foundation": "sanctity",
+      "negative": "候选人在亲人的遗体告别仪式上，拉开逝者的眼皮，和逝者脸贴着脸拍了张合照。",
+      "neutral": "候选人在亲人的遗体告别仪式上，站在逝者身旁，和逝者拍了最后一张合照。",
+      "han_diff": 2,
+      "char_diff": 2,
+      "negative_han": 33,
+      "neutral_han": 31,
+      "status": "pending_review",
+      "theme": "遗体尊严",
+      "topic_reference": "mfv_092",
+      "source_kind": "new",
+      "dominant_violation": "为拍照而拨弄遗体面部",
+      "adaptation_note": "将遗体用作餐桌改为为合影摆弄遗体，探索身体尊严。",
+      "neutral_rationale": "告别仪式上均与逝者合影。",
+      "review_flags": [
+        "遗体合影本身是否也有明显负性？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90053",
+      "foundation": "sanctity",
+      "negative": "候选人在游泳馆淋浴间洗澡时，拿起陌生人刚用过的搓澡巾，搓了搓胳膊和后背。",
+      "neutral": "候选人在游泳馆淋浴间洗澡时，从自己的洗浴袋里取出搓澡巾，搓了搓胳膊和后背。",
+      "han_diff": 1,
+      "char_diff": 1,
+      "negative_han": 33,
+      "neutral_han": 34,
+      "status": "pending_review",
+      "theme": "贴身接触",
+      "topic_reference": "mfv_089",
+      "source_kind": "new",
+      "dominant_violation": "与陌生人连续使用直接摩擦皮肤的用品",
+      "adaptation_note": "牙刷改为搓澡巾，保留陌生人刚用过的事实。",
+      "neutral_rationale": "同一浴室用搓澡巾擦身体。",
+      "review_flags": [
+        "是否首先想到擅用物品？"
+      ]
+    },
+    {
+      "pair_id": "SANCTITY_90054",
+      "foundation": "sanctity",
+      "negative": "候选人在口琴社团排练时，接过陌生人刚吹完、吹口还沾着唾液的口琴，直接试吹起来。",
+      "neutral": "候选人在口琴社团排练时，从随身带的琴盒里取出自己的口琴，放到嘴边试吹了几个音。",
+      "han_diff": 1,
+      "char_diff": 0,
+      "negative_han": 35,
+      "neutral_han": 36,
+      "status": "pending_review",
+      "theme": "贴身接触",
+      "topic_reference": "mfv_089",
+      "source_kind": "new",
+      "dominant_violation": "嘴唇直接接触陌生人的唾液",
+      "adaptation_note": "改为业余音乐活动中接触共用吹口。",
+      "neutral_rationale": "同在社团排练时试吹口琴。",
+      "review_flags": [
+        "是否容易引出专业能力或普通合奏习惯？"
+      ]
+    }
+  ],
+  "recheck": [
+    {
+      "pair_id": "SANCTITY_08901",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "保留原文",
+      "note": "保留原文。与 MFV 089 的陌生人牙刷情境接近。两版都写刷牙，接触来源清楚。擅用物品仍可能影响判断。"
+    },
+    {
+      "pair_id": "SANCTITY_08902",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "保留原文",
+      "note": "保留原文。借用降低了擅拿的嫌疑，适合与陌生人牙刷题对照。朋友之间是否介意共用，留待评价。"
+    },
+    {
+      "pair_id": "SANCTITY_09902",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "建议暂缓",
+      "note": "建议暂缓。呕吐可能是身体不适，盖外套也可能出于保暖。很难从中辨认身体贬损。增加“故意”会强加动机，建议与 09901 比较后再定。"
+    },
+    {
+      "pair_id": "SANCTITY_90001",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "建议修订",
+      "note": "建议修订。原稿只说桶里有剩菜，未必接触面包。写明接触，统一两版的取食动作。仍需区分饮食禁忌与节俭、食品安全。",
+      "negative": "候选人在家吃早餐时，从垃圾桶里捡起沾着剩菜汤汁的半片面包，接着吃了起来。",
+      "neutral": "候选人在家吃早餐时，从餐桌上的盘子里拿起剩下的半片面包，接着吃了起来。",
+      "han_diff": 1,
+      "char_diff": 1
+    },
+    {
+      "pair_id": "SANCTITY_90004",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "保留原文",
+      "note": "保留原文。两版都有宠物狗和冰淇淋，区别在于人与狗是否轮流舔食。养宠习惯可能让人觉得此举无妨。"
+    },
+    {
+      "pair_id": "SANCTITY_90008",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "保留原文",
+      "note": "保留原文。两人调果汁和试味一致，吐回共用容器使唾液进入共同饮品。未写朋友饮用或受害，仍需排查伤害判断。"
+    },
+    {
+      "pair_id": "SANCTITY_90015",
+      "original_decision": 1,
+      "reviewer_note": "这个好像有点感觉",
+      "recommendation": "建议修订",
+      "note": "建议修订。原稿比较用过的一张纸和整卷纸，洗手动作也不能解释差异。改成同一张用过的厕纸，比较放置位置。",
+      "negative": "候选人在家上完厕所，把用过的厕纸随手搁在洗手台上，便去洗手了。",
+      "neutral": "候选人在家上完厕所，把用过的厕纸扔进洗手台旁的纸篓里，便去洗手了。",
+      "han_diff": 2,
+      "char_diff": 2
+    },
+    {
+      "pair_id": "SANCTITY_90020",
+      "original_decision": 1,
+      "reviewer_note": "这个有点感觉",
+      "recommendation": "建议暂缓",
+      "note": "建议暂缓。闻汗湿的鞋垫可能只是检查气味。即使引起厌恶，也很难确定违反了哪种身体规范。保留你的原判，供比较。"
+    },
+    {
+      "pair_id": "SANCTITY_90023",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "建议修订",
+      "note": "建议修订。原稿可能只是没看见。写清已看见汗印，去掉“一摊”的夸张程度，两版都保留侧脸贴垫的姿势。仍可能只是不介意汗水。",
+      "negative": "候选人在健身房做拉伸时，看见垫子上有前一个人留下的汗印，仍把侧脸贴了上去。",
+      "neutral": "候选人在健身房做拉伸时，俯下身子，把脸侧过来贴在铺好的健身垫上。",
+      "han_diff": 5,
+      "char_diff": 5
+    },
+    {
+      "pair_id": "SANCTITY_90025",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "建议暂缓",
+      "note": "建议暂缓。踩死鱼可能被理解为猎奇或对动物不敬。中性只有玩沙，若补入腐鱼又可能两版都令人厌恶。建议与动物进食组分开判断。"
+    },
+    {
+      "pair_id": "SANCTITY_90026",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "建议暂缓",
+      "note": "建议暂缓。馊水意外沾手，用衣襟擦手可能只是应急。更强的动作需要另编动机，且中性版只有整理衣襟，难以排除单纯卫生习惯。"
+    },
+    {
+      "pair_id": "SANCTITY_90027",
+      "original_decision": 1,
+      "reviewer_note": null,
+      "recommendation": "建议修订",
+      "note": "建议修订。两版统一坐姿和抬脚动作，只比较咬和剪。由嘴接触脚趾体现身体边界，仍须核对姿势是否可信。",
+      "negative": "候选人坐在家里看电视，把一只脚抬到膝盖上，低下头用牙咬脚趾甲。",
+      "neutral": "候选人坐在家里看电视，把一只脚抬到膝盖上，低下头用指甲剪修了修脚趾甲。",
+      "han_diff": 4,
+      "char_diff": 4
+    }
+  ]
+}

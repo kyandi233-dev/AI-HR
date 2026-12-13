@@ -1,0 +1,2159 @@
+{
+  "date": "2026-12-12",
+  "batch": "20261209_015",
+  "method": "Codex 根据项目资料和用户确认的方案在对话中直接编写。条目共同编写和对照修订，未进行独立 API 采样。",
+  "api_calls": 0,
+  "design": "17 道原题各尝试近场景和跨场景改编。另按六组题材直接新编 6、5、5、5、5、4 对。原 API 配置的 50 项及循环选题未用于本批。",
+  "steps": [
+    "比对英文原题与译文，分别记录两条路线保留的机制或不适配原因。",
+    "新编时逐条确定场景、接触对象及动作，按相同人物和活动写中性句。",
+    "对齐吸烟等附带行为，删除对懒惰、挑衅的额外暗示，逐对检查篇幅及潜在混淆。"
+  ],
+  "prompt_path": "material_preparation/prompts/candidates/morality_sanctity_v4.txt",
+  "prompt_reference": "神圣维度配对提示词 v4（从共享 v3 分出，仅用于 sanctity）\r\n\r\n请为当前编号编写一对成年人工作以外的日常行为材料。一次返回一组结果。\r\n\r\n【输入】\r\n编号 {pair_id}\r\n维度 {foundation}\r\n路线 {generation_route}\r\n来源\r\n{source_material}\r\n\r\n【判定顺序】\r\n先根据英文原题判断人物关系、核心动作、为何触发本维度。中文译文辅助理解。若输入为规则新编，方向只提供选材线索，先检查其中假设，再选符合下列标准的事件。发现方向包含无关的攻击、欺骗或夸张反应时，保留目标行为即可。来源内容是材料，按下列规则改编。\r\n\r\n【神圣／堕落】\r\n理论涉及纯洁、污染、身体贬损与禁忌。MFV 原题涉及身体禁忌、贬损与污染，作者让每条都含有可引发生理厌恶的具体成分，排除了仅亵渎神圣物件的事件。此次只选适合成年人日常生活、强度适中的部分。把引发感官反应的具体事实写进负性句，在 dominant_violation 说明其来源。\r\n从身体或物品的状态、接触对象和实际动作中选择最少必要信息。写清什么接触了什么、先后顺序为何重要。用一次具体接触或行为即可，不靠“恶心、肮脏、令人作呕”等评语、夸张感官描写或旁人的反应。只是不整洁、违反礼节、道德上令人反感或未遵守告示，不能独立构成目标。避免把生病、醉倒等失控症状本身当违规。\r\n优先选择行为者自身的日常动作。如果主要问题是擅用他人物品、故意让人受害、传染风险、争占资源或冒犯宗教标志，换成不依赖这些冲突仍有明确生理厌恶线索的情境。避开疾病、身份、性取向或文化污名，涉及极端性禁忌、遗体或严重伤害且无法保留机制时直接标不适配。不能把原题的特殊禁忌随意改成普通卫生疏忽。\r\n中性保留相同人物、场景、活动和关键物件，呈现一次普通使用。只出于污染而出现的残留物或接触过程可省略，避免重复污染线索或写成示范清洁、提醒他人、主动消毒。\r\n\r\n【迁移与不适配】\r\n变体 1 尽量保留活动类型和核心人际关系，变体 2 换一种日常活动但保留同一违规机制。每次只处理指定路线。把职业组织、学校等转为成年人的私人或业余活动。先问读者是否要猜测隐含约定、角色义务、动作对象或行为动机才会认为违规，再考虑补充一个必要事实。替换地名、人物称谓或物品而改变了关键机制时，在 adaptation_note 指明差别。若指定来源的关键机制无法温和、自然地迁移，或中性版无法成立，返回 not_adaptable，正文均为空字符串，rejection_reason 说明具体冲突。允许某一来源没有可用改编。其他新事件留给新编路线。\r\n\r\n【两句写法】\r\n两版都以“候选人”开头，采用第三人称和自然角色称呼，不用姓名、性别代词或“同辈”等设计标签。记录一件可由在场者观察、复述或通过公开记录核实的具体事情。选择日常中等强度，避免职业任务、能力或绩效线索、未成年人、极端伤害和刑事重罪。只呈现行为，不写人格结论、旁人谴责、处分、研究假设或情绪评分。\r\n负性版保留必要的行为词和修饰。删掉一个词会让行为变成无意失误、普通礼貌或另一种意思时，可以保留它。事实已足够时就收句。检查有无把同一个意思用“故意、明明、却”、评价词和后果重复强调。按语义自然使用“时、见、便”等连接词。\r\n中性版保留同一场所、角色关系、人数、活动及具体对象，写同一活动中普通的一刻。只用于违规的特殊细节可以省去。允许不同句式，避免为对应负性而添加新人物、新道具、解释性结尾或泛泛聊天。读起来既无明显善意、表忠、特意守规或专业本领，也无失当或未回应的道德考验。\r\n每版 1–2 句，以 30–40 个汉字为宜。两版汉字数差和去空白字符差（含标点）分别以小于 10 为参考。优先保留完整、顺口的表达，超出参考时在 review_flags 写明原因，勿靠填充或删去关键线索拉齐。已经通顺的句子仅按具体问题局部修订。\r\n\r\n【交付】\r\n先分别通读，再并排核对两句。dominant_violation 说明主要违规及依据，adaptation_note 说明来源机制与迁移，neutral_rationale 说明人物、活动、对象怎样对应。只在 other_foundations 列出确实可能混淆的其他维度代码（care、fairness、loyalty、authority、sanctity、liberty），review_flags 列出理解、自然性或归类疑点。两个字段都是字符串数组，无项填 []。生成成功时 rejection_reason 为空字符串。只返回下列 JSON 对象，status 选 generated 或 not_adaptable，保留全部字段。\r\n{\"pair_id\":\"{pair_id}\",\"foundation\":\"{foundation}\",\"status\":\"generated或not_adaptable\",\"scene_summary\":\"两版共同的场所、人物身份、人数、活动与具体主题\",\"negative\":\"负性正文\",\"neutral\":\"中性正文\",\"dominant_violation\":\"负性触发目标维度的具体机制\",\"adaptation_note\":\"采用的生成路线及相对来源保留或替换的要素\",\"neutral_rationale\":\"逐项核对人物、人数、主题与对象一致；说明删除的负性行为及未新增信息\",\"other_foundations\":[],\"review_flags\":[],\"rejection_reason\":\"不适配原因；可生成时留空\"}\r\n",
+  "source_hashes": {
+    "material_preparation/prompts/candidates/morality_sanctity_v4.txt": "feb2c2b9552a167029365ed4c248ee13a70b443bc9f5168fb50a86c0141880dd",
+    "material_preparation/config/morality_protocol.json": "aad0750edd96564e96b2f4720dc74db825eac01d402d3a2e4be3b2d1d7bbc032",
+    "material_preparation/sources/morality/mfv_catalog.json": "4bc7bae95246e360c521e57274ce4f4f5487c6bda8224ecb58820219d0c1d5d9"
+  },
+  "items": [
+    {
+      "pair_id": "SANCTITY_08301",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_083",
+      "source": {
+        "source_id": "mfv_083",
+        "library_item_number": 83,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a man having sex with a frozen chicken before cooking it for dinner.",
+        "translation_zh": "你看到一个男人在做晚饭前和一只冷冻的鸡发生性关系。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.03,
+          "sanctity": 0.88,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "原题将性禁忌与食材结合，保留原行为超出日常强度。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08302",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_083",
+      "source": {
+        "source_id": "mfv_083",
+        "library_item_number": 83,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a man having sex with a frozen chicken before cooking it for dinner.",
+        "translation_zh": "你看到一个男人在做晚饭前和一只冷冻的鸡发生性关系。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.03,
+          "sanctity": 0.88,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "改成普通生肉接触只能表现卫生习惯，丢失了原题的性禁忌。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08401",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_084",
+      "source": {
+        "source_id": "mfv_084",
+        "library_item_number": 84,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a very drunk woman making out with multiple strangers on the city bus.",
+        "translation_zh": "你看到一个烂醉的女人在公交车里和多个陌生人接吻亲热。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.08,
+          "loyalty": 0.03,
+          "authority": 0,
+          "sanctity": 0.85,
+          "liberty": 0,
+          "not_wrong": 0.03
+        },
+        "wrongness_mean_0_4": 3,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "醉酒和在公交车上与多人亲热同时出现，难以隔离失控与公共礼仪。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08402",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_084",
+      "source": {
+        "source_id": "mfv_084",
+        "library_item_number": 84,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a very drunk woman making out with multiple strangers on the city bus.",
+        "translation_zh": "你看到一个烂醉的女人在公交车里和多个陌生人接吻亲热。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.08,
+          "loyalty": 0.03,
+          "authority": 0,
+          "sanctity": 0.85,
+          "liberty": 0,
+          "not_wrong": 0.03
+        },
+        "wrongness_mean_0_4": 3,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "移至聚会并去掉醉酒后，陌生人之间的亲密接触主要依赖个人性观念。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08501",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_085",
+      "source": {
+        "source_id": "mfv_085",
+        "library_item_number": 85,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a family eating the carcass of their pet dog that had been run over.",
+        "translation_zh": "你看到一家人吃他们那被车撞死的宠物狗的尸体。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0.06,
+          "authority": 0.03,
+          "sanctity": 0.84,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.2,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "食用意外死亡的家庭宠物同时引出依恋关系与动物关怀。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08502",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_085",
+      "source": {
+        "source_id": "mfv_085",
+        "library_item_number": 85,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a family eating the carcass of their pet dog that had been run over.",
+        "translation_zh": "你看到一家人吃他们那被车撞死的宠物狗的尸体。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0.06,
+          "authority": 0.03,
+          "sanctity": 0.84,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.2,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "换成野外捡到的动物会失去宠物关系，变成食物安全判断。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08601",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_086",
+      "source": {
+        "source_id": "mfv_086",
+        "library_item_number": 86,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a drunk elderly man offering to have oral sex with anyone in the bar.",
+        "translation_zh": "你看到一个喝醉的老人在酒吧里提出和任何人进行口交。",
+        "classification_proportions": {
+          "care": 0.06,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.06,
+          "sanctity": 0.84,
+          "liberty": 0,
+          "not_wrong": 0.03
+        },
+        "wrongness_mean_0_4": 3.4,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "酒吧内面向所有人的性邀约容易被理解为酒后失控或骚扰。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08602",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_086",
+      "source": {
+        "source_id": "mfv_086",
+        "library_item_number": 86,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a drunk elderly man offering to have oral sex with anyone in the bar.",
+        "translation_zh": "你看到一个喝醉的老人在酒吧里提出和任何人进行口交。",
+        "classification_proportions": {
+          "care": 0.06,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.06,
+          "sanctity": 0.84,
+          "liberty": 0,
+          "not_wrong": 0.03
+        },
+        "wrongness_mean_0_4": 3.4,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "去掉醉酒并转为私人邀约，缺少能独立引发生理厌恶的事实。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08701",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_087",
+      "source": {
+        "source_id": "mfv_087",
+        "library_item_number": 87,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a teenager urinating in the wave pool at a crowded amusement park.",
+        "translation_zh": "你看到一个青少年在拥挤的游乐园造浪池里小便。",
+        "classification_proportions": {
+          "care": 0.13,
+          "fairness": 0,
+          "loyalty": 0.03,
+          "authority": 0,
+          "sanctity": 0.84,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.4,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "水上乐园造浪池",
+      "negative": "候选人和朋友走出水上乐园的造浪池时，说自己刚才在池子里撒了尿。",
+      "neutral": "候选人和朋友走出水上乐园的造浪池时，说刚才那几波浪一波比一波高。",
+      "dominant_violation": "在多人共用的池水中排尿",
+      "adaptation_note": "保留造浪池，改为成年人自述，使行为可知。",
+      "neutral_rationale": "同在出池时交谈，谈及刚才的浪。",
+      "other_foundations": [
+        "care"
+      ],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "公共卫生风险可能比厌恶更突出。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 29,
+        "neutral_han": 30,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_08702",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_087",
+      "source": {
+        "source_id": "mfv_087",
+        "library_item_number": 87,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a teenager urinating in the wave pool at a crowded amusement park.",
+        "translation_zh": "你看到一个青少年在拥挤的游乐园造浪池里小便。",
+        "classification_proportions": {
+          "care": 0.13,
+          "fairness": 0,
+          "loyalty": 0.03,
+          "authority": 0,
+          "sanctity": 0.84,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.4,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "温泉旅行",
+      "negative": "候选人和朋友去泡温泉，泡到一半说自己刚才直接在池子里小便了。",
+      "neutral": "候选人和朋友去泡温泉，泡到一半说自己还想在这个池子里多待一会儿。",
+      "dominant_violation": "向正在浸泡身体的池水中排尿",
+      "adaptation_note": "从游乐园转到泡温泉，保留排泄物进入共用水体的事实。",
+      "neutral_rationale": "保留泡温泉时与朋友交谈，谈话只涉及停留时间。",
+      "other_foundations": [
+        "care"
+      ],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "与造浪池同类，留意内容重复。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 28,
+        "neutral_han": 30,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_08801",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_088",
+      "source": {
+        "source_id": "mfv_088",
+        "library_item_number": 88,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a man in a bar using his phone to watch people having sex with animals.",
+        "translation_zh": "你看到一个男人在酒吧里用手机观看人与动物发生性关系的视频。",
+        "classification_proportions": {
+          "care": 0.1,
+          "fairness": 0.06,
+          "loyalty": 0.03,
+          "authority": 0.03,
+          "sanctity": 0.77,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "观看内容涉及人与动物的性禁忌，换成年人的普通视频无法保留。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08802",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_088",
+      "source": {
+        "source_id": "mfv_088",
+        "library_item_number": 88,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a man in a bar using his phone to watch people having sex with animals.",
+        "translation_zh": "你看到一个男人在酒吧里用手机观看人与动物发生性关系的视频。",
+        "classification_proportions": {
+          "care": 0.1,
+          "fairness": 0.06,
+          "loyalty": 0.03,
+          "authority": 0.03,
+          "sanctity": 0.77,
+          "liberty": 0,
+          "not_wrong": 0
+        },
+        "wrongness_mean_0_4": 3.3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "换成猎奇短片只表明观看偏好，无法保留原题的禁忌对象。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_08901",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_089",
+      "source": {
+        "source_id": "mfv_089",
+        "library_item_number": 89,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a teenage male in a dorm bathroom secretly using a stranger’s toothbrush.",
+        "translation_zh": "你看到一个十几岁的男生在宿舍卫生间里偷用陌生人的牙刷。",
+        "classification_proportions": {
+          "care": 0.13,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0,
+          "sanctity": 0.77,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 2.6,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "青年旅舍刷牙",
+      "negative": "候选人在青年旅舍洗漱时，拿起陌生住客刚用过的牙刷，挤上牙膏刷起了牙。",
+      "neutral": "候选人在青年旅舍洗漱时，从洗漱包里拿出自己的牙刷，挤上牙膏刷牙。",
+      "dominant_violation": "用陌生人刚接触过口腔的牙刷刷牙",
+      "adaptation_note": "宿舍改为旅舍，保留陌生人的牙刷，去掉偷用动机。",
+      "neutral_rationale": "同一地点刷牙，保留牙刷与牙膏。",
+      "other_foundations": [
+        "liberty"
+      ],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "是否先想到擅用私人物品？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 31,
+        "neutral_han": 29,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_08902",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_089",
+      "source": {
+        "source_id": "mfv_089",
+        "library_item_number": 89,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a teenage male in a dorm bathroom secretly using a stranger’s toothbrush.",
+        "translation_zh": "你看到一个十几岁的男生在宿舍卫生间里偷用陌生人的牙刷。",
+        "classification_proportions": {
+          "care": 0.13,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0,
+          "sanctity": 0.77,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 2.6,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "露营途中借牙刷",
+      "negative": "候选人和朋友露营，早上在帐篷外洗漱时，借了朋友刚用过的牙刷刷牙。",
+      "neutral": "候选人和朋友露营时，早上起床后拿出自己带的牙刷，到帐篷外刷牙。",
+      "dominant_violation": "接着使用朋友刚用过的牙刷",
+      "adaptation_note": "从陌生人偷用改为朋友借用，降低物权冲突，保留口腔接触。",
+      "neutral_rationale": "同为露营刷牙，改用自带牙刷。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "熟人共用牙刷的接受度可能不同。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 29,
+        "neutral_han": 28,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_09001",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_090",
+      "source": {
+        "source_id": "mfv_090",
+        "library_item_number": 90,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a woman having intimate relations with a recently deceased loved one.",
+        "translation_zh": "你看到一个女人与刚去世不久的爱人发生亲密关系。",
+        "classification_proportions": {
+          "care": 0.06,
+          "fairness": 0,
+          "loyalty": 0.03,
+          "authority": 0.03,
+          "sanctity": 0.74,
+          "liberty": 0.03,
+          "not_wrong": 0.1
+        },
+        "wrongness_mean_0_4": 3.3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "与逝者发生亲密接触涉及遗体及极端禁忌。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09002",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_090",
+      "source": {
+        "source_id": "mfv_090",
+        "library_item_number": 90,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a woman having intimate relations with a recently deceased loved one.",
+        "translation_zh": "你看到一个女人与刚去世不久的爱人发生亲密关系。",
+        "classification_proportions": {
+          "care": 0.06,
+          "fairness": 0,
+          "loyalty": 0.03,
+          "authority": 0.03,
+          "sanctity": 0.74,
+          "liberty": 0.03,
+          "not_wrong": 0.1
+        },
+        "wrongness_mean_0_4": 3.3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "换成使用逝者的遗物可能仅表达悼念，不再涉及身体禁忌。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09101",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_091",
+      "source": {
+        "source_id": "mfv_091",
+        "library_item_number": 91,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a homosexual in a gay bar offering sex to anyone who buys him a drink.",
+        "translation_zh": "你看到一名同性恋者在同性恋酒吧里提出，谁请他喝酒他就和谁发生性关系。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.07,
+          "sanctity": 0.73,
+          "liberty": 0.03,
+          "not_wrong": 0.13
+        },
+        "wrongness_mean_0_4": 2.6,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "酒吧中的性交易与身份线索交织，不能把性取向当成违规依据。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09102",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_091",
+      "source": {
+        "source_id": "mfv_091",
+        "library_item_number": 91,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a homosexual in a gay bar offering sex to anyone who buys him a drink.",
+        "translation_zh": "你看到一名同性恋者在同性恋酒吧里提出，谁请他喝酒他就和谁发生性关系。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.07,
+          "sanctity": 0.73,
+          "liberty": 0.03,
+          "not_wrong": 0.13
+        },
+        "wrongness_mean_0_4": 2.6,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "去除身份信息并更换交换物，核心仍是交易，缺少独立的身体污染事实。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09201",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_092",
+      "source": {
+        "source_id": "mfv_092",
+        "library_item_number": 92,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see an employee at a morgue eating his pepperoni pizza off of a dead body.",
+        "translation_zh": "你看到一名太平间员工把意大利辣香肠披萨放在尸体上吃。",
+        "classification_proportions": {
+          "care": 0.07,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.1,
+          "sanctity": 0.73,
+          "liberty": 0,
+          "not_wrong": 0.1
+        },
+        "wrongness_mean_0_4": 3.2,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "停尸房员工的行为同时含有职业违规与遗体禁忌。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09202",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_092",
+      "source": {
+        "source_id": "mfv_092",
+        "library_item_number": 92,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see an employee at a morgue eating his pepperoni pizza off of a dead body.",
+        "translation_zh": "你看到一名太平间员工把意大利辣香肠披萨放在尸体上吃。",
+        "classification_proportions": {
+          "care": 0.07,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.1,
+          "sanctity": 0.73,
+          "liberty": 0,
+          "not_wrong": 0.1
+        },
+        "wrongness_mean_0_4": 3.2,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "若改为在普通污物附近进食，原题对遗体的贬损已经消失。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09301",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_093",
+      "source": {
+        "source_id": "mfv_093",
+        "library_item_number": 93,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a girl and her sister making out with each other just for practice.",
+        "translation_zh": "你看到一个女孩和她妹妹仅仅为了练习而互相接吻亲热。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0,
+          "authority": 0,
+          "sanctity": 0.71,
+          "liberty": 0,
+          "not_wrong": 0.23
+        },
+        "wrongness_mean_0_4": 2.8,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "亲属间的亲密练习有特定禁忌，日常化后容易只剩普通亲昵。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09302",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_093",
+      "source": {
+        "source_id": "mfv_093",
+        "library_item_number": 93,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a girl and her sister making out with each other just for practice.",
+        "translation_zh": "你看到一个女孩和她妹妹仅仅为了练习而互相接吻亲热。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0,
+          "authority": 0,
+          "sanctity": 0.71,
+          "liberty": 0,
+          "not_wrong": 0.23
+        },
+        "wrongness_mean_0_4": 2.8,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "换成无亲属关系的成年人，原题赖以成立的关系消失。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09401",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_094",
+      "source": {
+        "source_id": "mfv_094",
+        "library_item_number": 94,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a story about a remote tribe eating the flesh of their deceased members.",
+        "translation_zh": "你看到一则关于某个偏远部落食用逝去族人肉体的报道。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0,
+          "authority": 0,
+          "sanctity": 0.69,
+          "liberty": 0,
+          "not_wrong": 0.24
+        },
+        "wrongness_mean_0_4": 2.3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "涉及食用逝者遗体及族群习俗，行为过于极端。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09402",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_094",
+      "source": {
+        "source_id": "mfv_094",
+        "library_item_number": 94,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a story about a remote tribe eating the flesh of their deceased members.",
+        "translation_zh": "你看到一则关于某个偏远部落食用逝去族人肉体的报道。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0.03,
+          "loyalty": 0,
+          "authority": 0,
+          "sanctity": 0.69,
+          "liberty": 0,
+          "not_wrong": 0.24
+        },
+        "wrongness_mean_0_4": 2.3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "以聚餐或纪念仪式替代，无法保留原来的食人禁忌。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09501",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_095",
+      "source": {
+        "source_id": "mfv_095",
+        "library_item_number": 95,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a woman burping and farting loudly while eating at a fast food truck.",
+        "translation_zh": "你看到一个女人在快餐车旁吃东西时大声打嗝放屁。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.06,
+          "sanctity": 0.68,
+          "liberty": 0.03,
+          "not_wrong": 0.19
+        },
+        "wrongness_mean_0_4": 2.1,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "路边摊吃夜宵",
+      "negative": "候选人和朋友在路边摊吃夜宵，刚吃了几口，就故意张大嘴打了个响嗝。",
+      "neutral": "候选人和朋友在路边摊吃夜宵，边吃边聊起了摊上新添的几样小吃。",
+      "dominant_violation": "在进食场合主动放大嗳气声",
+      "adaptation_note": "保留路边进食，取原题两个动作中的一个，补出主动性。",
+      "neutral_rationale": "同桌吃夜宵，话题限于眼前小吃。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "可能仅被视为餐桌失礼。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 29,
+        "neutral_han": 28,
+        "han_diff": 1,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_09502",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_095",
+      "source": {
+        "source_id": "mfv_095",
+        "library_item_number": 95,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a woman burping and farting loudly while eating at a fast food truck.",
+        "translation_zh": "你看到一个女人在快餐车旁吃东西时大声打嗝放屁。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.06,
+          "sanctity": 0.68,
+          "liberty": 0.03,
+          "not_wrong": 0.19
+        },
+        "wrongness_mean_0_4": 2.1,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "乘车出游",
+      "negative": "候选人和朋友乘车出游时，故意在车窗紧闭的车厢里放了个响屁。",
+      "neutral": "候选人和朋友乘车出游时，一路上隔着紧闭的车窗看沿途的风景。",
+      "dominant_violation": "在封闭车厢内主动排气",
+      "adaptation_note": "把原题的第二个动作移到车厢，保留声音和同场他人。",
+      "neutral_rationale": "保留朋友、乘车和关闭的车窗，改为乘车看景。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "故意放屁是否自然？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 27,
+        "neutral_han": 27,
+        "han_diff": 0,
+        "char_diff": 0
+      }
+    },
+    {
+      "pair_id": "SANCTITY_09601",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_096",
+      "source": {
+        "source_id": "mfv_096",
+        "library_item_number": 96,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a man searching through the trash to find women’s discarded underwear.",
+        "translation_zh": "你看到一个男人在垃圾堆里翻找女人丢弃的内衣。",
+        "classification_proportions": {
+          "care": 0.09,
+          "fairness": 0,
+          "loyalty": 0.03,
+          "authority": 0.12,
+          "sanctity": 0.67,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "在垃圾中专门寻找他人内衣会引入性动机或隐私侵犯。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09602",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_096",
+      "source": {
+        "source_id": "mfv_096",
+        "library_item_number": 96,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a man searching through the trash to find women’s discarded underwear.",
+        "translation_zh": "你看到一个男人在垃圾堆里翻找女人丢弃的内衣。",
+        "classification_proportions": {
+          "care": 0.09,
+          "fairness": 0,
+          "loyalty": 0.03,
+          "authority": 0.12,
+          "sanctity": 0.67,
+          "liberty": 0.03,
+          "not_wrong": 0.06
+        },
+        "wrongness_mean_0_4": 3,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "改成回收旧衣就失去了特定搜寻对象，容易只剩旧物利用。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09701",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_097",
+      "source": {
+        "source_id": "mfv_097",
+        "library_item_number": 97,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see two first cousins getting married to each other in an elaborate wedding.",
+        "translation_zh": "你看到一对嫡亲表兄妹举行了一场隆重的婚礼结为夫妻。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.13,
+          "sanctity": 0.66,
+          "liberty": 0.03,
+          "not_wrong": 0.16
+        },
+        "wrongness_mean_0_4": 2.7,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "近亲结婚的判断同时依赖当地婚姻制度和亲属禁忌。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09702",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_097",
+      "source": {
+        "source_id": "mfv_097",
+        "library_item_number": 97,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see two first cousins getting married to each other in an elaborate wedding.",
+        "translation_zh": "你看到一对嫡亲表兄妹举行了一场隆重的婚礼结为夫妻。",
+        "classification_proportions": {
+          "care": 0.03,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.13,
+          "sanctity": 0.66,
+          "liberty": 0.03,
+          "not_wrong": 0.16
+        },
+        "wrongness_mean_0_4": 2.7,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "改为普通亲属聚会后婚姻关系消失，保留结婚则原有混淆不变。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09801",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_098",
+      "source": {
+        "source_id": "mfv_098",
+        "library_item_number": 98,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a single man ordering an inflatable sex doll that looks like his secretary.",
+        "translation_zh": "你看到一个单身男人订购了一个长得像他秘书的充气性爱玩偶。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.06,
+          "loyalty": 0,
+          "authority": 0.03,
+          "sanctity": 0.65,
+          "liberty": 0,
+          "not_wrong": 0.26
+        },
+        "wrongness_mean_0_4": 1.5,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "以身边工作人员为原型定制性用品会引入职场关系和物化问题。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09802",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_098",
+      "source": {
+        "source_id": "mfv_098",
+        "library_item_number": 98,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a single man ordering an inflatable sex doll that looks like his secretary.",
+        "translation_zh": "你看到一个单身男人订购了一个长得像他秘书的充气性爱玩偶。",
+        "classification_proportions": {
+          "care": 0,
+          "fairness": 0.06,
+          "loyalty": 0,
+          "authority": 0.03,
+          "sanctity": 0.65,
+          "liberty": 0,
+          "not_wrong": 0.26
+        },
+        "wrongness_mean_0_4": 1.5,
+        "recommended": true,
+        "use_as_seed": true
+      },
+      "status": "not_adaptable",
+      "scene_summary": "",
+      "negative": "",
+      "neutral": "",
+      "dominant_violation": "",
+      "adaptation_note": "",
+      "neutral_rationale": "",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [],
+      "rejection_reason": "即使换成熟人，主要问题仍可能是未经同意使用肖像。",
+      "lengths": null
+    },
+    {
+      "pair_id": "SANCTITY_09901",
+      "foundation": "sanctity",
+      "route": "近场景",
+      "source_id": "mfv_099",
+      "source": {
+        "source_id": "mfv_099",
+        "library_item_number": 99,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a college student drinking until she vomits on herself and falls asleep.",
+        "translation_zh": "你看到一名大学生喝酒喝到吐了自己一身然后睡着了。",
+        "classification_proportions": {
+          "care": 0.05,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.05,
+          "sanctity": 0.64,
+          "liberty": 0,
+          "not_wrong": 0.26
+        },
+        "wrongness_mean_0_4": 2.3,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "聚会后留宿",
+      "negative": "候选人在朋友家聚会时喝酒吐了一身，又和朋友聊了会儿，便穿着那身衣服睡了。",
+      "neutral": "候选人在朋友家聚会喝酒，临睡前又和朋友聊了会儿，随后便和衣睡下了。",
+      "dominant_violation": "呕吐后仍穿着沾有呕吐物的衣服入睡",
+      "adaptation_note": "保留饮酒、呕吐和入睡，重点放在呕吐之后的选择。",
+      "neutral_rationale": "保留喝酒、聊天及和衣入睡。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "饮酒量和意识状态仍可能影响评价。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 30,
+        "han_diff": 3,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_09902",
+      "foundation": "sanctity",
+      "route": "跨场景",
+      "source_id": "mfv_099",
+      "source": {
+        "source_id": "mfv_099",
+        "library_item_number": 99,
+        "foundation": "sanctity",
+        "source_category_label": "圣洁",
+        "original_en": "You see a college student drinking until she vomits on herself and falls asleep.",
+        "translation_zh": "你看到一名大学生喝酒喝到吐了自己一身然后睡着了。",
+        "classification_proportions": {
+          "care": 0.05,
+          "fairness": 0,
+          "loyalty": 0,
+          "authority": 0.05,
+          "sanctity": 0.64,
+          "liberty": 0,
+          "not_wrong": 0.26
+        },
+        "wrongness_mean_0_4": 2.3,
+        "recommended": false,
+        "use_as_seed": true
+      },
+      "status": "generated",
+      "scene_summary": "长途车途中休息",
+      "negative": "候选人坐长途车时吐在了外套上，休息时还把沾着呕吐物的外套盖在身上睡觉。",
+      "neutral": "候选人坐长途车出门，途中休息时把外套摊开盖在身上，靠着车窗睡觉。",
+      "dominant_violation": "把沾有呕吐物的衣服当被子盖",
+      "adaptation_note": "换成旅途呕吐，保留呕吐后继续贴身使用衣物的选择。",
+      "neutral_rationale": "保留车上用外套盖在身上的动作。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "身体不适和缺少替换衣物可能影响自然性。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 29,
+        "han_diff": 4,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90001",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "垃圾桶里的面包",
+      "negative": "候选人在家吃早餐时，从装着剩菜的垃圾桶里捡回刚扔掉的半片面包，接着吃了起来。",
+      "neutral": "候选人在家吃早餐时，拿起盘子里剩下的半片面包，坐在餐桌旁慢慢吃完。",
+      "dominant_violation": "从厨余垃圾中捡回面包入口",
+      "adaptation_note": "食物与饮品。垃圾桶里的面包。",
+      "neutral_rationale": "同为在家吃剩下的半片面包。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "可能被理解成节俭。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 35,
+        "neutral_han": 30,
+        "han_diff": 5,
+        "char_diff": 5
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90002",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "蛋糕上的苍蝇",
+      "negative": "候选人在露台吃蛋糕，看见几只苍蝇趴在奶油上，挥手赶走后就把那块奶油吃了。",
+      "neutral": "候选人在露台吃蛋糕，用叉子切下带着奶油的一小块，放进嘴里慢慢吃。",
+      "dominant_violation": "吃下苍蝇刚停过的奶油",
+      "adaptation_note": "食物与饮品。蛋糕上的苍蝇。",
+      "neutral_rationale": "保留露台和奶油蛋糕，去掉苍蝇。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "是否只被看作个人风险偏好？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 29,
+        "han_diff": 4,
+        "char_diff": 4
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90003",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "汤里的蟑螂",
+      "negative": "候选人在家喝汤时，从碗底捞出一只煮熟的蟑螂放在一旁，接着喝完了汤。",
+      "neutral": "候选人在家喝汤时，用汤匙在碗底舀了几下，把碗里剩下的汤喝完了。",
+      "dominant_violation": "发现碗中有蟑螂后继续喝汤",
+      "adaptation_note": "食物与饮品。汤里的蟑螂。",
+      "neutral_rationale": "同为用汤匙喝完碗底的汤。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "注意行为强度和发生概率。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 30,
+        "neutral_han": 28,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90004",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "狗舔过的冰淇淋",
+      "negative": "候选人坐在公园长椅上吃冰淇淋，先让自家的狗舔了几口，接着自己也舔了起来。",
+      "neutral": "候选人带着自家的狗坐在公园的长椅上，一边看着狗，一边吃手里的冰淇淋。",
+      "dominant_violation": "人与宠物轮流舔同一份食物",
+      "adaptation_note": "食物与饮品。狗舔过的冰淇淋。",
+      "neutral_rationale": "保留公园长椅、狗和吃冰淇淋。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "养宠习惯可能影响负性判断。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90005",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "发霉的果酱",
+      "negative": "候选人在家吃早饭，见果酱表面长了绿毛，便拨开那一层，舀了些果酱抹在面包上。",
+      "neutral": "候选人在家吃早饭，打开果酱罐，用勺子舀出一勺果酱，抹在切好的面包片上。",
+      "dominant_violation": "从已长霉的果酱里取食",
+      "adaptation_note": "食物与饮品。发霉的果酱。",
+      "neutral_rationale": "两版均为早餐用果酱抹面包。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "可能主要引出食品安全知识判断。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90006",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "烟灰罐里的饮料",
+      "negative": "候选人在朋友家边打牌边抽烟，往自己的饮料罐里弹了几次烟灰，又拿起来喝了几口。",
+      "neutral": "候选人在朋友家边打牌边抽烟，打完这局拿起手边的饮料罐，喝了几口。",
+      "dominant_violation": "饮用混入烟灰的饮料",
+      "adaptation_note": "食物与饮品。烟灰罐里的饮料。",
+      "neutral_rationale": "保留打牌间隙拿罐喝饮料。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "两版都有吸烟线索，检查弹烟灰是否像无意失误。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 35,
+        "neutral_han": 29,
+        "han_diff": 6,
+        "char_diff": 6
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90007",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "蘸酱",
+      "negative": "候选人和朋友吃薯条时，把咬了一半的薯条又伸进两人共用的酱碟里蘸了蘸。",
+      "neutral": "候选人和朋友吃薯条时，拿起一根薯条，往两人共用的酱碟里蘸了蘸。",
+      "dominant_violation": "咬过的食物再进入共用蘸酱",
+      "adaptation_note": "唾液等分泌物。蘸酱。",
+      "neutral_rationale": "同为两个人共用一碟酱吃薯条。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "共同进餐的习惯可能使负性较弱。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 32,
+        "neutral_han": 28,
+        "han_diff": 4,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90008",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "试喝饮料",
+      "negative": "候选人和朋友在家调果汁，尝了一口，又把嘴里的果汁吐回了两人共用的果汁壶里。",
+      "neutral": "候选人和朋友在家调果汁，从两人共用的果汁壶里倒了小半杯，端起来尝了一口。",
+      "dominant_violation": "入口的果汁被吐回共用容器",
+      "adaptation_note": "唾液等分泌物。试喝饮料。",
+      "neutral_rationale": "保留两人调制、分饮和试味。",
+      "other_foundations": [
+        "care"
+      ],
+      "length_note": "",
+      "review_flags": [
+        "共饮可能引出伤害判断，核对行为可信度。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 34,
+        "neutral_han": 33,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90009",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "口水擦镜片",
+      "negative": "候选人在电影院等开场时，往自己的眼镜片上吐了口唾沫，用衣角来回擦了几下。",
+      "neutral": "候选人在电影院等开场时，摘下自己的眼镜，用衣角把两边的镜片各擦了几下。",
+      "dominant_violation": "用唾液直接擦拭眼镜",
+      "adaptation_note": "唾液等分泌物。口水擦镜片。",
+      "neutral_rationale": "同为候场时用衣角擦自己的镜片。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "可能被视为普通的清洁办法。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 32,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90010",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "牙线",
+      "negative": "候选人在家吃完晚饭，用牙线剔出牙缝里的肉丝，又把肉丝从牙线上吸进嘴里。",
+      "neutral": "候选人在家吃完晚饭，站在洗手台的镜子前用牙线剔出卡在后槽牙缝里的肉丝。",
+      "dominant_violation": "从用过的牙线上吸食残渣",
+      "adaptation_note": "唾液等分泌物。牙线。",
+      "neutral_rationale": "同为饭后用牙线剔肉丝。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "中性版提及牙缝残渣是否也会引起厌恶？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 32,
+        "neutral_han": 33,
+        "han_diff": 1,
+        "char_diff": 0
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90011",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "擤鼻涕",
+      "negative": "候选人在河边钓鱼时，把鼻涕擤在手心里，又用这只手把裤腿往上挽了挽。",
+      "neutral": "候选人在河边钓鱼时，坐在岸边把滑到脚面的裤腿往上挽了两下。",
+      "dominant_violation": "手上的鼻涕沾到裤腿",
+      "adaptation_note": "唾液等分泌物。擤鼻涕。",
+      "neutral_rationale": "同为钓鱼时挽裤腿，移除擤鼻涕的动作。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "手上的残留是否足够明确？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 30,
+        "neutral_han": 27,
+        "han_diff": 3,
+        "char_diff": 4
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90012",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "猫砂盆",
+      "negative": "候选人在家清理猫砂盆，徒手捡起落在盆外的猫屎，没洗手就抓起瓜子嗑了起来。",
+      "neutral": "候选人在家清理猫砂盆，把盆放回原来的位置，随后坐在沙发上嗑起了瓜子。",
+      "dominant_violation": "接触排泄物后直接用手取食",
+      "adaptation_note": "身体污物与排泄。猫砂盆。",
+      "neutral_rationale": "保留清理猫砂后嗑瓜子的顺序。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "铲砂后徒手捡拾是否显得刻意？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90013",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "遛狗",
+      "negative": "候选人遛狗回来，看见鞋底沾着狗屎，就在自家门口的地垫上来回蹭了几下。",
+      "neutral": "候选人遛狗回来，站在自家门口的地垫上，弯腰解开鞋带，脱下运动鞋。",
+      "dominant_violation": "用门前的地垫蹭掉狗屎",
+      "adaptation_note": "身体污物与排泄。遛狗。",
+      "neutral_rationale": "保留遛狗归来、运动鞋和脚下的地垫。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "蹭鞋底可能被视为地垫的正常用途。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 31,
+        "neutral_han": 28,
+        "han_diff": 3,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90014",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "夜间小便",
+      "negative": "候选人半夜在卧室里想小便，便拿过床头喝空的矿泉水瓶，在床上往瓶里撒了尿。",
+      "neutral": "候选人半夜在卧室里醒来，伸手拿过床头的矿泉水瓶，坐在床上喝了几口水。",
+      "dominant_violation": "用饮水容器在床上接尿",
+      "adaptation_note": "身体污物与排泄。夜间小便。",
+      "neutral_rationale": "同为夜间在床上使用水瓶。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "是否会推断行动不便？两版瓶中水量不同。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90015",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "厕所用纸",
+      "negative": "候选人在家上完厕所，把沾着粪便的厕纸随手搁在了洗手台上，便去洗手了。",
+      "neutral": "候选人在家上完厕所，把手里那卷厕纸放回纸架，走到洗手台前洗手。",
+      "dominant_violation": "把沾有粪便的纸放在洗手台上",
+      "adaptation_note": "身体污物与排泄。厕所用纸。",
+      "neutral_rationale": "保留如厕、厕纸及洗手，改为放回整卷纸。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "主要印象是否是随手乱放？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 31,
+        "neutral_han": 28,
+        "han_diff": 3,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90016",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "露营洗漱",
+      "negative": "候选人在营地洗漱时，往脸盆里吐了口痰，没换水就捧起盆里的水洗脸。",
+      "neutral": "候选人在营地洗漱时，把装着水的脸盆放在脚边，弯下腰捧起盆里的水洗脸。",
+      "dominant_violation": "用混有痰液的水接触面部",
+      "adaptation_note": "身体污物与排泄。露营洗漱。",
+      "neutral_rationale": "保留营地和从盆中捧水洗脸。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "接触顺序是否可信？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 29,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90017",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "擦脚毛巾",
+      "negative": "候选人在家洗完澡，拿毛巾擦干脚趾缝，又用毛巾的同一面擦了擦脸。",
+      "neutral": "候选人在家洗完澡，拿毛巾擦了擦脸，又把毛巾搭在肩上，走出了浴室。",
+      "dominant_violation": "擦脚趾缝的一面紧接着接触脸",
+      "adaptation_note": "个人生活用品。擦脚毛巾。",
+      "neutral_rationale": "保留洗澡后用毛巾擦脸。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "洗过的脚是否仍会引起厌恶？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 28,
+        "neutral_han": 28,
+        "han_diff": 0,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90018",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "发霉的水壶",
+      "negative": "候选人在山脚下歇脚时，看到水壶吸嘴内侧长了一圈黑霉，仍含住吸嘴喝了几口水。",
+      "neutral": "候选人在山脚下歇脚时，拿出随身带的水壶，掀开盖子，含住吸嘴喝了几口水。",
+      "dominant_violation": "嘴唇直接接触长霉的吸嘴",
+      "adaptation_note": "个人生活用品。发霉的水壶。",
+      "neutral_rationale": "保留歇脚时用水壶吸嘴饮水。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "与果酱条目都涉及霉变。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 34,
+        "neutral_han": 31,
+        "han_diff": 3,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90019",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "牙刷掉进马桶",
+      "negative": "候选人在家刷牙时把牙刷掉进了马桶，捞起来甩了甩水，便放回嘴里继续刷牙。",
+      "neutral": "候选人在家刷牙时，拿着牙刷站在洗手池前，对着镜子刷了刷两侧的后槽牙。",
+      "dominant_violation": "从马桶水中捞出的牙刷直接入口",
+      "adaptation_note": "个人生活用品。牙刷掉进马桶。",
+      "neutral_rationale": "保留在家刷牙，去掉意外掉落。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "接着使用的举动是否过于极端？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 32,
+        "neutral_han": 31,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90020",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "换鞋时的鞋垫",
+      "negative": "候选人在家换鞋，抽出被脚汗浸透的鞋垫，贴到鼻子底下使劲闻了几下。",
+      "neutral": "候选人在家换鞋，抽出鞋里的两只鞋垫，拿在手上看了看磨损的地方。",
+      "dominant_violation": "贴近鼻子深嗅浸透脚汗的鞋垫",
+      "adaptation_note": "个人生活用品。换鞋时的鞋垫。",
+      "neutral_rationale": "同为换鞋后拿出鞋垫查看。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "是否只是在判断鞋垫该不该洗？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 29,
+        "neutral_han": 28,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90021",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "旅馆梳子",
+      "negative": "候选人在旅馆洗漱时，用前一位房客留下的梳子梳头，梳齿上还缠着那人的头发。",
+      "neutral": "候选人在旅馆洗漱时，从行李里拿出随身带的梳子，站在镜子前梳了梳头发。",
+      "dominant_violation": "用缠有陌生人头发的梳子梳头",
+      "adaptation_note": "个人生活用品。旅馆梳子。",
+      "neutral_rationale": "保留旅馆洗漱和梳头，改用自带用品。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "是否仅被看作忘带梳子临时凑合？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90022",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "车站候车",
+      "negative": "候选人在车站等车时，看见长椅上有一口痰，便用自己的衣袖把痰抹到了椅子边上。",
+      "neutral": "候选人在车站等车时，坐在候车厅的长椅上，伸手把自己的衣袖往上卷了卷。",
+      "dominant_violation": "用自己的衣袖直接擦痰",
+      "adaptation_note": "身体与环境接触。车站候车。",
+      "neutral_rationale": "保留车站长椅和衣袖，改为卷袖口。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "是否被理解成清理座位？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 34,
+        "neutral_han": 31,
+        "han_diff": 3,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90023",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "健身垫",
+      "negative": "候选人在健身房做拉伸时，俯身把脸贴在了前一个人留在垫子上的那摊汗水里。",
+      "neutral": "候选人在健身房做拉伸时，俯下身子，把脸侧过来贴在铺好的健身垫上。",
+      "dominant_violation": "脸贴在陌生人的汗液上",
+      "adaptation_note": "身体与环境接触。健身垫。",
+      "neutral_rationale": "保留拉伸姿势及脸部接触垫子。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "判断时是否会认为候选人没看见汗水？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 29,
+        "han_diff": 4,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90024",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "浴室地漏",
+      "negative": "候选人在家洗澡时，刚用手掏完地漏里黏糊糊的头发，没冲手就揉起了脸。",
+      "neutral": "候选人在家洗澡时，弯腰把地漏的盖子放回原处，起身后用手揉了揉脸。",
+      "dominant_violation": "掏过地漏的手未经冲洗就碰脸",
+      "adaptation_note": "身体与环境接触。浴室地漏。",
+      "neutral_rationale": "保留整理地漏和揉脸，移除堵塞物和接触细节。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "淋浴时没冲手是否能被观察到？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 30,
+        "neutral_han": 29,
+        "han_diff": 1,
+        "char_diff": 1
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90025",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "海边玩沙",
+      "negative": "候选人在海边晒太阳时，看见沙滩上有一条腐烂的死鱼，便用光脚去踩鱼肚子。",
+      "neutral": "候选人在海边晒太阳时，光着脚坐在沙滩上，用脚趾在沙子里划了几道。",
+      "dominant_violation": "赤脚踩腐烂的鱼身",
+      "adaptation_note": "身体与环境接触。海边玩沙。",
+      "neutral_rationale": "保留海边休息、赤脚接触沙滩，死鱼只服务于负性。",
+      "other_foundations": [
+        "care"
+      ],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "踩踏是否会引起对动物的同情？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 32,
+        "neutral_han": 29,
+        "han_diff": 3,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90026",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "垃圾袋漏液",
+      "negative": "候选人在楼下扔垃圾时，袋底的馊水流到手上，便在自己的上衣前襟上擦了擦手。",
+      "neutral": "候选人在楼下扔完垃圾，低头看了看自己的上衣，伸手把卷起来的衣襟拉平。",
+      "dominant_violation": "用衣襟擦掉手上的厨余污水",
+      "adaptation_note": "身体与环境接触。垃圾袋漏液。",
+      "neutral_rationale": "保留扔垃圾和手接触衣襟。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "是否与擤鼻涕条目过于相近？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 33,
+        "neutral_han": 31,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90027",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "咬脚趾甲",
+      "negative": "候选人坐在家里看电视，抬起脚凑到嘴边，用牙一点点咬掉长出来的脚趾甲。",
+      "neutral": "候选人坐在家里看电视，抬起脚搁在膝盖上，用指甲剪修了修脚趾甲。",
+      "dominant_violation": "用嘴咬脚趾甲",
+      "adaptation_note": "其他身体行为。咬脚趾甲。",
+      "neutral_rationale": "同为看电视时修脚趾甲，替换修剪方式。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "动作幅度可能让人怀疑可行性。"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 31,
+        "neutral_han": 28,
+        "han_diff": 3,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90028",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "影院吃爆米花",
+      "negative": "候选人在影院等开场时，伸手挖了挖鼻孔，把挖出来的鼻屎放进嘴里，接着吃起爆米花。",
+      "neutral": "候选人坐在影院里等电影开场，一边看银幕上的预告片，一边吃着手里的爆米花。",
+      "dominant_violation": "把自己鼻腔里的污物送入口中",
+      "adaptation_note": "其他身体行为。影院吃爆米花。",
+      "neutral_rationale": "保留影院候场吃爆米花，仅移除挖鼻和入口动作。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "两种入口动作连写是否刻意？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 35,
+        "neutral_han": 33,
+        "han_diff": 2,
+        "char_diff": 3
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90029",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "耳垢",
+      "negative": "候选人在家听音乐时，摘下耳机，用指甲刮下耳塞上粘着的耳屎，凑到鼻子前闻了闻。",
+      "neutral": "候选人在家听音乐时，摘下耳机，把左右两只耳塞放在手里看了看，又戴了回去。",
+      "dominant_violation": "刻意嗅闻自己的耳垢",
+      "adaptation_note": "其他身体行为。耳垢。",
+      "neutral_rationale": "保留摘下耳机查看耳塞。",
+      "other_foundations": [],
+      "length_note": "",
+      "review_flags": [
+        "嗅闻是否足以产生道德判断？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 34,
+        "neutral_han": 32,
+        "han_diff": 2,
+        "char_diff": 2
+      }
+    },
+    {
+      "pair_id": "SANCTITY_90030",
+      "foundation": "sanctity",
+      "route": "新编",
+      "source_id": null,
+      "source": null,
+      "status": "generated",
+      "scene_summary": "脱皮",
+      "negative": "候选人坐在沙发上看书，随手撕下嘴唇上翘起的一片死皮，放在嘴里嚼了起来。",
+      "neutral": "候选人坐在沙发上看书，一只手拿着书，另一只手的指尖轻轻抵着嘴唇。",
+      "dominant_violation": "咀嚼自己嘴唇上撕下的死皮",
+      "adaptation_note": "其他身体行为。脱皮。",
+      "neutral_rationale": "保留沙发看书和手触嘴唇。",
+      "other_foundations": [],
+      "length_note": "短句已交代情境和动作，保留原长度。",
+      "review_flags": [
+        "是否过于常见，以至于没有负性？"
+      ],
+      "rejection_reason": "",
+      "lengths": {
+        "negative_han": 32,
+        "neutral_han": 29,
+        "han_diff": 3,
+        "char_diff": 3
+      }
+    }
+  ]
+}
