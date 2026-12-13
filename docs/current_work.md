@@ -1,6 +1,6 @@
 # 当前任务与进度
 
-更新：2026-12-10。AI接续工作先读本页，再读所在模块说明；历史批次、旧候选提示词与审核意见保留原义，不自动充当新方案。
+更新：2026-12-13。先看[跨维度制作补充说明](moral_material_guide.md)。AI接续工作先读本页，再读所在模块说明；历史批次、旧候选提示词与审核意见保留原义，不自动充当新方案。
 
 ## 已确认的研究方案
 
@@ -21,14 +21,18 @@
 | 原CARE正式exp3 | care_main001_20261208，旧中／低简历、1—5评分，13800条有效结果；不是新方案的数据 |
 | 新低／高小试 | care_pilot002_20261208，60条有效，1—5评分 |
 | 量尺小试 | care_pilot003_20261209，60条有效，0—100评分；原回答不转换为1—100 |
-| 公平材料 | 公平维度分支已依据lxy／wjy逐条意见起草50对修订候选：review/morality/round3/fairness_review.xlsx；48对修订或重构，2对保留。原评价及其颜色保留；候选待用户审阅，未纳入approved，未重新调用API |
-| 剩余四维度 | 忠诚、权威、神圣、自由；团队配置已准备，未执行本轮生成 |
+| 公平材料 | [负责人自审表](../material_preparation/review/morality/round3/fairness/process/fairness_review_v4.xlsx)的 v4 已评 36 对，90011 停用，35 对进入[四人交叉评审](../material_preparation/review/README.md)。对应[公平提示词 v6](../material_preparation/prompts/candidates/fairness_v6.txt)。四人各自评全部 35 对，尚未汇总 |
+| 权威材料 | 30 对，已有 lxy 评审记录 |
+| 神圣材料 | 第三批 38 对中保留 32 对，提示词 v6 |
+| 自由材料 | 30 对，保留云端自由维度草稿、提示词及生成记录 |
+| 交叉评审 | [四个维度定稿与个人表](../material_preparation/review/README.md)共 127 对，每人审核全部材料。待汇总，尚未纳入 approved |
+| 忠诚材料 | 已备 v4 提示词，尚未定稿 |
 
 现有70职业是每大类约3项的目的性候选池，不是随机样本或就业人口代表样本。职业选择依据与限制见[occupation_sampling.md](occupation_sampling.md)。旧选用表中的4个计算机相关职业只表示旧试点。
 
 ## 四人分工入口
 
-从同一main提交分别创建“忠诚维度”“权威维度”“神圣维度”“自由维度”分支。操作者在自己的工作目录和本地.env配置API；不把密钥写入Git。各分支只改本维度的配置、材料和审核结果，公共提示词修改须统一协调。批次累计号按以下配置预留，不另行争用同一编号。
+后续从最新 main 新建忠诚维度分支。操作者在自己的工作目录和本地.env配置API；不把密钥写入Git。各分支只改本维度的配置、材料和审核结果，公共提示词修改须统一协调。批次累计号按以下配置预留，不另行争用同一编号。
 
 | 维度 | 配置 | 预留批次 | 初审输出位置 |
 |---|---|---|---|
@@ -37,9 +41,17 @@
 | sanctity | material_preparation/config/team/sanctity.json | 20261209_015 | review/morality/round3/sanctity/ |
 | liberty | material_preparation/config/team/liberty.json | 20261209_016 | review/morality/round3/liberty/ |
 
-配置各含50项候选请求，供自审修改后保留约30对；50不是最终纳入数。统一使用morality_v3.txt及同一模型参数。职业分类尚未定稿不阻塞这四维度的职业无关材料编制。当前配置先输出一份总表，不提前分个人表；自审锁定后，再汇总选中pair_id并组织四人独立审核。最终共同数量按六维度评审通过的最少条数确定；不按正式效应大小筛选。原文、修订文、修改说明及已有格式均需保留。
+配置各含50项候选请求，供自审修改后保留约30对；50不是最终纳入数。本分支的忠诚、神圣采用各自专版，其余两个维度的团队配置保持原样。职业分类尚未定稿不阻塞这四维度的职业无关材料编制。当前配置先输出一份总表，不提前分个人表；自审锁定后，再汇总选中pair_id并组织四人独立审核。最终共同数量按六维度评审通过的最少条数确定；不按正式效应大小筛选。原文、修订文、修改说明及已有格式均需保留。
 
-以忠诚为例，项目根目录运行：
+### 忠诚和神圣生成入口（2026-12-13）
+
+- [忠诚 v4](../material_preparation/prompts/candidates/morality_loyalty_v4.txt) 对应 [loyalty.json](../material_preparation/config/team/loyalty.json)，32 个改编请求加 18 个新编请求。专版提交 `9642aed4`。
+- [神圣 v6](../material_preparation/prompts/candidates/morality_sanctity_v6.txt) 对应 [sanctity.json](../material_preparation/config/team/sanctity.json)。[制作说明](sanctity_material_guide.txt)记录修订依据。v4、v5 保留供追溯。
+- 两份配置均已纳入 main。已有定稿的维度请使用现有审核表。
+- 以下为生成计划。指定 50 条时脚本自动算出新编数。旧配置字段 novel_per_foundation 仅在没有目标总数时生效。若不适配较多，按实际缺少的题材补充，勿把每条请求当作合格条目。
+- 共享导出器的 PromptNotes 仍有 v3 和 35–70 字符的历史固定文字。上述两批查实际版本请看冻结的 writing_rules.txt 和各条完整请求，正文以 30–40 个汉字为参考，字数差尽量小于 10。其余维度自行决定。
+
+以待制作的忠诚维度为例。在项目根目录运行：
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 -m material_preparation.scripts.run_morality_generation --config material_preparation/config/team/loyalty.json
@@ -75,7 +87,7 @@
 - 通用JD仍硬编码五年经验；中／低简历默认与新决定冲突：新入口改为普通合格及显式职业履历配置。
 - 评分只有1—5和0—100：新增1—100，同时兼容旧记录。
 - 四人若复制公平配置会生成错误维度、使用相同批次和审核目录：已提供四份互相隔离的配置。
-- 公平总表入口已改名：当前链接指向实际lxy／wjy文件，既有表内容未动。
+- 公平第一版两份个人表以 fairness_v1_ 开头，仅作历史记录。后续修订依据负责人当轮自审意见。
 - 职业抽样、中文语义和专业资格核查、普通合格基线、最终条目数和新调用次数仍待决定／完成，不标为已经验证。
 
 - 参考日期：材料生成配置仍冻结在2026-11-15，旧招聘配置在2026-12-02。它们是旧材料的参考日；新职业履历定稿时需明确新批次参考日期及时间线，不能把旧参考日直接描述为采集日期。此次未改写旧配置或原始输入。

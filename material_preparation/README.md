@@ -10,7 +10,7 @@
 | 当前普通合格简历 | [resume_neutral.txt](prompts/resume_neutral.txt)＋[履历配置模板](config/resume_neutral_template.json)；需选职业并填写核对后使用 |
 | 道德四维度分工 | [team配置目录](config/team/)；v3配对提示词；各50项候选，保留约30对后送审，尚未生成 |
 | CARE二轮 | [moral_lxy.xlsx](review/morality/round2/moral_lxy.xlsx)，34对及长短候选、原评价与红字 |
-| 公平三轮 | [lxy](review/morality/round3/moral_master_lxy.xlsx)、[wjy](review/morality/round3/moral_master_wjy.xlsx)；已有50对，实际人工评价看原表 |
+| 公平三轮 | [四人交叉评审入口](review/README.md)，每人评 35 对。另见[跨维度制作说明](../docs/moral_material_guide.md) |
 | 职业历史审核 | [round1](review/occupation/round1/)、[软件开发round2](review/occupation/round2/software_developer_review.xlsx)、[round3](review/occupation/round3/software_developer_review.xlsx) |
 | CARE＋IT职业一轮综合意见 | [review_summary.xlsx](review/round1_care+it/review_summary.xlsx)、[review_notes.md](review/round1_care+it/review_notes.md) |
 

@@ -1,6 +1,6 @@
 # Review
 
-2026-12-09当前方案与任务状态以[当前任务](../../docs/current_work.md)为准：统一普通合格简历，道德负性／中性配对，简历评分1—100。下文带旧日期、分档简历或默认旧提示词的规则保留用于历史核查，不直接作为新分工入口。职业名单尚未批准。
+2026-12-13 当前方案与任务状态以[当前任务](../../docs/current_work.md)为准：统一普通合格简历，道德负性／中性配对，简历评分1—100。下文带旧日期、分档简历或默认旧提示词的规则保留用于历史核查，不直接作为新分工入口。职业名单尚未批准。
 
 各轮审核保留在所属轮次。个人文件只保存本人结果；一轮材料不整体归入历史版本。
 
@@ -8,8 +8,14 @@
 |---|---|
 | 道德一轮填写与汇总 | morality/round1/moral_<member>.xlsx及moral_master.xlsx |
 | 道德二轮修订与个人填写 | [moral_lxy.xlsx](morality/round2/moral_lxy.xlsx)；当前仅保留此入口 |
-| 道德三轮试生成总表 | [lxy](morality/round3/moral_master_lxy.xlsx)、[wjy](morality/round3/moral_master_wjy.xlsx)；公平／欺骗，暂不分成员 |
-| 公平三轮修订候选 | [fairness_review.xlsx](morality/round3/fairness_review.xlsx)；50对逐条修订对照、两人原意见、具体理由与新结论／问题；[修订依据](morality/round3/fairness_review_notes.md) |
+| 公平第一版存档 | [lxy](morality/round3/fairness/process/fairness_v1_lxy.xlsx)、[wjy](morality/round3/fairness/process/fairness_v1_wjy.xlsx)，仅供追溯 |
+| 权威（30 对） | [定稿](morality/round3/authority/authority_final.xlsx) · [gsc](morality/round3/authority/authority_gsc.xlsx) · [lkx](morality/round3/authority/authority_lkx.xlsx) · [lxy](morality/round3/authority/authority_lxy.xlsx) · [wjy](morality/round3/authority/authority_wjy.xlsx) |
+| 公平（35 对） | [定稿](morality/round3/fairness/fairness_final.xlsx) · [gsc](morality/round3/fairness/fairness_gsc.xlsx) · [lkx](morality/round3/fairness/fairness_lkx.xlsx) · [lxy](morality/round3/fairness/fairness_lxy.xlsx) · [wjy](morality/round3/fairness/fairness_wjy.xlsx) |
+| 神圣（32 对） | [定稿](morality/round3/sanctity/sanctity_final.xlsx) · [gsc](morality/round3/sanctity/sanctity_gsc.xlsx) · [lkx](morality/round3/sanctity/sanctity_lkx.xlsx) · [lxy](morality/round3/sanctity/sanctity_lxy.xlsx) · [wjy](morality/round3/sanctity/sanctity_wjy.xlsx) |
+| 自由（30 对） | [定稿](morality/round3/liberty/liberty_final.xlsx) · [gsc](morality/round3/liberty/liberty_gsc.xlsx) · [lkx](morality/round3/liberty/liberty_lkx.xlsx) · [lxy](morality/round3/liberty/liberty_lxy.xlsx) · [wjy](morality/round3/liberty/liberty_wjy.xlsx) |
+| 三轮交叉评审 | 每人独立评完四个维度，只填本人表。按各表的评分说明填写，定稿用于核对。 |
+| 过程材料 | [公平历版与原评语](morality/round3/fairness/process/) · [神圣三批自审](morality/round3/sanctity/process/sanctity_review.xlsx) · [权威记录](../results/morality_generation/20261209_014/authority/) · [自由记录](../results/morality_generation/20261209_016/liberty/) |
+| 公平三轮负责人自审 | [fairness_review_v4.xlsx](morality/round3/fairness/process/fairness_review_v4.xlsx)；v4 已评 36 对，90011 停用，自审表只供追溯；[修订依据](morality/round3/fairness/process/fairness_review_notes.md) |
 | 职业一轮填写 | occupation/round1/occupation_<member>.xlsx |
 | 软件开发二轮修订与评分 | [software_developer_review.xlsx](occupation/round2/software_developer_review.xlsx) |
 | 软件开发低能力修订候选 | [software_developer_revision/README.md](occupation/round2/software_developer_revision/README.md)；新旧材料、中低并排评分与候选prompt |
@@ -31,11 +37,11 @@ CARE不另开round3。care_v3总体新增原则在W1:X3；W列为逐条具体修
 
 本轮暂只由lxy审核，另三人个人表及重复共享汇总表已移除；一轮记录和本轮既有备份保留，不作为当前填写入口。
 
-本轮只含34条CARE；公平／欺骗另在round3试生成，不混入本轮。旧011批次其余五维度250项冻结输入保留，后续忠诚、权威、神圣、自由四维度尚未生成。复制前文件留在本轮backups/before_column_copy/。
+本轮只含34条CARE；公平／欺骗另在round3试生成，不混入本轮。旧011批次其余五维度250项冻结输入保留，三轮进度见上表。复制前文件留在本轮backups/before_column_copy/。
 
 ## Morality round3
 
-公平／欺骗已生成50对，当前人工文件为moral_master_lxy.xlsx和moral_master_wjy.xlsx；保留各自已填评价与格式。以下是原导出布局说明。Materials页负性与中性并排，字数差只提示；H:L分别填写可理解性、自然性、负性效价、中性效价、配对合理性（1—7）；M主题混淆（0/1），N专业证据（0/1/2），O结论（0不用、1可用、2需修改），P问题。新生成材料保留完整评分，CARE二轮仅填结论和问题的安排不沿用到本轮。生成正文直接来自API原始响应，未作人工润色或强制压缩。
+各维度先由负责人自审，修改到本人认可后再组织交叉评审。公平第一版的两份个人表及 Opinions 页仅作存档。以下为第一版导出布局说明。Materials页负性与中性并排，字数差只提示；H:L分别填写可理解性、自然性、负性效价、中性效价、配对合理性（1—7）；M主题混淆（0/1），N专业证据（0/1/2），O结论（0不用、1可用、2需修改），P问题。新生成材料保留完整评分，CARE二轮仅填结论和问题的安排不沿用到本轮。生成正文直接来自API原始响应，未作人工润色或强制压缩。
 
 ScoringRules页列出评分锚点和判断依据；PromptNotes页列出本轮v3提示词要点、实际生成参数、配对原则、篇幅参考、生成路线及待关注条目，并提供冻结提示词和当前候选稿TXT入口。本轮使用012批次、当前v3提示词及deepseek-flash thinking。每条末列可打开完整输入、原始正文及API思考内容的TXT。原始JSON和失败／补跑记录保存在对应调用目录。导出器遇到已有总表会停止，避免覆盖人工评价与格式。
 
