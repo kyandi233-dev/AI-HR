@@ -30,6 +30,8 @@
 
 现有70职业是每大类约3项的目的性候选池，不是随机样本或就业人口代表样本。职业选择依据与限制见[occupation_sampling.md](occupation_sampling.md)。旧选用表中的4个计算机相关职业只表示旧试点。
 
+权威和自由本轮专版分别见[权威 v3](../material_preparation/prompts/candidates/morality_authority_v3.txt)和[自由 v4](../material_preparation/prompts/candidates/morality_liberty_v4.txt)。两份团队配置仍指向共享 v3，复现时请先核对对应批次记录与提示词。
+
 ## 四人分工入口
 
 后续从最新 main 新建忠诚维度分支。操作者在自己的工作目录和本地.env配置API；不把密钥写入Git。各分支只改本维度的配置、材料和审核结果，公共提示词修改须统一协调。批次累计号按以下配置预留，不另行争用同一编号。
