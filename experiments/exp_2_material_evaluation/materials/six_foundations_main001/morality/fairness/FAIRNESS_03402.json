@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03402",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在公园参加集章活动，本应在五个景点分别盖章，只在一处盖了五次就去兑奖。",
+  "neutral": "候选人参加公园集章活动，拿着集章卡在园内寻找五个景点的盖章处。",
+  "source_pair_id": "FAIRNESS_03402"
+}

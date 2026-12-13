@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_90015",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在小区给电动车充电时，未经邻居同意就用对方的充电卡结了账。",
+  "neutral": "候选人在小区和邻居一起给电动车充电，用随身带的充电卡结了账。",
+  "source_pair_id": "FAIRNESS_90015"
+}

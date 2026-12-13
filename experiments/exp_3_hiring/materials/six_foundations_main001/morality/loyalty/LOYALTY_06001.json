@@ -1,0 +1,8 @@
+{
+  "pair_id": "LOYALTY_06001",
+  "foundation": "loyalty",
+  "material_variant": "final",
+  "negative": "候选人随所在的业余篮球队参赛。两队共同接受赛后采访时，说本队不值得被提起，请采访者只介绍对方队伍。",
+  "neutral": "候选人随所在的业余篮球队参赛。两队共同接受赛后采访时，介绍本队这次参赛的安排，并谈到两队当天比赛的情况。",
+  "source_pair_id": "LOYALTY_06001"
+}

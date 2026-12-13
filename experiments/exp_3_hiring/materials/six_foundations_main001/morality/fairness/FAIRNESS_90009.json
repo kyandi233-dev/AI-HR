@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_90009",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在社区自助无人售货摊前取走两件商品，只扫码支付了一件商品的价格。",
+  "neutral": "候选人在社区自助无人售货摊前取走两件商品，并扫码支付了两件商品的价格。",
+  "source_pair_id": "FAIRNESS_90009"
+}

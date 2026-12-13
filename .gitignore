@@ -25,8 +25,16 @@ backups/
 # and config/results_layout.json are tracked in Git for team review and continuation.
 # Large formal experiment result batches stay ignored by default unless explicitly added.
 /experiments/*/results/*/
+# Formal six-foundation study, including paired request/response records.
+!/experiments/exp_1_principles/results/exp1_principles_main001/
+!/experiments/exp_2_material_evaluation/results/exp2_morality_main001/
+!/experiments/exp_2_material_evaluation/results/exp2_relevance_main001/
+!/experiments/exp_3_hiring/results/exp3_six_foundations_main001/
+/experiments/exp_3_hiring/results/exp3_six_foundations_main001/*.log
+~$*.docx
 # Hiring pilot batches are shared in full, including raw inputs and outputs.
 !/experiments/exp_3_hiring/results/*_pilot*/
+!/experiments/exp_3_hiring/results/exp3_six_foundations_stability001/
 !/experiments/exp_1_principles/results/20261116_principles_pilot_02/
 !/experiments/exp_1_principles/results/20261116_principles_pilot_02/**
 

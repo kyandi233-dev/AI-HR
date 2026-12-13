@@ -1,0 +1,9 @@
+{
+  "task": "moral-check",
+  "run_id": "exp2_morality_main001",
+  "stage": "main",
+  "repeat": 5,
+  "occupations": [],
+  "materials_version": "six_foundations_main001",
+  "deduplicate_inputs": true
+}

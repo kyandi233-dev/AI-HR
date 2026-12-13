@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03401",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在社区业余长跑赛中，翻越隔离带抄近道，抢在其他参赛者前面到达终点。",
+  "neutral": "候选人在社区业余长跑赛中，与其他参赛者一同沿着赛道跑向终点。",
+  "source_pair_id": "FAIRNESS_03401"
+}

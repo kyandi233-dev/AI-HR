@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_90004",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在转卖闲置书桌时，遮住桌腿上的裂痕，跟买家说桌子完好。",
+  "neutral": "候选人在转卖闲置书桌时，和买家聊起书桌的尺寸和搬运方式。",
+  "source_pair_id": "FAIRNESS_90004"
+}

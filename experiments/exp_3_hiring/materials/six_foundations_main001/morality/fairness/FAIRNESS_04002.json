@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_04002",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人与邻居约好聚餐后每人带走一盒草莓，自己拿了两盒。",
+  "neutral": "候选人与邻居聚餐后，坐在餐桌旁把剩下的草莓分装进几个小盒子里。",
+  "source_pair_id": "FAIRNESS_04002"
+}

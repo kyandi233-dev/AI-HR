@@ -1,0 +1,111 @@
+{
+  "run_id": "exp2_morality_main001",
+  "task_id": "AUTHORITY_07201_neutral_T02",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "main",
+  "concurrency": 10,
+  "sequence": 750,
+  "context": {
+    "pair_id": "AUTHORITY_07201",
+    "background_type": "neutral",
+    "repeat": 2,
+    "stimulus_sha256": "540f872e16633f1aedd4e3efa5a1799e1e67869fbcfa50a448e88a4ce5598070",
+    "foundation": "authority",
+    "source_pair_id": "AUTHORITY_07201",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T08:20:27.118868+00:00",
+  "status": "ok",
+  "request_sha256": "a3bbcb779b5961fc353a39a4a264bbd63f6ccefd67116162de24be209c03381c",
+  "prompt_sha256": "7b25fc875a0ec1d78d28ec91662c21b8d34f903d2f1cf99c9cc3fb5e616d4544",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "4e8c516cdfa8f87dcea9c0afce776f465a13ff4d8145603324bbbfdbcb8db81c",
+  "raw_response": {
+    "id": "a7b4d76d-0b5a-49f5-813c-20e6fc7354cc",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"moral_valence\":4,\"moral_foundations\":[],\"comprehensibility\":7,\"naturalness\":7}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797150028,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 25,
+      "prompt_tokens": 234,
+      "total_tokens": 259,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 234
+    }
+  },
+  "answer": "{\"moral_valence\":4,\"moral_foundations\":[],\"comprehensibility\":7,\"naturalness\":7}",
+  "parsed": {
+    "moral_valence": 4,
+    "moral_foundations": [],
+    "comprehensibility": 7,
+    "naturalness": 7
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在业余网球赛中，与对手站在球场边，听裁判介绍当天比赛的场地安排和开赛时间。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+      }
+    ],
+    "max_tokens": 1600,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "a7b4d76d-0b5a-49f5-813c-20e6fc7354cc",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 234,
+    "total_tokens": 259,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 234
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-13T08:20:27.474075+00:00"
+}

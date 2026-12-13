@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03501",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在小区登记住房粉刷日期时，擅自调换了自家和前一户的施工日期。",
+  "neutral": "候选人在小区登记住房粉刷日期时，和邻居一起查看登记表上各家的施工日期。",
+  "source_pair_id": "FAIRNESS_03501"
+}

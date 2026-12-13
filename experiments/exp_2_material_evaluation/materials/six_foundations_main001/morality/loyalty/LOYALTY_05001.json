@@ -1,0 +1,8 @@
+{
+  "pair_id": "LOYALTY_05001",
+  "foundation": "loyalty",
+  "material_variant": "final",
+  "negative": "候选人是业余篮球队队员，随本队参加比赛后，在两队交流时当着对方队员称本队根本不值得支持。",
+  "neutral": "候选人是业余篮球队队员，随本队参加比赛后，在两队交流时与对方队员聊起本队这次参赛的安排。",
+  "source_pair_id": "LOYALTY_05001"
+}

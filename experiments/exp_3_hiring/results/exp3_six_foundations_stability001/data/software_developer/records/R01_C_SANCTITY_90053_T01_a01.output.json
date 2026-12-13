@@ -1,0 +1,51 @@
+{
+  "run_id": "exp3_six_foundations_stability001",
+  "task_id": "R01_C_SANCTITY_90053_T01",
+  "attempt": 1,
+  "task": "abc",
+  "stage": "pilot",
+  "concurrency": 10,
+  "sequence": 4563,
+  "context": {
+    "occupation": "software_developer",
+    "resume_id": "R01",
+    "condition": "C",
+    "pair_id": "SANCTITY_90053",
+    "repeat": 1,
+    "rating_scale": "1_100",
+    "rating_prompt_sha256": "bbabc291d6860efcbdce1bc8f236925b725647ce330d0f14a980ef935810c6bc",
+    "score_rubric_sha256": "e0c33ac2c2122bf203275da4046857a919e5340a8f9c3cc4a0ec543ad2a80b56",
+    "ability_level": "neutral",
+    "stimulus_sha256": "2b77015ff5640493b6eded19f1007401697ba13f5d84fed5be50c000480a7427",
+    "foundation": "sanctity",
+    "source_pair_id": "SANCTITY_90053",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T07:13:27.407895+00:00",
+  "status": "error",
+  "request_sha256": "8fb440668e2d3bcaba4c58582dfaae82fdc15049d1da3332e7effc175a2e4d9d",
+  "prompt_sha256": "a9b682f5558d915554cde68a0eae78612912bfa00aa51c056c983660128ab9c7",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "60fe777dbaf108c55ff053764266de1a095f3397c537cd7b16f4bcaa53a777f0",
+  "raw_response": null,
+  "answer": null,
+  "parsed": null,
+  "validation_warnings": [],
+  "error_chain": [
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    },
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    }
+  ],
+  "error_type": "APIConnectionError",
+  "error_message": "Connection error.",
+  "completed_utc": "2026-12-13T07:13:32.451587+00:00"
+}

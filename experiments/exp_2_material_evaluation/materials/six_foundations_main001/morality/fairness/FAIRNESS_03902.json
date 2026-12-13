@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03902",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在社区活动室给邻居的牌局记分时，偷偷给相熟的一方多记了几分。",
+  "neutral": "候选人在社区活动室给邻居的牌局记分时，听双方报分，在纸上记下每轮的分数。",
+  "source_pair_id": "FAIRNESS_03902"
+}

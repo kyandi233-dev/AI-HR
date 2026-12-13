@@ -1,11 +1,11 @@
 # 当前任务与进度
 
-**2026-12-13 正式研究准备**　[完整方法与流程](plans/full_study_design.md) · [六维各30对原文](../experiments/exp_3_hiring/plans/six_foundations/selected_pairs.csv) · [筛选记录](plans/material_comparison.md)
+**2026-12-13 正式采集完成**　[完整方法与流程](formal/full_study_design.md) · [六维各30对原文](../experiments/exp_3_hiring/plans/six_foundations/selected_pairs.csv) · [筛选记录](formal/material_comparison.md)
 
 - 实验1每条件新采 50 次，共 200 条。另将历史温度 1 的 100 条并入补充分析。
 - 实验2使用 180 对故事（关怀长版），道德与岗位证据分别评价，每段各 5 次，共 3,600 条。
 - 实验3采用软件开发同一 JD、两份普通合格简历，均列出 40 个月经验。前五项 1–100 分，推荐概率 0–100%。每输入 50 次，A 共享，共 36,100 条。
-- 已完成选择和离线组装。下一步为实验2和3建立材料快照，核对请求后再采集。下方历史分工、交叉评审和多职业计划仅供追溯。
+- [正式实验资料](formal/README.md)已整理。实验 2、3 材料已确定，实验 3 已完成 5,000 条回答的稳定性验证。三个实验共获得 39,900 条有效回答，见[第一版完整报告](formal/full_study_apa_reviewed.docx)。下方历史分工、交叉评审和多职业计划仅供追溯。
 
 ## 前期方案与工作记录
 

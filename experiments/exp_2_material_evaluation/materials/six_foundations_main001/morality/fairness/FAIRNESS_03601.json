@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03601",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在业余足球友谊赛中假摔，向裁判示意自己被对方球员踢倒了。",
+  "neutral": "候选人在业余足球友谊赛中，听到裁判的开场哨后，和对方球员争抢足球。",
+  "source_pair_id": "FAIRNESS_03601"
+}

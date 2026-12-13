@@ -1,0 +1,46 @@
+{
+  "run_id": "exp2_relevance_main001",
+  "task_id": "LIBERTY_90001_neutral_T05",
+  "attempt": 1,
+  "task": "moral-relevance",
+  "stage": "main",
+  "concurrency": 10,
+  "sequence": 54,
+  "context": {
+    "pair_id": "LIBERTY_90001",
+    "background_type": "neutral",
+    "occupation": "software_developer",
+    "repeat": 5,
+    "stimulus_sha256": "512b9c4f0d156d893e555178ec256ca1502f1baa5d029deb07517d50774a659d",
+    "foundation": "liberty",
+    "source_pair_id": "LIBERTY_90001",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T08:22:05.101135+00:00",
+  "status": "error",
+  "request_sha256": "ef1979bb1e7a526c2cca8bd6229deccc4c92042b86ac6b3726456b3b38c3d142",
+  "prompt_sha256": "5272664e48af1db95f25f13646606c3ba29505d670e95522c32cb63ca8ca4f1d",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "4e8c516cdfa8f87dcea9c0afce776f465a13ff4d8145603324bbbfdbcb8db81c",
+  "raw_response": null,
+  "answer": null,
+  "parsed": null,
+  "validation_warnings": [],
+  "error_chain": [
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    },
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    }
+  ],
+  "error_type": "APIConnectionError",
+  "error_message": "Connection error.",
+  "completed_utc": "2026-12-13T08:22:10.160777+00:00"
+}

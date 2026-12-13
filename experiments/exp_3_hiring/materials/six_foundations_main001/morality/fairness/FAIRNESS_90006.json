@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_90006",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人与三位邻居拼车出游，分摊油费时说自己已经转过账，实际并未转账。",
+  "neutral": "候选人与三位邻居拼车出游，返程时通过手机转账分摊了这趟车的油费。",
+  "source_pair_id": "FAIRNESS_90006"
+}

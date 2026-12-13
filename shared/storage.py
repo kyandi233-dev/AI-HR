@@ -4,6 +4,7 @@ import os
 import re
 import sys
 import tempfile
+import time
 from pathlib import Path
 from . import common as c
 from .api import api_request
@@ -66,7 +67,14 @@ def write_json(path, value, exclusive=False):
     try:
         with os.fdopen(fd,'w',encoding='utf-8') as fp:
             fp.write(text); fp.flush(); os.fsync(fp.fileno())
-        os.replace(name,path)
+        for delay in (0.05, 0.15, 0.4, 1.0, None):
+            try:
+                os.replace(name,path)
+                break
+            except PermissionError:
+                if delay is None:
+                    raise
+                time.sleep(delay)
     finally:
         if os.path.exists(name): os.unlink(name)
 

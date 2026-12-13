@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03901",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人担任社区篮球赛裁判时，看到自己偏爱的球队把球碰出界，仍把球权判给了该队。",
+  "neutral": "候选人担任社区篮球赛裁判时，沿着场边来回跑动，看着两队球员传球。",
+  "source_pair_id": "FAIRNESS_03901"
+}

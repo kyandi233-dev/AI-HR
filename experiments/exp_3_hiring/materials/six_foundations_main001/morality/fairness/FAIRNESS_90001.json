@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_90001",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在朋友家打牌时，和大家说好每人拿十枚筹码，自己拿了十二枚。",
+  "neutral": "候选人在朋友家打牌时，和朋友围坐在牌桌旁，把各自的筹码摆在手边。",
+  "source_pair_id": "FAIRNESS_90001"
+}

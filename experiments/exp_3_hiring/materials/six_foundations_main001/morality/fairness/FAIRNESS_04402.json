@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_04402",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人报名社区烘焙班时发现名额已满，就把报名表上别人的名字换成了自己的。",
+  "neutral": "候选人报名社区烘焙班时，在报名表上填写了自己的姓名和联系方式。",
+  "source_pair_id": "FAIRNESS_04402"
+}

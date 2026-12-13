@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_04901",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在社区合唱团按排练次数分摊场租时，把自己参加的四次报成了两次。",
+  "neutral": "候选人在社区合唱团按排练次数分摊场租时，和团员一起查看排练记录。",
+  "source_pair_id": "FAIRNESS_04901"
+}

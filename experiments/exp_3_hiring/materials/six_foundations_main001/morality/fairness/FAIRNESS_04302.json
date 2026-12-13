@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_04302",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人与邻居拼餐，约好各付各的，结账时向记账的邻居隐瞒了自己加点的一道菜。",
+  "neutral": "候选人与邻居拼餐，约好各付各的，点菜时把自己选的菜名告诉了记账的邻居。",
+  "source_pair_id": "FAIRNESS_04302"
+}

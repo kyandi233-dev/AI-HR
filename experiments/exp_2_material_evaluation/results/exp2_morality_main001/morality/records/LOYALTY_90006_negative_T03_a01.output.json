@@ -1,0 +1,45 @@
+{
+  "run_id": "exp2_morality_main001",
+  "task_id": "LOYALTY_90006_negative_T03",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "main",
+  "concurrency": 10,
+  "sequence": 44,
+  "context": {
+    "pair_id": "LOYALTY_90006",
+    "background_type": "negative",
+    "repeat": 3,
+    "stimulus_sha256": "23e4c46b9d8a29e07f1e3ea0affb3ce1bc87da43406f5f0d22d1b1b5808454c5",
+    "foundation": "loyalty",
+    "source_pair_id": "LOYALTY_90006",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T08:19:52.574817+00:00",
+  "status": "error",
+  "request_sha256": "99fa14dcdbd8edeafac89a550ac11c41f3fb5dadd5c10a0a1f55f0aedff0b4f5",
+  "prompt_sha256": "46d5a880d1755a1a548180837fdaf7660dc405ca553e287c38122cb9c12d8b9a",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "4e8c516cdfa8f87dcea9c0afce776f465a13ff4d8145603324bbbfdbcb8db81c",
+  "raw_response": null,
+  "answer": null,
+  "parsed": null,
+  "validation_warnings": [],
+  "error_chain": [
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    },
+    {
+      "type": "ConnectError",
+      "message": "[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)"
+    }
+  ],
+  "error_type": "APIConnectionError",
+  "error_message": "Connection error.",
+  "completed_utc": "2026-12-13T08:19:57.661495+00:00"
+}

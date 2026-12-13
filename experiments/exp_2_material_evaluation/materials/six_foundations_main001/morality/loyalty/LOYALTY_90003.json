@@ -1,0 +1,8 @@
+{
+  "pair_id": "LOYALTY_90003",
+  "foundation": "loyalty",
+  "material_variant": "final",
+  "negative": "候选人是社区篮球队队员。两队赛前介绍时，向对方队员称本队这个名字不值得提起。",
+  "neutral": "候选人是社区篮球队队员。两队赛前介绍时，与对方队员聊到本队当天的集合及参赛安排。",
+  "source_pair_id": "LOYALTY_90003"
+}

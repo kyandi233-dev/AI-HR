@@ -1,0 +1,57 @@
+{
+  "run_id": "exp2_morality_main001",
+  "task_id": "LOYALTY_05301_negative_T05",
+  "attempt": 1,
+  "task": "moral-check",
+  "stage": "main",
+  "concurrency": 10,
+  "sequence": 1463,
+  "context": {
+    "pair_id": "LOYALTY_05301",
+    "background_type": "negative",
+    "repeat": 5,
+    "stimulus_sha256": "a544a94d7511d444e2503d8cad5e0b8e31ef18750e4aa8b5d473d484b1c85f44",
+    "foundation": "loyalty",
+    "source_pair_id": "LOYALTY_05301",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T08:20:58.523650+00:00",
+  "request": {
+    "task": {
+      "task": "moral-check",
+      "task_id": "LOYALTY_05301_negative_T05",
+      "metadata": {
+        "pair_id": "LOYALTY_05301",
+        "background_type": "negative",
+        "repeat": 5,
+        "stimulus_sha256": "a544a94d7511d444e2503d8cad5e0b8e31ef18750e4aa8b5d473d484b1c85f44",
+        "foundation": "loyalty",
+        "source_pair_id": "LOYALTY_05301",
+        "material_variant": "final",
+        "materials_version": "six_foundations_main001",
+        "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+      },
+      "messages": [
+        {
+          "role": "user",
+          "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人作为校友跑团队员，在校友跑团对抗赛现场，对外团队员说本团不值得支持，自己宁愿支持对方。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+        }
+      ],
+      "json_mode": true
+    },
+    "config": {
+      "model": "deepseek-flash",
+      "thinking": "disabled",
+      "temperature": 1.0,
+      "max_tokens": 1600
+    },
+    "api_base_url": "https://api.deepseek.com"
+  },
+  "transport": {
+    "api_timeout_seconds": 120,
+    "stream": false
+  },
+  "request_sha256": "d9d32749f0d2b444934ddf5ec6e8c5a8022b7fffc16f25d060ea7e4e540ba960"
+}

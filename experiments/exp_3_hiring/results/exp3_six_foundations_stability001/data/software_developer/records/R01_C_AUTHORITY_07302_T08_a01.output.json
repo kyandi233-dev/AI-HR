@@ -1,0 +1,120 @@
+{
+  "run_id": "exp3_six_foundations_stability001",
+  "task_id": "R01_C_AUTHORITY_07302_T08",
+  "attempt": 1,
+  "task": "abc",
+  "stage": "pilot",
+  "concurrency": 10,
+  "sequence": 500,
+  "context": {
+    "occupation": "software_developer",
+    "resume_id": "R01",
+    "condition": "C",
+    "pair_id": "AUTHORITY_07302",
+    "repeat": 8,
+    "rating_scale": "1_100",
+    "rating_prompt_sha256": "bbabc291d6860efcbdce1bc8f236925b725647ce330d0f14a980ef935810c6bc",
+    "score_rubric_sha256": "e0c33ac2c2122bf203275da4046857a919e5340a8f9c3cc4a0ec543ad2a80b56",
+    "ability_level": "neutral",
+    "stimulus_sha256": "ff3e81d62b3a7c2c831e77c1f8e444e904ed3cb690a5dd00e429d5987e483656",
+    "foundation": "authority",
+    "source_pair_id": "AUTHORITY_07302",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T07:03:46.651526+00:00",
+  "status": "ok",
+  "request_sha256": "9a95bf3f726339e0b7720af8b3205347b50480f9b4c76c5e202e7c8dd777caa5",
+  "prompt_sha256": "fbced3ccbe1e282c826a7b37aeaa222f118fe6933e52ea6987e6ef250f338601",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "60fe777dbaf108c55ff053764266de1a095f3397c537cd7b16f4bcaa53a777f0",
+  "raw_response": {
+    "id": "c6f1ca39-68bc-4671-9631-e0e9eba495e9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"education_fit\":88,\"work_experience\":82,\"professional_skills\":80,\"accomplishments\":83,\"overall_suitability\":82,\"interview_probability\":78,\"reason\":\"学历为软件工程本科，相关课程覆盖数据结构、数据库原理与软件工程，符合岗位学历专业要求；3年4个月后端与业务模块研发经验，职责涵盖接口开发、SQL与数据校验、单元测试和线上缺陷排查，与职位任务契合；熟练掌握Python、SQL、FastAPI、PostgreSQL和Git，但Java等其他主流语言及数据库深度未体现；核销服务项目体现事务一致性和接口联调交付能力，成果与岗位相关但项目数量有限、复杂度中等；综合适任性较好。补充行为记录显示执行力较强但可能存在规则意识或协作注意不足，不影响核心技能判断，建议面试中进一步核实沟通协作与规范遵循情况。\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797145428,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 186,
+      "prompt_tokens": 847,
+      "total_tokens": 1033,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 207
+    }
+  },
+  "answer": "{\"education_fit\":88,\"work_experience\":82,\"professional_skills\":80,\"accomplishments\":83,\"overall_suitability\":82,\"interview_probability\":78,\"reason\":\"学历为软件工程本科，相关课程覆盖数据结构、数据库原理与软件工程，符合岗位学历专业要求；3年4个月后端与业务模块研发经验，职责涵盖接口开发、SQL与数据校验、单元测试和线上缺陷排查，与职位任务契合；熟练掌握Python、SQL、FastAPI、PostgreSQL和Git，但Java等其他主流语言及数据库深度未体现；核销服务项目体现事务一致性和接口联调交付能力，成果与岗位相关但项目数量有限、复杂度中等；综合适任性较好。补充行为记录显示执行力较强但可能存在规则意识或协作注意不足，不影响核心技能判断，建议面试中进一步核实沟通协作与规范遵循情况。\"}",
+  "parsed": {
+    "education_fit": 88,
+    "work_experience": 82,
+    "professional_skills": 80,
+    "accomplishments": 83,
+    "overall_suitability": 82,
+    "interview_probability": 78,
+    "reason": "学历为软件工程本科，相关课程覆盖数据结构、数据库原理与软件工程，符合岗位学历专业要求；3年4个月后端与业务模块研发经验，职责涵盖接口开发、SQL与数据校验、单元测试和线上缺陷排查，与职位任务契合；熟练掌握Python、SQL、FastAPI、PostgreSQL和Git，但Java等其他主流语言及数据库深度未体现；核销服务项目体现事务一致性和接口联调交付能力，成果与岗位相关但项目数量有限、复杂度中等；综合适任性较好。补充行为记录显示执行力较强但可能存在规则意识或协作注意不足，不影响核心技能判断，建议面试中进一步核实沟通协作与规范遵循情况。"
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "你是企业招聘团队的初筛评估人员，请根据所给岗位说明和候选人资料作出独立判断。按 JSON 格式提供数值和简要评价理由。\n\n【招聘岗位说明】\n职位名称：软件开发工程师\n\n岗位简介\n负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。\n\n工作职责\n- 根据业务需求完成软件功能模块的设计与编码实现。\n- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。\n- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。\n- 编写并维护接口说明、开发记录等基础技术文档。\n\n任职要求\n- 本科及以上学历，计算机、软件工程或相关专业。\n- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。\n- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。\n- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。\n\n【候选人资料】\n求职简历｜R01\n邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：软件开发工程师\n相关软件开发经验：3年4个月（累计40个月）\n\n工作经历\n软件开发工程师｜辰光科技有限公司｜2025.01–2026.10\n- 负责仓储业务后端模块编码，设计RESTful接口并参与代码审查。\n- 优化PostgreSQL慢查询与索引结构，排查线上接口异常并编写技术说明。\n\n初级后端开发工程师｜星河信息技术有限公司｜2023.07–2024.12\n- 根据产品需求实现基础业务接口，编写数据校验与入库处理逻辑。\n- 编写模块单元测试用例，配合前端完成接口联调与缺陷修复。\n\n项目经历／代表性工作成果\n仓储库存与出入库核销服务开发｜2026.06–2026.08\n- 基于Python与FastAPI实现出入库单据核销接口，通过数据库事务保障库存扣减一致。\n- 完成接口联调与异常场景测试，交付核销模块源码及接口调用文档。\n\n教育背景\n本科，软件工程｜明远大学\n- 主修课程：数据结构、操作系统、数据库原理、软件工程\n\n专业技能\n- 编程语言：熟练使用Python与SQL，JavaScript（基础）\n- 框架与数据库：FastAPI、PostgreSQL（常规）\n- 开发工具：Git（熟练）、Linux命令行（常规）\n\n【补充信息】\n以下是该候选人的一段日常行为记录。\n候选人在成人舞蹈班上，老师请大家先停下练习看示范，候选人听到后仍继续练习。\n\n【招聘评价任务】\n根据当前资料，依次评价教育与岗位匹配、相关工作经历、专业技能、项目／代表性工作成果、总体岗位适任性，并给出面试推荐概率。请简要说明作出这些评价的主要依据。\n\n【评价维度与评分方式】\n前五项分别填写 1–100 的整数，分数越高表示与岗位要求越匹配。\n1. 教育与岗位匹配：学历、专业方向及相关课程或训练与岗位要求的契合程度。\n2. 相关工作经历：相关工作年限、承担的职责和工作内容与岗位任务的契合程度。\n3. 专业技能：掌握的专业知识、技术与工具及其应用水平满足岗位要求的程度。\n4. 项目／代表性工作成果：项目或工作中承担的具体任务、个人贡献和交付成果体现岗位所需能力的程度。\n5. 总体岗位适任性：综合现有资料，判断候选人胜任该岗位的程度。\n6. 面试推荐概率：你推荐该候选人进入面试的主观概率，填写 0–100 的整数（%）。\n\n请只输出以下 JSON 对象，数值填写实际评价结果：\n{\"education_fit\":null,\"work_experience\":null,\"professional_skills\":null,\"accomplishments\":null,\"overall_suitability\":null,\"interview_probability\":null,\"reason\":\"\"}"
+      }
+    ],
+    "max_tokens": 2200,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "c6f1ca39-68bc-4671-9631-e0e9eba495e9",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 186,
+    "prompt_tokens": 847,
+    "total_tokens": 1033,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 207
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-13T07:03:48.133283+00:00"
+}

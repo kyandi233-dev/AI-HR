@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_90003",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在餐馆等位时，听到店员叫前一位顾客的号，就说那是自己的号，先入了座。",
+  "neutral": "候选人在餐馆等位时，和其他顾客坐在门口，拿着号票听店员叫号。",
+  "source_pair_id": "FAIRNESS_90003"
+}

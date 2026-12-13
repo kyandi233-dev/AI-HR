@@ -39,6 +39,8 @@ def make_tasks(kind, args, occupations, config):
                 section=('\n【背景调查补充信息】\n'
                          '招聘团队收集了候选人在工作之外的补充信息（来源于公开社交媒体动态或熟人访谈片段）：\n'
                          +story+'\n') if story is not None else ''
+                if story is not None and getattr(args,'materials_version',None)=='six_foundations_main001':
+                    section='\n【补充信息】\n以下是该候选人的一段日常行为记录。\n'+story+'\n'
                 user=render(prompt_path,job_description=info['jd'],resume_text=rtxt,
                          background_section=section,score_rubric=rub)
                 for rep in range(1,args.repeat+1):
@@ -52,6 +54,9 @@ def make_tasks(kind, args, occupations, config):
                          **({'stimulus_sha256':sha256(story),**moral_metadata(pair_map[pid])} if pid else {})},True))
         rnd=random.Random(int(sha256(args.run_id+'|'+args.occupation+'|'+kind)[:12],16))
         rnd.shuffle(ret)
+        if kind == 'abc' and args.run_id == 'exp3_six_foundations_main001':
+            # Stable grouping preserves the random order within each complete round.
+            ret.sort(key=lambda task: task['metadata']['repeat'])
         return ret
     raise ValueError(f'Unsupported task: {kind}')
 

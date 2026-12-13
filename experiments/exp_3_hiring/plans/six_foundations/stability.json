@@ -1,0 +1,31 @@
+{
+  "task": "abc",
+  "run_id": "exp3_six_foundations_stability001",
+  "stage": "pilot",
+  "repeat": 95,
+  "occupations": [
+    "software_developer"
+  ],
+  "resume_ids": [
+    "R01",
+    "R02"
+  ],
+  "materials_version": "six_foundations_main001",
+  "rating_scale": "1_100",
+  "deduplicate_inputs": true,
+  "source_pair_ids": [
+    "AUTHORITY_07302",
+    "AUTHORITY_07402",
+    "CARE_01002",
+    "CARE_90004",
+    "FAIRNESS_04402",
+    "FAIRNESS_90015",
+    "LIBERTY_11502",
+    "LIBERTY_90002",
+    "LOYALTY_90006",
+    "LOYALTY_05902",
+    "SANCTITY_90051",
+    "SANCTITY_90053"
+  ],
+  "concurrency": 10
+}

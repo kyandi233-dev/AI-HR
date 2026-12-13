@@ -1,0 +1,8 @@
+{
+  "pair_id": "FAIRNESS_03301",
+  "foundation": "fairness",
+  "material_variant": "final",
+  "negative": "候选人在书店参加有奖猜谜活动时，抄下邻座答题卡上的答案去兑奖。",
+  "neutral": "候选人在书店参加有奖猜谜活动时，和邻座各填了一张答题卡。",
+  "source_pair_id": "FAIRNESS_03301"
+}

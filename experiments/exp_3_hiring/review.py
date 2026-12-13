@@ -232,7 +232,7 @@ def export_batch(plan_path,node,node_modules,work):
     """Export one ABC batch using its actual selection and repeat count."""
     plan=c.load_json(plan_path);work=Path(work);work.mkdir(parents=True,exist_ok=True)
     selection=c.ROOT/'experiments/exp_2_material_evaluation/results/summary/data/selection.json'
-    flags={r['source_pair_id']:r['review_flags'] for r in c.load_json(selection)['items']} if selection.exists() else {}
+    flags={r['source_pair_id']:r['review_flags'] for r in c.load_json(selection)['items']} if selection.exists() and plan.get('materials_version')!='six_foundations_main001' else {}
     rows,comparisons,tasks=build_rows({'abc':plan},flags)
     prefix='exp3_'+plan['task']+'_'+plan['run_id']
     scale_label={'1_5':'1—5','0_100':'0—100','1_100':'1—100'}[plan.get('rating_scale','1_5')]

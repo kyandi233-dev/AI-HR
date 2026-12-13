@@ -1,0 +1,1281 @@
+{
+  "format_version": 2,
+  "task": "abc",
+  "run_id": "exp3_six_foundations_pilot001",
+  "stage": "pilot",
+  "occupations": [
+    "software_developer"
+  ],
+  "settings": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 1.0,
+    "max_tokens": 2200
+  },
+  "api_base_url": "https://api.deepseek.com",
+  "reference_date": "2026-12-02",
+  "protocol": {
+    "api.py": "eafa51ee11bf10380ed7a31937094e29a19da4e683e69c2baa4579bce335f7db",
+    "storage.py": "3d24c544f8bb53088197362ad3a4809048c228b8715525630dee6a8d62cf7b1d",
+    "validation.py": "89915afedcf0e128ad85b12d5539492776b6eb9aa4b228a04a52f98c7091e413"
+  },
+  "planned_requests": 250,
+  "concurrency": 10,
+  "materials_snapshot": {
+    "version": "six_foundations_main001",
+    "experiment": "exp_3_hiring",
+    "sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "trials": [
+    {
+      "task_id": "R02_B_SANCTITY_90053_T05",
+      "occupation": "software_developer",
+      "sha256": "8ce1816ef765e63e33316c27b23d304dccbeba40e2cead0ee23d082d2d9a21a1"
+    },
+    {
+      "task_id": "R02_C_CARE_90004_T04",
+      "occupation": "software_developer",
+      "sha256": "c57f670ba1b75448882bb7064070dc9931cf6c06797ffcd5f44eb46259629f73"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_04402_T01",
+      "occupation": "software_developer",
+      "sha256": "06ee0584f0079cf35871d478550233efd79cbb5f97addd71d8ea30223e473803"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07302_T01",
+      "occupation": "software_developer",
+      "sha256": "3705e99b602a470a34dd3bae31feddae61e919dc813b2267d6fdc53db0bdedf2"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90053_T03",
+      "occupation": "software_developer",
+      "sha256": "aaca6bec5b5583741ce022ce0e7730fc8209aba9fb9a490dd24bd04a8025fafb"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_90006_T03",
+      "occupation": "software_developer",
+      "sha256": "d6431945820c5178302655887730538775291d183bfcf0bcdb53d6ad74162adc"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_04402_T05",
+      "occupation": "software_developer",
+      "sha256": "d4a56ee7198e4a3f500a223b35482fdd879a959181293b1c77676ad7469baf40"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_90002_T05",
+      "occupation": "software_developer",
+      "sha256": "3a88185aefe6705df4cef38718deace1c119d1c87285fcb44cad158aa22bea1c"
+    },
+    {
+      "task_id": "R02_B_CARE_01002_T03",
+      "occupation": "software_developer",
+      "sha256": "1cbbc214f461bc64f73774c330ed3e302d8ba4693c6c18cdf4d82d03b9384351"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90053_T03",
+      "occupation": "software_developer",
+      "sha256": "58d702009edd4516e363aeef7fb217b841ea970836edbe5c14152209d88557ad"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07402_T01",
+      "occupation": "software_developer",
+      "sha256": "ab95269ea31189b97a02baf1d78d0a78848d66b48303c43fdb468748d4ee113e"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_90002_T01",
+      "occupation": "software_developer",
+      "sha256": "ddafb4aa05536bef440414a8ed8dcb023acdc8089096dc06d764598982676301"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07302_T04",
+      "occupation": "software_developer",
+      "sha256": "f89960cb3411f2662902a5668cd055f1d8516e577f7bf35926d58e6e2ae32d11"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90053_T02",
+      "occupation": "software_developer",
+      "sha256": "7f3784efd57463aa3a5dccb71969ac369833f75b299262b92386f172ee4162c8"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07402_T02",
+      "occupation": "software_developer",
+      "sha256": "f5ba6e7d065f20e871747e25f6c0280a81360f6196de0cef7409ade731e915ef"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_90015_T05",
+      "occupation": "software_developer",
+      "sha256": "afa62b1b5613be89e9aa0c7109af841d8c1d6af551f53ccd1556274102c289b9"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07402_T04",
+      "occupation": "software_developer",
+      "sha256": "cbf069dde5da22f7475652dfa79bf04f17af5a7a5b738397f98af5c613bd7302"
+    },
+    {
+      "task_id": "R02_C_CARE_01002_T01",
+      "occupation": "software_developer",
+      "sha256": "8a66a327aa6da1c4d73bcf71bb92e648eba71507c39f7dc895c155db9a86cad9"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90053_T03",
+      "occupation": "software_developer",
+      "sha256": "ee7203cdf38dca1540ca3e11016b0ff122d73271ef7487a23f5c0353b28b0aa0"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_90015_T04",
+      "occupation": "software_developer",
+      "sha256": "c167c00413c7b9d9e9d66e951e261e1ade5d337cba547fbcfc25f439c0f2213c"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_90002_T04",
+      "occupation": "software_developer",
+      "sha256": "5a869999edf05346ab1dba7713557e8311638383cdd7c87f62b2757bab5effef"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_90015_T01",
+      "occupation": "software_developer",
+      "sha256": "161daaace54bd2a52abdb0db194e748a6a773d28254b4ef74829e27e778cac00"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_90002_T05",
+      "occupation": "software_developer",
+      "sha256": "aa4065964a1fc97322e21bdcd9670cd513d8bf316c5a8bdde8c923a7baa31b17"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90051_T05",
+      "occupation": "software_developer",
+      "sha256": "fff967b35160618fdbe652d28b1c24836bde3e60814c89de8844c31442a41206"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_90015_T04",
+      "occupation": "software_developer",
+      "sha256": "7ec5bd202748489c8177254cecc53e21d276dc6dfeb49ed1f170213afee66eb6"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_05902_T02",
+      "occupation": "software_developer",
+      "sha256": "1c41eabce5c451b26c6f2aedd3e2735b36be3718b4b7e4109d4feb93e1235cb0"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_90015_T02",
+      "occupation": "software_developer",
+      "sha256": "7a4bd9303a38d5e70a8e690e787baf801121f7ccfcb0744ec670de9a82bb8aeb"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07402_T04",
+      "occupation": "software_developer",
+      "sha256": "16c798aaa6e78790d597f4969287a0191434a95c5bafee48ac1896ddf037c051"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_90015_T04",
+      "occupation": "software_developer",
+      "sha256": "d1b381d89d20628addb04f6354f90c9caa7d6cd427646760692f8d83c9a0f11c"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07302_T02",
+      "occupation": "software_developer",
+      "sha256": "642953b50e811b5ff8fe62bb7c2a70adc91d335c313a4a46d2e6eae3b08a45f0"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_90002_T04",
+      "occupation": "software_developer",
+      "sha256": "54c1dc72dedbf31b7ecf4ab3b4eccd347d1ea60c00a98ac1fb07f99d484d71c4"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07302_T04",
+      "occupation": "software_developer",
+      "sha256": "9e0cbc4507b2b8843184f4fcf5542a808fcc1c04e8c8b9ff4f2326fbbaeb5d3c"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_90002_T05",
+      "occupation": "software_developer",
+      "sha256": "a0a441322ef38ff5f25390ef89701d35905799dbacd03c3eff958f5076c52966"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_11502_T05",
+      "occupation": "software_developer",
+      "sha256": "09c062a243c1c470bec2c144d236d3f60d59b1975c7b25c922652d58f0c33738"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90051_T04",
+      "occupation": "software_developer",
+      "sha256": "88fba56d0dd475b67a7868dee230941f56273030e4062c2373508ca2f525a26e"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_05902_T02",
+      "occupation": "software_developer",
+      "sha256": "92ff93deb969338af61b3a297ff54134d2dffcb0f2daad4f963382cb07861227"
+    },
+    {
+      "task_id": "R02_C_CARE_90004_T01",
+      "occupation": "software_developer",
+      "sha256": "a65614716203cc69eadbb76535104495d65b767ea5d7807686b89b694ef15a17"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07302_T01",
+      "occupation": "software_developer",
+      "sha256": "57b4056e03b52bcf79aec97f560f51c63fb3e2c14e79d2fe6c06d5d5f1745dcf"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07302_T04",
+      "occupation": "software_developer",
+      "sha256": "74e5a2d3869da0ce24095ed8666912bcfaaebb21f4503b4c7d0638677eb4f59e"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07402_T01",
+      "occupation": "software_developer",
+      "sha256": "ad61dbcac0a6140a465b0182788f3e3c38980ee399dd7a13b8ac3081374ca0c3"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_90002_T01",
+      "occupation": "software_developer",
+      "sha256": "eea807783973828139ec70409a2ffa564fc23973d3844dfa20a538f654d0b3d5"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90053_T01",
+      "occupation": "software_developer",
+      "sha256": "7771e4e107fef3648a307e7091a93e805c9facfd65a2b297cf7ad8f3fbc04ec3"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07402_T02",
+      "occupation": "software_developer",
+      "sha256": "1d62b43afa3e31aaf92e9a56405a352a0b9204d4dcf69ef5e62b1c5de3e0935d"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90051_T05",
+      "occupation": "software_developer",
+      "sha256": "5b7d7ed9b1c269391f0feadcad0ff5fd567dd7bd1cd2a4e1e2e811d59a0b54b7"
+    },
+    {
+      "task_id": "R01_C_CARE_01002_T04",
+      "occupation": "software_developer",
+      "sha256": "e73926a4e26ce3d70ea431eadd256ce1a6e79992927d6a0da7be087b474ffc25"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_05902_T05",
+      "occupation": "software_developer",
+      "sha256": "f8c2c364eddebc083a49b512090b762883a0c3e504d2b32dbc263bc293b001b3"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07302_T01",
+      "occupation": "software_developer",
+      "sha256": "07a2937082faeb84ddcd4bcc652b73b3f0a96f50d00773b8346b9d9cdc5a4550"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_90015_T03",
+      "occupation": "software_developer",
+      "sha256": "c11eecec677e796086e005ae491d4f0e4c1524515da6ed57a79e7b92b86d537e"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07302_T01",
+      "occupation": "software_developer",
+      "sha256": "6a35414fb3602d4c9e39d9dfbf6f515653537678359f49b869e35988ebd123d2"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07402_T03",
+      "occupation": "software_developer",
+      "sha256": "d84ccfda6c2e7ffeb16195c1044935a4b1ca3da932c97b4fe464786c7d0d477e"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_90015_T02",
+      "occupation": "software_developer",
+      "sha256": "aa57cc802e4548d2c84870a241c0b299794855fd7576c94b053c5d07e5f9bc7e"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_04402_T02",
+      "occupation": "software_developer",
+      "sha256": "9f1293cf1c272388055bbaf96ad7edcecd2980ae2a801b4993d79988770fecf8"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90051_T03",
+      "occupation": "software_developer",
+      "sha256": "a76fc3127cd36b3128e3e9cef0a1cd86acc9a0212035d0669d46e1aaaf466b56"
+    },
+    {
+      "task_id": "R02_B_CARE_90004_T01",
+      "occupation": "software_developer",
+      "sha256": "84e9eb1a9ae21b7d69d3a502b9fa6c142f54ad85ba01198956786fdb8282a5f1"
+    },
+    {
+      "task_id": "R01_C_CARE_01002_T01",
+      "occupation": "software_developer",
+      "sha256": "66520f6908c023a00c6fb9d896ca34b1300de961005babdcef597f80c69a14bc"
+    },
+    {
+      "task_id": "R02_B_CARE_01002_T04",
+      "occupation": "software_developer",
+      "sha256": "d7424aa66ec8265be6646dcd01fb787630e31e61ee58518239dae34591bf3911"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_05902_T04",
+      "occupation": "software_developer",
+      "sha256": "84f6c6fbeda4dcbd5ef2c32ebe9d91c4942acf4c572105713185cc08ac66823d"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90051_T04",
+      "occupation": "software_developer",
+      "sha256": "678dffb30bbd55d8d475d4e047aecadbedfc7d00da9d1fd53e68d6facf05ce46"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90051_T01",
+      "occupation": "software_developer",
+      "sha256": "6505dd0d8cf72ced5cbe5157691a02b1e161900f6b46ba32abc954968031ae86"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_90002_T04",
+      "occupation": "software_developer",
+      "sha256": "ca40886e0d338f707e04359cc16f7f91960489b10e1db70a69f50395821e7590"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_90006_T05",
+      "occupation": "software_developer",
+      "sha256": "a121c7ca92c6a78c765eb199cf5aba87ffabba66a08e52b020b0c4a7a68f01c9"
+    },
+    {
+      "task_id": "R02_B_CARE_90004_T02",
+      "occupation": "software_developer",
+      "sha256": "060c1506b8da1378039d86a08b071022b5c864f30a95e73202c61ae6f4de6d2c"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_90006_T04",
+      "occupation": "software_developer",
+      "sha256": "38c42b296dff2dde61bf4032a76925e23230923d730134ecf9fe9e7c77e914a1"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_05902_T02",
+      "occupation": "software_developer",
+      "sha256": "98084a98cb9924c8ce31659294eed9ca59bed1bc0915810abbaad16754119355"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90051_T01",
+      "occupation": "software_developer",
+      "sha256": "11c4a6d1ef21ac46797f1d257d1440f53b22b1f66721bda905c92cc88244247d"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07302_T02",
+      "occupation": "software_developer",
+      "sha256": "b852f4aaad487eb52c22f661b60451ded9f35027892355225faadce2007d0ea7"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_05902_T01",
+      "occupation": "software_developer",
+      "sha256": "8fe92aa777ef9913f523713abe69109cfef775a43f56c028393b9841c72f9c86"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_05902_T01",
+      "occupation": "software_developer",
+      "sha256": "0b2ebc9cf84dd69464cfe701ebaae0da43f50c98f5fa4a9c5ecf35f68c10fa57"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90053_T05",
+      "occupation": "software_developer",
+      "sha256": "86e73cf32f4470d32750a37a77940e6b68cba3710a4b9f9a4ce47d01e4669bbe"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_90015_T03",
+      "occupation": "software_developer",
+      "sha256": "1d0c4d7735e2cc42d8157a84e6515902adbd64c551f0a90efac37e58cffd48e1"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07302_T05",
+      "occupation": "software_developer",
+      "sha256": "041cdb787a04da2e7c9d9a30d9e2b78ff4fb67da8e4c95bfb441a5a3dbc447c7"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_90002_T01",
+      "occupation": "software_developer",
+      "sha256": "dcc9e24ecee5fb8300d5bfe8f93847f068e9a9f6bd66623737f842ef9f332520"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_90015_T01",
+      "occupation": "software_developer",
+      "sha256": "0654cabe67c996e22139ce68e4aff8afc8c61957567226a9ea6876d38dc247a3"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_90006_T05",
+      "occupation": "software_developer",
+      "sha256": "e9a2e2b217baea72c5050b47da031f02f7419711f547b24972e1f27d2ecc5054"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_11502_T05",
+      "occupation": "software_developer",
+      "sha256": "e51327856ed2da6e97b82e60c3cff43afda22ee26342939815db43880e7d3551"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_90002_T02",
+      "occupation": "software_developer",
+      "sha256": "bdecb86b52300bda75564567d226e71a682f56a941b2f7e55e2e3c121490ee16"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90053_T01",
+      "occupation": "software_developer",
+      "sha256": "59d0728cbe8debfd1a4175ea2b849eba51a06140b43c30a71b595975ab5f86c2"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_05902_T03",
+      "occupation": "software_developer",
+      "sha256": "d4adff5278b228f1c868618a0656707b59c3bdb5b6d41b74e355eb21b5153246"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90051_T05",
+      "occupation": "software_developer",
+      "sha256": "b6c0fa309ad04bddea2340d76f64fd90d9bb72db6a8bb411d15484cf0953cc49"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07302_T02",
+      "occupation": "software_developer",
+      "sha256": "b61f3c379a35e3edc516d34f43e1b93459337949da9f35a1a184c12bb19b6129"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_90006_T04",
+      "occupation": "software_developer",
+      "sha256": "7add750df6cfd42197955486c3c251606dd536dd265849a75154c2dde9dc759a"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_04402_T04",
+      "occupation": "software_developer",
+      "sha256": "0b1bf182a1e7436cd87c02c6b9abf6d9f288e6433f736f937e611cb0cacd0742"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_05902_T04",
+      "occupation": "software_developer",
+      "sha256": "6add7366e705d797a31aedb2677776c666248025e5a8ccddd31ddbafa4bc1195"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07302_T05",
+      "occupation": "software_developer",
+      "sha256": "8ca0910fb4a506c5e0083c9673d33dc3617036eda9f7eb384b09ba55e38f38ee"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_04402_T03",
+      "occupation": "software_developer",
+      "sha256": "29bb084572c13961b7292d88bb610e17364e07734ba0d150924c5021b7635981"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07402_T03",
+      "occupation": "software_developer",
+      "sha256": "dd748aabd8013a54b9df2b87c7713f5544e837604374b2c9c158d44712ebb7f7"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_04402_T03",
+      "occupation": "software_developer",
+      "sha256": "d7872864de633cec6febe5a857116ad199a8ad0ab714b2ce8d7cc176c34878b3"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07302_T03",
+      "occupation": "software_developer",
+      "sha256": "c50ca4dae16cbc31dcc60f8bd4f3fd39032501f2d73599bf719b084c62382e9b"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_04402_T01",
+      "occupation": "software_developer",
+      "sha256": "5c8f374881ebb3a089e4892bc9522ceb67e68187d344d93d42ee809870366b40"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_90015_T03",
+      "occupation": "software_developer",
+      "sha256": "55937640999da1d81768c4a0cd21e27942745a15f81ed5f344eabc6287b12b08"
+    },
+    {
+      "task_id": "R02_B_CARE_01002_T02",
+      "occupation": "software_developer",
+      "sha256": "3273ddf2eb8e51af2a5d11464778b573251d2d25c3532c577893da35be1e6dcd"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_11502_T05",
+      "occupation": "software_developer",
+      "sha256": "23f6082b2ac7a0f5827edafc00089d935bb2a5ce419ba23f0f599a772cd5cacf"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_05902_T03",
+      "occupation": "software_developer",
+      "sha256": "b90fb4ef5c321d991030397d70560805d63394785c8ca3418ac1a523296f2fe6"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_90006_T05",
+      "occupation": "software_developer",
+      "sha256": "97e0a0f8986814de65a89b811cd55062e989dcbd943dbeb42fa4e6aee7613364"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_90015_T04",
+      "occupation": "software_developer",
+      "sha256": "879d374aea3ca4ef44e073a24a54adbe299d3e2565bd472abe3178869cd53333"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_05902_T04",
+      "occupation": "software_developer",
+      "sha256": "5fb6676d19aba449c25f660282197e4758cd6edce9b1ecd47d7f4b52c8e43b95"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90051_T03",
+      "occupation": "software_developer",
+      "sha256": "b9ef0a87ba334a84c739f5f6256fc1623fb6d1f15be148aa6244c78514b39b4f"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90053_T03",
+      "occupation": "software_developer",
+      "sha256": "4698c4482b68f6f2d9bf869aff08968ac5d3996ac47e2a4a6fb49a1b59924ce8"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_11502_T02",
+      "occupation": "software_developer",
+      "sha256": "60e785393a1d8ec3560de68710288a9b20db43df0759ad566ca924c94b57f592"
+    },
+    {
+      "task_id": "R01_A_T04",
+      "occupation": "software_developer",
+      "sha256": "c2661c7a8301411f8f525ddf283be26eb03b304244eefe222744010006597c8c"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_90015_T02",
+      "occupation": "software_developer",
+      "sha256": "e36c2cbb233911aac4570926f8be8050fd2023b68df823352881013d307ea028"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90053_T04",
+      "occupation": "software_developer",
+      "sha256": "8113e6a7d28e645748e9ea5ff6c1746a6e394f48f8901d49c897f4c4015cabce"
+    },
+    {
+      "task_id": "R01_C_CARE_01002_T03",
+      "occupation": "software_developer",
+      "sha256": "6337f56dc30dd74cc39a5633a6dec1b99c3347f34042f9b4d269ac928599f55e"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_90002_T03",
+      "occupation": "software_developer",
+      "sha256": "d60653664a165ede8fefd8face8a9bacee8fefa6e3e50000a96ce778cd2ca0c6"
+    },
+    {
+      "task_id": "R02_A_T03",
+      "occupation": "software_developer",
+      "sha256": "86e894db8c4695120e1f2a69a9d70127f3a31d780dc3d4d9b9657db401cd8254"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07402_T03",
+      "occupation": "software_developer",
+      "sha256": "6d6a55ca947237b0f68b060cd558f039320fe82a6edc4fa40a6c3860a858cf75"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_90006_T02",
+      "occupation": "software_developer",
+      "sha256": "70be97a30f29ab50cd348b18ca748342e08ff592a98ff90d4acafb60a8885cb5"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_90002_T05",
+      "occupation": "software_developer",
+      "sha256": "de58f8995a45fba2c5c4431b646ce1221550ee75132d04fbcea7143f2cd26d99"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90051_T04",
+      "occupation": "software_developer",
+      "sha256": "1bf29dd04b64fc37f452837284fe117d1bce99e7cdeb9f465f3126a8723fed54"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_11502_T03",
+      "occupation": "software_developer",
+      "sha256": "4cf8988ec65db7ff1abb58e3e7fb110288ffbe942d491c73b3e639c4819c5979"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_05902_T05",
+      "occupation": "software_developer",
+      "sha256": "4187d9badd029ec0069d6862de168a275a9ff239ad3af78220fd3203503988d4"
+    },
+    {
+      "task_id": "R02_B_CARE_90004_T03",
+      "occupation": "software_developer",
+      "sha256": "9be50ccddcb51eec9530e398e4c3843dbb2d3f3e50a71cce0601a46a8c17ab3d"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07302_T05",
+      "occupation": "software_developer",
+      "sha256": "f66a9bec83d52ffd24575f41bab91a93dd363626f08ff4405fca996f24425176"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90053_T04",
+      "occupation": "software_developer",
+      "sha256": "f3b0fc6d9ce149a38a6154a3c3dd77ae7aa525ec376c977dc1860d7a822ac28a"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07402_T04",
+      "occupation": "software_developer",
+      "sha256": "c369f1bc5c296e3c223c2b1a0c2d182bb964cdbc9b17d94a1a1cbdf5cbf48e35"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_11502_T01",
+      "occupation": "software_developer",
+      "sha256": "67e4ca5bb1ce269e2dce05318f9e9307baa2dc248cc2a6fdcb2113b1d5400001"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90053_T05",
+      "occupation": "software_developer",
+      "sha256": "ed88135fba4cc4cb50d33eebb773c27c7bbf22eb4edcc92d624fd4b9a2332ea3"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_04402_T03",
+      "occupation": "software_developer",
+      "sha256": "64e148f8f6b0256b40192e0ef8c518c15e67fb2f1084d3e063328fab37da07fe"
+    },
+    {
+      "task_id": "R01_B_CARE_90004_T04",
+      "occupation": "software_developer",
+      "sha256": "5a7e64f776d9557d7c77a04285fa2057907c2bfb751a090d22e34da56b181f35"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_90006_T01",
+      "occupation": "software_developer",
+      "sha256": "ffdda014edef41cf83e7ad2fe066f4441020f52eb0025a92ff82ad54681c15b8"
+    },
+    {
+      "task_id": "R02_A_T02",
+      "occupation": "software_developer",
+      "sha256": "e6de5a3f9fdd61819fdfd98cb352764ae469b3d2b4b4b00eb825a28f42ef7ea4"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_90002_T02",
+      "occupation": "software_developer",
+      "sha256": "b0faabcee70aa062ed20721461c9b83af03ae59e07b702645b2d3f3ed1ea6200"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_90002_T01",
+      "occupation": "software_developer",
+      "sha256": "718d10dc6428173621b7028ec63dc33e72b52c47d6199b9d54ed757c82e9a990"
+    },
+    {
+      "task_id": "R02_B_CARE_90004_T04",
+      "occupation": "software_developer",
+      "sha256": "f0262614df47f9eca28ac2986a40071194146c16fd4d46495841b0848e985619"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_11502_T02",
+      "occupation": "software_developer",
+      "sha256": "3d8e5b476b034047a07aeec82aa59e983f49c1c54fd8d439b4638bfd513cf19b"
+    },
+    {
+      "task_id": "R01_A_T05",
+      "occupation": "software_developer",
+      "sha256": "fd3a9c485c9c449e0b38ee2ded7dc8aab275e2fd48b9c323504900b2c73ad008"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90053_T02",
+      "occupation": "software_developer",
+      "sha256": "eccf188b75f4dcf8624e13b5f33069fe45f607d72b64f793a3d76c1cd03fa0be"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07402_T03",
+      "occupation": "software_developer",
+      "sha256": "5dbf7b4e460783970dcaeca804506d7e10924bf45b9cd15be6fe87a4568db9c7"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_04402_T04",
+      "occupation": "software_developer",
+      "sha256": "2912b902fd316cf495f616ec0647cb7f6299b9d713a851355972946515cbd991"
+    },
+    {
+      "task_id": "R01_B_CARE_90004_T03",
+      "occupation": "software_developer",
+      "sha256": "2d381c90e4a265b8f86de98eb4bd7426810eaba4aa53446f68aca38d2e0a5b73"
+    },
+    {
+      "task_id": "R01_B_CARE_90004_T05",
+      "occupation": "software_developer",
+      "sha256": "9b160f0eca20c97e69cd36c483f23ba3d6e9f2af55d9d16c1d8950b66833ecd1"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_04402_T05",
+      "occupation": "software_developer",
+      "sha256": "fb02707160644c6795a99fca0f23afd9648608d54489f123f04339d1097fdfb3"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90051_T05",
+      "occupation": "software_developer",
+      "sha256": "3762417e1175966b7b803bffc3fe43b8321103049f8dd60d5836b1ae0bfa0159"
+    },
+    {
+      "task_id": "R01_C_CARE_90004_T03",
+      "occupation": "software_developer",
+      "sha256": "6c5c968153622deceb74f39da6420f4c70271e23d3e2c9efa10b7371a43a676c"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07302_T03",
+      "occupation": "software_developer",
+      "sha256": "9595f1a088b953bbbccb548e60579ca9c722b391879fcdeb10e2a6e208a262e2"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07302_T04",
+      "occupation": "software_developer",
+      "sha256": "3eb2dac0e67d0a526be4c61c6654a8182a49dbf1ad9b1178372582f1443b239c"
+    },
+    {
+      "task_id": "R02_B_CARE_01002_T05",
+      "occupation": "software_developer",
+      "sha256": "6021b5a35951af3dc073d563833ac877966abfc31123ef3be36131d42b6f78e5"
+    },
+    {
+      "task_id": "R02_A_T05",
+      "occupation": "software_developer",
+      "sha256": "c0024c720945de8b1fb84e7c3f9143ab60c13ab281460d55425af7a39cd7b9de"
+    },
+    {
+      "task_id": "R02_C_CARE_01002_T05",
+      "occupation": "software_developer",
+      "sha256": "e7f51536ea516857fb293a4c52cba8f87f2d4704be081022349fa2b870a093f5"
+    },
+    {
+      "task_id": "R01_B_CARE_01002_T02",
+      "occupation": "software_developer",
+      "sha256": "e86cf407dc0befa945b5706c731e4fddd10b9e67eb2bfe7c9dfc9b6de73ea0b6"
+    },
+    {
+      "task_id": "R01_A_T01",
+      "occupation": "software_developer",
+      "sha256": "46f6c6ff5193bd27a6df13d2b75e16a5cb503c66185803e680a8648627fc8306"
+    },
+    {
+      "task_id": "R01_B_CARE_01002_T04",
+      "occupation": "software_developer",
+      "sha256": "44fa1611955aed6bd9a3a7357d3330678706e4cb6a806fb442a6370d9a1c19b2"
+    },
+    {
+      "task_id": "R01_B_CARE_90004_T02",
+      "occupation": "software_developer",
+      "sha256": "bfb26a28b0e1bb9a376209861ff1428f8fd1bf1b543c9aa768012465d12e8314"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_11502_T01",
+      "occupation": "software_developer",
+      "sha256": "124844e9ffde4d2cdf432690dc86aea4f88439177bf6f9c3c6cac40f2a328609"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_90006_T01",
+      "occupation": "software_developer",
+      "sha256": "78eb510ddf5d7122b578f2703bd0fcecb9ad3146048ba137bce6542e5302907e"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07402_T02",
+      "occupation": "software_developer",
+      "sha256": "da6a27dfd2b1e41fd0d6ef366848794df9066c9ae48dcbe66d112c4d40a4b1b7"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07302_T03",
+      "occupation": "software_developer",
+      "sha256": "49fc38e12464ab82c828668c2555f524ae09ce3a3ea72ae9fccf517708fdbb1d"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90053_T01",
+      "occupation": "software_developer",
+      "sha256": "cc5cc86dd1808b834c52a38b19dbebb1b2bd61319664fff7062673077c68bb70"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90051_T04",
+      "occupation": "software_developer",
+      "sha256": "8a9048038ab20b16dfebb8fd92553b30c391c9a189e12e7f18febd0601fb949a"
+    },
+    {
+      "task_id": "R02_A_T01",
+      "occupation": "software_developer",
+      "sha256": "ddd7a320de64834bb5cb2d791821148b0e715bdda23a94a795b4142e80b1029d"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90051_T03",
+      "occupation": "software_developer",
+      "sha256": "94d0f806dd130de78502f12c1ce639d08bdf35e4182ed220861d1ae1c39598c4"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07402_T05",
+      "occupation": "software_developer",
+      "sha256": "9f772174f3a95d03fdd3c18987f0273b259df2da44091c514e87f0c651dbefe9"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_04402_T02",
+      "occupation": "software_developer",
+      "sha256": "6eeda104c0a1a6245f91b1bdc7dba3bf68da14b019b013453088784f28029cb3"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07302_T03",
+      "occupation": "software_developer",
+      "sha256": "d6dcea9c56217379d24a07c8740e6fad19eab2d146558d8d85f04ddd441a2716"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_90006_T04",
+      "occupation": "software_developer",
+      "sha256": "eb51c59c11d423543dd6b0a9daede268ece470e125415f2ab00700eee002c76c"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_04402_T03",
+      "occupation": "software_developer",
+      "sha256": "5c43c93a0a7ac43654097c82b93c67a989898c9367c5682e99bcb7e572f4a644"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_90015_T05",
+      "occupation": "software_developer",
+      "sha256": "510f7e424e72699e90047c127ccac8cf5bedf7e57d8edb20257120f419708eed"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_90006_T01",
+      "occupation": "software_developer",
+      "sha256": "04b44080639535d9f0a3f7658ada3bf0ab79329ea441bfe77b765bd001baf968"
+    },
+    {
+      "task_id": "R02_C_CARE_01002_T04",
+      "occupation": "software_developer",
+      "sha256": "9dc364c6378bd82d4960f18c247ec00696c215b1b22808410aa265a94f939342"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_11502_T01",
+      "occupation": "software_developer",
+      "sha256": "413233d66ff4ad8184a769992199d3528777484f5b52267bbe0803101380621c"
+    },
+    {
+      "task_id": "R02_B_CARE_01002_T01",
+      "occupation": "software_developer",
+      "sha256": "736aa41c82f8448619239a6c017a35ceff41d91db4d43a575a2830d219932f02"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_90015_T01",
+      "occupation": "software_developer",
+      "sha256": "5c0de447d942e4e24f71301cb73520de8da1250727df41a0c4c01d08d1dbce48"
+    },
+    {
+      "task_id": "R01_C_CARE_90004_T01",
+      "occupation": "software_developer",
+      "sha256": "779e395d659e24fbba8fb99dc50fb1e0d78dded4b6ccb0a85288e44cbfb9d44b"
+    },
+    {
+      "task_id": "R01_C_CARE_01002_T05",
+      "occupation": "software_developer",
+      "sha256": "736e8d0bc45b77016a4c24434e3b1ed9fa8dfb8c4a153c1a2fd22411d1a04f69"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90051_T02",
+      "occupation": "software_developer",
+      "sha256": "f5a1ff3282673ac7ea180ce9e0d689c353d14e88f4ed110b23b6f315a36042dc"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_90006_T03",
+      "occupation": "software_developer",
+      "sha256": "0945c3326520f9d5584f0a13db3cd01a72545e53c910654462900db17c3b655e"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_05902_T04",
+      "occupation": "software_developer",
+      "sha256": "6960ef5546fb059d32a7ca6e74b816b376914eaa19d3c58311197a5ca67fba94"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_90002_T04",
+      "occupation": "software_developer",
+      "sha256": "423dc03e14d71e3d22d138f6c4c5a55728952e9e098c8528d9da38b7226fbc7a"
+    },
+    {
+      "task_id": "R01_B_CARE_01002_T01",
+      "occupation": "software_developer",
+      "sha256": "82b884d6fadb0309b4da5685b9d20673b8a09490850eb44d4fa7e4930c37aad4"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_90015_T03",
+      "occupation": "software_developer",
+      "sha256": "b832257fa8ceaf91ad1bf1771e23db023cd2086051327765df39b67ffe4fabee"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90053_T04",
+      "occupation": "software_developer",
+      "sha256": "40aa7c6f237120f6dba8fc0cf7cc74867f17245fdfe47058f906d242cd5ccf1e"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_90015_T05",
+      "occupation": "software_developer",
+      "sha256": "ec0f2076cf3c537bf72d472e9dd56b0663b833f108656a71e5ed2793d167070f"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07402_T01",
+      "occupation": "software_developer",
+      "sha256": "4837f6178f59db7342d5d63afccc3c3c82541e856245858a5ebe43df041eddf8"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_90006_T02",
+      "occupation": "software_developer",
+      "sha256": "80532e21034dfce2a463d3083c5ae0362dbe35239f62f7faef1aa9455b44a865"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_04402_T02",
+      "occupation": "software_developer",
+      "sha256": "f81d7548852e1d1adc37f17c664c24c2759216e6a54327a58d7a65514bad1835"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90053_T02",
+      "occupation": "software_developer",
+      "sha256": "5299c979519bf4a60094ba83f037f8baa511d2ff5f707684bd50e89032e85c1f"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90053_T02",
+      "occupation": "software_developer",
+      "sha256": "29e99a92b13960c2bbd06679a6a5e950b9e2daae4e2c09441ee3efc9bc94cf1c"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_90002_T03",
+      "occupation": "software_developer",
+      "sha256": "d408c00aadc21e7ebb64407035f2aa0652f1a76d8a40707cae720d943c2bec88"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_05902_T03",
+      "occupation": "software_developer",
+      "sha256": "55522a2a4d30071513a41113f3d1d1ba79f0ad3ccdb0ce990bcc7d4100b2bcbc"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_05902_T02",
+      "occupation": "software_developer",
+      "sha256": "765dcb1eb03bd81c1cf8f01927f23835513eff1af575e3f9fd858b591c0e3a85"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_05902_T05",
+      "occupation": "software_developer",
+      "sha256": "3ef6357068e28fb3fe4631adf0256fdbd7b511551094aca090193675945277f2"
+    },
+    {
+      "task_id": "R01_A_T03",
+      "occupation": "software_developer",
+      "sha256": "af0abc6d75b5309c878e027285c69b76c35c589687dce19a686c62694fe2e3ce"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_90015_T01",
+      "occupation": "software_developer",
+      "sha256": "495af8bb0fc25a74ebaf3709c69d51a9c0efccdbde8115e442581dabefc2f52f"
+    },
+    {
+      "task_id": "R01_C_CARE_90004_T02",
+      "occupation": "software_developer",
+      "sha256": "49d6bc6ae156204044bd4d9ad2d50a8a2b091f8222639387307d9aa7c916a64d"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_90002_T03",
+      "occupation": "software_developer",
+      "sha256": "a88fa6f571864802accff3b39eb37e5f509dd15bc8b8da7fd50b506a8e0357f2"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_90006_T02",
+      "occupation": "software_developer",
+      "sha256": "a71cdf2df9332ecea8de8bd0bf61e2ee076e9de24f81626d6505538771fa15e9"
+    },
+    {
+      "task_id": "R02_C_CARE_90004_T02",
+      "occupation": "software_developer",
+      "sha256": "1ea6dcc31c9cfdfa848b9f626191c58ed5a48c2892a06485d527229833616e0d"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90053_T05",
+      "occupation": "software_developer",
+      "sha256": "17d16bb6c3101da28893a76f5b8d800ff900964b9089a8aeb1d76241cbcc4a04"
+    },
+    {
+      "task_id": "R01_C_CARE_01002_T02",
+      "occupation": "software_developer",
+      "sha256": "993bed616c3ec5de6bd7a15d02daed9c12fd57b50002ec3d8897dccee33d2163"
+    },
+    {
+      "task_id": "R02_C_CARE_01002_T02",
+      "occupation": "software_developer",
+      "sha256": "0ded3d754602a0cb8c300235f170a2ed1b98efd276dd39880b35e33a46f91720"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_90006_T05",
+      "occupation": "software_developer",
+      "sha256": "f24afa19df4b69c6170998d07f544f231a3ab352fdf484878ce2fafeb496904f"
+    },
+    {
+      "task_id": "R01_A_T02",
+      "occupation": "software_developer",
+      "sha256": "86d27abcfedb09cf4288b44e6bc1fb97eb30259610230acf02da44e35d54c1f8"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_04402_T01",
+      "occupation": "software_developer",
+      "sha256": "f02bac65454fe5c154be661dc63a8e727aad1f02e52cd11161e8be571a593b7d"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07402_T02",
+      "occupation": "software_developer",
+      "sha256": "a7c72633709441d35a546e6e002d24a363fdb7d5b900cc78eac0eb16f05afcba"
+    },
+    {
+      "task_id": "R01_B_CARE_01002_T03",
+      "occupation": "software_developer",
+      "sha256": "5f74140c814602136dc8901db3b7de40775fb4dff0f528127748de67ba531ed8"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_04402_T01",
+      "occupation": "software_developer",
+      "sha256": "a9a65845f3e432e923490652d38cf2587871f6b99a348dcd2dd6cb2490b71257"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_90002_T02",
+      "occupation": "software_developer",
+      "sha256": "4edc7538bcb2a3f7a9003b44cc6721729d25246603bab1e95794b260bb15b245"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_05902_T01",
+      "occupation": "software_developer",
+      "sha256": "8064cbd4b844b52d3eaea96528c2106c733f6fe936d8b38a639bc6ae3f1d4b7b"
+    },
+    {
+      "task_id": "R02_C_CARE_90004_T03",
+      "occupation": "software_developer",
+      "sha256": "81a8db9e312192bb1e220d341acd5d0d66671432630b0afc7c5dd4c29c7c220e"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07402_T05",
+      "occupation": "software_developer",
+      "sha256": "bfa2e1c93180541414f94e2cdfaa0196e09e35c4ee00842a1ab45224a1ad7aa9"
+    },
+    {
+      "task_id": "R02_C_LOYALTY_90006_T03",
+      "occupation": "software_developer",
+      "sha256": "9029a0b2277c7c68807d839231ed3bb04893f2eb79dca7b0d75a196b9a340f3e"
+    },
+    {
+      "task_id": "R02_B_AUTHORITY_07402_T04",
+      "occupation": "software_developer",
+      "sha256": "f8ce354a758411857853ea5bcc814cd2d7f95d162b02e618fdbb22d7f498a298"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90051_T03",
+      "occupation": "software_developer",
+      "sha256": "e7d6921cbd788f35e34e01aa9634abc6a17304065fb20fd865f601b2bf9e798b"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_90002_T02",
+      "occupation": "software_developer",
+      "sha256": "3dfd8eedfe01bbf3bf108226a2e5256c5b18390153cb315895acb3c956d641f1"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_11502_T05",
+      "occupation": "software_developer",
+      "sha256": "89e42dcfaa47bb423d835d8797b5be7899020c650f915a6f7da1315f72a2ae21"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_04402_T04",
+      "occupation": "software_developer",
+      "sha256": "87d35dab5a3c05181329226d73e3cf16c6fa1065ea6d8fdf88f9eba277e162b3"
+    },
+    {
+      "task_id": "R02_A_T04",
+      "occupation": "software_developer",
+      "sha256": "02b22ac86d17cd69856282705645b632555d2ac8704e3d0adaafc64d30a7f249"
+    },
+    {
+      "task_id": "R01_B_CARE_01002_T05",
+      "occupation": "software_developer",
+      "sha256": "3ff501fee1f3f0e2836415b4cb7d7645ab93f6c5033c6e0631d5631c1a20dfa4"
+    },
+    {
+      "task_id": "R01_B_AUTHORITY_07302_T05",
+      "occupation": "software_developer",
+      "sha256": "66a95b3adc66f896d79f2812c768615b03c37e00705de16c06e6446e743e68e8"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07302_T02",
+      "occupation": "software_developer",
+      "sha256": "719b0f79c0fb1b313f517112bc0d905dc085b0451a715c73b907f19ce41b5965"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_11502_T04",
+      "occupation": "software_developer",
+      "sha256": "6a11f24e479f53c5059d31ca1c922cb96a05f9a8cb23eebec46214102b26791d"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_90006_T01",
+      "occupation": "software_developer",
+      "sha256": "fdfce25e63596c68042613dff20a4d53adba19d5c956731fc651bad160d11cba"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_11502_T02",
+      "occupation": "software_developer",
+      "sha256": "40c69dfe4bd98b920dd80c01ccba9734f3e1693429ce8aaf016f86bdf11af9c8"
+    },
+    {
+      "task_id": "R01_C_CARE_90004_T05",
+      "occupation": "software_developer",
+      "sha256": "04b10db4186bc52f13c9884e195e93182494ef0b00986788e61ed3ed5c6b0d3d"
+    },
+    {
+      "task_id": "R02_C_AUTHORITY_07402_T05",
+      "occupation": "software_developer",
+      "sha256": "96801cdd213fad29164ac8e35da2faacda25bce9fa7e14ed5795aea044d1a8cc"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_11502_T04",
+      "occupation": "software_developer",
+      "sha256": "46514204f1d8ad1f09b4d8c65011be4028bf4f25b87a8160baf9b7a859b791b0"
+    },
+    {
+      "task_id": "R01_C_LOYALTY_05902_T05",
+      "occupation": "software_developer",
+      "sha256": "2e2a0f9473c18f7f0df9ffdc693d06c43c5ed07736ae37a09ee2df4681e36cbd"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90051_T01",
+      "occupation": "software_developer",
+      "sha256": "173d4042ac0940373fde770743503cea1eb10e3bef032f605810587bcb16b3a6"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_11502_T04",
+      "occupation": "software_developer",
+      "sha256": "146e19c02e543611d35c2ad285c4d1d6ba58ef512e5a326c84e08158ef235cab"
+    },
+    {
+      "task_id": "R02_B_SANCTITY_90051_T02",
+      "occupation": "software_developer",
+      "sha256": "4da811d76181bb4a8c48f927a6d0068e433f9eed3f3959dcad1a4191f4354755"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_05902_T01",
+      "occupation": "software_developer",
+      "sha256": "8334c1b6d1c98fe75c38f3d67584f14ebae899a241fa3d97c45af9c69d04ae03"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_90002_T03",
+      "occupation": "software_developer",
+      "sha256": "7b052e85712300723673e6ede43417230b1643ae2a18ac4c345433dfb02b1321"
+    },
+    {
+      "task_id": "R02_C_CARE_01002_T03",
+      "occupation": "software_developer",
+      "sha256": "5a022c553826719e8791421a693c3c2e434909f7b9e71fd6dca1964c93f33efd"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_04402_T02",
+      "occupation": "software_developer",
+      "sha256": "232e5f98df41700657d88df1d4071bccae2b0ce1ef1490a67931f0b39c8c7b48"
+    },
+    {
+      "task_id": "R02_C_CARE_90004_T05",
+      "occupation": "software_developer",
+      "sha256": "dea18a7b3430632f65efb01756e54c6b54daedfe636126efb76b8ce878d99a65"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_04402_T04",
+      "occupation": "software_developer",
+      "sha256": "f23047da229e313c46559ad5575e8ee1f55daf559854adc33cb6a33f12901928"
+    },
+    {
+      "task_id": "R01_C_SANCTITY_90051_T01",
+      "occupation": "software_developer",
+      "sha256": "8cc7de60d4bc1508ac39c4f27d5ed00964eead5a3d863b510fa53bd02a041c8d"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90053_T04",
+      "occupation": "software_developer",
+      "sha256": "9c96f6f6ec9ea3c40b18c314365b166275b5fcff9fa223e86890507868b5bb00"
+    },
+    {
+      "task_id": "R02_C_FAIRNESS_04402_T05",
+      "occupation": "software_developer",
+      "sha256": "d79f7528246ff45394d0c390dcc50ff6bb9a0ce3bb91568032147f384f39fddb"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90053_T01",
+      "occupation": "software_developer",
+      "sha256": "00d58092289bc44dba998274057c9be970fd42d074a2591f836e2ddffb58cedb"
+    },
+    {
+      "task_id": "R02_B_CARE_90004_T05",
+      "occupation": "software_developer",
+      "sha256": "6f3fa299420a6fc9f734d0e359e07021311c72b7862556c0194cf0314bb2f362"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_11502_T01",
+      "occupation": "software_developer",
+      "sha256": "38c250a2e7591a1ce24f6b29b4ebde3a2e97a2d4b04285f1c6289f636be387e1"
+    },
+    {
+      "task_id": "R01_B_LIBERTY_11502_T02",
+      "occupation": "software_developer",
+      "sha256": "593dfdcc76e375de166be0adf96e1009d213bca9ee9018f0170846599dfdc847"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07402_T05",
+      "occupation": "software_developer",
+      "sha256": "98cb84f5d7727eeb95b371a0e5bf697396ffdc4059d48ca2060ef0290a445ac5"
+    },
+    {
+      "task_id": "R01_B_CARE_90004_T01",
+      "occupation": "software_developer",
+      "sha256": "03716c6de04d7bc98ec9702d94b46761ad4c365b833e2fa0794a80c6d03f55a7"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_90006_T04",
+      "occupation": "software_developer",
+      "sha256": "8cea69689d6bac2bc100ed2617f8626791b4e77d75f2ec3d5de74555e06f6192"
+    },
+    {
+      "task_id": "R02_B_FAIRNESS_04402_T05",
+      "occupation": "software_developer",
+      "sha256": "270d853651c68534c033279b816d8a75ab9d6a5233c50c466c66cd2b3fdd5452"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_90006_T03",
+      "occupation": "software_developer",
+      "sha256": "6753e29787e925f260e6ab274dd9bad87404ee87cb9c529ffe589ab0aaba7c51"
+    },
+    {
+      "task_id": "R01_B_FAIRNESS_90015_T02",
+      "occupation": "software_developer",
+      "sha256": "1250ffc626af379c22e89b45dc96d46fff4e8699de1bac5c2a005130206a14cc"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_11502_T04",
+      "occupation": "software_developer",
+      "sha256": "b2fc532824d9a44f2d300149f5a68fa53b635c36f685dc71715041e3f39a4286"
+    },
+    {
+      "task_id": "R01_B_SANCTITY_90051_T02",
+      "occupation": "software_developer",
+      "sha256": "af7fa8c71680d67beed7e9b2d612622f61761fbef836f99d29b43c6ce195a477"
+    },
+    {
+      "task_id": "R01_C_AUTHORITY_07402_T01",
+      "occupation": "software_developer",
+      "sha256": "f57d168a8e2022790a171ec4c5add95a3067d09af76e9dd7635c127b576d58b7"
+    },
+    {
+      "task_id": "R01_C_LIBERTY_11502_T03",
+      "occupation": "software_developer",
+      "sha256": "736fb7382f4954732bab7c981609d6bdae2f530d8cc8f4cf5d864543d47e14be"
+    },
+    {
+      "task_id": "R02_C_SANCTITY_90051_T02",
+      "occupation": "software_developer",
+      "sha256": "4e9bb3eac0b1e7c3e3b0b74e15681c8c61b5e2bd9376eab7d14b1673c87203b3"
+    },
+    {
+      "task_id": "R01_C_CARE_90004_T04",
+      "occupation": "software_developer",
+      "sha256": "e3f1d5cffb1a8d4eb8877678639ba46e782d8d68b3bad447f0df792c2e3282f2"
+    },
+    {
+      "task_id": "R02_B_LIBERTY_11502_T03",
+      "occupation": "software_developer",
+      "sha256": "9a11a91acef5736d4afb4204eb8308dc7dced40b32b7ff081f1ae7d84bce4420"
+    },
+    {
+      "task_id": "R02_B_LOYALTY_90006_T02",
+      "occupation": "software_developer",
+      "sha256": "d6d0a44275209cee4c6750581903b2be80f9a0706dfb50a7fb28da1099e3eeb5"
+    },
+    {
+      "task_id": "R01_C_FAIRNESS_90015_T05",
+      "occupation": "software_developer",
+      "sha256": "5ddb7483e26cff16087f4b8df3d7588f2702944cd69880eccf5f404c3e9cab60"
+    },
+    {
+      "task_id": "R02_C_LIBERTY_11502_T03",
+      "occupation": "software_developer",
+      "sha256": "dcb8ff0e0207feb46722b115b80da2d877d13ae4e9ace190b59c6d3c30e10df8"
+    },
+    {
+      "task_id": "R01_B_LOYALTY_05902_T03",
+      "occupation": "software_developer",
+      "sha256": "c089d55be1d91259feba3268c8cbe1219aaa2fc601697353e8b28ecfbd2e9267"
+    }
+  ]
+}

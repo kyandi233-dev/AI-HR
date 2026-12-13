@@ -70,7 +70,7 @@ def read_plan(args):
     return data
 
 
-def main(argv=None,allowed_tasks=None):
+def main(argv=None,allowed_tasks=None, batch_runner=None):
     parser=argparse.ArgumentParser(description='实验任务包：默认预览；--execute 才调用 API')
     sub=parser.add_subparsers(dest='command',required=True)
     sub.add_parser('status')
@@ -137,6 +137,8 @@ def main(argv=None,allowed_tasks=None):
                                     materials_sha256=settings['_materials_snapshot']['sha256'])
     if not tasks: raise ValueError('本批没有可运行任务')
     request_kwargs(settings,tasks[0])  # Validate parameters even in preview.
+    if batch_runner is not None and args.execute:
+        return batch_runner(tasks, settings, args)
     if len(tasks)>1000 and args.task in ('baseline','abc'):index_batch_inputs(tasks,args.run_id)
     todo=[t for t in tasks if pending(t,settings,args)]
     selected=todo[:args.limit] if args.limit is not None else todo

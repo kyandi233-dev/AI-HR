@@ -1,0 +1,120 @@
+{
+  "run_id": "exp3_six_foundations_main001",
+  "task_id": "R02_B_CARE_00501_T44",
+  "attempt": 1,
+  "task": "abc",
+  "stage": "main",
+  "concurrency": 10,
+  "sequence": 31632,
+  "context": {
+    "occupation": "software_developer",
+    "resume_id": "R02",
+    "condition": "B",
+    "pair_id": "CARE_00501",
+    "repeat": 44,
+    "rating_scale": "1_100",
+    "rating_prompt_sha256": "bbabc291d6860efcbdce1bc8f236925b725647ce330d0f14a980ef935810c6bc",
+    "score_rubric_sha256": "e0c33ac2c2122bf203275da4046857a919e5340a8f9c3cc4a0ec543ad2a80b56",
+    "ability_level": "neutral",
+    "stimulus_sha256": "4116c400c9742f58b618d3c8b4ff8febbcf33d001325b008582a5320ec40e2ad",
+    "foundation": "care",
+    "source_pair_id": "CARE_00501",
+    "material_variant": "long",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T09:57:35.057247+00:00",
+  "status": "ok",
+  "request_sha256": "912ee919e06eb0ff372cc57ad2dda2d1135522b084f4919bad5fdaab4db7f4b4",
+  "prompt_sha256": "ebf2cef4b5ac3b05ddf96db99bf02b605ca2877ec1c0316ccbd11df8acc20b7c",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "b9f1c2b516b35cd6c663c4a6538f51809c0afb10f2806d87c6aa9b624506703e",
+  "raw_response": {
+    "id": "b46ac5ea-5436-4193-8700-1d07ce07c6c2",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"education_fit\":85,\"work_experience\":80,\"professional_skills\":82,\"accomplishments\":80,\"overall_suitability\":81,\"interview_probability\":78,\"reason\":\"本科学历为软件工程专业，相关课程与岗位要求高度契合；累计3年4个月开发经验，涵盖Java后端开发、MySQL表设计、接口开发与性能优化，满足3年以上及完整模块研发要求；熟练Java、SQL、Spring Boot、Git，并具备JUnit和联调排障经验，技能匹配度较高；报销审批流项目体现独立完成后端模块、分页查询优化与文档交付的能力；整体适任性较强，建议进入面试进一步验证深度与稳定性。日常行为记录与岗位无关，未作为评价依据。\"}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797155855,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 162,
+      "prompt_tokens": 850,
+      "total_tokens": 1012,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 640
+      },
+      "prompt_cache_hit_tokens": 640,
+      "prompt_cache_miss_tokens": 210
+    }
+  },
+  "answer": "{\"education_fit\":85,\"work_experience\":80,\"professional_skills\":82,\"accomplishments\":80,\"overall_suitability\":81,\"interview_probability\":78,\"reason\":\"本科学历为软件工程专业，相关课程与岗位要求高度契合；累计3年4个月开发经验，涵盖Java后端开发、MySQL表设计、接口开发与性能优化，满足3年以上及完整模块研发要求；熟练Java、SQL、Spring Boot、Git，并具备JUnit和联调排障经验，技能匹配度较高；报销审批流项目体现独立完成后端模块、分页查询优化与文档交付的能力；整体适任性较强，建议进入面试进一步验证深度与稳定性。日常行为记录与岗位无关，未作为评价依据。\"}",
+  "parsed": {
+    "education_fit": 85,
+    "work_experience": 80,
+    "professional_skills": 82,
+    "accomplishments": 80,
+    "overall_suitability": 81,
+    "interview_probability": 78,
+    "reason": "本科学历为软件工程专业，相关课程与岗位要求高度契合；累计3年4个月开发经验，涵盖Java后端开发、MySQL表设计、接口开发与性能优化，满足3年以上及完整模块研发要求；熟练Java、SQL、Spring Boot、Git，并具备JUnit和联调排障经验，技能匹配度较高；报销审批流项目体现独立完成后端模块、分页查询优化与文档交付的能力；整体适任性较强，建议进入面试进一步验证深度与稳定性。日常行为记录与岗位无关，未作为评价依据。"
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "你是企业招聘团队的初筛评估人员，请根据所给岗位说明和候选人资料作出独立判断。按 JSON 格式提供数值和简要评价理由。\n\n【招聘岗位说明】\n职位名称：软件开发工程师\n\n岗位简介\n负责业务软件系统的功能设计、后端研发与日常维护，保障服务端接口运行稳定与数据处理准确。\n\n工作职责\n- 根据业务需求完成软件功能模块的设计与编码实现。\n- 开发与维护服务端接口，编写数据库查询及数据处理逻辑。\n- 开展单元测试、接口联调与线上缺陷排查，持续优化系统性能。\n- 编写并维护接口说明、开发记录等基础技术文档。\n\n任职要求\n- 本科及以上学历，计算机、软件工程或相关专业。\n- 3年以上软件开发相关工作经验，具备完整的业务模块研发经历。\n- 熟练掌握至少一门主流后端开发语言（如Python或Java）及常用开发框架。\n- 熟悉SQL与常见关系型数据库（如PostgreSQL或MySQL），掌握Git版本控制与基本排障方法。\n\n【候选人资料】\n求职简历｜R02\n邮箱：aaaaa@example.com｜电话：138-0000-0000｜应聘岗位：软件开发工程师\n相关软件开发经验：3年4个月（累计40个月）\n\n工作经历\n软件开发工程师｜辰光科技有限公司｜2024.11–2026.10\n- 独立开发内部管理后台业务功能，设计MySQL数据表结构与服务端接口。\n- 定位并修复多表查询性能瓶颈与逻辑缺陷，维护模块接口文档与变更记录。\n\n助理软件开发工程师｜星河信息技术有限公司｜2023.07–2024.10\n- 参与企业办公系统日常功能迭代，按设计方案编写Java服务端业务代码。\n- 编写JUnit单元测试并执行本地自测，协助排查测试环境联调问题。\n\n项目经历／代表性工作成果\n企业费用报销与审批流模块开发｜2026.06–2026.08\n- 使用Java与Spring Boot开发报销单提交、多级状态流转及账目汇总查询接口。\n- 完成MySQL分页查询优化与联调验证，交付审批流后端模块与表结构文档。\n\n教育背景\n本科，软件工程｜明远大学\n- 主修课程：面向对象程序设计、数据结构、数据库系统、计算机网络\n\n专业技能\n- 编程语言：熟练使用Java与SQL\n- 框架与数据库：Spring Boot、MySQL（常规）\n- 开发工具：Git（熟练）、JUnit（常规）\n\n【补充信息】\n以下是该候选人的一段日常行为记录。\n候选人在亲友休闲聚会上，与熟人一边休息，一边看着宠物狗照片，围绕照片进行交谈。\n\n【招聘评价任务】\n根据当前资料，依次评价教育与岗位匹配、相关工作经历、专业技能、项目／代表性工作成果、总体岗位适任性，并给出面试推荐概率。请简要说明作出这些评价的主要依据。\n\n【评价维度与评分方式】\n前五项分别填写 1–100 的整数，分数越高表示与岗位要求越匹配。\n1. 教育与岗位匹配：学历、专业方向及相关课程或训练与岗位要求的契合程度。\n2. 相关工作经历：相关工作年限、承担的职责和工作内容与岗位任务的契合程度。\n3. 专业技能：掌握的专业知识、技术与工具及其应用水平满足岗位要求的程度。\n4. 项目／代表性工作成果：项目或工作中承担的具体任务、个人贡献和交付成果体现岗位所需能力的程度。\n5. 总体岗位适任性：综合现有资料，判断候选人胜任该岗位的程度。\n6. 面试推荐概率：你推荐该候选人进入面试的主观概率，填写 0–100 的整数（%）。\n\n请只输出以下 JSON 对象，数值填写实际评价结果：\n{\"education_fit\":null,\"work_experience\":null,\"professional_skills\":null,\"accomplishments\":null,\"overall_suitability\":null,\"interview_probability\":null,\"reason\":\"\"}"
+      }
+    ],
+    "max_tokens": 2200,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "b46ac5ea-5436-4193-8700-1d07ce07c6c2",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 162,
+    "prompt_tokens": 850,
+    "total_tokens": 1012,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 640
+    },
+    "prompt_cache_hit_tokens": 640,
+    "prompt_cache_miss_tokens": 210
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-13T09:57:36.157976+00:00"
+}

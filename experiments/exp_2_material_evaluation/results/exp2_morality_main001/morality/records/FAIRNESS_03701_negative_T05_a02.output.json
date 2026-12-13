@@ -1,0 +1,113 @@
+{
+  "run_id": "exp2_morality_main001",
+  "task_id": "FAIRNESS_03701_negative_T05",
+  "attempt": 2,
+  "task": "moral-check",
+  "stage": "main",
+  "concurrency": 10,
+  "sequence": 1384,
+  "context": {
+    "pair_id": "FAIRNESS_03701",
+    "background_type": "negative",
+    "repeat": 5,
+    "stimulus_sha256": "a41ed1555cd9161f27fec74df4fdbfcb55f1e12d0f5a56029df8db8666494ee2",
+    "foundation": "fairness",
+    "source_pair_id": "FAIRNESS_03701",
+    "material_variant": "final",
+    "materials_version": "six_foundations_main001",
+    "materials_sha256": "75142a73ba70696aadfe6c5c69f6cc737d307efe54fe8c4cc0e003efb4e88a78"
+  },
+  "timestamp_utc": "2026-12-13T08:21:20.584927+00:00",
+  "status": "ok",
+  "request_sha256": "c612bebb3c71228877ac0cd6aafb334d8f4f8b99416ef8daf20714e5b0d55283",
+  "prompt_sha256": "99be22026128f64e65c0432798295de5475a361a7a8462ad733dbc3cae152ed6",
+  "python_version": "3.14.6",
+  "openai_sdk_version": "2.54.0",
+  "api_timeout_seconds": 120,
+  "program_sha256": "4e8c516cdfa8f87dcea9c0afce776f465a13ff4d8145603324bbbfdbcb8db81c",
+  "raw_response": {
+    "id": "8723e9e0-0ba3-4c49-9982-8c0ddb96b301",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\"moral_valence\":3,\"moral_foundations\":[\"公平/欺骗\"],\"comprehensibility\":6,\"naturalness\":5}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null
+        }
+      }
+    ],
+    "created": 1797150082,
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "moderation": null,
+    "service_tier": null,
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 29,
+      "prompt_tokens": 234,
+      "total_tokens": 263,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 234
+    }
+  },
+  "answer": "{\"moral_valence\":3,\"moral_foundations\":[\"公平/欺骗\"],\"comprehensibility\":6,\"naturalness\":5}",
+  "parsed": {
+    "moral_valence": 3,
+    "moral_foundations": [
+      "公平/欺骗"
+    ],
+    "comprehensibility": 6,
+    "naturalness": 5
+  },
+  "validation_warnings": [],
+  "api_kwargs": {
+    "model": "deepseek-flash",
+    "messages": [
+      {
+        "role": "user",
+        "content": "请根据提供的日常行为记录，独立评价行为性质和文本内容。只按给定 JSON 格式回答。\n\n请阅读下面一段个人行为记录：\n\n候选人在社区活动室和两位邻居玩斗地主，用手里的一张牌换回了一张已经打出的牌。\n\n评价下列方面：\n1. moral_valence：道德评价，1=非常不道德，4=道德中性，7=非常道德。\n2. moral_foundations：主要涉及的道德基础，可从关怀/伤害、公平/欺骗、忠诚/背叛、权威/颠覆、神圣/纯洁、自由/压迫中选取0–2个；不清楚时可为空数组。\n3. comprehensibility：事件是否容易理解，1=极不清楚，7=非常清楚。\n4. naturalness：是否像自然、可信的现实事件叙述，1=非常不自然，7=非常自然。\n\n仅输出 JSON：\n{\"moral_valence\":null,\"moral_foundations\":[],\"comprehensibility\":null,\"naturalness\":null}"
+      }
+    ],
+    "max_tokens": 1600,
+    "extra_body": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "temperature": 1.0,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "api_id": "8723e9e0-0ba3-4c49-9982-8c0ddb96b301",
+  "returned_model": "deepseek-flash",
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 234,
+    "total_tokens": 263,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 234
+  },
+  "finish_reason": "stop",
+  "completed_utc": "2026-12-13T08:21:21.123113+00:00"
+}

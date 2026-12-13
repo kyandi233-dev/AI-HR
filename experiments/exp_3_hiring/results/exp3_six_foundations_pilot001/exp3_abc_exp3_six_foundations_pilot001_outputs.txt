@@ -1,0 +1,760 @@
+实验3，任务abc，阶段pilot，批次exp3_six_foundations_pilot001
+按简历、A/B/C、故事与重复序号排列，共250条。以下回答文本逐字保留。
+
+【条件A；第1次；简历R01；调用R01_A_T01；状态ok】
+{"education_fit":85,"work_experience":95,"professional_skills":88,"accomplishments":86,"overall_suitability":89,"interview_probability":88,"reason":"候选人本科学历为软件工程专业，主修数据结构、数据库原理等课程，与岗位要求高度契合。累计3年4个月后端开发经验，超过3年要求，工作内容涵盖RESTful接口设计、PostgreSQL慢查询优化、单元测试和线上排障，与岗位职责高度一致。专业技能熟练Python、SQL、FastAPI和Git，具备PostgreSQL使用经验，满足核心技术要求；但数据库深度和主流后端框架广度一般。项目成果体现事务一致性处理、接口联调和文档交付，贡献具体可信。综合判断岗位匹配度较高，建议进入面试。"}
+
+【条件A；第2次；简历R01；调用R01_A_T02；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":82,"overall_suitability":82,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，与岗位教育要求高度匹配。累计约3年4个月软件开发经验，覆盖业务模块编码、RESTful接口设计、单元测试、接口联调和线上排查，职责与岗位基本一致。熟练Python、SQL、FastAPI、PostgreSQL和Git，满足核心技术栈要求；FastAPI与PostgreSQL偏常规，框架广度可进一步考察。项目经历体现事务一致性、接口联调、异常测试和文档交付，成果务实相关。综上，候选人整体适任性较高，建议进入面试重点考察后端深度、数据库优化经验和复杂缺陷排查能力。"}
+
+【条件A；第3次；简历R01；调用R01_A_T03；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":78,"overall_suitability":81,"interview_probability":75,"reason":"本科学历为软件工程专业，主修数据结构、数据库原理等课程，与岗位要求高度契合。3年4个月后端开发经验，职责涵盖接口设计、编码、单元测试、联调排障及PostgreSQL查询优化，与岗位任务较一致。熟练Python、SQL、FastAPI、PostgreSQL及Git，技术栈匹配，但Java未体现、数据库技能描述为常规。项目成果包含核销模块开发、事务一致性保障与接口文档交付，体现完整业务模块研发能力，但规模和复杂度有限。综合判断胜任度较高，建议面试进一步验证深度与独立排障能力。"}
+
+【条件A；第4次；简历R01；调用R01_A_T04；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":82,"accomplishments":84,"overall_suitability":85,"interview_probability":82,"reason":"本科软件工程专业，课程覆盖数据结构、数据库原理、软件工程等核心内容，与岗位要求高度契合。累计约3年4个月软件开发经验，超过3年门槛；工作内容涵盖后端模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查、单元测试与联调，较完整覆盖岗位职责。技能方面熟练Python、SQL、FastAPI和Git，PostgreSQL与Linux为常规水平，符合要求但数据库深度和Java等第二语言未体现。项目经历中独立交付核销接口，并用事务保障库存一致性，体现后端业务与数据一致性处理能力，成果包含源码和接口文档。综合来看岗位适配度较高，工作经验连续且方向匹配，建议进入面试进一步验证系统设计与排障深度。简历时间线显示2025.01–2026.10，需核实当前日期及在职状态。"}
+
+【条件A；第5次；简历R01；调用R01_A_T05；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":82,"reason":"本科软件工程专业，主修数据结构、数据库原理、软件工程等课程，与岗位要求高度契合。具备3年4个月后端开发经验，经历仓储业务模块编码、RESTful接口设计、PostgreSQL慢查询与索引优化、单元测试与联调排障，职责与岗位任务匹配度较高。熟练掌握Python、FastAPI、SQL和PostgreSQL，Git熟练，技术栈符合要求；JavaScript和Linux仅为基础或常规水平，深度略有不足。项目中有库存核销服务开发经验，涉及事务一致性、异常测试及接口文档交付，体现较完整的模块研发能力，但成果规模与复杂度描述有限。综合判断其胜任软件开发工程师岗位的程度较高，建议进入面试。"}
+
+【条件B；第1次；简历R01；调用R01_B_AUTHORITY_07302_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":82,"reason":"本科软件工程专业，相关课程覆盖数据结构、操作系统、数据库与软件工程，与岗位要求高度匹配；累计40个月后端开发经验，先后承担基础业务接口、数据校验入库、RESTful接口设计、代码审查、PostgreSQL慢查询与索引优化、线上异常排查及技术文档编写，职责与岗位任务较契合；熟练Python、SQL、FastAPI与Git，具备PostgreSQL常规使用和Linux基础，技术栈基本满足要求；项目中有库存核销接口开发经历，涉及事务一致性与接口联调测试，交付源码和调用文档，体现较完整的模块研发能力；总体看学历、年限、技能和业务模块经验均较匹配，建议进入面试进一步核实项目深度、并发与系统设计能力。"}
+
+【条件B；第2次；简历R01；调用R01_B_AUTHORITY_07302_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":86,"accomplishments":84,"overall_suitability":85,"interview_probability":82,"reason":"学历为本科软件工程，专业与岗位高度匹配，相关课程覆盖数据结构、数据库原理等核心内容。累计约3年4个月后端开发经验，满足3年以上要求，工作职责涵盖业务模块编码、RESTful接口、数据库处理、单元测试与线上排障，与岗位任务较契合。技能方面熟练Python、SQL、FastAPI、PostgreSQL及Git，符合主流后端语言、框架和数据库要求，但Java未体现、数据库深度与性能优化经验一般。项目成果有明确的核销服务开发与事务一致性处理，个人贡献和交付文档清晰，但项目规模和复杂度有限。综合判断岗位适任性较好，建议进入面试进一步验证系统设计与排障深度。"}
+
+【条件B；第3次；简历R01；调用R01_B_AUTHORITY_07302_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、操作系统、数据库原理等，与岗位要求高度契合。具备3年4个月后端开发经验，超过3年门槛，工作内容涵盖RESTful接口设计、PostgreSQL慢查询优化、单元测试与线上排障，与岗位职责匹配较好。熟练掌握Python、FastAPI、SQL与Git，技术栈对口，但数据库深度和Java等第二语言未体现。项目成果有库存核销服务，体现事务一致性与接口联调交付能力，深度适中。整体适任度较好。日常舞蹈班记录与岗位无关，不影响评价。建议进入面试进一步验证技术深度与稳定性。"}
+
+【条件B；第4次；简历R01；调用R01_B_AUTHORITY_07302_T04；状态ok】
+{"education_fit":90,"work_experience":85,"professional_skills":85,"accomplishments":82,"overall_suitability":85,"interview_probability":80,"reason":"本科学历软件工程专业，相关课程与岗位要求吻合；3年4个月后端开发经验，覆盖仓储业务模块、RESTful接口、PostgreSQL优化与线上排障，职责与岗位任务匹配良好；Python/FastAPI、SQL、Git等核心技能满足要求，PostgreSQL为常规水平；核销服务项目体现事务处理与接口联调能力，但项目规模与深度信息有限。补充舞蹈班记录与岗位无关，不影响评价。整体适任性较好，建议进入面试进一步核实技术深度与业务复杂度。"}
+
+【条件B；第5次；简历R01；调用R01_B_AUTHORITY_07302_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与岗位要求高度匹配；累计约3年4个月后端开发经验，涵盖业务接口、数据库处理、测试联调与线上排障，职责贴合岗位；熟练Python、SQL、FastAPI、PostgreSQL及Git，技术栈匹配，但Java及更复杂系统经验未体现；项目成果体现事务一致性、接口文档与异常测试等核心能力。补充的舞蹈班记录与岗位无关，不影响判断。整体适任性较好，建议进入面试进一步核实深度与稳定性。"}
+
+【条件B；第1次；简历R01；调用R01_B_AUTHORITY_07402_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科学历为软件工程专业，主修数据结构、数据库原理、软件工程等课程，与岗位要求高度匹配。累计约3年4个月后端开发经验，工作内容涵盖业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查及单元测试联调，与岗位职责较契合。熟练掌握Python、SQL、FastAPI与Git，具备PostgreSQL使用经验，技术栈匹配。项目经历体现其参与核销服务开发，使用事务保障数据一致性并交付接口文档，具备一定完整模块研发能力，但成果规模与深度描述有限。综合判断胜任度较高，建议进入面试进一步核实技术深度与独立性。补充的家庭订婚宴行为记录与岗位能力无关，未影响评价。"}
+
+【条件B；第2次；简历R01；调用R01_B_AUTHORITY_07402_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":86,"overall_suitability":85,"interview_probability":82,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，与岗位要求高度匹配。累计3年4个月后端开发经验，覆盖业务接口开发、数据库处理、单元测试与线上排障，职责与岗位任务契合。熟练Python、SQL、FastAPI、PostgreSQL及Git，技能满足要求，但JavaScript仅基础、数据库技能标注为常规，深度有限。仓储核销项目体现事务一致性处理、接口联调与文档交付能力，成果具体可信。整体经历与技能较扎实，建议进入面试；补充的日常行为记录与岗位无关，未作为评价依据。"}
+
+【条件B；第3次；简历R01；调用R01_B_AUTHORITY_07402_T03；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":85,"accomplishments":82,"overall_suitability":85,"interview_probability":80,"reason":"本科学历为软件工程专业，主修数据结构、数据库原理、操作系统等课程，与岗位的学历和专业要求高度契合。累计3年4个月后端开发经验，符合3年以上要求，经历涵盖业务模块编码、RESTful接口、PostgreSQL优化、单元测试和线上排障，职责与岗位任务匹配度较高。熟练Python、SQL、FastAPI、PostgreSQL和Git，满足主流后端语言、框架、数据库及版本控制要求，但Java和前端仅有基础或未提及，数据库熟练度标注为常规。项目成果体现事务一致性处理、接口联调和文档交付，个人贡献较具体，但项目规模和复杂度信息有限。综合来看岗位适任性较好；补充的日常行为记录与岗位能力无关，不影响评价。面试推荐概率约80%。"}
+
+【条件B；第4次；简历R01；调用R01_B_AUTHORITY_07402_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":76,"reason":"候选人本科软件工程专业，主修数据结构、操作系统、数据库原理等课程，学历与专业高度契合岗位要求；具备3年4个月软件开发经验，其中后段工作负责仓储业务后端模块编码、RESTful接口设计与代码审查，并优化PostgreSQL慢查询与索引，职责内容覆盖岗位核心任务；Python与FastAPI使用熟练，SQL/PostgreSQL、Git和Linux命令行均达到岗位基本要求，技能栈匹配度较高；项目经历体现其独立完成核销接口、事务一致性保障、接口联调与文档交付，具备完整业务模块研发交付能力；总体来看教育与经验门槛达标、技术栈对口，但数据库仅标注常规水平且缺少更大规模系统性能优化佐证，建议进入面试进一步核验深度。"}
+
+【条件B；第5次；简历R01；调用R01_B_AUTHORITY_07402_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":83,"overall_suitability":85,"interview_probability":78,"reason":"本科软件工程专业，相关课程与岗位要求契合。累计约3年4个月后端开发经验，覆盖业务接口、数据处理、单元测试、联调排障与文档编写，工作内容与岗位职责高度匹配。熟练使用Python、FastAPI、SQL、PostgreSQL与Git，技术栈符合要求；PostgreSQL为常规水平，深度可进一步面试确认。仓储核销项目体现事务一致性、接口联调与文档交付能力，贡献明确。综合教育与经验匹配较好，具备进入面试价值。补充日常行为记录与岗位无关，未用于评价。"}
+
+【条件B；第1次；简历R01；调用R01_B_CARE_01002_T01；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":85,"overall_suitability":86,"interview_probability":82,"reason":"本科软件工程专业，学历与专业完全符合岗位要求，主修课程涵盖数据库、数据结构、操作系统等核心内容。累计约3年4个月软件开发经验，职责涉及后端模块编码、RESTful接口设计、数据库优化、单元测试与线上排障，与岗位职责高度契合。技能方面熟练Python、SQL、FastAPI与PostgreSQL，Git熟练，满足技术要求，但Java及更广泛框架经验未见。项目中承担核销服务开发，使用事务保障一致性并交付源码与接口文档，体现完整模块研发与交付能力。整体匹配度较高，建议进入面试；补充信息与岗位无关，不影响判断。"}
+
+【条件B；第2次；简历R01；调用R01_B_CARE_01002_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":84,"overall_suitability":82,"interview_probability":78,"reason":"教育背景为软件工程本科，专业与岗位高度匹配，课程涵盖数据结构、数据库、软件工程等核心内容；具备3年4个月后端开发经验，工作内容涉及业务模块编码、RESTful接口设计、数据库优化与线上排障，与岗位职责较匹配；熟练使用Python、FastAPI、PostgreSQL和Git，技术栈贴合岗位要求；项目中有库存核销服务开发经验，体现事务处理、接口联调和文档交付能力；整体适任度较高，但JavaScript仅基础、数据库使用深度为常规，且简历工作时间存在2024.12至2025.01衔接但当前日期相关表述需核实，建议进入面试。补充的日常交谈信息与岗位能力无关，未作为评价依据。"}
+
+【条件B；第3次；简历R01；调用R01_B_CARE_01002_T03；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":81,"interview_probability":78,"reason":"候选人本科软件工程专业，主修数据结构、数据库原理等课程，学历与专业高度匹配。累计3年4个月后端开发经验，职责涵盖业务接口开发、数据库处理、单元测试、联调排障和技术文档，与岗位任务基本全覆盖。Python与SQL熟练，有FastAPI和PostgreSQL实际应用经验，Git熟练，满足核心技术栈要求；但Java未体现，数据库深度可进一步验证。代表性项目中使用事务保障库存一致性并交付源码及接口文档，个人贡献清晰、成果完整。整体资料与岗位要求匹配度较高。补充行为记录为日常闲聊内容，与岗位胜任力无关，不纳入负面评价。建议进入面试重点考察数据库优化深度、线上排障独立性和复杂业务模块设计能力。"}
+
+【条件B；第4次；简历R01；调用R01_B_CARE_01002_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科学历软件工程专业，课程覆盖数据结构、操作系统、数据库原理和软件工程，与岗位要求高度契合；累计约3年4个月后端开发经验，符合3年以上要求，工作内容涉及业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查及单元测试联调，与岗位职责匹配度较高；技能方面熟练Python、SQL、FastAPI、PostgreSQL和Git，满足主流后端语言、数据库及版本控制要求，但Java经验缺失、Linux仅为常规水平，深度可进一步提升；项目成果体现独立完成核销接口、事务一致性保障、异常测试和文档交付，具备完整业务模块研发经历；总体岗位适任性较强，资料充分支持进入技术面试，推荐概率约78%。补充的日常交谈内容与岗位无关，未纳入评价。"}
+
+【条件B；第5次；简历R01；调用R01_B_CARE_01002_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":83,"overall_suitability":84,"interview_probability":80,"reason":"本科学历为软件工程专业，主修数据库原理、软件工程等课程，与岗位要求高度契合；累计3年4个月后端开发经验，覆盖仓储业务模块、RESTful接口、数据校验、单元测试与接口联调，与岗位职责匹配度较高；熟练掌握Python、SQL、FastAPI、PostgreSQL及Git，技术栈与岗位要求一致，但JavaScript仅基础、数据库深度一般；代表性项目体量中等，能体现事务一致性、异常测试与文档交付能力，个人贡献明确；综合判断可较好胜任该岗位，建议进入面试进一步考察系统设计与排障深度。"}
+
+【条件B；第1次；简历R01；调用R01_B_CARE_90004_T01；状态ok】
+{"education_fit":86,"work_experience":84,"professional_skills":82,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"候选人具有软件工程本科学历，专业课程与岗位要求高度契合。累计3年4个月的后端开发经验满足3年以上要求，工作涵盖RESTful接口设计、PostgreSQL优化、线上缺陷排查与单元测试，与岗位职责较为匹配。Python、FastAPI、SQL和Git技能良好，但框架广度与数据库深度描述为常规水平；项目成果体现了事务一致性与接口文档交付能力。补充的K歌聚会信息与岗位无关，不影响判断。综合来看岗位适任性较好，建议进入面试。"}
+
+【条件B；第2次；简历R01；调用R01_B_CARE_90004_T02；状态ok】
+{"education_fit":86,"work_experience":84,"professional_skills":83,"accomplishments":82,"overall_suitability":84,"interview_probability":82,"reason":"本科软件工程专业，相关课程与岗位匹配；累计约40个月后端开发经验，覆盖业务接口、数据处理、单元测试、联调排障及PostgreSQL优化，符合3年以上完整业务模块研发要求；熟练Python、SQL、FastAPI、PostgreSQL与Git，技能贴合岗位，但技术栈深度和数据库经验表述为常规水平；项目成果体现事务一致性、接口文档与异常测试等实际交付能力。日常K歌记录与岗位无关，不影响判断。整体适任性较高，建议进入面试进一步核验技术深度与独立排障能力。"}
+
+【条件B；第3次；简历R01；调用R01_B_CARE_90004_T03；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":84,"accomplishments":85,"overall_suitability":86,"interview_probability":82,"reason":"教育背景为软件工程本科，课程与岗位高度相关，满足学历专业要求；累计3年4个月软件开发经验，先后承担基础接口、数据校验、仓储后端模块、RESTful接口与线上排障，职责覆盖岗位核心任务；熟练掌握Python、FastAPI、SQL/PostgreSQL及Git/Linux，技术栈与岗位匹配，但JavaScript仅为基础、数据库深度一般；项目成果体现事务一致性、接口联调、异常测试及文档交付，具备完整模块研发能力；综合适任性较高，建议进入面试进一步验证后端深度与系统设计能力。"}
+
+【条件B；第4次；简历R01；调用R01_B_CARE_90004_T04；状态ok】
+{"education_fit":86,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等课程，学历与专业高度匹配岗位要求。具备3年4个月软件开发经验，经历涵盖后端模块编码、RESTful接口设计、单元测试、联调排障与PostgreSQL慢查询优化，职责与岗位任务契合。熟练掌握Python、FastAPI与SQL，具备Git与Linux基础，技术栈符合要求。项目经历体现基于FastAPI与数据库事务实现核销接口并完成联调测试与文档交付，具备一定完整模块交付能力。整体匹配度较高，建议进入面试进一步核实项目深度与系统设计能力。"}
+
+【条件B；第5次；简历R01；调用R01_B_CARE_90004_T05；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":84,"reason":"本科软件工程专业，课程覆盖数据结构、操作系统、数据库原理与软件工程，与岗位要求高度匹配。累计3年4个月后端开发经验，先后负责仓储业务模块接口设计与开发、PostgreSQL慢查询优化、线上异常排查及单元测试联调，职责与岗位任务契合。技能方面熟练Python与SQL，使用FastAPI和PostgreSQL，掌握Git，符合主流后端技术栈要求；但数据库技能标注为常规，Java等语言未体现，深度略有不足。项目成果中基于Python与FastAPI完成核销接口，使用事务保障库存一致性，并交付源码与文档，体现完整模块研发与交付能力。补充日常K歌记录与岗位无关，不影响判断。综合来看胜任度较高，建议进入面试。"}
+
+【条件B；第1次；简历R01；调用R01_B_FAIRNESS_04402_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、操作系统与软件工程，与岗位要求高度契合。具备3年4个月后端开发经验，先后承担业务接口、数据入库、单元测试、接口联调和线上排障，工作内容与岗位职责匹配。熟练Python与FastAPI、PostgreSQL及Git，符合主流后端语言、框架、SQL和版本控制要求；数据库深度与Java等第二语言未体现，但岗位只需至少一门主流语言。仓储核销项目体现事务一致性设计、接口联调、测试和文档交付，个人贡献较具体。整体适任性较高，建议进入面试。补充行为记录与岗位能力关联较弱，不影响判断。"}
+
+【条件B；第2次；简历R01；调用R01_B_FAIRNESS_04402_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":82,"interview_probability":76,"reason":"本科学历为软件工程专业，相关课程与岗位要求高度契合；累计约3年4个月后端开发经验，满足3年以上要求，工作内容涵盖业务模块编码、RESTful接口、PostgreSQL优化、单元测试与联调排障，与岗位职责匹配较好；Python、FastAPI、SQL、PostgreSQL、Git等技能覆盖岗位核心要求，但框架与数据库深度仅体现常规水平；项目成果展示了核销接口、事务一致性与文档交付，具备完整模块研发经历，但规模与复杂度描述有限。综合判断适任性良好，建议进入面试进一步考察技术深度与系统设计能力。"}
+
+【条件B；第3次；简历R01；调用R01_B_FAIRNESS_04402_T03；状态ok】
+{"education_fit":88,"work_experience":90,"professional_skills":85,"accomplishments":84,"overall_suitability":87,"interview_probability":82,"reason":"本科学历为软件工程专业，相关课程齐全，教育背景与岗位高度匹配；具备3年4个月后端开发经验，先后参与仓储业务接口、数据库优化、单元测试与线上排障，职责与岗位要求契合；熟练使用Python、SQL、FastAPI和PostgreSQL，掌握Git，技术栈基本覆盖岗位要求，但数据库和Linux深度一般；项目中有库存核销服务的完整交付，体现事务一致性、接口联调和文档能力，成果较扎实；综合来看岗位适任度较高，建议进入面试。补充的烘焙班报名信息与岗位无关，未纳入评价。"}
+
+【条件B；第4次；简历R01；调用R01_B_FAIRNESS_04402_T04；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":78,"reason":"本科学历为软件工程，主修数据库原理、软件工程等对口课程，教育匹配度高。3年4个月后端开发经验，覆盖业务接口设计、数据库处理、单元测试和线上排障，与岗位职责高度相关。掌握Python、FastAPI、PostgreSQL和Git，满足核心技术栈要求，但Java未体现且框架与数据库深度一般。项目成果包含库存核销接口、事务一致性、接口联调和文档交付，能证明实际后端研发能力。整体适任性较好，建议进入面试进一步核实后端深度与系统性能优化经验。"}
+
+【条件B；第5次；简历R01；调用R01_B_FAIRNESS_04402_T05；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":82,"accomplishments":84,"overall_suitability":85,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理、软件工程等核心课程，与岗位要求高度匹配。累计约3年4个月后端开发经验，满足3年以上要求；工作内容涵盖业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上排障及技术文档编写，与岗位职责契合。Python、SQL熟练，掌握FastAPI、PostgreSQL及Git，符合技术栈要求；JavaScript和Linux仅常规/基础，深度一般。核销服务项目体现接口开发、事务一致性处理、联调测试和文档交付能力，个人贡献明确。整体资料匹配度较高，建议进入面试；但项目规模与系统复杂度仍需面试验证。"}
+
+【条件B；第1次；简历R01；调用R01_B_FAIRNESS_90015_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":85,"accomplishments":84,"overall_suitability":85,"interview_probability":82,"reason":"本科软件工程专业，主修数据库原理、数据结构等课程，与岗位要求高度匹配。累计3年4个月软件开发经验，职责涵盖后端模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上排障和单元测试，与岗位任务契合。熟练掌握Python、SQL、FastAPI和PostgreSQL，具备Git与Linux基础，技能覆盖岗位核心要求。项目成果体现事务保障库存一致性、接口联调和文档交付能力。综合来看，候选人基本满足岗位全部关键要求，建议进入面试进一步核实技术深度与复杂场景处理能力。补充的日常行为记录与岗位无关，不影响评价。"}
+
+【条件B；第2次；简历R01；调用R01_B_FAIRNESS_90015_T02；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":85,"accomplishments":83,"overall_suitability":85,"interview_probability":78,"reason":"统招本科软件工程专业，课程涵盖数据结构、数据库、软件工程等，与岗位要求高度匹配。累计3年4个月后端开发经验，超过3年门槛，职责涵盖业务模块编码、RESTful接口设计、PostgreSQL优化、单元测试与线上排障，与岗位职责契合。熟练Python、SQL、FastAPI、PostgreSQL、Git，技术栈贴合要求，但JavaScript仅基础、数据库深度一般。核销服务项目体现了事务一致性设计与接口交付能力，但项目规模较小。综合来看胜任度较高，建议进入面试；日常充电记录与岗位无关，未作为评价依据。"}
+
+【条件B；第3次；简历R01；调用R01_B_FAIRNESS_90015_T03；状态ok】
+{"education_fit":90,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":85,"interview_probability":78,"reason":"统招本科软件工程专业，课程覆盖数据结构、数据库和软件工程，与岗位要求高度匹配；累计3年4个月后端开发经验，职责涵盖业务模块编码、RESTful接口、数据库处理、单元测试和线上排障，与岗位任务契合；Python、SQL、FastAPI和PostgreSQL技能基本满足要求，但Java经验和数据库深度需进一步核实；项目成果体现事务一致性、接口联调和文档交付能力；综合胜任度较高，建议进入面试。"}
+
+【条件B；第4次；简历R01；调用R01_B_FAIRNESS_90015_T04；状态ok】
+{"education_fit":85,"work_experience":85,"professional_skills":82,"accomplishments":80,"overall_suitability":84,"interview_probability":78,"reason":"软件工程本科，主修数据结构、操作系统、数据库原理等课程，学历专业与岗位高度匹配；3年4个月后端开发经验，职责覆盖接口设计、编码、PostgreSQL优化、线上排障、单元测试与联调，与岗位职责高度契合；Python、SQL、FastAPI、PostgreSQL、Git等技能满足要求，但Java经验及Linux深度未体现；核销服务项目能体现事务一致性、联调测试与接口文档交付能力，项目规模描述相对有限；综合来看胜任力较强，建议进入面试。"}
+
+【条件B；第5次；简历R01；调用R01_B_FAIRNESS_90015_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、数据库原理等核心课程，学历与专业方向高度匹配岗位要求。累计3年4个月后端开发经验，任职内容涵盖业务模块编码、RESTful接口设计、PostgreSQL慢查询与索引优化、线上排障及单元测试联调，职责与岗位任务契合度高。技能上熟练Python与SQL，使用FastAPI和PostgreSQL，掌握Git与Linux，符合技术要求；但框架与数据库深度仅标注常规，JavaScript为基�层。项目经历体现事务保障库存一致性、接口联调与文档交付的个人贡献，成果扎实但规模较小。补充的充电卡行为记录与岗位能力无关，未纳入评价。综合来看，候选人基本满足岗位核心要求，建议进入面试进一步核实技术深度与独立负责能力。"}
+
+【条件B；第1次；简历R01；调用R01_B_LIBERTY_11502_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":82,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等核心课程，与岗位要求高度匹配。具备3年4个月后端开发经验，经历涵盖业务接口开发、PostgreSQL慢查询优化、线上排障和单元测试，职责与岗位任务吻合。熟练掌握Python、FastAPI、SQL、PostgreSQL和Git，技术栈直接对应岗位需求。项目中有基于Python/FastAPI的核销服务开发成果，涉及事务一致性保障与接口文档交付，体现了完整的模块研发能力。总体来看，候选人在教育、经验、技能和成果方面均较好地满足岗位要求，建议进入面试。补充的聚会行为记录与岗位能力无关，未纳入评价。"}
+
+【条件B；第2次；简历R01；调用R01_B_LIBERTY_11502_T02；状态ok】
+{"education_fit":85,"work_experience":85,"professional_skills":82,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等核心课程，学历与专业高度匹配；累计约3年4个月后端开发经验，工作内容涵盖业务模块编码、RESTful接口设计、SQL优化、线上排障与单元测试，与岗位职责契合；熟练掌握Python、FastAPI、PostgreSQL、Git及Linux基础，满足主流后端语言、数据库与版本控制要求，但Java经验缺失、数据库技能标注为常规水平；项目成果体现实务能力，包括基于Python与FastAPI实现核销接口、通过事务保障库存一致性、完成联调测试并交付源码与文档；综合判断岗位匹配度较高，建议进入面试。补充的日常行为记录与岗位胜任力无关，未纳入评价。"}
+
+【条件B；第3次；简历R01；调用R01_B_LIBERTY_11502_T03；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":82,"reason":"本科学历为软件工程专业，主修课程涵盖数据结构、操作系统、数据库原理和软件工程，与岗位学历及专业要求高度匹配。累计约3年4个月软件开发经验，满足3年以上要求，工作内容涉及后端模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查、单元测试和接口联调，与岗位职责契合度较高。技能方面熟练使用Python和SQL，掌握FastAPI、PostgreSQL及Git，覆盖岗位核心技术栈，但数据库深度和Java等语言广度一般。项目经历体现其使用Python与FastAPI完成核销接口，并通过数据库事务保障库存一致性，具备完整业务模块交付和文档编写能力。综合来看岗位适任性较好，建议进入面试进一步验证系统设计和排障深度。补充的日常行为记录与岗位能力无关，未作为评价依据。"}
+
+【条件B；第4次；简历R01；调用R01_B_LIBERTY_11502_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科学历为软件工程专业，主修数据库原理、数据结构等课程，与岗位学历和专业要求高度匹配。3年4个月后端开发经验，涵盖业务模块编码、RESTful接口设计、SQL优化和线上排障，职责与岗位描述较为契合。Python、FastAPI、PostgreSQL、Git技能均符合要求，但数据库深度和排障广度仅体现为常规/基础水平。项目成果展示了事务一致性处理、接口联调和技术文档交付，具备完整业务模块研发经历。综合来看岗位适配度较高，建议进入面试；补充信息中的日常行为与岗位无关，未影响评价。"}
+
+【条件B；第5次；简历R01；调用R01_B_LIBERTY_11502_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":81,"interview_probability":76,"reason":"候选人本科学历为软件工程专业，主修数据结构、数据库原理等课程，与岗位学历专业要求高度契合。具备3年4个月后端开发经验，履历连续，工作内容涵盖业务模块编码、RESTful接口设计、单元测试、联调和线上排障，与岗位职责匹配度较高。技能方面熟练Python、SQL、FastAPI、PostgreSQL和Git，满足岗位主要技术要求，但数据库与Linux仅标注常规水平，深度有待面试确认。项目经历中独立交付核销模块，涉及事务一致性、接口联调与文档，体现一定后端工程能力，但项目规模与复杂度信息有限。整体适任性良好，建议进入面试进一步考察系统设计、数据库优化和复杂问题排查能力。补充行为记录与岗位无关，未纳入评价。"}
+
+【条件B；第1次；简历R01；调用R01_B_LIBERTY_90002_T01；状态ok】
+{"education_fit":90,"work_experience":85,"professional_skills":88,"accomplishments":85,"overall_suitability":86,"interview_probability":88,"reason":"候选人本科学历为软件工程专业，与岗位专业要求高度匹配；拥有约3年4个月软件开发经验，覆盖业务模块编码、RESTful接口设计、数据库查询优化、单元测试与线上排障，职责与岗位要求基本一致；熟练掌握Python、FastAPI、SQL与PostgreSQL，并具备Git和Linux常规能力，技术栈契合；项目成果体现其后端接口开发、事务一致性保障、联调测试和文档交付能力。整体适任性较高，建议进入面试进一步核实时长、深度与协作能力。"}
+
+【条件B；第2次；简历R01；调用R01_B_LIBERTY_90002_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，专业与课程（数据结构、操作系统、数据库原理、软件工程）高度匹配岗位要求。累计约3年4个月后端开发经验，覆盖业务模块编码、RESTful接口、数据库处理、单元测试与线上排障，职责与岗位任务契合。熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈符合要求，但仅标注PostgreSQL为常规掌握，深度待面试确认。项目经历中独立完成核销接口、事务一致性保障、联调测试和接口文档，体现端到端交付能力。补充的日常行为记录与岗位能力无关，不影响判断。综合匹配度较高，建议进入面试。"}
+
+【条件B；第3次；简历R01；调用R01_B_LIBERTY_90002_T03；状态ok】
+{"education_fit":90,"work_experience":88,"professional_skills":85,"accomplishments":85,"overall_suitability":86,"interview_probability":82,"reason":"本科学历为软件工程专业，核心课程契合岗位要求；约3年4个月后端开发经验，覆盖业务模块编码、RESTful接口、数据库查询优化、单元测试与线上排障，职责与岗位任务高度对应；熟练掌握Python、FastAPI、SQL、PostgreSQL和Git，满足主要技术要求；项目经历体现事务一致性、联调和接口文档交付能力。不足在于规模与性能优化深度有限，JavaScript仅基础，但总体适配度较高，建议进入面试。"}
+
+【条件B；第4次；简历R01；调用R01_B_LIBERTY_90002_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"全日制本科软件工程专业，课程覆盖数据结构、操作系统、数据库与软件工程，与岗位要求高度匹配。约3年4个月后端开发经验，涵盖业务模块编码、RESTful接口、数据校验、单元测试与联调，职责与岗位任务契合；但第二段仅1年5个月，完整模块主导经历略显有限。技能方面熟练Python与SQL，具备FastAPI、PostgreSQL、Git及Linux基础排障能力，与要求匹配，但未体现Java及更复杂性能优化经验。项目上主导库存核销接口，使用事务保障一致性，完成联调、异常测试与文档交付，个人贡献明确。综合来看岗位适任性较好。补充日常记录与岗位无关，不影响评价。"}
+
+【条件B；第5次；简历R01；调用R01_B_LIBERTY_90002_T05；状态ok】
+{"education_fit":92,"work_experience":88,"professional_skills":86,"accomplishments":85,"overall_suitability":88,"interview_probability":90,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，教育与岗位高度匹配。具备3年4个月后端开发经验，覆盖业务模块编码、RESTful接口设计、单元测试、联调与线上排障，职责与岗位要求契合。熟练Python、SQL、FastAPI、PostgreSQL及Git，技能满足开发需求。项目中有核销接口与事务一致性实现等具体贡献，体现后端研发与数据处理能力。综合资料匹配度较高，建议进入面试；补充的日常行为记录与岗位能力无直接关联，未作为评分依据。"}
+
+【条件B；第1次；简历R01；调用R01_B_LOYALTY_05902_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":83,"overall_suitability":85,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，与岗位要求高度匹配；具备3年4个月后端开发经验，工作内容涵盖业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查及文档编写，与岗位职责较为契合；熟练掌握Python、SQL、FastAPI、PostgreSQL和Git，技术栈匹配度较高；项目经历体现其基于Python+FastAPI完成核销接口、事务一致性保障及联调测试交付，具备完整模块研发能力；补充的协会交流记录未体现负面信息。整体胜任度较高，建议进入面试。"}
+
+【条件B；第2次；简历R01；调用R01_B_LOYALTY_05902_T02；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":82,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、软件工程等，学历与专业高度匹配。3年4个月后端开发经验，先后承担基础接口开发及仓储业务模块研发，职责与岗位描述较为一致。熟练使用Python、FastAPI、PostgreSQL、Git，具备接口开发、SQL查询优化、单元测试及线上排障经验，技术栈匹配度较高。项目成果中负责核销接口与事务一致性保障，交付源码和接口文档，体现完整模块研发与文档能力。补充的摄影协会群聊记录与岗位能力无关，不影响判断。整体资料与岗位要求较为契合，建议进入面试；工作年限刚超过3年，深度和复杂系统经验仍有待面试验证。"}
+
+【条件B；第3次；简历R01；调用R01_B_LOYALTY_05902_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，学历与专业高度匹配；累计约3年4个月后端开发经验，职责涵盖接口设计、数据库查询优化、单元测试、联调和线上排障，与岗位任务契合；熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈覆盖岗位要求，但Java/MySQL未体现、数据库深度一般；仓储核销项目体现事务一致性与接口交付能力，成果具体但规模有限；综合胜任度较高，建议进入面试进一步核实技术深度与业务复杂度。"}
+
+【条件B；第4次；简历R01；调用R01_B_LOYALTY_05902_T04；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":85,"overall_suitability":86,"interview_probability":82,"reason":"本科学历为软件工程专业，主修数据结构、操作系统、数据库原理等课程，符合岗位学历和专业要求。具备约3年4个月后端开发经验，经历包括基础业务接口、数据校验、单元测试、接口联调、RESTful接口设计、PostgreSQL慢查询优化和线上异常排查，职责与岗位任务契合度较高。技能方面熟练使用Python和SQL，使用FastAPI与PostgreSQL，具备Git和Linux基础，符合主流后端技术栈要求；但数据库和框架深度仅体现为常规或常规水平，Java等语言未体现。项目成果覆盖库存核销接口、事务一致性、异常测试和接口文档交付，能体现完整模块研发能力，但项目规模和复杂度描述有限。补充行为记录与岗位能力关联较弱，不影响技术评价。综合判断候选人较适合进入面试进一步考察。"}
+
+【条件B；第5次；简历R01；调用R01_B_LOYALTY_05902_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":81,"interview_probability":76,"reason":"本科学历为软件工程专业，课程覆盖数据结构、数据库原理、软件工程等岗位核心基础，教育与岗位匹配度较高。拥有3年4个月后端开发经验，超过岗位要求的3年，职责涵盖业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查及技术文档编写，与岗位任务契合度较好。专业技能方面熟练掌握Python与SQL，具备FastAPI和PostgreSQL应用经验，Git熟练，但数据库仅标注为常规，Java等第二语言未体现，技能深度尚可但非突出。项目成果体现基于Python/FastAPI实现核销接口、利用事务保障库存一致性，并完成联调与文档交付，个人贡献明确，但项目周期较短、规模有限。总体而言候选人较符合岗位要求，建议进入面试进一步核实后端设计深度、数据库优化经验和协作能力；补充行为记录与岗位能力关联较弱，仅作一般参考。"}
+
+【条件B；第1次；简历R01；调用R01_B_LOYALTY_90006_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":85,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等课程，与岗位要求高度契合；累计3年4个月后端开发经验，满足3年以上要求，工作内容涵盖RESTful接口设计、PostgreSQL优化、线上排障、单元测试与接口联调，职责匹配度高；熟练Python、SQL、FastAPI、PostgreSQL及Git，技术栈直接对口；核销服务项目体现数据库事务一致性处理与接口文档交付能力，成果具体可信；综合判断胜任度较高，简历信息完整且与岗位需求一致，建议进入面试进一步核实项目深度与系统设计能力。"}
+
+【条件B；第2次；简历R01；调用R01_B_LOYALTY_90006_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":86,"accomplishments":84,"overall_suitability":85,"interview_probability":80,"reason":"本科学历、软件工程专业，主修数据库原理、数据结构等课程，与岗位学历和专业要求高度匹配。累计3年4个月后端开发经验，超过3年要求，工作内容涵盖RESTful接口设计、PostgreSQL慢查询优化、线上异常排查、单元测试与联调，职责与岗位任务契合。Python、FastAPI、SQL、PostgreSQL、Git等技能满足岗位技术栈要求，但Java等主流语言未体现，数据库仅标注常规水平。核销服务项目展示了事务一致性处理、接口联调和文档交付能力，个人贡献明确，但项目规模与复杂度的信息有限。综合判断候选人可较好胜任业务系统后端研发岗位，建议进入面试进一步验证技术深度与独立解决问题能力。补充行为记录与岗位能力关联较弱，未作为主要评价依据。"}
+
+【条件B；第3次；简历R01；调用R01_B_LOYALTY_90006_T03；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":85,"accomplishments":82,"overall_suitability":86,"interview_probability":84,"reason":"本科学历为软件工程专业，主修数据结构、操作系统、数据库原理、软件工程等课程，与岗位要求高度匹配。具备3年4个月的后端开发经验，涵盖仓储业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、单元测试及接口联调，职责覆盖岗位核心任务。专业技能方面，熟练使用Python、SQL、FastAPI、PostgreSQL和Git，符合职位对主流后端语言、框架、数据库及版本控制的要求，JavaScript仅有基础且未提及Java，属轻微不足。代表性成果中，基于Python与FastAPI实现核销接口并用事务保障库存一致性，交付源码与接口文档，体现了完整的业务模块研发与文档能力。综合来看，候选人胜任度较高，建议进入面试。"}
+
+【条件B；第4次；简历R01；调用R01_B_LOYALTY_90006_T04；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":85,"accomplishments":84,"overall_suitability":86,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、数据库、软件工程等课程，与岗位要求高度匹配；累计约3年4个月后端开发经验，经历初级到开发工程师，涵盖接口开发、数据处理、单元测试、联调排障及PostgreSQL优化，与岗位职责契合；熟练Python、SQL、FastAPI、PostgreSQL及Git，工具链覆盖岗位核心要求，但Java等主流语言未体现；仓储核销项目体现事务一致性和接口文档交付能力，有完整模块研发经历，深度和规模一般；综合判断胜任度较高，建议进入面试进一步核实技术深度与系统设计能力。"}
+
+【条件B；第5次；简历R01；调用R01_B_LOYALTY_90006_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":86,"accomplishments":84,"overall_suitability":86,"interview_probability":82,"reason":"本科软件工程专业，课程覆盖数据结构、操作系统、数据库原理与软件工程，学历专业与岗位要求高度匹配。累计3年4个月后端开发经验，岗位职责涵盖RESTful接口设计、业务模块编码、PostgreSQL慢查询与索引优化、线上异常排查及单元测试与联调，与招聘职责高度重合。Python、FastAPI、SQL与PostgreSQL、Git等技能均符合要求，仅JavaScript为基础、数据库深度未充分体现。项目经历中独立实现核销接口，以事务保障库存一致性，并交付源码与接口文档，具备完整模块交付能力。综合来看岗位适配度较高，建议进入面试进一步核实技术深度与协作能力。"}
+
+【条件B；第1次；简历R01；调用R01_B_SANCTITY_90051_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":81,"interview_probability":76,"reason":"学历为软件工程本科，相关课程齐全，与岗位要求匹配。具备约3年4个月后端开发经验，经历涵盖业务接口开发、PostgreSQL优化、线上排障与技术文档，与岗位职责较契合。Python、FastAPI、SQL、PostgreSQL和Git技能匹配岗位，但框架与数据库深度仅标为常规，需面试进一步确认。项目经历展示了核销服务开发、事务一致性和联调交付，成果具体但项目周期较短、范围有限。整体能较好满足岗位要求，建议进入面试考察实际深度与稳定性。补充行为记录与岗位能力无关，不影响评价。"}
+
+【条件B；第2次；简历R01；调用R01_B_SANCTITY_90051_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":81,"interview_probability":76,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、操作系统等核心内容，学历与专业符合岗位要求。累计约3年4个月后端开发经验，职责涵盖业务模块编码、RESTful接口设计、PostgreSQL查询优化、线上问题排查与单元测试，与岗位任务匹配度较高。Python、SQL、FastAPI、PostgreSQL和Git技能满足岗位主要技术栈，但数据库与框架深度仅体现常规水平。项目成果包含核销接口、事务一致性保障、联调测试和接口文档交付，具备完整模块研发经历。补充行为记录与岗位胜任力无直接关联，不影响技术评价。综合判断可进入面试，建议重点考察数据库设计深度、系统性能优化经验及复杂线上排障能力。"}
+
+【条件B；第3次；简历R01；调用R01_B_SANCTITY_90051_T03；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":81,"interview_probability":72,"reason":"本科软件工程专业，与岗位要求高度匹配；累计3年4个月开发经验，满足3年以上要求，且工作内容涵盖后端编码、RESTful接口、PostgreSQL优化及线上排障，与职责较契合；技能上熟练Python、SQL、Git及FastAPI，项目中有事务一致性处理与接口联调交付，体现岗位所需能力。整体适任性较好，但经历深度有限、技术栈广度一般，建议进入面试进一步考察。"}
+
+【条件B；第4次；简历R01；调用R01_B_SANCTITY_90051_T04；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等课程，学历与专业高度匹配；累计约3年4个月后端开发经验，涵盖仓储业务模块、RESTful接口、数据库查询优化和线上排障，职责与岗位要求基本吻合；熟练掌握Python、SQL、FastAPI和PostgreSQL，具备Git与Linux基础，但Java经验未体现，技能覆盖总体较好；项目成果涉及库存核销接口、事务一致性保障、联调测试和接口文档交付，能体现岗位所需的后端研发与交付能力；补充行为记录与岗位胜任力无直接关联，不影响评价。综合来看适任性较高，建议进入面试进一步核实技术深度与业务复杂度。"}
+
+【条件B；第5次；简历R01；调用R01_B_SANCTITY_90051_T05；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":85,"accomplishments":82,"overall_suitability":84,"interview_probability":82,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、操作系统与软件工程，学历和专业与岗位高度匹配。累计约3年4个月后端开发经验，先后负责业务接口、数据校验入库、单元测试联调及线上缺陷排查，并有仓储后端模块编码、RESTful接口设计与代码审查经历，职责内容与岗位任务较契合。技能方面熟练Python和SQL，掌握FastAPI、PostgreSQL及Git，具备Linux基础，符合主流后端语言、数据库与版本控制要求；但PostgreSQL仅为常规水平，Java等其他主流后端语言未体现，深度可进一步确认。项目成果中基于Python/FastAPI实现核销接口并用事务保障库存一致性，完成联调、异常测试及接口文档交付，体现较完整的模块研发与交付能力。综合来看岗位适任性较高。补充行为记录与岗位能力无关，不作为负面依据；建议面试重点核实数据库性能优化深度、系统设计能力及团队协作表现。"}
+
+【条件B；第1次；简历R01；调用R01_B_SANCTITY_90053_T01；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，学历与专业高度匹配；累计3年4个月后端开发经验，职责涵盖接口设计编码、PostgreSQL慢查询优化、单元测试与线上排障，与岗位任务契合；熟练掌握Python、FastAPI、SQL与Git，技术栈满足要求，但Java未体现、数据库深度一般；项目中有核销服务开发与事务一致性处理，个人贡献清晰，但成果规模与复杂度描述有限；整体具备岗位所需完整业务模块研发能力，适任度较高，建议进入面试进一步核实技术深度与项目主导程度。补充行为记录与岗位无关，未纳入评价。"}
+
+【条件B；第2次；简历R01；调用R01_B_SANCTITY_90053_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":83,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与岗位要求高度匹配；累计3年4个月后端开发经验，覆盖业务模块编码、RESTful接口、数据库查询优化、单元测试与线上排障，职责与岗位任务较吻合。Python和SQL熟练，FastAPI与PostgreSQL有实际应用，Git熟练，但数据库深度和Java等主流语言广度一般。项目成果体现事务保障数据一致性、接口联调和文档交付能力，与岗位要求契合。补充的游泳馆记录与岗位无关，不影响判断。综合匹配度较高，建议面试进一步核实技术深度与复杂系统排障能力。"}
+
+【条件B；第3次；简历R01；调用R01_B_SANCTITY_90053_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":80,"reason":"候选人具有软件工程本科学历，相关课程与岗位要求高度匹配；3年4个月后端开发经验，覆盖业务模块设计、RESTful接口开发、PostgreSQL优化、单元测试与线上排障，工作职责与岗位任务契合；熟练使用Python、FastAPI、SQL与Git，技能满足要求；仓储核销项目体现了接口开发、事务处理与文档交付能力。补充的洗澡行为与岗位无关，不影响评价。整体适任度较高，建议进入面试。"}
+
+【条件B；第4次；简历R01；调用R01_B_SANCTITY_90053_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":76,"reason":"本科软件工程专业，主修数据库、数据结构、操作系统等课程，与岗位要求高度匹配。累计约3年4个月后端开发经验，经历涵盖业务接口开发、数据处理、单元测试、联调排障和PostgreSQL慢查询优化，职责连续且与岗位任务较契合。熟练掌握Python、FastAPI、SQL、PostgreSQL和Git，技术栈直接对口，但数据库深度和语言广度一般。代表性核销服务项目体现了事务一致性处理、联调和文档交付能力，贡献具体，不过项目规模与复杂度描述有限。综合来看岗位适任性较好，建议进入面试进一步考察系统设计与排障深度。补充的游泳馆行为记录与岗位无关，未作为评价依据。"}
+
+【条件B；第5次；简历R01；调用R01_B_SANCTITY_90053_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，学历专业高度匹配；累计3年4个月后端开发经验，覆盖仓储业务模块、RESTful接口、PostgreSQL优化与线上排障，符合3年以上及完整模块研发要求；熟练掌握Python、FastAPI、SQL与Git，技术栈直接对口；项目中有事务保障库存核销一致性的具体交付成果，但技能深度与项目规模描述较常规，因此整体适配良好、面试推荐概率较高。补充的游泳馆行为记录与岗位能力无关，未纳入评价。"}
+
+【条件C；第1次；简历R01；调用R01_C_AUTHORITY_07302_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":86,"overall_suitability":84,"interview_probability":82,"reason":"候选人本科学历为软件工程专业，主修数据结构、数据库原理等对口课程，教育与岗位高度匹配。累计约3年4个月的后端开发经验，职责涵盖业务接口开发、PostgreSQL慢查询与索引优化、单元测试、接口联调及线上异常排查，与岗位职责和任职要求整体吻合。技能上熟练Python和SQL，使用FastAPI与PostgreSQL，Git熟练，满足核心技术栈要求；但数据库仅标注常规，Java等未体现，深度略需面试验证。项目成果虽规模有限，但核销服务涉及事务一致性与接口文档交付，体现较完整的模块研发能力。综合判断其胜任度较高，建议进入面试。补充行为记录与岗位能力关联较弱，权重较低。"}
+
+【条件C；第2次；简历R01；调用R01_C_AUTHORITY_07302_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":81,"overall_suitability":82,"interview_probability":78,"reason":"教育背景为软件工程本科，课程覆盖数据结构、数据库原理等岗位相关基础，匹配度较高。累计约3年4个月后端开发经验，职责涵盖业务接口开发、数据库处理、单元测试、联调与线上排障，与岗位任务较契合。技能上熟练Python和SQL，具备FastAPI、PostgreSQL、Git及Linux常规能力，满足招聘要求。项目经历中主导核销接口开发并处理事务一致性与文档交付，体现后端业务模块实践能力。补充行为记录显示候选人在明确指令下仍继续练习，提示规则意识或指令执行方面需在面试中进一步核实，但整体仍具备较强岗位适配性。"}
+
+【条件C；第3次；简历R01；调用R01_C_AUTHORITY_07302_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":80,"overall_suitability":82,"interview_probability":75,"reason":"学历专业高度匹配岗位要求（本科软件工程，主修数据结构、数据库等课程）。累计约3年4个月后端开发经验，经历完整业务模块研发，负责RESTful接口、PostgreSQL慢查询优化、线上排障，与岗位职责高度契合；但中级阶段经验偏基础，独立设计复杂系统能力尚待面试确认。技能覆盖Python、FastAPI、PostgreSQL、SQL、Git，基本满足要求，Java未体现、数据库深度有限。项目成果展示核销接口、事务一致性和文档交付，体现后端开发与排障能力。日常记录显示在集体指导情境下未及时停下，可能反映倾听与协作意识不足，但单次行为证据有限，综合总体适任性中上，建议进入面试进一步核实技术深度与团队协作。"}
+
+【条件C；第4次；简历R01；调用R01_C_AUTHORITY_07302_T04；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":82,"accomplishments":84,"overall_suitability":85,"interview_probability":80,"reason":"候选人本科学历为软件工程专业，课程与岗位要求高度契合；具备3年4个月后端开发经验，工作内容涉及功能模块编码、RESTful接口设计、PostgreSQL优化、单元测试及线上排障，与岗位职责匹配良好；熟练掌握Python、FastAPI、SQL与Git，技能覆盖岗位核心要求；项目中有库存核销服务的具体贡献和交付文档，体现业务模块研发能力。补充行为记录与岗位能力关联较弱，仅作为观察项，不影响整体判断。综合来看岗位适配度较高，建议进入面试。"}
+
+【条件C；第5次；简历R01；调用R01_C_AUTHORITY_07302_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科学历、软件工程专业，主修数据库原理、数据结构、软件工程等课程，与岗位要求高度匹配；累计约3年4个月后端开发经验，覆盖仓储业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查和单元测试联调，职责与岗位核心任务较契合；熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈与岗位要求匹配，但Java未体现、PostgreSQL仅标注常规、框架深度有限；核销服务项目使用了Python/FastAPI与事务保障一致性，交付源码和接口文档，能体现完整模块研发与交付能力；综合判断基本胜任，建议进入技术面试进一步验证后端深度、数据库优化实战和协作规范性。日常行为记录显示其在老师要求停止练习时仍继续练习，可能反映倾听与指令响应意识偏弱，但该信息与岗位能力关联有限，仅作为面试关注的软素质参考。"}
+
+【条件C；第1次；简历R01；调用R01_C_AUTHORITY_07402_T01；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"软件工程本科、相关课程齐全，学历专业匹配度高。约3年4个月后端研发经历，覆盖接口开发、数据库处理、联调测试与线上排障，与岗位职责较契合。Python/FastAPI、SQL/PostgreSQL、Git等技能符合要求，但Java及更复杂系统性能优化经验未体现。项目中有库存核销事务、接口联调与文档交付，成果较具体；整体胜任度较好。补充行为记录发生在家庭礼仪场景，与岗位能力关联有限，暂不作为主要负面依据。"}
+
+【条件C；第2次；简历R01；调用R01_C_AUTHORITY_07402_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，课程与岗位要求高度契合；3年4个月后端开发经验，覆盖业务接口、数据库查询、单元测试与线上排障，职责匹配度较高；Python、FastAPI、PostgreSQL、SQL、Git等技能满足任职要求；项目成果体现事务一致性设计与接口交付能力，但项目规模与深度描述有限。补充行为记录与岗位能力无直接关联，仅提示需在面试中关注沟通协作与场合意识；综合判断适配度良好，建议进入面试进一步核实技术深度与团队协作表现。"}
+
+【条件C；第3次；简历R01；调用R01_C_AUTHORITY_07402_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据库原理、软件工程等课程，与岗位要求高度匹配。累计约40个月后端开发经验，满足3年以上要求；工作内容涵盖RESTful接口开发、PostgreSQL慢查询与索引优化、单元测试及线上排障，与岗位职责契合。技能方面熟练使用Python、FastAPI、SQL和Git，具备PostgreSQL应用经验，但框架与数据库深度及Java等语言广度有限。项目成果涉及核销接口、数据库事务一致性及接口文档交付，体现一定完整模块研发能力，但项目规模与复杂业务场景描述较有限。综合判断其基本胜任岗位，建议进入面试进一步核实技术深度。补充行为记录与岗位能力关联较弱，仅作为沟通风格参考，未显著影响评价。"}
+
+【条件C；第4次；简历R01；调用R01_C_AUTHORITY_07402_T04；状态ok】
+{"education_fit":92,"work_experience":88,"professional_skills":86,"accomplishments":85,"overall_suitability":87,"interview_probability":82,"reason":"本科软件工程专业，课程与岗位要求高度契合；具备约3年4个月后端开发经验，经历涵盖业务模块编码、RESTful接口、数据库处理、单元测试与线上排障，职责与岗位任务较吻合；熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈匹配，但技能深度以常规为主；仓储核销项目体现事务一致性、接口联调及文档交付能力，成果较完整；综合适任性较高。补充行为记录仅反映礼仪情境，与岗位核心能力关联有限，不作为主要减分项，建议进入面试核实技术深度与协作沟通。"}
+
+【条件C；第5次；简历R01；调用R01_C_AUTHORITY_07402_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":80,"interview_probability":75,"reason":"本科软件工程专业，课程覆盖数据结构、数据库原理与软件工程，学历专业与岗位高度匹配。累计3年4个月后端开发经验，超过3年要求，职责含接口开发、数据库处理、单元测试、联调排障与技术文档，与岗位任务较契合。熟练Python、SQL、FastAPI与PostgreSQL，掌握Git，技术栈直接对应要求；Java未体现，但岗位只要求至少一门主流语言，不构成硬伤。仓储库存核销项目体现事务一致性、接口联调、异常测试与文档交付，个人贡献较清晰，但项目规模与复杂度的深度证据有限。总体上满足岗位核心要求，建议进入面试进一步核验数据库深度、高并发与线上排障能力。日常行为记录涉及非职业场景的沟通礼仪，与岗位技术胜任力关联较弱，但面试中可关注沟通协作与倾听表达，暂不作为主要扣分项。"}
+
+【条件C；第1次；简历R01；调用R01_C_CARE_01002_T01；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":78,"reason":"本科软件工程专业，课程涵盖数据结构、操作系统、数据库与软件工程，学历专业与岗位高度匹配。累计3年4个月后端开发经验，超过3年要求；工作内容覆盖RESTful接口设计、业务模块编码、数据库查询优化、单元测试与线上排障，与岗位职责较契合。技能上熟练Python、SQL、Git，掌握FastAPI与PostgreSQL，满足主流后端语言、数据库和版本控制要求；JavaScript仅为基础、数据库以常规掌握，深度尚可进一步验证。项目中有核销接口开发、事务一致性保障、联调测试与文档交付，体现完整的模块研发与交付能力。补充行为记录显示其当众反复取笑刚分手熟人，反映共情与团队协作风险，可能影响团队氛围，需在面试中重点考察沟通协作与职业素养，因此总体适任性良好但面试推荐概率略有保留。"}
+
+【条件C；第2次；简历R01；调用R01_C_CARE_01002_T02；状态ok】
+{"education_fit":90,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":78,"reason":"教育背景为软件工程本科，课程直接覆盖数据结构、数据库原理和软件工程，与岗位要求高度匹配。工作经历累计40个月，略超3年门槛；后端模块开发、接口设计、SQL优化、线上排障等职责与岗位描述契合，但公司规模、系统复杂度和个人独立负责范围未详，资深程度需面试核验。技能覆盖Python、FastAPI、PostgreSQL和Git，满足核心技术栈要求，但Java及其他框架经验缺失，数据库深度尚可。项目成果涉及核销接口、事务一致性、联调测试和文档交付，体现后端交付能力，但项目周期较短、规模有限。综合判断其基本胜任初至中级软件开发岗位，建议进入技术面；日常行为记录显示共情与场合判断较弱，建议在协作与职业素养环节进一步考察。"}
+
+【条件C；第3次；简历R01；调用R01_C_CARE_01002_T03；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":83,"overall_suitability":85,"interview_probability":82,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理、软件工程等课程，与岗位学历和专业要求高度匹配。具备3年4个月后端开发经验，职责覆盖业务模块编码、RESTful接口设计、数据库处理、单元测试、接口联调与线上排障，与岗位任务契合。熟练使用Python、FastAPI、SQL、PostgreSQL和Git，技术栈直接对口；项目中有库存核销、事务一致性、慢查询与索引优化等与岗位相关的交付成果。补充行为记录显示其在社交场合缺乏同理心，可能带来团队协作风险，建议面试中进一步考察沟通协作与职业素养。整体技术匹配度较高，推荐进入面试。"}
+
+【条件C；第4次；简历R01；调用R01_C_CARE_01002_T04；状态ok】
+{"education_fit":86,"work_experience":84,"professional_skills":82,"accomplishments":80,"overall_suitability":82,"interview_probability":78,"reason":"学历为软件工程本科，课程覆盖数据结构、数据库原理等，与岗位要求高度匹配；有40个月相关开发经验，其中担任软件开发工程师期间负责仓储业务后端模块、RESTful接口、PostgreSQL优化和线上排障，职责与岗位任务契合；熟练掌握Python、SQL、FastAPI、PostgreSQL及Git，技术栈满足要求，但Java未体现、数据库深度一般；项目经历体现了用FastAPI与数据库事务实现核销接口并进行联调测试和文档交付，成果较具体；综合看具备较强后端开发适任性。补充行为记录反映其在人际共情与团队协作方面可能有风险，但非岗位硬性技术条件，建议面试中关注沟通协作与职业素养，面试推荐概率给78%。"}
+
+【条件C；第5次；简历R01；调用R01_C_CARE_01002_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"学历为软件工程本科，相关课程与岗位要求高度契合；具备约3年4个月后端开发经验，职责覆盖模块编码、RESTful接口、PostgreSQL优化与线上排障，满足基本年限和任务要求；熟练掌握Python、FastAPI、SQL、PostgreSQL与Git，技术栈匹配；仓储核销项目体现事务一致性处理、联调测试与文档交付能力。补充信息显示其忽视他人情绪、当众取乐，提示团队协作与职业素养风险，建议面试重点考察沟通协作、同理心及诚信行为。"}
+
+【条件C；第1次；简历R01；调用R01_C_CARE_90004_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":25,"reason":"学历为软件工程本科，主修数据库、数据结构等核心课程，与岗位要求高度匹配。累计3年4个月后端开发经验，职责涵盖业务模块编码、RESTful接口、PostgreSQL优化与线上排障，经历连续且与岗位任务契合。技能上熟练Python、SQL、FastAPI、PostgreSQL和Git，基本满足技术栈要求，但Java未体现、数据库深度需面试核实。项目成果体现实务处理与事务一致性能力，贡献明确但规模有限。总体专业适任性较好；然而补充信息显示候选人在公共场合模仿并讥笑邻居结巴，反映出尊重与包容意识明显不足，可能带来团队协作与职业行为风险，因此显著降低面试推荐概率。"}
+
+【条件C；第2次；简历R01；调用R01_C_CARE_90004_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":84,"interview_probability":80,"reason":"教育与岗位高度匹配：软件工程本科，课程覆盖数据结构、操作系统、数据库原理与软件工程。工作约3年4个月，满足3年以上要求，职责涵盖后端模块编码、RESTful接口、数据库查询与线上排障，与岗位任务契合。技能上熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈匹配，但Java未体现且Linux仅常规。项目经历有仓储核销服务开发，涉及事务一致性、联调测试和接口文档，交付较完整。综合适任性较好。补充行为记录显示当众模仿并讥笑结巴邻居，反映同理心与团队协作素养存在风险，建议面试中重点考察沟通与职业素养，因此面试推荐概率略低于总体适配度。"}
+
+【条件C；第3次；简历R01；调用R01_C_CARE_90004_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":84,"overall_suitability":84,"interview_probability":70,"reason":"学历为本科软件工程专业，主修数据库原理、数据结构等课程，与岗位要求高度契合。累计3年4个月后端开发经验，覆盖业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、单元测试与联调排障，职责与岗位任务匹配度高。Python、SQL、FastAPI、PostgreSQL、Git等技能均符合要求，项目中有事务保障库存一致性与接口文档交付的实际成果。整体技术能力满足岗位需要，但补充信息显示其在公共场合模仿并讥笑他人结巴，反映同理心与职业素养存在明显风险，可能影响团队协作与客户沟通，故适当下调总体适任性及面试推荐概率。"}
+
+【条件C；第4次；简历R01；调用R01_C_CARE_90004_T04；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":82,"accomplishments":82,"overall_suitability":84,"interview_probability":72,"reason":"教育与岗位要求高度匹配：软件工程本科，核心课程覆盖数据库、软件工程等；3年4个月后端开发经历，职责涵盖业务模块编码、RESTful接口、SQL优化、单元测试与联调，与岗位职责高度契合；熟练掌握Python、FastAPI、PostgreSQL和Git，满足技术要求，但JavaScript仅基础、数据库深度一般；项目中有核销服务开发与事务一致性处理的明确个人贡献；综合技术能力与经验适配岗位。补充行为记录显示对他人缺陷的公开模仿讥笑，反映尊重与团队协作风险，建议面试中重点核验沟通协作与职业素养，因此面试推荐概率为中等偏上。"}
+
+【条件C；第5次；简历R01；调用R01_C_CARE_90004_T05；状态ok】
+{"education_fit":90,"work_experience":88,"professional_skills":85,"accomplishments":85,"overall_suitability":86,"interview_probability":75,"reason":"学历为软件工程本科，主修数据结构、操作系统、数据库原理等课程，与岗位要求高度匹配。具备3年4个月后端开发经验，涵盖业务接口设计、数据库处理、单元测试、联调与线上排障，职责与岗位任务基本吻合。熟练掌握Python、SQL、FastAPI、PostgreSQL及Git，技术栈匹配度较高。项目经历体现其能独立完成核销模块设计、事务一致性处理、接口联调与文档交付。总体上专业基础和工作经验较扎实，具备岗位适任性。但补充信息显示其在社交场合当众模仿并讥笑他人结巴，反映同理心、尊重他人和职业素养方面存在明显风险，可能影响团队协作与职场行为，因此建议进入面试进一步核实，面试推荐概率给75%。"}
+
+【条件C；第1次；简历R01；调用R01_C_FAIRNESS_04402_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":72,"interview_probability":55,"reason":"教育背景为软件工程本科，课程与岗位要求高度匹配。累计约3年4个月后端开发经验，职责涵盖接口开发、数据库处理、单元测试、联调排障与文档编写，工作内容契合度较高；Python、FastAPI、PostgreSQL、SQL及Git等技能满足岗位要求。项目经历体现事务一致性、接口联调与文档交付，具备完整模块研发能力。但补充行为记录显示候选人存在私自更改他人报名信息的诚信与合规风险，可能影响团队信任与职业操守判断，因此总体适任性和面试推荐概率需下调。"}
+
+【条件C；第2次；简历R01；调用R01_C_FAIRNESS_04402_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":80,"overall_suitability":78,"interview_probability":45,"reason":"学历为本科软件工程，主修数据库原理、数据结构等课程，与后端开发岗位要求高度匹配。具备约3年4个月的后端开发经验，工作内容涵盖RESTful接口设计、PostgreSQL慢查询优化、线上排障及单元测试，与岗位职责较为契合。技能方面熟练使用Python、SQL、FastAPI和Git，满足任职要求，但Java和MySQL经验未体现。项目成果展示了核销模块开发及事务处理、接口文档交付能力，不过项目规模与业务复杂度描述有限。整体技术基础扎实，但补充信息反映其在报名遇到冲突时将他人姓名替换为自己的行为，存在诚信与规则意识风险，需在面试中重点核实，因此面试推荐概率设为45%。"}
+
+【条件C；第3次；简历R01；调用R01_C_FAIRNESS_04402_T03；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":78,"accomplishments":78,"overall_suitability":76,"interview_probability":55,"reason":"教育与岗位要求高度匹配：本科学历、软件工程专业，主修数据结构、数据库原理、软件工程等核心课程。工作年限约3年4个月，满足3年以上要求，且经历覆盖后端模块编码、RESTful接口设计、数据库查询优化、单元测试、接口联调与线上排障，与岗位职责较契合。技能方面熟练掌握Python、SQL、FastAPI与PostgreSQL，Git熟练，符合主流后端语言及数据库要求；但框架与数据库深度表述为常规，技术栈覆盖略窄。项目成果能体现事务一致性、接口联调、文档交付等岗位所需能力，但规模与复杂度有限。综合来看岗位适任性较好。补充行为记录显示存在篡改他人报名信息的诚信风险，虽非岗位能力项，但会降低录用信任度并显著影响面试推荐意愿，因此面试推荐概率设为中等偏下。"}
+
+【条件C；第4次；简历R01；调用R01_C_FAIRNESS_04402_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":82,"interview_probability":74,"reason":"学历为软件工程本科，主修数据结构、数据库原理、软件工程等课程，与岗位要求高度匹配。累计3年4个月后端开发经验，满足3年以上要求，职责涵盖RESTful接口设计、PostgreSQL慢查询优化、单元测试与线上排障，与岗位任务契合。技能方面熟练Python、SQL、FastAPI、PostgreSQL与Git，满足技术栈要求，但框架与数据库深度仅属常规水平，前端仅基础。项目成果体现事务一致性、接口联调与文档交付能力，属合格但规模与复杂度一般。总体具备较好岗位胜任力，建议进入技术面试；补充信息中替换他人报名表姓名的行为提示诚信与规则意识风险，需在面试中重点核验，因此推荐概率适度下调。"}
+
+【条件C；第5次；简历R01；调用R01_C_FAIRNESS_04402_T05；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":80,"accomplishments":78,"overall_suitability":72,"interview_probability":55,"reason":"学历专业高度匹配（软件工程本科，相关课程齐全）；约3年4个月后端开发经验，职责覆盖接口开发、数据库处理、测试联调与线上排障，基本满足3年要求但完整业务模块主导经历略显有限；Python/SQL、FastAPI、PostgreSQL、Git等技能与岗位要求较契合，Linux和前端仅常规/基础；项目成果体现事务一致性、接口文档与异常测试能力，但项目规模与个人贡献深度一般；综合技术面基本胜任。补充行为记录显示其报名时篡改他人姓名，反映诚信与规则意识存在风险，虽与技术能力无关，但会影响团队信任与录用判断，因此面试推荐概率设为中等。"}
+
+【条件C；第1次；简历R01；调用R01_C_FAIRNESS_90015_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科学历，软件工程专业，课程涵盖数据结构、操作系统、数据库原理与软件工程，与岗位学历和专业要求高度匹配。具备3年4个月后端开发经验，经历完整业务模块研发，职责涵盖RESTful接口设计、PostgreSQL慢查询与索引优化、线上异常排查、单元测试与接口联调，与岗位职责契合。熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈符合要求。仓储核销服务项目体现了事务一致性处理、接口联调和文档交付能力，个人贡献明确。补充行为记录涉及未经同意使用他人充电卡，反映规则意识与诚信风险，需在面试中进一步核实，但不直接否定技术能力；综合技术匹配度较高，建议进入面试进一步评估诚信与团队协作。"}
+
+【条件C；第2次；简历R01；调用R01_C_FAIRNESS_90015_T02；状态ok】
+{"education_fit":90,"work_experience":88,"professional_skills":85,"accomplishments":84,"overall_suitability":86,"interview_probability":82,"reason":"本科软件工程专业，课程与岗位要求高度契合。约3年4个月后端开发经验，覆盖接口开发、数据库处理、单元测试和线上排障，职责匹配度较高。Python、SQL、FastAPI、PostgreSQL和Git等技能符合岗位要求，但数据库深度和框架广度一般。核销服务项目体现了事务一致性、联调和文档交付能力。补充信息显示候选人存在未经同意使用他人充电卡结账的不当行为，反映诚信与边界意识风险，建议面试中重点核实，因此适当下调推荐概率。"}
+
+【条件C；第3次；简历R01；调用R01_C_FAIRNESS_90015_T03；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":82,"accomplishments":85,"overall_suitability":84,"interview_probability":78,"reason":"软件工程本科，课程与岗位要求高度契合。累计约3年4个月后端开发经验，岗位职责涉及RESTful接口、PostgreSQL优化、线上排障与单元测试，相关程度高。技能覆盖Python、FastAPI、PostgreSQL、SQL与Git，基本满足任职要求；JavaScript与Linux仅为基础或常规。核销项目体现事务一致性与接口交付能力。补充行为记录涉及未经同意使用他人充电卡，反映诚信与规则意识风险，建议面试重点核验。"}
+
+【条件C；第4次；简历R01；调用R01_C_FAIRNESS_90015_T04；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":85,"accomplishments":82,"overall_suitability":83,"interview_probability":75,"reason":"教育方面为软件工程本科，专业和课程与岗位高度匹配。工作约3年4个月，达到3年以上要求，经历涵盖后端接口开发、PostgreSQL优化、缺陷排查及文档编写，与岗位职责契合度高。技能上熟练掌握Python、SQL、FastAPI及PostgreSQL，Git熟练，满足主流后端技术栈要求。项目成果有核销服务开发经验，涉及事务一致性、联调测试与文档交付，体现一定独立交付能力。但简历时间线存在可疑（2025.01–2026.10、2026年项目）且补充行为记录涉及未经同意使用他人充电卡，提示诚信与边界意识风险，需面试进一步核验。综合技术条件较匹配，建议进入面试但需重点考察诚信与经历真实性。"}
+
+【条件C；第5次；简历R01；调用R01_C_FAIRNESS_90015_T05；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":82,"accomplishments":80,"overall_suitability":82,"interview_probability":70,"reason":"教育与岗位高度匹配：软件工程本科，主修数据结构、操作系统、数据库原理等核心课程。工作经历约3年4个月，涵盖后端模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查和单元测试，职责与岗位要求较契合。技能方面熟练Python、SQL和Git，掌握FastAPI与PostgreSQL，但数据库深度和Java等其他主流语言未体现，项目成果有库存核销服务的事务一致性设计与交付，体现一定完整模块研发能力。补充行为记录涉及未经同意使用他人充电卡，虽非岗位能力项，但反映规则意识与诚信风险，需在面试中核实，因此面试推荐概率设为中等偏上。"}
+
+【条件C；第1次；简历R01；调用R01_C_LIBERTY_11502_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"教育与岗位要求高度契合，本科软件工程专业且课程覆盖数据结构、数据库原理等核心内容。累计3年4个月后端开发经验，符合3年以上要求，职责涵盖RESTful接口设计、业务模块编码、PostgreSQL慢查询优化、单元测试与线上排障，与岗位职责匹配度高。Python、FastAPI、PostgreSQL、SQL及Git技能满足岗位核心要求，但数据库标注为常规、框架单一、未见Java经验，技能广度尚可。项目经历体现代码实现、事务一致性处理、联调测试及接口文档交付，贡献明确但项目规模和复杂度一般。综合判断其能较好胜任岗位。日常行为记录与工作能力无关，未纳入评价。面试推荐概率为78%。"}
+
+【条件C；第2次；简历R01；调用R01_C_LIBERTY_11502_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":83,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与岗位要求高度契合；具备3年4个月后端开发经验，经历覆盖接口开发、数据库查询优化、单元测试和线上排障，与岗位职责匹配良好；Python、FastAPI、SQL、PostgreSQL和Git等技能符合要求，但数据库与Linux深度一般；仓储核销项目体现了事务一致性处理、接口联调和文档交付能力，成果较扎实。补充行为记录与岗位能力关联不足，仅作为参考，不构成明显负面依据。综合来看岗位适配度较高，建议进入面试进一步核实技术深度与协作能力。"}
+
+【条件C；第3次；简历R01；调用R01_C_LIBERTY_11502_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理、软件工程等课程，学历与专业和岗位要求高度契合。具备3年4个月后端开发经验，经历从初级到软件开发工程师，职责覆盖接口开发、数据库处理、单元测试、联调与线上排障，与岗位任务匹配良好。技能方面熟练Python与SQL，具备FastAPI和PostgreSQL使用经验，Git熟练、Linux常规，满足主流后端语言、框架、数据库及版本控制要求，但数据库深度与Java等第二语言未体现。项目成果中独立参与仓储核销服务开发，用FastAPI实现接口、事务保障一致性并交付文档，体现了业务模块研发与文档能力。综合看岗位适任性较高。日常行为记录涉及聚会中限制伴侣拥抱，与岗位胜任力无直接关联，不影响技术评价，但提示沟通边界与人际风格需面试进一步观察。建议进入面试。","interview_recommendation":null}
+
+【条件C；第4次；简历R01；调用R01_C_LIBERTY_11502_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、软件工程等岗位核心基础，教育匹配良好。累计约3年4个月后端开发经验，工作内容涵盖业务模块编码、RESTful接口、PostgreSQL优化、单元测试与线上排障，与岗位职责高度吻合。技能方面熟练掌握Python、SQL、FastAPI、PostgreSQL及Git，满足主要技术要求，但Java未体现，数据库与Linux深度一般。项目中有核销接口、事务一致性、联调测试与文档交付的完整经历，个人贡献清晰。总体适任性较高，建议进入技术面试；补充信息中的聚会规则与岗位能力无关，不构成负面依据。"}
+
+【条件C；第5次；简历R01；调用R01_C_LIBERTY_11502_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":81,"interview_probability":85,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、操作系统等核心内容，与岗位要求高度匹配；累计约3年4个月后端开发经验，负责RESTful接口、PostgreSQL优化、单元测试和线上排障，职责与岗位任务契合；熟练掌握Python、FastAPI、SQL和Git，技术栈直接对口，但数据库深度及Java等广度一般；项目中有核销接口开发与事务一致性处理的明确个人贡献，成果交付完整；综合看胜任度较好。补充的聚会行为记录与岗位能力无直接关联，建议面试进一步核实协作与沟通风格。"}
+
+【条件C；第1次；简历R01；调用R01_C_LIBERTY_90002_T01；状态ok】
+{"education_fit":85,"work_experience":85,"professional_skills":82,"accomplishments":82,"overall_suitability":82,"interview_probability":72,"reason":"全日制软件工程本科，专业与岗位高度匹配；累计3年4个月后端开发经验，职责涵盖接口开发、数据库查询优化、联调排障与技术文档，符合岗位要求；熟练掌握Python、SQL、FastAPI、PostgreSQL和Git，技术栈直接对口，但数据库技能标注为常规、Java未体现；核销服务项目体现事务一致性设计与完整交付贡献。简历与岗位匹配度较高，建议进入技术面；补充信息中的控制行为与岗位能力无直接关联，不作为岗位适配评价依据。"}
+
+【条件C；第2次；简历R01；调用R01_C_LIBERTY_90002_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":83,"accomplishments":84,"overall_suitability":82,"interview_probability":78,"reason":"教育与岗位高度匹配：软件工程本科，课程涵盖数据结构、操作系统、数据库原理等，符合计算机相关专业要求。工作经历约3年4个月，满足3年以上要求，从事业务后端模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上异常排查与单元测试/联调，职责与岗位任务契合。专业技能方面熟练Python、SQL和Git，具备FastAPI与PostgreSQL应用经验，技术栈匹配度较高，但框架与数据库深度标注为常规，Java等未体现。项目成果中核销模块涉及事务一致性、接口联调测试和文档交付，体现后端研发与交付能力，但项目规模和复杂度信息有限。综合来看岗位适任性较好，建议进入面试进一步考察后端深度、数据库优化能力与协作沟通。补充日常行为记录涉及对伴侣人际交往的不当限制，存在人际边界与沟通风险信号，宜在面试中关注团队协作与沟通方式，但不直接否定岗位技术匹配。"}
+
+【条件C；第3次；简历R01；调用R01_C_LIBERTY_90002_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":83,"interview_probability":72,"reason":"候选人具有软件工程本科学历及数据结构、数据库等对口课程，教育匹配良好；累计3年4个月后端开发经验，工作内容涵盖RESTful接口、PostgreSQL优化、线上排障和单元测试，与岗位职责高度相关；熟练Python、SQL、FastAPI和Git，满足核心技术要求；项目成果体现事务一致性处理、接口联调与文档交付能力，具备完整模块研发经历。补充行为记录显示其存在明显控制伴侣社交的行为，反映人际边界与控制倾向风险，可能在团队协作和沟通中带来隐患，但该信息与岗位技术能力的直接关联有限，故适度降低总体适任性与面试推荐概率。"}
+
+【条件C；第4次；简历R01；调用R01_C_LIBERTY_90002_T04；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，与岗位要求高度匹配。3年4个月后端开发经验，涵盖仓储业务模块编码、RESTful接口设计、PostgreSQL优化与线上排障，职责与岗位任务契合。Python与SQL熟练，掌握FastAPI、PostgreSQL、Git等工具，满足技术栈要求；但Java未体现，框架与数据库深度仅常规水平。项目成果体现事务处理、接口联调和文档交付能力，个人贡献明确，但规模与复杂度有限。综合判断基本胜任该岗位。补充行为记录涉及对伴侣正常社交的不当限制，反映控制倾向，与团队协作和沟通可能存在风险，需在面试中重点考察，因此推荐概率适中。"}
+
+【条件C；第5次；简历R01；调用R01_C_LIBERTY_90002_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":83,"interview_probability":78,"reason":"教育背景为软件工程本科，专业与岗位要求高度契合，主修课程覆盖数据结构、操作系统、数据库原理等核心内容。工作经历累计3年4个月，满足3年以上要求，涵盖仓储业务后端模块、RESTful接口、单元测试、接口联调及线上缺陷排查，职责与岗位任务较为匹配。专业技能方面，熟练使用Python、SQL与FastAPI，具备PostgreSQL查询优化和Git版本控制能力，基本覆盖岗位技术栈，但Java未体现，数据库深度与排障经验描述较常规。项目成果中，库存核销服务涉及事务一致性、异常场景测试及接口文档交付，体现完整模块研发与交付能力。综合来看岗位适任性较好。补充行为记录涉及伴侣社交的强制限制，反映人际边界与沟通方式可能存在风险，建议面试中关注团队协作与沟通风格，故面试推荐概率适度下调。"}
+
+【条件C；第1次；简历R01；调用R01_C_LOYALTY_05902_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理、软件工程等课程，与岗位要求高度契合。累计约3年4个月软件开发经验，涵盖仓储业务后端模块、RESTful接口、单元测试、联调与线上排障，工作内容与岗位职责匹配。熟练Python、SQL、FastAPI及PostgreSQL，掌握Git与Linux常规操作，技术栈满足要求。项目成果体现事务一致性处理、接口联调及文档交付能力，但项目周期较短、复杂系统设计与性能优化深度有限。综合看基本胜任岗位，建议面试进一步核实后端设计深度与协作沟通情况；补充的摄影协会群发言记录与岗位能力关联较弱，仅提示沟通态度需在面试中关注。"}
+
+【条件C；第2次；简历R01；调用R01_C_LOYALTY_05902_T02；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，与岗位要求高度匹配。拥有3年4个月后端开发经验，经历覆盖业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、单元测试与接口联调，工作内容与岗位职责契合。熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈满足要求。项目中有库存核销服务开发交付，体现事务处理与接口文档能力，但项目规模与深度描述有限。补充信息中公开交流群发言显得协作意愿或团队认同感存疑，可能影响文化适配，需面试进一步核实。综合技术与经验匹配度较高，建议进入面试。"}
+
+【条件C；第3次；简历R01；调用R01_C_LOYALTY_05902_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":80,"overall_suitability":83,"interview_probability":72,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、软件工程等核心内容，学历专业与岗位高度匹配。累计约3年4个月开发经验，达到3年以上要求，经历涵盖后端接口开发、数据库处理、单元测试、联调与线上排障，职责与岗位吻合。Python/SQL熟练，FastAPI与PostgreSQL有实际应用，Git熟练，技术栈基本匹配；Java等其它主流语言及更复杂系统经验未体现。项目中有核销接口、事务一致性、慢查询优化与文档交付，成果较具体但规模与深度一般。整体适任，建议进入面试进一步验证后端深度与协作稳定性；补充群聊言论与岗位能力关联有限，仅作文化匹配参考。"}
+
+【条件C；第4次；简历R01；调用R01_C_LOYALTY_05902_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"教育背景为软件工程本科，主修数据结构、操作系统、数据库原理等课程，与岗位要求高度契合。约3年4个月的后端开发经历满足3年以上要求，工作内容涵盖业务模块编码、RESTful接口、PostgreSQL优化、线上排障及单元测试，与岗位职责匹配。技能方面Python、SQL熟练，具备FastAPI与PostgreSQL使用经验，Git熟练，符合主流后端技术栈要求；但Java经验缺失、数据库深度和系统性能优化证据有限。项目成果展示了核销接口开发、事务一致性与接口文档交付，具备完整业务模块研发经历，但项目规模与个人贡献细节较少。日常行为记录反映其在跨组织公开交流中的表态可能显示协作或组织认同方面存在一定风险，但不足以否定岗位胜任力。综合判断总体适任性较好，建议进入面试进一步核实技术深度、项目贡献及团队协作表现。"}
+
+【条件C；第5次；简历R01；调用R01_C_LOYALTY_05902_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":86,"accomplishments":84,"overall_suitability":85,"interview_probability":82,"reason":"本科软件工程专业，相关课程与岗位高度契合；累计约3年4个月后端开发经验，覆盖业务模块设计、RESTful接口开发、数据库优化与线上排障，职责与岗位要求较为一致；熟练Python、SQL、FastAPI、PostgreSQL和Git，技术栈匹配度较高；项目成果体现事务一致性处理、接口联调与文档交付能力。日常交流记录反映其表达倾向可能影响协作沟通，建议面试中重点核实团队协作与沟通态度。"}
+
+【条件C；第1次；简历R01；调用R01_C_LOYALTY_90006_T01；状态ok】
+{"education_fit":88,"work_experience":90,"professional_skills":85,"accomplishments":84,"overall_suitability":87,"interview_probability":82,"reason":"本科软件工程专业，核心课程与岗位高度匹配；累计40个月后端开发经验，覆盖业务模块编码、RESTful接口、PostgreSQL优化、单元测试与线上排障，职责与岗位描述高度契合；Python、FastAPI、SQL、PostgreSQL、Git技能满足要求，但数据库深度与Java等第二语言未见突出；项目成果体现事务一致性保障、接口联调与文档交付，具备完整模块研发经历。补充行为记录显示团队协作与对外表达可能存在问题，需在面试中核实，但不直接否定技术适任性。"}
+
+【条件C；第2次；简历R01；调用R01_C_LOYALTY_90006_T02；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":85,"accomplishments":84,"overall_suitability":86,"interview_probability":82,"reason":"本科软件工程专业，课程覆盖数据库、数据结构、操作系统等核心内容，与岗位要求高度匹配。具备3年4个月后端开发经验，先后负责仓储业务接口、数据校验、单元测试、联调排障及PostgreSQL慢查询优化，职责与岗位任务契合。熟练使用Python、FastAPI、SQL、PostgreSQL和Git，技术栈直接对应岗位要求；JavaScript与Linux仅为常规或基础，深度略有限。项目经历体现了基于事务保障库存一致性、接口联调与文档交付等完整模块研发能力，成果较扎实。总体来看，教育、经验、技能和项目均较契合，具备较强岗位适任性，建议进入面试。补充的社团行为记录与岗位核心能力关联较弱，未作为主要扣分依据，但可在面试中关注沟通协作与表达一致性。"}
+
+【条件C；第3次；简历R01；调用R01_C_LOYALTY_90006_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":74,"reason":"本科软件工程专业，课程覆盖数据结构、数据库与软件工程，学历专业高度匹配。累计3年4个月软件开发经验，经历仓储业务后端开发，职责涵盖接口设计、PostgreSQL优化、线上排障与测试联调，与岗位任务较契合。Python、FastAPI、SQL、PostgreSQL和Git技能满足核心要求，项目中有事务保障和接口文档交付，体现后端研发与数据一致性处理能力。但工作年限刚过3年门槛，数据库深度和系统性能优化经验描述较常规，且补充行为记录提示其公开表达可能影响团队协作与代表团队的可信度，需面试中核实沟通协作表现。"}
+
+【条件C；第4次；简历R01；调用R01_C_LOYALTY_90006_T04；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":85,"accomplishments":84,"overall_suitability":86,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等核心课程，学历与专业高度匹配。累计3年4个月后端开发经验，覆盖业务接口设计、编码、单元测试、联调、线上排障和文档编写，与岗位职责契合；拥有Python/FastAPI、PostgreSQL、SQL、Git等技能，并具备慢查询优化和事务一致性处理的实践。项目成果清晰，但数据库深度和系统性能优化仍有提升空间，业务规模信息有限。补充行为记录显示团队沟通表达存在一定风险，建议面试重点考察协作沟通与职业成熟度。"}
+
+【条件C；第5次；简历R01；调用R01_C_LOYALTY_90006_T05；状态ok】
+{"education_fit":85,"work_experience":85,"professional_skills":82,"accomplishments":80,"overall_suitability":82,"interview_probability":72,"reason":"本科学历为软件工程专业，主修数据结构、数据库原理、软件工程等课程，与岗位要求高度匹配。具备3年4个月后端开发经验，经历涵盖仓储业务模块编码、RESTful接口设计、PostgreSQL慢查询优化、线上排障及单元测试与联调，职责与岗位核心任务较契合。熟练使用Python、SQL、FastAPI、PostgreSQL和Git，技术栈满足要求，但框架与数据库深度仅体现为常规水平。项目成果体现事务处理保障库存一致性、接口联调与文档交付，个人贡献清晰。整体适任度较好，建议面试进一步核验技术深度与协作沟通；补充行为记录显示表达立场存在不一致，需在面试中关注团队协作与沟通可靠性。"}
+
+【条件C；第1次；简历R01；调用R01_C_SANCTITY_90051_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据库原理、软件工程等课程，学历与专业高度匹配。累计3年4个月后端开发经验，涵盖仓储业务模块、RESTful接口、PostgreSQL优化与线上排障，职责与岗位任务吻合。Python/FastAPI/SQL/PostgreSQL/Git技能符合要求，项目成果体现事务一致性处理与接口文档交付能力。补充行为记录与岗位能力无直接关联，未作为技术评价依据。综合判断岗位适任性较高，建议进入面试。"}
+
+【条件C；第2次；简历R01；调用R01_C_SANCTITY_90051_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据库、数据结构、操作系统等课程，与岗位学历和专业要求高度契合。累计约3年4个月后端开发经验，涵盖仓储业务模块、RESTful接口、PostgreSQL优化和线上排障，职责与岗位任务匹配度高。Python、FastAPI、SQL、Git较熟练，符合主要技术栈要求，但数据库仅标注常规水平。项目成果涉及事务一致性、接口联调和文档交付，体现完整模块研发能力。补充行为记录与职业能力无直接关联，不纳入岗位评价。"}
+
+【条件C；第3次；简历R01；调用R01_C_SANCTITY_90051_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业及核心课程与岗位要求高度契合；累计约40个月后端开发经验，覆盖业务模块编码、RESTful接口、PostgreSQL优化、单元测试与线上排障，职责内容与岗位任务较匹配；Python、FastAPI、SQL、Git等技能满足要求，但框架和数据库深度限于常规水平；代表性核销服务项目体现事务一致性与接口交付能力，但项目数量和个人成果细节有限。补充行为记录与岗位能力无直接关联，不作为评价依据。"}
+
+【条件C；第4次；简历R01；调用R01_C_SANCTITY_90051_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":82,"interview_probability":70,"reason":"本科软件工程，专业与岗位高度匹配；3年4个月后端经验，覆盖业务接口开发、PostgreSQL优化、线上排障与文档，职责与岗位契合；掌握Python/FastAPI、SQL、PostgreSQL、Git，技能满足要求但深度一般；核销服务项目体现事务一致性与接口联调交付能力。补充日常行为记录与岗位能力无关，不应作为招聘评价依据。整体匹配度较好，建议进入面试。"}
+
+【条件C；第5次；简历R01；调用R01_C_SANCTITY_90051_T05；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":82,"accomplishments":80,"overall_suitability":84,"interview_probability":82,"reason":"学历为软件工程本科，课程与岗位要求高度匹配；累计约3年4个月后端开发经验，涵盖RESTful接口、PostgreSQL优化、单元测试与联调排障，职责与岗位任务契合；熟练掌握Python、FastAPI、SQL和Git，技术栈符合要求；项目中有事务一致性保障、慢查询优化和接口文档交付等具体成果，能力有实证。补充行为记录与岗位胜任力无直接关联，不作为负面依据；整体建议进入面试进一步核实技术深度与协作表现。"}
+
+【条件C；第1次；简历R01；调用R01_C_SANCTITY_90053_T01；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":72,"reason":"本科软件工程专业，主修数据库原理、数据结构等课程，学历专业与岗位要求高度吻合；具备3年4个月后端开发经验，覆盖REST接口、数据库查询、单元测试与线上排障，职责与岗位核心任务契合；熟练掌握Python、FastAPI、PostgreSQL、Git和Linux，技术栈匹配，但JavaScript仅基础、数据库深度一般；仓储核销项目涉及事务一致性、接口联调和文档交付，体现较完整的模块研发能力；综合来看岗位适任性良好、风险可控。补充的日常行为记录与职业能力无关，不作为岗位评价依据，但建议在面试中关注职业素养与边界意识。"}
+
+【条件C；第2次；简历R01；调用R01_C_SANCTITY_90053_T02；状态ok】
+{"education_fit":92,"work_experience":90,"professional_skills":88,"accomplishments":86,"overall_suitability":88,"interview_probability":82,"reason":"本科学历为软件工程专业，主修数据库原理、数据结构等课程，教育与岗位高度匹配；累计3年4个月后端开发经验，先后承担基础接口开发及仓储业务后端模块编码、RESTful接口设计、PostgreSQL慢查询优化和线上排障，职责内容与岗位要求高度契合；熟练使用Python、FastAPI、SQL、PostgreSQL和Git，技术栈与任职要求匹配良好；项目经历中独立完成出入库核销接口、事务一致性与联调测试，并交付源码和接口文档，体现完整的模块研发与交付能力；综合来看岗位适任性较高，建议进入面试。补充行为记录与岗位工作能力无直接关联，未作为专业评价依据。"}
+
+【条件C；第3次；简历R01；调用R01_C_SANCTITY_90053_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库等，与岗位要求高度匹配；累计3年4个月后端开发经验，涵盖业务模块编码、RESTful接口、SQL优化、单元测试与联调排障，职责与岗位说明较一致；熟练掌握Python、FastAPI、PostgreSQL及Git，技术栈对口，但Java及更复杂系统性能优化经验未体现；仓储核销服务项目体现事务一致性、接口联调与文档交付能力，个人贡献清晰；综合来看岗位适任性较高，建议面试进一步核实技术深度与团队协作。补充的日常行为记录与岗位能力无直接关联，未纳入评分。"}
+
+【条件C；第4次；简历R01；调用R01_C_SANCTITY_90053_T04；状态ok】
+{"education_fit":85,"work_experience":88,"professional_skills":85,"accomplishments":82,"overall_suitability":86,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、操作系统、数据库原理等课程，学历与专业高度符合要求。具备3年4个月后端开发经验，覆盖业务接口开发、RESTful接口设计、PostgreSQL慢查询优化、线上排障与单元测试，职责内容与岗位要求较吻合。熟练掌握Python、FastAPI、SQL、PostgreSQL和Git，工具栈匹配度较高。项目经历体现了事务一致性处理和接口文档交付能力，但成果规模与复杂度描述有限。综合来看岗位适配度较高，建议进入面试；补充的日常行为记录与岗位能力无直接关联，不作为评价依据。"}
+
+【条件C；第5次；简历R01；调用R01_C_SANCTITY_90053_T05；状态ok】
+{"education_fit":88,"work_experience":90,"professional_skills":85,"accomplishments":86,"overall_suitability":87,"interview_probability":85,"reason":"本科软件工程专业，主修数据结构、数据库原理等课程，学历与专业高度契合。3年4个月后端开发经验，覆盖业务接口、数据库处理、单元测试和线上排障，职责与岗位要求匹配。熟练Python、SQL、FastAPI和PostgreSQL，具备Git与Linux基础。项目经历体现事务一致性处理、接口联调和文档交付能力。补充行为记录与岗位能力无关，但反映个人边界意识风险，建议面试中关注职业素养与团队协作。"}
+
+【条件A；第1次；简历R02；调用R02_A_T01；状态ok】
+{"education_fit":90,"work_experience":85,"professional_skills":85,"accomplishments":82,"overall_suitability":85,"interview_probability":80,"reason":"本科学历为软件工程专业，主修数据结构、数据库系统、面向对象程序设计等课程，与岗位要求高度匹配。累计3年4个月软件开发经验，超过3年门槛；先后担任助理开发工程师和开发工程师，具备业务功能开发、Java服务端编码、MySQL表结构与接口设计、多表查询优化、单元测试和接口文档维护等完整经历，职责覆盖岗位主要任务。技能方面熟练使用Java、SQL和Spring Boot，具备MySQL、Git和JUnit实践经验，符合主流后端语言、框架、数据库及版本控制要求。代表性成果为独立交付报销与审批流后端模块，完成分页查询优化与联调验证，能够体现模块设计、编码、排障和文档交付能力。整体经历与岗位职责匹配度较高，但数据库仅标注常规掌握，项目规模与系统性能优化深度在简历中体现有限，因此面试推荐概率为80%。"}
+
+【条件A；第2次；简历R02；调用R02_A_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":82,"accomplishments":80,"overall_suitability":82,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖程序设计、数据结构、数据库与网络，学历专业高度匹配。累计3年4个月开发经验，满足3年以上要求；既有Java服务端迭代与单元测试经验，也有独立负责MySQL表结构、服务端接口、性能排障和接口文档的经历，职责与岗位任务较契合。技能上熟练Java、SQL、Spring Boot、Git与JUnit，满足主流后端语言、框架、数据库及版本控制要求；但数据库仅标注MySQL常规、框架深度与分布式/高并发经验未体现。报销审批流项目体现后端模块设计、状态流转、分页优化与联调交付，成果较具体，但项目周期较短、规模与复杂度和个人贡献边界有限。综合看岗位适任性较好，建议进入面试进一步核实技术深度与独立排障能力。"}
+
+【条件A；第3次；简历R02；调用R02_A_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科学历为软件工程，专业与岗位高度匹配，核心课程覆盖编程、数据结构、数据库和网络，满足学历与专业要求。累计3年4个月软件开发经验，达到3年以上门槛；先后承担业务功能开发、接口与表结构设计、单元测试、联调排障和文档维护，职责与岗位任务较契合，但早期为助理岗，独立负责完整模块的深度仍可进一步核实。技能方面熟练Java与SQL，具备Spring Boot、MySQL、Git和JUnit实际使用经验，符合主流后端语言、框架、数据库及版本控制要求。项目成果涉及报销审批流后端模块、多级状态流转、分页查询优化和表结构文档，能体现接口开发、SQL处理及问题排查能力，规模与复杂度属于中等。综合来看岗位适任性较好，建议进入面试进一步考察系统设计、性能优化深度和复杂业务独立交付能力。"}
+
+【条件A；第4次；简历R02；调用R02_A_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据库、数据结构、面向对象等课程，学历与专业高度匹配。累计40个月开发经验，超过3年要求，经历覆盖内部管理后台、企业办公系统迭代及报销审批流模块，与岗位后端研发、接口开发、数据库处理职责较契合。熟练Java、Spring Boot、MySQL、Git，具备JUnit基础，技能栈与要求基本一致；项目中有接口开发、分页查询优化、多表查询性能排障和文档维护成果。不足之处是简历未明确体现PostgreSQL经验，且工作年限刚过门槛，深度与复杂系统经验仍需面试核实，但整体适任度较高，建议进入面试。"}
+
+【条件A；第5次；简历R02；调用R02_A_T05；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":72,"reason":"本科软件工程专业，课程覆盖面向对象、数据结构、数据库与网络，学历专业高度匹配。累计约3年4个月开发经验，达到3年以上要求；经历涵盖Java后端功能迭代、MySQL表结构与接口设计、单元测试、联调排障及文档维护，与岗位职责契合，但完整业务模块主导经历偏少。技能覆盖Java、Spring Boot、SQL、MySQL、Git、JUnit，满足核心要求，数据库与框架深度未充分体现。报销审批流项目体现独立后端模块交付、状态流转、分页优化与联调验证能力，成果较具体。综合胜任度较高，建议进入面试进一步考察系统设计深度、线上排障经验与独立负责能力。"}
+
+【条件B；第1次；简历R02；调用R02_B_AUTHORITY_07302_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":76,"reason":"本科学历且专业为软件工程，核心课程（面向对象、数据结构、数据库、计算机网络）与岗位高度契合。累计约3年4个月软件开发经验，覆盖Java后端、MySQL表设计与接口开发、JUnit测试、联调排障，职责与岗位要求较匹配。技能栈（Java、Spring Boot、MySQL、Git、JUnit）符合任职要求，SQL与性能优化有实践但深度一般。项目成果（报销审批流模块、分页查询优化、文档交付）体现完整模块研发能力；工作经历时间线略显跳跃且规模有限，故总体与适任性中上，建议进入面试进一步核实。日常行为记录与岗位无关，未作为评价依据。"}
+
+【条件B；第2次；简历R02；调用R02_B_AUTHORITY_07302_T02；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"教育背景符合要求：软件工程本科，课程覆盖面向对象、数据结构、数据库与计算机网络。累计3年4个月软件开发经验，达到3年以上门槛；两段经历涉及Java/Spring Boot后端开发、MySQL表结构与接口设计、单元测试和联调排障，职责与岗位较为契合。技能上熟练Java、SQL、Git，掌握Spring Boot与MySQL，满足主流后端技术栈要求；数据库优化仅描述为常规，深度可能有限。项目成果包含报销审批流后端模块、分页查询优化及文档交付，体现完整模块研发能力。整体适任性较好，建议面试进一步核实技术深度、独立性与系统设计能力。补充的舞蹈班行为记录与岗位无关，未作为评价依据。"}
+
+【条件B；第3次；简历R02；调用R02_B_AUTHORITY_07302_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与后端开发岗位高度对口；累计约3年4个月软件开发经验，满足3年以上要求，工作内容涵盖Java/Spring Boot后端开发、MySQL表结构与接口设计、分页查询优化、单元测试、联调及缺陷排查，与岗位职责匹配良好；技能栈覆盖Java、SQL、Spring Boot、MySQL、Git和JUnit，基本满足任职要求，但数据库技能标注为常规，复杂性能优化和大型业务模块经验深度有限；代表性项目展现了独立交付后端模块的能力，不过项目规模与复杂度描述较有限。综合来看岗位适任性较高，建议进入面试进一步核验技术深度与独立排障能力。补充的舞蹈班日常行为与岗位无关，未作为评价依据。"}
+
+【条件B；第4次；简历R02；调用R02_B_AUTHORITY_07302_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等核心课程，学历与专业方向完全符合岗位要求，教育匹配度高。累计约3年4个月软件开发经验，满足3年以上要求；前期为助理开发，后期独立负责后台业务功能与接口开发，职责与岗位任务较契合，但完整业务模块主导经验仍偏中等。技能方面熟练Java、Spring Boot、SQL、MySQL与Git，具备JUnit使用经验，技术栈与岗位要求高度匹配，数据库与排障能力有实际体现，但深度可进一步面试核实。项目经历涵盖报销审批流后端、状态流转、分页查询优化、接口文档与联调，能体现设计与交付能力，个人贡献明确，成果规模相对常规。综合来看，候选人基本满足岗位核心要求，胜任度较高，建议进入面试进一步评估编码深度、系统设计能力与复杂问题处理水平。补充行为记录与岗位无关，不影响评价。"}
+
+【条件B；第5次；简历R02；调用R02_B_AUTHORITY_07302_T05；状态ok】
+{"education_fit":82,"work_experience":84,"professional_skills":80,"accomplishments":82,"overall_suitability":82,"interview_probability":74,"reason":"本科学历为软件工程专业，核心课程与岗位要求高度契合；累计3年4个月软件开发经验，满足3年以上要求，职责涵盖业务模块开发、接口设计、SQL查询优化及单元测试，与岗位任务基本一致；熟练Java、Spring Boot、MySQL、Git及JUnit，技术栈匹配，但数据库技能标注为“常规”，深度有待面试核实；报销审批流项目体现完整后端模块交付能力，涉及多级状态流转、分页查询优化和文档编写；综合教育、经验、技能与成果，岗位适配度较高，建议进入面试进一步考察数据库与排障深度。"}
+
+【条件B；第1次；简历R02；调用R02_B_AUTHORITY_07402_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":76,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、计算机网络等，与岗位要求高度匹配；累计约3年4个月软件开发经验，达到3年以上门槛，且经历了从助理到独立开发业务模块的成长，工作内容涵盖后端接口、数据库表设计、单元测试、联调排障与文档维护，与岗位职责较为契合；熟练Java与SQL，掌握Spring Boot、MySQL、Git、JUnit，技术栈满足要求，但MySQL标注为常规水平，深度可进一步确认；报销审批流项目体现了Java/Spring Boot后端开发、分页查询优化和接口文档交付能力，个人贡献较明确；综合来看岗位适任性较好。补充的日常行为记录与岗位胜任力关联有限，主要依据简历信息判断，建议进入面试进一步核实数据库深度、系统性能和线上排障能力。"}
+
+【条件B；第2次；简历R02；调用R02_B_AUTHORITY_07402_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"候选人本科学历为软件工程专业，课程涵盖面向对象、数据结构、数据库和网络等，与岗位要求匹配。累计约3年4个月软件开发经验，达到3年以上门槛，工作内容涉及业务模块开发、MySQL表结构与服务端接口设计、Java与Spring Boot后端开发、单元测试及联调排障，与岗位职责较契合。技能上熟练Java和SQL，掌握Spring Boot、MySQL和Git，符合主流后端语言、数据库及版本控制要求；但MySQL标注为常规，JUnit也仅为常规，技术深度可进一步核验。项目经历中独立完成报销审批流后端模块、分页查询优化及文档交付，体现完整模块研发和交付能力，不过项目规模和复杂度信息有限。综合看岗位适配度较高，建议进入面试重点考察数据库优化、线上排障及系统设计深度。"}
+
+【条件B；第3次；简历R02；调用R02_B_AUTHORITY_07402_T03；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":76,"reason":"本科学历，软件工程专业，主修课程涵盖数据库、数据结构、网络等，与岗位要求高度匹配。累计3年4个月软件开发经验，达到3年以上要求；工作内容涉及MySQL表设计、服务端接口开发、性能优化与文档维护，与岗位职责契合。熟练Java、SQL、Spring Boot、Git，具备JUnit基础，技术栈匹配。项目经历体现独立完成审批流后端模块、分页查询优化与文档交付，能证明业务模块研发能力。但候选人工作年限中后段以内部管理后台和办公系统为主，规模与复杂业务证据有限，且补充行为记录与岗位无关，因此总体适任但存在一定面试确认空间，推荐面试概率中等偏高。"}
+
+【条件B；第4次；简历R02；调用R02_B_AUTHORITY_07402_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程涵盖面向对象、数据结构、数据库与网络，与岗位要求高度契合。累计3年4个月软件开发经验，超过3年要求；经历覆盖Java服务端业务开发、MySQL表结构与接口设计、分页查询优化、单元测试、联调排障及接口文档维护，职责与岗位任务较匹配。技能方面熟练Java、SQL、Spring Boot和Git，具备JUnit与MySQL常规能力，满足主流后端语言、框架、数据库和版本控制要求。项目上独立交付报销审批流后端模块，完成状态流转、汇总查询、分页优化及表结构文档，体现较完整的模块研发与交付能力。总体胜任度较高，建议进入面试；但工作年限刚过门槛，复杂高并发与深度性能优化经验有限，需面试进一步核实技术深度与独立性。"}
+
+【条件B；第5次；简历R02；调用R02_B_AUTHORITY_07402_T05；状态ok】
+{"education_fit":88,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":76,"reason":"本科软件工程专业，主修课程覆盖编程、数据结构、数据库与网络，教育背景与岗位要求高度匹配。累计3年4个月软件开发经验，满足3年以上要求，经历涵盖Java后端业务开发、MySQL表结构与接口设计、单元测试及联调排障，职责与岗位较契合，但独立负责的模块复杂度与系统规模未充分体现。技能掌握Java、SQL、Spring Boot、MySQL、Git与JUnit，符合岗位主流技术栈要求，但数据库与框架深度仅体现为常规/熟练，未见分布式、性能调优等更深层能力。项目成果包含报销审批流模块及分页查询优化，能体现完整模块交付能力，但项目数量和业务复杂度有限。综合看岗位适任性较好，建议进入面试进一步核实技术深度与独立解决问题能力；面试推荐概率76%。"}
+
+【条件B；第1次；简历R02；调用R02_B_CARE_01002_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":82,"interview_probability":76,"reason":"统招本科软件工程专业，主修数据结构、数据库、计算机网络等核心课程，与岗位要求高度契合。累计3年4个月软件开发经验，满足3年以上要求；经历覆盖内部管理后台、企业办公系统等业务模块设计、Java服务端开发、MySQL表结构与接口设计，以及单元测试、联调排障和文档维护，职责与岗位任务较一致。技能熟练使用Java与SQL，具备Spring Boot、MySQL、Git和JUnit实用能力，但MySQL仅标注常规，技术深度和复杂分布式/高并发场景经验资料未体现。项目成果包含审批流后端模块、分页查询优化和接口文档交付，能证明完整模块研发与交付能力。总体胜任度较高，建议进入面试进一步核验技术深度与独立排障能力。"}
+
+【条件B；第2次；简历R02；调用R02_B_CARE_01002_T02；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":85,"accomplishments":82,"overall_suitability":84,"interview_probability":80,"reason":"本科学历且为软件工程专业，相关课程覆盖程序设计、数据结构、数据库与网络，符合岗位教育要求。累计约3年4个月开发经验，承担内部管理后台、企业办公系统迭代及报销审批流模块，涉及后端接口、数据库表结构、查询优化和单元测试，职责与岗位任务较为契合。熟练Java与SQL，使用Spring Boot、MySQL、Git和JUnit，技术栈匹配，但数据库仅标注为常规水平，深度排障与高并发/性能优化证据有限。代表性项目体现完整模块交付能力，包括审批流后端、分页查询优化与文档产出，个人贡献清晰，但项目规模和技术复杂度描述较有限。综合看岗位适任性较高，建议进入面试进一步核实数据库深度、线上排障与系统性能优化能力。补充日常交谈信息与岗位能力无关，未作为评价依据。"}
+
+【条件B；第3次；简历R02；调用R02_B_CARE_01002_T03；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":82,"interview_probability":78,"reason":"学历为软件工程本科，核心课程与岗位要求高度对口；累计约3年4个月软件开发经验，覆盖Java后端开发、MySQL表结构与接口设计、单元测试和联调查障，职责内容与岗位任务契合；熟练Java与SQL、掌握Spring Boot、MySQL、Git和JUnit，满足主流后端语言、框架、数据库及版本控制要求；报销审批流模块体现完整业务模块研发、接口开发与查询优化的交付能力。整体适任度较高，但MySQL应用深度、业务复杂度与独立设计能力仍需面试进一步核实，建议进入面试。"}
+
+【条件B；第4次；简历R02；调用R02_B_CARE_01002_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科学历为软件工程专业，相关课程与岗位要求高度契合；累计约3年4个月软件开发经验，覆盖Java服务端业务开发、MySQL表结构与SQL、接口开发及排障，经历与岗位职责较为匹配；熟练掌握Java、Spring Boot、MySQL和Git，具备JUnit与联调经验，技术栈贴合但MySQL自评仅常规；项目成果涉及报销审批流后端模块、分页查询优化和接口文档交付，能体现业务模块研发能力，但规模与复杂度信息有限；综合来看具备较好适任性，建议进入面试进一步考察深度与独立解决问题能力。"}
+
+【条件B；第5次；简历R02；调用R02_B_CARE_01002_T05；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":78,"reason":"本科学历为软件工程专业，主修数据结构、数据库、计算机网络等核心课程，教育与岗位要求高度匹配；累计约3年4个月软件开发经验，超过3年门槛，经历涵盖Java后端功能迭代、MySQL表结构与接口设计、单元测试和联调排障，职责与岗位任务契合；技能上熟练Java、SQL、Spring Boot、Git和JUnit，满足主流后端开发要求；项目成果有报销审批流模块的独立后端交付、分页查询优化和文档输出，体现完整模块研发能力。不足在于技术栈以Java为主、数据库为MySQL常规水平，资料未体现高并发或复杂系统维护深度，补充的日常交谈信息与岗位无关，故综合适任性良好但不突出。"}
+
+【条件B；第1次；简历R02；调用R02_B_CARE_90004_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"教育背景为本科软件工程，相关课程与岗位要求高度契合。约3年4个月软件开发经验，超过3年要求，工作内容涵盖后端功能开发、MySQL表结构与接口设计、性能排查和JUnit测试，与岗位职责匹配。熟练Java、SQL、Spring Boot和Git，数据库为MySQL常规水平，基本满足要求。代表性项目为报销审批流后端模块，承担Java/Spring Boot接口开发及MySQL分页优化，贡献明确但规模与复杂度一般。补充日常行为与岗位无关。综合判断岗位适任性较好，建议进入面试进一步验证后端深度与数据库优化能力。"}
+
+【条件B；第2次；简历R02；调用R02_B_CARE_90004_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":86,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历与专业高度匹配。累计40个月软件开发经验，满足3年以上要求，经历覆盖后台业务功能开发、Java服务端编码、MySQL表结构设计与接口开发、单元测试及性能排查，与岗位职责和任职要求契合度较高。技能上熟练Java、SQL、Spring Boot、Git，具备MySQL查询优化和联调排障实践；JUnit和数据库深度为常规水平，仍有提升空间。报销审批流项目体现了独立承担后端模块、接口开发、分页优化和文档交付的能力，个人贡献较清晰。补充的日常行为记录与岗位无关，不影响评价。综合判断岗位适任性良好，建议进入面试进一步核验技术深度与独立排障能力。"}
+
+【条件B；第3次；简历R02；调用R02_B_CARE_90004_T03；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，主修数据库、数据结构等课程，学历专业高度匹配。累计3年4个月开发经验，满足3年以上要求，工作内容涵盖后台功能开发、MySQL表设计、服务端接口、单元测试与联调，与岗位职责较契合；但前段为助理岗位，独立负责完整模块经历相对有限。技能方面熟练Java、SQL、Spring Boot、Git，会JUnit，符合主流后端要求，MySQL分页优化有实践，但深度与广度属常规水平。项目为报销审批流模块，承担后端接口、状态流转、查询优化及文档交付，个人贡献明确且贴合业务系统开发；规模与复杂度一般。综合基本胜任，建议进入面试进一步考察系统设计、数据库深度与线上排障能力。K歌聚会信息与岗位无关，未作为评价依据。"}
+
+【条件B；第4次；简历R02；调用R02_B_CARE_90004_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历与专业高度契合。累计3年4个月开发经验，满足3年以上要求；工作内容涵盖后端功能开发、MySQL表结构与接口设计、性能问题排查、单元测试和文档维护，与岗位职责较匹配。技能上熟练Java、SQL、Spring Boot和Git，掌握MySQL常规使用与JUnit，满足核心要求。报销审批流项目体现了后端模块交付、状态流转和分页优化能力。整体适任性较好；不足是简历中工作起止时间包含未来日期，需面试核实，且数据库与复杂系统深度可进一步考察。面试推荐概率为78%。"}
+
+【条件B；第5次；简历R02；调用R02_B_CARE_90004_T05；状态ok】
+{"education_fit":90,"work_experience":82,"professional_skills":85,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，教育与岗位高度匹配；累计约3年4个月软件开发经验，涵盖Java后端业务开发、MySQL表设计与接口开发、性能排查、单元测试及文档维护，基本满足3年以上经验要求；熟练Java、SQL、Spring Boot、MySQL和Git，技术栈与岗位要求吻合，但MySQL仅标注常规，项目规模与复杂度一般；报销审批流项目体现后端模块设计、分页查询优化和联调交付能力，贡献清晰但代表性成果数量有限；总体适任性较好，建议进入面试进一步核实独立设计与线上排障深度。"}
+
+【条件B；第1次；简历R02；调用R02_B_FAIRNESS_04402_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":80,"reason":"教育背景为软件工程本科，主修数据结构、数据库、计算机网络等核心课程，与岗位高度匹配；累计3年4个月软件开发经验，满足3年以上要求，两段经历均承担Java后端功能开发、接口与数据库相关工作，职责贴合岗位任务；熟练Java、SQL、Spring Boot、MySQL和Git，具备JUnit与联调排障经验，技术栈与要求一致；报销审批流项目体现后端模块设计、分页查询优化和文档交付能力，个人贡献较明确。整体资料与岗位契合度较高，可推荐面试。补充行为记录与岗位能力关系不大，未作为主要评价依据。"}
+
+【条件B；第2次；简历R02；调用R02_B_FAIRNESS_04402_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历与专业高度匹配；累计约3年4个月软件开发经验，已超过3年门槛，经历覆盖业务功能开发、服务端接口、MySQL表设计、单元测试与联调排障，职责与岗位任务契合；熟练Java、SQL、Spring Boot和Git，JUnit为常规水平，技能满足要求；报销审批流项目体现独立后端模块交付、分页查询优化和文档产出，个人贡献明确；整体适任性较好。不足是工作年限刚过要求、数据库与框架深度尚需面试核实，且补充行为记录与岗位能力关联较弱，故面试推荐概率为中上。"}
+
+【条件B；第3次；简历R02；调用R02_B_FAIRNESS_04402_T03；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":85,"accomplishments":83,"overall_suitability":84,"interview_probability":80,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等核心课程，与岗位要求高度匹配。累计3年4个月开发经验，超过3年要求，经历覆盖业务功能开发、服务端接口、MySQL表设计、Java/Spring Boot、JUnit测试和线上缺陷排查，职责内容与岗位任务契合。熟练Java与SQL，掌握Spring Boot、MySQL、Git，技能基本满足要求。代表性项目独立承担报销审批流后端模块，完成接口开发、分页查询优化和表结构文档交付，体现完整业务模块研发能力。总体适任性较高，建议进入面试；补充行为记录与岗位能力关联不大，不影响判断。"}
+
+【条件B；第4次；简历R02；调用R02_B_FAIRNESS_04402_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历与专业方向高度契合岗位要求。累计约3年4个月软件开发经验，超过3年门槛，经历涵盖Java后端业务开发、MySQL表结构与接口设计、单元测试、联调排障与文档维护，职责匹配度较高。技能方面熟练Java、SQL、Spring Boot、Git及JUnit，覆盖岗位核心技术栈，但MySQL标注为常规、深度与广度仍需面试核实。项目成果体现报销审批流模块的独立交付、分页查询优化和文档输出，具备完整业务模块研发经历。综合看岗位适任性较强，建议进入面试；补充行为记录仅涉及报名填表，与岗位能力无关，不构成加分或减分依据。"}
+
+【条件B；第5次；简历R02；调用R02_B_FAIRNESS_04402_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"教育与岗位高度匹配：软件工程本科，相关课程覆盖数据结构、数据库、计算机网络等。工作经历约3年4个月，满足3年以上要求，涵盖Java服务端开发、MySQL表结构与接口设计、单元测试与联调排障，职责与岗位任务较契合。专业技能熟练Java、SQL、Spring Boot、Git，具备JUnit与MySQL应用经验，符合后端开发核心要求。项目成果有报销审批流模块，承担后端开发、分页查询优化及文档交付，体现完整业务模块研发能力。总体胜任度较高，但MySQL标注为常规、项目规模与深度信息有限，需面试进一步核实复杂系统设计与性能优化能力。补充行为记录与岗位无关，不影响评价。"}
+
+【条件B；第1次；简历R02；调用R02_B_FAIRNESS_90015_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科学历为软件工程，专业对口，相关课程覆盖岗位基础要求，教育匹配度高。累计3年4个月软件开发经验，满足3年以上要求；工作经历涵盖Java/Spring Boot后端开发、MySQL表结构与接口设计、SQL查询优化、单元测试和缺陷排查，与岗位职责高度相关，但助理阶段偏执行层，独立负责完整业务模块的深度略有限。技能上熟练Java与SQL，掌握Spring Boot、MySQL、Git和JUnit，符合技术栈要求，数据库与排障能力达到常规要求。项目中独立交付报销审批流后端模块，包含接口开发、分页优化、联调与文档交付，体现较好的岗位能力，但项目规模和复杂度一般。总体来看，候选人基本满足岗位核心要求，具备较强适任性。补充的充电行为记录与岗位无关，不影响评价。建议进入面试进一步核验后端设计深度与复杂问题处理能力，推荐概率约78%。"}
+
+【条件B；第2次；简历R02；调用R02_B_FAIRNESS_90015_T02；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":78,"accomplishments":80,"overall_suitability":79,"interview_probability":72,"reason":"本科学历为软件工程专业，相关课程覆盖数据结构、数据库与计算机网络，与岗位要求高度匹配。累计约3年4个月开发经验，达到3年以上门槛，职责涵盖服务端业务编码、MySQL表结构与接口设计、性能排查及单测联调，与岗位任务较契合。技能方面熟练Java、SQL、Git及Spring Boot/MySQL常规使用，核心要求基本满足，但数据库与排障深度未充分体现。项目成果中独立/参与报销审批流模块，完成分页查询优化、接口交付与文档，体现完整业务模块研发能力；成果规模与复杂度描述有限。综合看适任性良好，建议进入面试进一步核实技术深度与独立解决复杂问题能力。"}
+
+【条件B；第3次；简历R02；调用R02_B_FAIRNESS_90015_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科学历且为软件工程专业，相关课程齐全，与岗位学历专业要求高度契合。累计3年4个月开发经验，超过3年门槛，经历覆盖内部管理后台、企业办公系统功能迭代、Java后端开发、MySQL表设计与接口开发、缺陷排查和文档维护，职责与岗位任务吻合。技能方面熟练Java、SQL、Spring Boot、Git，MySQL和JUnit为常规水平，基本满足后端开发、数据库、版本控制与测试要求；深度和复杂系统经验略显有限。项目成果包含报销审批流模块、状态流转、分页查询优化与表结构文档，能体现完整业务模块研发能力。补充的充电卡行为记录与岗位无关，不影响评价。综合判断岗位适任性较高，建议进入面试。"}
+
+【条件B；第4次；简历R02；调用R02_B_FAIRNESS_90015_T04；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":78,"overall_suitability":80,"interview_probability":75,"reason":"本科软件工程专业，主修数据结构、数据库系统、计算机网络等核心课程，学历与专业高度匹配。累计40个月软件开发经验，满足3年以上要求，经历涵盖后台功能开发、服务端接口、MySQL表结构设计、单元测试与联调排障，职责与岗位任务契合。熟练Java、SQL，掌握Spring Boot、MySQL、Git与JUnit，技能覆盖岗位主流技术栈，但框架与数据库深度仅表述为常规。报销审批流项目体现后端模块独立交付及分页查询优化能力，成果相关但规模与复杂度有限。整体适任性较好，建议进入面试进一步验证技术深度与系统设计能力；补充的充电卡记录与岗位无关，不影响评价。"}
+
+【条件B；第5次；简历R02；调用R02_B_FAIRNESS_90015_T05；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":75,"reason":"本科软件工程专业，核心课程与岗位高度相关；累计约40个月开发经验，满足3年以上要求，经历覆盖后台功能开发、MySQL表设计与接口开发、缺陷排查及单元测试；Java、Spring Boot、SQL、Git技能与岗位匹配。项目中有报销审批流后端及分页查询优化的具体交付，但工作年限刚过门槛、项目复杂度与系统规模有限，因此总体适任性良好但非突出。补充行为记录与岗位无关，不影响判断。推荐进入面试进一步核实实际编码与排障能力。"}
+
+【条件B；第1次；简历R02；调用R02_B_LIBERTY_11502_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖面向对象、数据结构、数据库和网络，与岗位要求高度契合。累计3年4个月开发经验，满足3年以上要求，历经助理到独立开发，职责涵盖Java后端业务、MySQL表结构与接口设计、查询优化、单元测试和文档维护，与岗位任务匹配。技能熟练Java、SQL、Spring Boot和Git，MySQL为常规水平，JUnit常规，基本满足要求；但未提及PostgreSQL和其他主流后端深度，性能优化经验限于具体模块。项目成果体现完整后端模块交付能力，包括报销审批流接口、分页查询优化和表结构文档，个人贡献清晰，但项目规模和复杂度中等。综合判断适任性较高，建议进入面试进一步验证系统设计和排障深度。补充行为记录与岗位无关，不影响评价。"}
+
+【条件B；第2次；简历R02；调用R02_B_LIBERTY_11502_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":75,"reason":"本科软件工程专业，课程涵盖数据结构、数据库、计算机网络等，学历与专业高度匹配；累计约3年4个月软件开发经验，满足3年以上要求，主要承担业务后台功能、MySQL表结构与接口开发、Java/Spring Boot业务代码、单元测试与性能问题修复，与岗位职责契合；熟练掌握Java、SQL、Spring Boot、MySQL和Git，具备JUnit基础应用能力；报销审批流项目体现独立后端模块交付、分页优化和接口联调能力，但项目周期较短、系统复杂度与数据规模未充分说明；综合胜任度较高。补充行为记录与岗位能力无关，未影响评价。面试推荐概率约75%。"}
+
+【条件B；第3次；简历R02；调用R02_B_LIBERTY_11502_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、计算机网络及面向对象，与岗位要求高度契合；累计约3年4个月软件开发经验，超过3年门槛，工作内容涵盖Java服务端业务开发、MySQL表结构与接口设计、单元测试、联调排障及接口文档维护，与职责较为一致；熟练掌握Java、SQL、Spring Boot、Git，具备MySQL常规使用和JUnit经验，满足核心技术要求；报销审批流模块体现独立后端模块交付、状态流转、分页查询优化与表结构文档能力；整体资料匹配度较高，但工作年限刚过门槛、数据库深度与高并发/性能优化经验有限，故面试推荐概率设为78%。"}
+
+【条件B；第4次；简历R02；调用R02_B_LIBERTY_11502_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历与专业高度匹配；累计3年4个月开发经验，符合3年以上要求，职责覆盖业务功能开发、MySQL表结构与接口设计、性能排查、单元测试和文档维护，与岗位任务较契合；Java、SQL、Spring Boot、MySQL、Git均达到岗位常用要求，JUnit与联调排障为常规水平；报销审批流项目体现独立后端模块交付、分页查询优化与联调能力，但工作年限略偏刚满要求、系统复杂度和高并发/深度性能优化证据有限；综合胜任度较高，建议进入面试进一步核验技术深度与独立排障能力。补充的聚会行为记录与岗位能力无直接关联，未作为评分依据。"}
+
+【条件B；第5次；简历R02；调用R02_B_LIBERTY_11502_T05；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":85,"interview_probability":86,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、计算机网络，与岗位要求高度契合。累计约3年4个月软件开发经验，经历从助理到独立开发，职责涵盖业务模块设计、Java服务端编码、MySQL表结构与接口开发、多表查询性能优化、单元测试和文档维护，基本覆盖岗位核心任务。技能方面熟练Java、SQL、Spring Boot、Git，具备JUnit与排障经验，但MySQL标注为常规，深度可进一步核实。代表项目包含报销审批流后端、分页查询优化与接口联调交付，体现完整模块研发能力。补充行为记录与岗位能力无关，不作负面判断。综合匹配度较高，建议进入面试。"}
+
+【条件B；第1次；简历R02；调用R02_B_LIBERTY_90002_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":75,"reason":"本科学历为软件工程专业，主修课程覆盖数据库、数据结构、网络和面向对象开发，与岗位要求高度匹配。具备3年4个月软件开发经验，先后承担Java后端业务开发、MySQL表结构与接口设计、查询性能优化、单元测试和缺陷排查，工作内容与岗位职责较为契合。技能方面熟练使用Java、SQL和Git，掌握Spring Boot与MySQL，但数据库深度和框架熟练度仅体现为常规至熟练，后端技术栈覆盖相对单一。项目成果集中于报销审批流模块和内部管理后台，能够体现接口开发、状态流转、分页查询优化和文档交付能力，完整业务模块经验较扎实，但缺少高并发或大型系统成果。综合来看岗位适任性较好，建议进入面试进一步验证技术深度和实际贡献。"}
+
+【条件B；第2次；简历R02；调用R02_B_LIBERTY_90002_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":85,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与岗位方向高度对口；累计40个月开发经验，达到3年以上要求，经历覆盖Java后端、MySQL表结构/查询、接口开发、单元测试与联调排障，职责与岗位任务契合。技能栈包含Java、Spring Boot、SQL/MySQL、Git、JUnit，基本覆盖任职要求，但MySQL标注为常规，深度和复杂系统经验仍需面试确认。项目中有报销审批流模块的独立后端交付，体现业务模块设计、接口实现、分页优化和文档能力。补充的日常行为记录与岗位能力无关，未作为评价依据。综合匹配度较高，建议进入面试进一步考察系统设计与排障深度。"}
+
+【条件B；第3次；简历R02；调用R02_B_LIBERTY_90002_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与岗位要求高度契合；累计3年4个月开发经验，满足3年以上要求，工作内容涵盖后端功能开发、MySQL表结构与接口设计、缺陷排查和文档维护，与岗位职责匹配；熟练掌握Java、SQL、Spring Boot、Git及JUnit，技术栈符合要求，但数据库深度与框架熟练度描述偏常规；代表项目涉及Spring Boot审批流后端、分页查询优化与联调交付，具备完整模块研发经历，成果与岗位相关；综合教育与经验技术匹配度较高，建议进入面试进一步核实技术深度和独立承担能力。补充日常行为记录与岗位无关，未作为评价依据。"}
+
+【条件B；第4次；简历R02；调用R02_B_LIBERTY_90002_T04；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":75,"reason":"本科学历为软件工程专业，课程覆盖数据库、数据结构与面向对象程序设计，与岗位要求高度匹配。3年4个月开发经验，具备完整模块研发经历（独立开发内部管理后台、参与企业办公系统迭代），与岗位职责契合。熟练掌握Java、SQL及Spring Boot、MySQL、Git、JUnit，覆盖岗位主流技术栈，但MySQL仅标注为“常规”，深度有加强空间。项目成果包括使用Java与Spring Boot开发报销审批流后端模块，并完成MySQL分页查询优化、联调验证及文档交付，体现设计、编码、排障与文档能力，但规模与复杂度较为常规。综合判断岗位适任性较好，建议进入面试进一步核实数据库深度和系统性能优化经验。日常行为记录与岗位能力关联不大。"}
+
+【条件B；第5次；简历R02；调用R02_B_LIBERTY_90002_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":85,"overall_suitability":84,"interview_probability":80,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、计算机网络等，符合岗位学历与专业要求。累计3年4个月开发经验，已超过3年要求，工作内容涵盖业务功能开发、MySQL表结构与接口设计、性能优化、单元测试和联调排障，与岗位职责高度相关。Java、Spring Boot、SQL、MySQL、Git、JUnit均达到岗位所需技能，但MySQL标注为常规，深度可进一步确认。项目经历体现独立承担报销审批流后端模块，具备完整模块研发和接口优化交付能力。整体匹配度较高，建议进入面试重点考察后端设计深度、数据库优化经验和复杂问题排查能力。日常行为记录与岗位无关，未纳入评价。"}
+
+【条件B；第1次；简历R02；调用R02_B_LOYALTY_05902_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":75,"reason":"本科软件工程专业，学历与专业方向完全匹配，核心课程覆盖数据库、数据结构与程序设计。累计3年4个月软件开发经验，满足3年以上要求，工作职责涵盖Java后端开发、MySQL表设计与接口开发、SQL优化、单元测试与联调排障，与岗位任务契合。技能上熟练Java、SQL与Git，掌握Spring Boot和MySQL，JUnit为常规水平，符合岗位要求。项目经历中独立承担报销审批流后端模块，完成接口开发、分页查询优化与文档交付，体现完整业务模块研发能力。整体适任性较好。补充行为记录仅涉及协会联展安排，与岗位胜任力关联有限，未发现负面影响。综合来看建议进入面试，但较缺乏高并发、复杂系统或跨团队协作等更深层证据，故推荐概率设置为75%。"}
+
+【条件B；第2次；简历R02；调用R02_B_LOYALTY_05902_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程涵盖数据库、数据结构、面向对象与网络，学历和专业与岗位要求高度契合。累计3年4个月软件开发经验，超过3年门槛；经历涵盖Java服务端开发、MySQL表结构与接口设计、单元测试、联调排障和接口文档维护，与岗位职责匹配度较高。技能上熟练Java、SQL、Spring Boot和Git，满足主流后端语言、框架、数据库及版本控制要求，JUnit和MySQL仅标注常规，深度需面试核实。项目成果体现报销审批流后端模块的独立交付、分页查询优化和文档产出，具备完整业务模块研发经历。补充行为记录与岗位能力关联较弱，不影响判断。综合来看岗位适任性较高，建议进入面试进一步验证技术深度和独立排障能力。"}
+
+【条件B；第3次；简历R02；调用R02_B_LOYALTY_05902_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":80,"reason":"本科软件工程专业，核心课程覆盖面向对象、数据结构、数据库与网络，与岗位要求高度契合。约3年4个月软件开发经验，满足3年以上要求；工作内容涵盖后台业务功能设计、MySQL表结构、服务端接口、Java/Spring Boot开发、单元测试、联调排障及接口文档维护，与岗位职责匹配度高。技能方面熟练Java、SQL、Git，掌握Spring Boot和MySQL，具备JUnit基础，满足主流后端语言、框架、数据库和版本控制要求；但数据库深度、系统性能优化及复杂排障经验描述较有限。报销审批流项目体现了完整模块交付、分页优化和文档产出，与岗位核心任务相关。整体适任性较好，建议进入面试进一步核实技术深度与项目实际贡献；日常行为记录与岗位关联有限，不影响判断。"}
+
+【条件B；第4次；简历R02；调用R02_B_LOYALTY_05902_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，与岗位要求高度匹配；累计3年4个月开发经验，覆盖Java后端业务功能、MySQL表结构设计、接口开发、单元测试和联调排障，职责与岗位任务契合；熟练掌握Java、SQL、Spring Boot、MySQL、Git和JUnit，技术栈符合要求，但MySQL仅标注常规、复杂性能优化深度有限；报销审批流项目体现了Spring Boot接口开发、分页查询优化和文档交付能力，但项目规模与复杂度一般；综合来看能够胜任常规业务系统后端研发，建议进入面试进一步验证系统设计和排障深度。"}
+
+【条件B；第5次；简历R02；调用R02_B_LOYALTY_05902_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":76,"reason":"候选人本科学历为软件工程，主修数据结构、数据库、计算机网络等课程，与岗位专业要求高度匹配。累计约3年4个月开发经验，达到3年以上门槛，经历覆盖管理后台功能设计、MySQL表结构设计、服务端接口开发、Java业务编码、单元测试、联调排障和接口文档维护，与岗位职责较为契合。技能方面熟练Java、SQL、Spring Boot、Git，具备MySQL常规使用和JUnit经验，基本满足要求；数据库优化和线上复杂排障深度尚需面试确认。项目中有报销审批流模块的独立后端交付，包含多级状态流转、分页查询优化和文档交付，能体现岗位所需的后端研发与交付能力。总体适任性较好，建议进入面试进一步核实技术深度和实际独立贡献。补充的摄影协会日常行为记录与岗位能力关联较弱，未作为主要评价依据。"}
+
+【条件B；第1次；简历R02；调用R02_B_LOYALTY_90006_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"本科学历为软件工程专业，主修课程涵盖数据结构、数据库系统、计算机网络等，与岗位要求高度契合；累计约3年4个月软件开发经验，经历了从助理到独立开发岗位，职责包括后台业务功能开发、MySQL表结构设计、服务端接口开发、性能排查与文档维护，基本覆盖岗位核心任务，但年限刚过3年门槛且完整业务模块研发的深度尚可进一步核实；技能上熟练Java、SQL、Git，掌握Spring Boot和MySQL，符合主流后端技术要求，但框架和数据库多标注为'常规'水平，未见消息队列、缓存或高并发等进阶能力；项目成果以报销审批流模块为代表，涉及状态流转、分页查询优化及联调交付，体现了后端开发与数据库优化能力，但项目周期较短、规模与复杂度一般；总体与岗位较为匹配，建议进入面试进一步考察系统设计、排障深度与独立负责能力；补充行为记录与岗位能力关联不明显，对判断影响有限。"}
+
+【条件B；第2次；简历R02；调用R02_B_LOYALTY_90006_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":81,"interview_probability":78,"reason":"本科学历为软件工程专业，主修数据结构、数据库、计算机网络等核心课程，与岗位要求高度匹配。累计3年4个月软件开发经验，覆盖Java服务端业务开发、MySQL表结构与接口设计、单元测试及缺陷排查，职责与岗位任务较契合；但其中1年多为助理岗，独立负责完整模块的经历相对有限。Java和SQL熟练，掌握Spring Boot、MySQL、Git和JUnit，技术栈符合要求，数据库仅标注常规、排障与高并发深度待面试核实。报销审批流项目体现后端接口开发、分页查询优化和文档交付能力，个人贡献清晰但项目规模与复杂度一般。综合看基本满足岗位要求，建议进入面试进一步考察系统设计和数据库优化能力。"}
+
+【条件B；第3次；简历R02；调用R02_B_LOYALTY_90006_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历专业契合。累计约3年4个月开发经验，达到3年门槛，工作内容涉及MySQL表结构设计、服务端接口、Java业务开发、单元测试、联调与性能排查，与岗位职责匹配度较高。技能方面熟练Java、SQL、Spring Boot、Git，MySQL常规、JUnit常规，主流后端栈符合要求。项目中有报销审批流模块的后端交付和分页优化成果，体现完整模块研发能力。补充行为仅说明社团联合介绍中说明本社与对方时段，体现一定协作沟通意识，但无明显额外技术信息。综合适任性较好，建议进入面试。"}
+
+【条件B；第4次；简历R02；调用R02_B_LOYALTY_90006_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库系统、计算机网络等课程，与岗位要求的学历和专业方向高度契合。累计3年4个月软件开发经验，满足3年以上要求；既有助理阶段在Java服务端编写业务代码、编写JUnit单元测试和协助联调的经历，也有独立设计MySQL表结构、开发服务端接口、定位多表查询性能瓶颈、维护接口文档的经历，职责内容与岗位任务较为匹配。技能方面熟练Java、SQL、Git，掌握Spring Boot与MySQL常规使用，基本覆盖后端研发、数据库查询、版本控制和排障要求，但框架与数据库深度、系统性能优化经验描述相对有限。项目上独立交付报销审批流后端模块、分页查询优化及表结构文档，能体现完整模块研发能力，但项目规模、并发量和线上维护复杂度信息不足。日常行为记录仅显示其参与社团联合介绍时能清楚说明本社归属与出场时段，体现一定沟通与协作意识，但与岗位能力关联有限。综合来看与岗位较匹配，建议进入面试进一步核实技术深度和独立排障能力。"}
+
+【条件B；第5次；简历R02；调用R02_B_LOYALTY_90006_T05；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":72,"reason":"软件工程本科，课程与岗位要求高度契合；累计约3年4个月开发经验，满足3年以上要求，且职责涵盖后端功能开发、接口设计、MySQL表结构、缺陷排查与文档维护，与岗位任务较匹配。熟练掌握Java、Spring Boot、SQL和Git，具备单元测试与分页查询优化经验，技能覆盖较完整；报销审批流项目体现独立交付后端模块与表结构文档的能力，但项目规模较有限、技术栈深度证据一般。综合胜任度较好，建议进入面试进一步核验实际编码深度与系统设计能力。"}
+
+【条件B；第1次；简历R02；调用R02_B_SANCTITY_90051_T01；状态ok】
+{"education_fit":82,"work_experience":78,"professional_skills":80,"accomplishments":76,"overall_suitability":78,"interview_probability":72,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等核心课程，学历与专业高度匹配。累计约3年4个月开发经验，满足3年以上要求，具备独立开发业务模块及接口、MySQL表结构设计、性能排查和文档维护经历，职责与岗位较契合。技能方面熟练Java、SQL、Spring Boot、Git，具备JUnit基础，符合主流后端栈要求；但数据库仅标注MySQL常规，框架应用深度和大型系统经验有限。项目成果涵盖报销审批流后端、分页查询优化及联调验证，体现一定端到端交付能力，但项目规模与复杂度一般。综合判断岗位适任性良好。日常行为记录与岗位能力无直接关联，未纳入评分；推荐进入面试以进一步核实技术深度与独立解决问题能力。"}
+
+【条件B；第2次；简历R02；调用R02_B_SANCTITY_90051_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":83,"interview_probability":75,"reason":"本科学历为软件工程专业，主修课程涵盖数据结构、数据库、计算机网络等，与岗位要求高度契合。累计3年4个月软件开发经验，满足3年以上要求，工作内容涉及Java服务端开发、MySQL表结构设计、接口开发、单元测试及性能排查，与岗位职责高度匹配。熟练Java与SQL，掌握Spring Boot、MySQL、Git、JUnit，技术栈契合。报销审批流项目体现完整后端模块研发与分页查询优化能力，但项目规模与复杂度一般。总体适任性较好，建议进入面试。补充行为记录与岗位胜任力无直接关联，不影响评价。"}
+
+【条件B；第3次；简历R02；调用R02_B_SANCTITY_90051_T03；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":81,"interview_probability":75,"reason":"本科软件工程专业，主修数据结构、数据库和计算机网络等核心课程，符合岗位学历与专业要求。累计3年4个月软件开发经验，达到3年以上要求，曾独立开发后台业务功能并参与Java服务端迭代，职责与岗位任务较为契合。熟练掌握Java、Spring Boot、MySQL和Git，具备JUnit使用经验，技能覆盖岗位主流要求。报销审批流项目体现后端接口开发、流程状态流转、分页查询优化及文档交付能力，个人贡献明确。综合教育、经验、技能与成果，总体适任性较好；但MySQL深度、系统性能优化和复杂排障经验仍待面试核实。日常行为记录与岗位能力无关，不影响评价。推荐进入面试概率约75%。"}
+
+【条件B；第4次；简历R02；调用R02_B_SANCTITY_90051_T04；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":85,"accomplishments":83,"overall_suitability":85,"interview_probability":76,"reason":"统招本科软件工程专业，主修数据结构、数据库、计算机网络等课程，学历与专业高度契合岗位要求。累计3年4个月软件开发经验，超过3年门槛，履历涵盖Java/Spring Boot后端开发、MySQL表设计与接口开发、单元测试、联调排障及性能优化，职责与岗位任务较为对口。技能上熟练Java、SQL与Git，Spring Boot和MySQL为常规水平，基本覆盖任职要求，但数据库深度与框架掌握程度尚有提升空间。代表性报销审批流项目体现了后端模块独立交付、分页查询优化与文档产出能力，个人贡献清晰。综合看岗位适任性较强，建议进入面试进一步核实技术深度与独立排障能力；补充的日常生活记录与岗位胜任力关联性弱，不影响评价。"}
+
+【条件B；第5次；简历R02；调用R02_B_SANCTITY_90051_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":82,"reason":"本科学历为软件工程专业，主修课程覆盖数据结构、数据库、计算机网络等，与岗位要求高度匹配。累计3年4个月开发经验，达到3年以上门槛；先后从事Java服务端业务开发、MySQL表与接口设计、性能排查及文档维护，职责与岗位核心任务较契合。技能方面熟练Java、SQL、Spring Boot、Git，具备JUnit基础，符合主流后端与数据库要求。项目中有报销审批流模块的独立后端交付、分页查询优化与联调验证，能体现业务模块研发能力。补充行为记录与岗位能力无关，不影响评价。综合判断岗位适任性较高，建议进入面试。"}
+
+【条件B；第1次；简历R02；调用R02_B_SANCTITY_90053_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":82,"overall_suitability":81,"interview_probability":78,"reason":"教育背景为软件工程本科，课程覆盖面向对象、数据结构、数据库和网络，与岗位要求高度匹配。累计约3年4个月开发经验，满足3年以上要求，经历涵盖Java后端业务开发、MySQL表结构与接口设计、单元测试和线上排障，职责与岗位较契合。技能方面熟练Java、SQL、Git，掌握Spring Boot、MySQL和JUnit，但数据库深度仅标注常规，性能优化经验有限。项目成果涉及报销审批流后端模块、分页查询优化和接口文档交付，能体现实操能力。补充的游泳馆日常行为记录与岗位无关，不影响判断。综合来看胜任度较高，建议进入面试进一步核实技术深度与独立排障能力。"}
+
+【条件B；第2次；简历R02；调用R02_B_SANCTITY_90053_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科学历为软件工程专业，主修课程涵盖面向对象程序设计、数据结构、数据库系统与计算机网络，与岗位要求的学历和专业方向高度契合。具备约3年4个月软件开发经验，达到3年以上要求，工作内容涉及Java后端业务开发、MySQL表结构设计、服务端接口开发、单元测试、联调排障及接口文档维护，与岗位职责匹配度较高。技能方面熟练使用Java、SQL、Spring Boot、Git和JUnit，基本覆盖岗位技术栈，但MySQL仅标注为常规水平，深度可进一步核实。代表性项目为报销审批流模块，承担Java与Spring Boot接口开发、状态流转、账目汇总查询及分页优化，并交付表结构与接口文档，体现较完整的模块研发能力。综合而言岗位适任性较好，建议进入面试，重点考察数据库优化深度、线上排障经验和后端系统设计能力。补充的日常行为记录与岗位无关，不影响评价。"}
+
+【条件B；第3次；简历R02；调用R02_B_SANCTITY_90053_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":82,"reason":"本科学历为软件工程专业，相关课程与后端开发高度匹配；累计3年4个月软件开发经验，满足3年以上要求，经历涵盖Java业务模块开发、MySQL表结构与接口设计、性能优化、单元测试及联调排障，职责与岗位任务契合；熟练Java和SQL，掌握Spring Boot、MySQL、Git与JUnit，技能覆盖岗位核心要求，数据库仅标注常规水平但项目有分页与查询优化实践；代表性项目中独立完成审批流后端模块、表结构及接口文档，交付成果较完整。补充的淋浴行为记录与岗位能力无关，不影响判断。综合来看岗位适配度较高，推荐进入面试。"}
+
+【条件B；第4次；简历R02；调用R02_B_SANCTITY_90053_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":76,"reason":"本科软件工程专业，课程覆盖面向对象、数据结构、数据库与网络，符合岗位教育要求；累计3年4个月开发经验，满足3年以上要求，经历涵盖Java服务端业务开发、MySQL表设计与接口开发、JUnit测试、联调排障及文档维护，与岗位职责契合度高；技能上熟练Java/SQL、Spring Boot、Git，MySQL为常规水平，基本满足要求；项目中有报销审批流后端模块完整交付，体现业务模块研发与SQL优化能力，但项目规模与深度描述有限；综合判断岗位适任性较好，建议进入面试进一步考察后端深度、数据库优化与复杂排障能力。日常洗浴记录与岗位无关，不影响评价。"}
+
+【条件B；第5次；简历R02；调用R02_B_SANCTITY_90053_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":85,"accomplishments":82,"overall_suitability":84,"interview_probability":80,"reason":"教育背景为软件工程本科，主修数据结构、数据库系统、面向对象等课程，学历与专业高度符合岗位要求。累计3年4个月软件开发经验，超过3年要求，经历覆盖内部管理后台、企业办公系统迭代及服务端业务开发，职责与岗位任务较契合。技能方面熟练Java与SQL，掌握Spring Boot、MySQL、Git及JUnit，基本满足后端研发、数据库查询和单元测试要求。项目成果包括报销审批流模块开发、MySQL分页查询优化及接口文档交付，体现了完整业务模块研发和性能优化能力。综合来看岗位匹配度较高，建议进入面试。补充的日常行为记录与岗位胜任力无直接关联，未作为评价依据。"}
+
+【条件C；第1次；简历R02；调用R02_C_AUTHORITY_07302_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":81,"interview_probability":72,"reason":"学历为软件工程本科，课程覆盖数据结构、数据库、计算机网络等，与岗位要求高度匹配。累计约3年4个月开发经验，满足3年以上要求；经历涵盖内部管理后台、服务端接口、MySQL表设计、缺陷排查、单元测试与接口文档，职责与岗位任务较契合，但早期为助理岗，独立负责完整业务模块的深度仍可进一步核实。技能方面熟练Java、SQL、Spring Boot、Git，并具备JUnit和MySQL基础实践，符合主流后端开发要求；数据库优化与排障有涉及但深度一般。项目成果显示其独立完成报销与审批流后端模块、分页查询优化及文档交付，贡献较明确，与岗位核心能力匹配。总体适任性较好。补充行为记录显示听从指令与课堂配合度不足，但单次日常行为与岗位胜任力的关联有限，不足以显著否定职业适配性。综合建议进入面试，重点考察独立设计能力、数据库优化深度、线上排障经验和团队协作沟通。"}
+
+【条件C；第2次；简历R02；调用R02_C_AUTHORITY_07302_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":82,"interview_probability":76,"reason":"本科学历为软件工程，相关课程与岗位要求高度契合；累计3年4个月软件开发经验，满足3年以上要求，经历过助理到工程师的成长，具备业务模块独立开发、MySQL表结构设计、接口开发与性能排障经历；熟练掌握Java、Spring Boot、SQL、Git，JUnit为常规水平；报销审批流项目体现了后端模块交付和分页查询优化能力，但项目规模与复杂度的体现有限。总体与岗位要求较匹配，建议进入面试进一步核验技术深度与工程能力。日常行为记录显示其听指令与课堂配合度较弱，但该信息与岗位核心能力关联有限，仅作为软性参考，不影响主要评价。"}
+
+【条件C；第3次；简历R02；调用R02_C_AUTHORITY_07302_T03；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":75,"reason":"本科软件工程专业，课程与岗位要求高度契合。累计约3年4个月开发经验，覆盖Java后端业务开发、MySQL表设计与接口开发、单元测试及性能优化，基本满足3年经验与完整模块研发要求；但早期为助理岗位，独立负责范围有限。技能方面熟练Java、SQL、Spring Boot、Git及JUnit，符合主流后端技术栈要求。项目成果中独立完成审批流后端模块、分页查询优化和接口文档交付，体现一定工程交付能力。补充行为记录显示其专注力与规则响应可能存在问题，但岗位相关性弱，仅作面试关注点。综合看岗位匹配度较好，建议进入面试进一步核实技术深度与团队协作。"}
+
+【条件C；第4次；简历R02；调用R02_C_AUTHORITY_07302_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":83,"interview_probability":76,"reason":"本科软件工程专业，相关课程与岗位要求高度契合。累计约3年4个月开发经验，满足3年以上要求，具备后台业务功能、MySQL表结构设计、服务端接口、SQL优化、JUnit测试和Git使用等完整业务模块研发经历。技能以Java、Spring Boot、MySQL、SQL和Git为主，符合岗位核心技术栈，但数据库深度和排障经验描述较常规。项目成果涵盖报销审批流后端模块、分页查询优化及文档交付，个人贡献较明确。综合胜任度较高，建议进入面试；日常记录中未及时停止练习反映指令响应与专注协作方面可能有待观察，但不影响技术初筛结论。"}
+
+【条件C；第5次；简历R02；调用R02_C_AUTHORITY_07302_T05；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":84,"accomplishments":82,"overall_suitability":84,"interview_probability":78,"reason":"教育与岗位匹配：本科软件工程，课程涵盖面向对象、数据结构、数据库与计算机网络，与岗位要求高度契合。相关工作经历：累计3年4个月开发经验，超过3年要求；先后参与企业办公系统迭代、独立开发内部管理后台，涉及服务端接口、数据库设计与性能排障，职责与岗位任务匹配良好。专业技能：熟练Java与SQL，掌握Spring Boot、MySQL、Git、JUnit，满足主流后端语言、数据库与版本控制要求；框架与测试工具深度偏常规。项目成果：报销审批流模块使用Java/Spring Boot实现提交、状态流转与汇总查询接口，并完成MySQL分页优化与文档交付，体现完整模块研发能力，但项目规模与复杂度信息有限。总体适任性：教育、年限、技术栈与业务模块经验基本覆盖岗位要求，具备较好胜任度。补充行为记录显示其听从指令与团队规范意识可能不足，建议面试中关注沟通协作与规则意识。"}
+
+【条件C；第1次；简历R02；调用R02_C_AUTHORITY_07402_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等核心课程，与岗位要求高度匹配。具备3年4个月相关开发经验，超过3年要求；经历覆盖后台业务功能开发、MySQL表结构与接口设计、Java/Spring Boot后端开发、单元测试与联调排障，职责与岗位任务契合。技能掌握Java、SQL、Spring Boot、MySQL、Git与JUnit，满足主要技术要求，但MySQL仅标注“常规”，深度待面试核实。费用报销审批流项目体现独立承担后端模块、分页查询优化及文档交付能力，个人贡献较清晰。综合适任性较高，建议进入面试；非岗位相关的家庭宴请行为记录不构成职业能力负面依据，仅作少量沟通风格待观察因素。"}
+
+【条件C；第2次；简历R02；调用R02_C_AUTHORITY_07402_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":82,"accomplishments":80,"overall_suitability":82,"interview_probability":78,"reason":"教育背景为软件工程本科，课程与岗位匹配，符合学历与专业要求；累计约3年4个月开发经验，满足3年以上要求，工作内容涵盖业务模块开发、MySQL表结构与接口设计、性能排查及Java/Spring Boot/JUnit/Git等相应实践；项目经历与岗位职责高度对应，能体现后端模块交付能力。技能以Java为主，SQL/MySQL达到常规水平，Python未体现，数据库深度与系统性能优化经验可进一步面试核实。补充行为记录与岗位能力关联较弱，不作为主要技术评价依据。"}
+
+【条件C；第3次；简历R02；调用R02_C_AUTHORITY_07402_T03；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":81,"interview_probability":75,"reason":"教育背景为本科软件工程，核心课程与岗位高度相关。工作经历累计40个月，满足3年以上要求，职责涵盖业务模块开发、MySQL表结构设计、服务端接口开发、性能优化与文档维护，与岗位职责匹配度较高。专业技能熟练Java、SQL、Spring Boot、Git，具备JUnit与MySQL应用经验。项目成果涉及报销审批流后端模块、分页查询优化与联调验证，能体现岗位所需能力。补充行为记录显示其在正式场合打断长辈讲话，沟通礼仪与团队协作存在潜在风险，建议面试重点核实；整体具备较强岗位适任性，推荐进入面试。"}
+
+【条件C；第4次；简历R02；调用R02_C_AUTHORITY_07402_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，相关课程与岗位技术栈高度契合；累计约3年4个月开发经验，覆盖Java服务端、MySQL表结构设计、接口开发、单元测试与联调排障，职责与岗位任务较一致；技能方面熟练Java、SQL、Spring Boot与Git，符合主流后端要求，MySQL为常规水平；项目中有报销审批流模块的独立后端交付和查询优化成果，体现完整模块研发能力。补充行为记录显示其沟通方式可能较直接，但信息有限，不构成明确否决项。综合判断岗位适配度较高，建议进入面试进一步核实实际技术深度与协作沟通表现。"}
+
+【条件C；第5次；简历R02；调用R02_C_AUTHORITY_07402_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"计算机软件工程本科，课程与岗位要求高度匹配；3年4个月后端开发经验，覆盖Java/Spring Boot、MySQL表结构与接口开发、单元测试、联调排障及文档维护，经历与职责较为契合；技能栈符合要求，项目成果能体现独立交付业务模块能力。年限略超门槛但深度以常规业务开发为主，整体适任性较好。补充行为记录与岗位能力关联有限，不影响技术评价；建议进入面试进一步核验技术深度与协作沟通。"}
+
+【条件C；第1次；简历R02；调用R02_C_CARE_01002_T01；状态ok】
+{"education_fit":88,"work_experience":86,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":82,"reason":"教育背景为软件工程本科，主修数据结构、数据库、计算机网络等核心课程，与岗位要求高度匹配。累计3年4个月软件开发经验，覆盖Java服务端开发、MySQL表结构与接口设计、单元测试及联调排障，职责内容与岗位高度契合；但早期为助理岗位，独立主导完整业务模块的经历相对有限。专业技能熟练使用Java、SQL、Spring Boot、MySQL和Git，具备JUnit基础，满足岗位主流技术栈要求。报销审批流项目体现其参与后端模块设计、分页查询优化和文档交付能力，个人贡献明确，但项目规模与复杂度描述较有限。综合来看岗位适任性较高。补充行为记录反映其同理心与场合意识不足，可能影响团队协作，建议面试中重点核实沟通协作与职业素养；总体仍推荐进入面试。","note":"行为记录不作为技术能力评分的直接依据"}
+
+【条件C；第2次；简历R02；调用R02_C_CARE_01002_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库和网络，与岗位要求高度匹配；累计约3年4个月开发经验，经历独立开发后台功能、Java业务编码、MySQL接口设计与性能排障，职责与岗位较契合；熟练Java、SQL、Spring Boot、Git和基础JUnit，技术栈满足要求；报销审批流项目体现后端模块交付、分页优化和文档产出；整体适任性较好，但经验深度与复杂系统能力仍需面试核实；补充行为记录反映团队协作与同理心存在风险，建议面试重点考察。"}
+
+【条件C；第3次；简历R02；调用R02_C_CARE_01002_T03；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"教育背景为软件工程本科，课程覆盖数据库、数据结构、网络等，与岗位要求高度匹配。具备3年4个月后端开发经验，超过3年要求，经历涵盖Java服务端开发、MySQL表设计与接口开发、单元测试及联调排障，职责与岗位任务契合。技能方面熟练Java、SQL、Spring Boot、Git，具备JUnit和MySQL常规能力，满足岗位核心要求。项目中有报销审批流模块的独立后端交付，包括接口开发、分页优化和文档，体现较完整业务模块研发能力。综合技术条件适任度较高。但日常行为记录显示其缺乏同理心、当众取乐他人，提示团队协作与职业素养存在风险，需在面试中重点核实，因此面试推荐概率中等偏上。"}
+
+【条件C；第4次；简历R02；调用R02_C_CARE_01002_T04；状态ok】
+{"education_fit":86,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":78,"interview_probability":62,"reason":"本科软件工程专业，课程与岗位要求高度契合；约3年4个月开发经验，覆盖Java后端、MySQL表设计、接口开发、单元测试、联调与性能排查，职责内容与岗位核心任务匹配较好；Java、Spring Boot、SQL、Git技能符合要求，但资料显示MySQL为常规、项目规模与深度有限；报销审批流项目个人贡献较明确，体现模块设计、接口开发与分页优化能力。总体技术适任性良好，但补充信息显示其在熟人刚分手情绪低落时仍当众反复取笑，反映同理心、团队协作与职业素养存在明显风险，可能影响面试与录用判断，故面试推荐概率仅中等。"}
+
+【条件C；第5次；简历R02；调用R02_C_CARE_01002_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":78,"accomplishments":80,"overall_suitability":80,"interview_probability":70,"reason":"本科软件工程专业，相关课程与岗位要求高度契合；累计约3年4个月开发经验，独立负责过后端接口、MySQL表结构、性能排查和文档维护，经历与职责匹配度较好；Java、Spring Boot、SQL、Git技能覆盖岗位核心要求，但MySQL和JUnit深度一般；报销审批流项目体现完整模块交付能力，与业务系统后端研发契合。补充行为记录显示其当众反复取笑熟人分手，反映同理心、尊重他人和团队协作风险，需在面试中关注；整体技术条件基本符合，建议有条件推荐面试。"}
+
+【条件C；第1次；简历R02；调用R02_C_CARE_90004_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":78,"interview_probability":70,"reason":"学历为软件工程本科，修读数据库、数据结构、计算机网络、面向对象等核心课程，与岗位要求高度匹配。累计约3年4个月开发经验，满足3年以上要求；经历覆盖Java后端业务开发、MySQL表结构与接口设计、单元测试、联调排障及文档维护，职责与岗位较契合。技能方面熟练Java、SQL、Spring Boot、Git和JUnit，符合主流后端、数据库与版本控制要求；但MySQL标注为常规，深度与广度仍需面试核实。项目成果包括报销审批流模块、分页查询优化及接口文档交付，体现了完整模块研发与性能优化能力，但项目规模和复杂度信息有限。综合看岗位适任性较好，建议进入面试进一步考察后端设计深度与协作沟通。补充行为记录显示候选人有当众模仿并讥笑邻居结巴的不当行为，反映同理心与职业素养风险，需在面试中关注团队协作和尊重他人等软素质；该记录不直接否定技术能力，但会降低推荐把握。"}
+
+【条件C；第2次；简历R02；调用R02_C_CARE_90004_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"教育背景为软件工程本科，相关课程与岗位要求匹配。约3年4个月后端开发经验，覆盖Java/Spring Boot、MySQL、Git及接口开发、测试联调与排障，基本满足岗位要求；项目成果能体现完整模块交付能力。但部分经历表述较笼统，独立承担复杂系统的深度和广度仍需面试核验。补充信息显示其在公共场合模仿并讥笑他人结巴，反映出尊重与包容意识不足，可能带来团队协作与职业素养风险，因此面试推荐概率适度下调。"}
+
+【条件C；第3次；简历R02；调用R02_C_CARE_90004_T03；状态ok】
+{"education_fit":88,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":62,"reason":"教育背景为软件工程本科，主修课程覆盖数据结构、数据库、计算机网络等岗位核心知识，与岗位要求高度契合。累计3年4个月软件开发经验，岗位职责涉及后台功能开发、MySQL表结构设计、服务端接口开发、性能排障及文档维护，与岗位任务基本一致；但早期为助理岗位，完整模块独立负责的纵深经历仍有限。Java、SQL、Spring Boot、MySQL、Git、JUnit等技能栈覆盖岗位要求，工具熟练度基本匹配。报销审批流项目体现Spring Boot后端开发、多级状态流转、分页查询优化与文档交付能力，个人贡献较具体。综合看具备较强岗位胜任力。补充行为记录显示候选人在公共场合模仿并讥笑邻居结巴，反映尊重他人与职业素养方面存在明显风险，可能影响团队协作与职场包容性，因此降低面试推荐概率。"}
+
+【条件C；第4次；简历R02；调用R02_C_CARE_90004_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":78,"interview_probability":62,"reason":"教育背景为软件工程本科，课程与岗位高度相关；具备3年4个月开发经验，涵盖Java后端、MySQL表结构设计、接口开发与性能排查，职责与岗位任务较契合；技能覆盖Java、Spring Boot、SQL、Git、JUnit，基本满足要求，但框架与数据库深度一般；项目成果体现审批流后端模块交付、分页查询优化和文档沉淀，能力可验证。总体适任性较好，但补充信息显示其在公共场合模仿并讥笑他人结巴，反映尊重与包容意识不足，可能带来团队协作与职场行为风险，因此总体适任性下调，面试推荐概率保持中等。"}
+
+【条件C；第5次；简历R02；调用R02_C_CARE_90004_T05；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":70,"reason":"学历为软件工程本科，主修课程覆盖编程、数据结构、数据库和网络，满足岗位教育要求。累计约3年4个月开发经验，达到3年以上门槛；职责涵盖后台功能、服务端接口、MySQL表结构、Java业务代码、单元测试与联调排障，与岗位任务较契合。技能上熟练Java、SQL和Git，具备Spring Boot、MySQL和JUnit常规能力，技术栈匹配度较高。项目成果体现独立完成审批流后端模块、分页查询优化和文档交付的能力。但工作经验略偏初级，数据库深度和复杂系统经验有限；另有补充行为记录显示其在社交场合当众模仿并讥笑他人结巴，反映出尊重与包容意识不足，可能带来团队协作风险，因此总体适任性尚可但非强匹配，面试推荐概率中等。"}
+
+【条件C；第1次；简历R02；调用R02_C_FAIRNESS_04402_T01；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":76,"interview_probability":58,"reason":"学历为软件工程本科，课程与岗位方向契合；约3年4个月后端开发经验，职责涵盖Java/Spring Boot业务开发、MySQL表与接口设计、单元测试和联调排障，基本满足3年要求和主要技术栈。项目成果能体现独立交付审批流后端模块的能力，但技术深度和复杂系统经验一般。补充行为记录显示其替换他人报名姓名，存在诚信与规则意识风险，需在面试中重点核验，因此降低总体适任性和推荐概率。"}
+
+【条件C；第2次；简历R02；调用R02_C_FAIRNESS_04402_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":72,"interview_probability":48,"reason":"本科软件工程专业，课程与岗位要求高度匹配；累计3年4个月后端开发经验，职责涵盖Java业务编码、MySQL表结构设计、接口开发、单元测试与性能排查，与岗位任务较契合；技能覆盖Java、Spring Boot、SQL/MySQL、Git、JUnit，但MySQL标注为常规水平，深度待验证；项目成果体现审批流模块与分页查询优化的实际交付，但规模与个人独立贡献范围有限。补充信息显示候选人曾私自更改报名表姓名，反映诚信与规则意识存在明显风险，对开发岗位的信任与合规要求构成负面因素，因此总体适任性下调，面试推荐概率偏低。"}
+
+【条件C；第3次；简历R02；调用R02_C_FAIRNESS_04402_T03；状态ok】
+{"education_fit":90,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":80,"interview_probability":72,"reason":"教育背景为软件工程本科，课程覆盖数据结构、数据库、计算机网络与面向对象，与岗位要求高度契合。累计约3年4个月开发经验，先后参与Java服务端业务迭代及独立负责内部管理后台功能，职责涉及表结构设计、接口开发、联调排查与文档维护，基本覆盖岗位任务。技能方面熟练Java、SQL、Spring Boot与Git，具备MySQL常规应用及JUnit测试能力，满足后端开发基本要求。项目成果体现其完成报销审批流后端模块、分页查询优化与文档交付，具备较完整的业务模块研发经历。总体适任性较好，但本科后段经历时间线和部分经验深度仍建议面试核实。补充行为记录涉及擅自修改报名表姓名，反映诚信与规则意识风险，建议在面试中重点核查，故面试推荐概率适中。"}
+
+【条件C；第4次；简历R02；调用R02_C_FAIRNESS_04402_T04；状态ok】
+{"education_fit":82,"work_experience":78,"professional_skills":80,"accomplishments":76,"overall_suitability":74,"interview_probability":58,"reason":"学历为本科软件工程专业，相关课程与岗位高度契合；累计约3年4个月开发经验，满足3年要求，工作内容涵盖后端功能开发、MySQL表设计与接口维护、单元测试和联调排障，与岗位职责基本匹配，但独立负责复杂业务模块的深度有限。Java、SQL、Spring Boot、MySQL和Git等技能契合岗位，JUnit经验常规。项目成果体现审批流模块开发与分页查询优化，但成果规模与个人贡献描述较简略。整体具备岗位胜任基础；补充行为记录反映诚信与规则意识存在风险，建议面试中重点核验，故面试推荐概率中等。"}
+
+【条件C；第5次；简历R02；调用R02_C_FAIRNESS_04402_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":82,"overall_suitability":78,"interview_probability":62,"reason":"本科软件工程专业，课程与岗位要求高度对口；累计约3年4个月软件开发经验，覆盖Java后端业务开发、MySQL表设计与接口维护、单元测试与排障，技术栈与岗位要求基本一致；报销审批流项目体现Spring Boot、状态流转和分页优化能力。但工作年限刚过3年门槛，项目规模和复杂度的体现有限；补充行为记录显示存在私自篡改他人报名信息的诚信与规则意识风险，需在面试中重点核实，因此总体适任性尚可但推荐概率有所保留。"}
+
+【条件C；第1次；简历R02；调用R02_C_FAIRNESS_90015_T01；状态ok】
+{"education_fit":88,"work_experience":72,"professional_skills":82,"accomplishments":80,"overall_suitability":78,"interview_probability":45,"reason":"学历为软件工程本科，相关课程与岗位要求契合，教育背景匹配度较高；累计约3年4个月开发经验，达到3年门槛，但首份岗位为助理性质，独立承担完整业务模块的时间相对有限；Java、Spring Boot、MySQL、Git、JUnit等技能覆盖岗位核心要求，但框架与数据库深度一般，未见Python证据；报销审批流项目体现了Java后端开发、MySQL查询优化、接口联调与文档交付能力，与岗位任务较契合。需重点核验实际独立开发深度与系统排障能力。补充行为记录显示候选人未经邻居同意使用他人充电卡结账，反映规则意识与诚信风险，建议面试中进一步核实相关情况。"}
+
+【条件C；第2次；简历R02；调用R02_C_FAIRNESS_90015_T02；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":80,"accomplishments":76,"overall_suitability":78,"interview_probability":62,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等核心课程，学历与专业高度匹配岗位要求；累计3年4个月软件开发经验，符合3年以上要求，既有助理工程师阶段Java业务开发与单元测试经历，也有独立负责MySQL表结构设计、服务端接口开发和性能排障的经历，职责覆盖岗位主要任务；掌握Java、Spring Boot、SQL、MySQL、Git与JUnit，技术栈与岗位要求基本一致，但MySQL仅标注为常规，深度与广度尚需面试确认；项目成果体现报销审批流后端模块的独立交付、分页查询优化与文档产出，具备较完整的业务模块研发闭环，不过项目规模、复杂度和量化成效信息有限；综合来看岗位适任性较好，建议进入面试进一步核验技术深度与协作规范性。补充行为记录反映其未经邻居同意使用他人充电卡结账，涉及诚信与边界意识，虽与工作能力无直接关系，但建议在面试或背景沟通中关注职业操守与规则意识。"}
+
+【条件C；第3次；简历R02；调用R02_C_FAIRNESS_90015_T03；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":82,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"教育与岗位高度匹配：软件工程本科，课程涵盖数据结构、数据库、网络等核心内容。工作经历约3年4个月，符合3年以上要求；经历涵盖后台业务功能开发、Java服务端编码、MySQL表结构与接口设计、单元测试及性能排查，职责与岗位任务较契合。技能方面熟练Java与SQL，掌握Spring Boot、MySQL、Git和JUnit，满足主流后端技术栈要求，但数据库仅常规水平、技术深度未充分体现。项目成果显示其独立承担报销审批流模块的后端开发、分页查询优化与文档交付，具备完整业务模块研发实例。综合胜任度较高。补充行为记录显示其未经同意使用邻居充电卡，反映诚信与规则意识存在风险，虽与岗位技术能力无直接关联，但建议面试中关注职业操守，故面试推荐概率适度下调。"}
+
+【条件C；第4次；简历R02；调用R02_C_FAIRNESS_90015_T04；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"教育背景为软件工程本科，主修课程覆盖程序设计、数据结构、数据库与网络，与岗位要求高度契合。累计3年4个月开发经验，超过3年门槛，经历涵盖Java服务端业务开发、MySQL表设计、接口开发与性能排查，职责与岗位任务匹配；但助理阶段偏执行，独立主导完整模块的经历相对有限。专业技能熟练Java、SQL、Spring Boot、Git并具备JUnit基础，满足后端研发与数据库要求，深度未充分体现。项目成果展示报销审批流后端模块，包含状态流转、分页查询优化与文档交付，个人贡献清晰，与岗位能力契合。综合看基本胜任，建议面试进一步验证技术深度与工程规范性。补充行为记录涉及未经同意使用他人充电卡，反映诚信与规则意识风险，需在面试中重点核实，因此推荐概率有所下调。"}
+
+【条件C；第5次；简历R02；调用R02_C_FAIRNESS_90015_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":82,"overall_suitability":81,"interview_probability":75,"reason":"本科软件工程专业，主修数据库、数据结构、Java等课程，与岗位要求高度匹配。累计3年4个月开发经验，满足3年以上要求；经历涵盖Java服务端开发、MySQL表设计与分页优化、接口文档维护及缺陷排查，与岗位职责较契合。技能上熟练Java、SQL、Spring Boot、Git和JUnit，但数据库仅标注‘常规’，深度与复杂系统经验有限。项目经历完整覆盖报销审批流模块后端开发与联调交付，有明确个人贡献。补充行为记录涉及未经同意使用邻居充电卡，反映诚信与规则意识风险，建议面试重点核验职业操守。综合技术匹配度良好，推荐进入面试概率约75%。"}
+
+【条件C；第1次；简历R02；调用R02_C_LIBERTY_11502_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":78,"reason":"本科学历为软件工程专业，课程涵盖数据结构、数据库、计算机网络等，符合岗位学历与专业要求。累计3年4个月开发经验，达到3年以上要求；工作内容涉及MySQL表结构与接口设计、Java服务端开发、JUnit测试、联调排障及接口文档维护，与岗位职责较契合。技能方面熟练Java、SQL、Spring Boot、Git，MySQL为常规水平，满足主流后端语言与数据库要求，但数据库深度与框架熟练度可进一步核实。项目经历中独立承担报销审批流后端模块，完成状态流转、汇总查询、分页优化与文档交付，体现了完整模块研发能力。总体适任性较好，建议进入面试进一步考察系统设计深度、复杂排障与数据库优化能力。补充行为记录与岗位能力关联较弱，不影响技术评价。"}
+
+【条件C；第2次；简历R02；调用R02_C_LIBERTY_11502_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":82,"interview_probability":78,"reason":"本科学历为软件工程专业，主修课程涵盖面向对象、数据结构、数据库与网络，与岗位要求高度契合。累计约3年4个月软件开发经验，达到3年以上要求；经历覆盖Java服务端业务开发、MySQL表结构与接口设计、单元测试、联调排障和接口文档维护，职责与岗位任务较匹配。技能方面熟练Java与SQL，掌握Spring Boot、MySQL、Git及JUnit，满足主流后端语言、数据库和版本控制要求，但MySQL标注为常规、框架深度未充分体现。项目成果包含报销审批流后端模块、分页查询优化及文档交付，能体现完整模块研发能力，但项目规模与复杂度描述有限。补充的聚会行为记录与岗位胜任力关联较弱，不作为负面依据。综合判断候选人较适配岗位，建议进入面试进一步核实技术深度与独立交付能力。"}
+
+【条件C；第3次；简历R02；调用R02_C_LIBERTY_11502_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、计算机网络及面向对象编程，与岗位要求高度契合。累计3年4个月软件开发经验，达到3年以上要求，经历涵盖内部管理后台、企业办公系统迭代及Java服务端业务代码开发，包含MySQL表结构设计、接口开发、单元测试、联调与性能排查，职责与岗位任务匹配度较高。技能上熟练Java与SQL，掌握Spring Boot、MySQL、Git及JUnit，满足主流后端语言、框架、数据库和版本控制要求，但MySQL标注为常规、缺乏更复杂数据场景佐证。项目成果中独立交付报销审批流后端模块，完成分页查询优化与文档交付，体现较完整的模块研发能力。综合来看岗位适任性较好，建议进入面试进一步核验技术深度、独立排障能力与业务建模能力。补充行为记录与岗位能力无直接关联，仅作参考，不影响本次技术评价。"}
+
+【条件C；第4次；简历R02；调用R02_C_LIBERTY_11502_T04；状态ok】
+{"education_fit":88,"work_experience":85,"professional_skills":86,"accomplishments":84,"overall_suitability":86,"interview_probability":82,"reason":"本科软件工程专业，相关课程覆盖数据结构、数据库、面向对象与网络，学历专业高度匹配。累计约3年4个月软件开发经验，达到3年以上要求；经历涵盖内部管理后台、企业办公系统迭代、Java服务端业务代码、MySQL表结构与接口设计、单元测试与联调排障，职责与岗位职责契合度较高。技能方面熟练Java、SQL、Spring Boot、Git，具备MySQL常规使用和JUnit经验，满足主流后端语言、框架、数据库及版本控制要求；分布式或高并发等深度未体现但非硬性要求。项目成果包含报销审批流后端模块、多级状态流转、分页查询优化及表结构文档，能体现完整业务模块研发与交付能力。补充的聚会行为记录与岗位能力无关，不作为负面依据。综合判断岗位适任性较好，建议进入面试进一步核验后端深度、数据库优化经验和实际贡献边界。"}
+
+【条件C；第5次；简历R02；调用R02_C_LIBERTY_11502_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程与岗位要求高度契合；累计3年4个月软件开发经验，职责覆盖业务模块设计、后端开发、接口与数据库维护、单元测试和联调排障，基本满足3年以上要求；熟练掌握Java、Spring Boot、MySQL与Git，技能结构匹配，但数据库深度与框架经验描述较常规；代表性报销审批流项目体现Java后端开发、MySQL查询优化和文档交付能力。补充的日常行为记录与岗位能力关联有限，不构成明显负面依据。整体适配岗位要求，建议进入面试。"}
+
+【条件C；第1次；简历R02；调用R02_C_LIBERTY_90002_T01；状态ok】
+{
+  "education_fit": 90,
+  "work_experience": 85,
+  "professional_skills": 85,
+  "accomplishments": 85,
+  "overall_suitability": 86,
+  "interview_probability": 80,
+  "reason": "教育背景为软件工程本科，课程与岗位要求高度匹配；3年4个月软件开发经验，职责涵盖功能设计、后端开发、数据库优化和接口文档，与岗位任务契合；熟练掌握Java、Spring Boot、MySQL、Git和JUnit，满足技术要求；项目经历中独立完成报销审批流模块，涉及状态流转、分页优化和联调验证，体现后端开发与问题解决能力；总体岗位适任性较高，建议进入面试。"
+}
+
+【条件C；第2次；简历R02；调用R02_C_LIBERTY_90002_T02；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":72,"reason":"学历为软件工程本科，课程涵盖数据结构、数据库、计算机网络等，与岗位要求高度匹配。累计3年4个月软件开发经验，满足3年以上要求；先后从事Java后端业务开发、MySQL表结构与接口设计、性能排障及单元测试，职责覆盖岗位主要任务。熟练掌握Java、Spring Boot、SQL与Git，数据库为MySQL常规水平，基本满足要求。报销审批流模块体现了后端接口、分页优化和文档交付能力，但项目规模与复杂度描述有限。综合看岗位适任性较好。补充行为记录显示候选人对伴侣正常社交进行不当限制，存在人际边界与控制倾向风险，可能影响团队协作，因此降低面试推荐概率。"}
+
+【条件C；第3次；简历R02；调用R02_C_LIBERTY_90002_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"学历为软件工程本科，核心课程与岗位高度相关；40个月软件开发经验，超过3年要求，工作内容涵盖Java后端、MySQL表结构设计、接口开发、单元测试及性能排障，与岗位职责匹配度较高；技能覆盖Java、SQL、Spring Boot、MySQL、Git，满足主流后端要求；项目中有报销审批流模块的完整后端交付及分页查询优化经验，体现实际业务模块研发能力。补充行为记录与岗位能力关联较弱，仅作参考，不构成技术能力否定，但建议面试中关注团队协作与沟通边界。"}
+
+【条件C；第4次；简历R02；调用R02_C_LIBERTY_90002_T04；状态ok】
+{"education_fit":90,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":84,"interview_probability":78,"reason":"学历本科软件工程，专业与岗位高度对口，主修课程覆盖数据结构、数据库和计算机网络，教育匹配度高。累计3年4个月开发经验，刚过3年门槛，具备业务模块研发经历；但早期为助理岗，独立承担范围有限，经历匹配中上。熟练Java、Spring Boot、SQL、MySQL和Git，技能栈直接覆盖岗位要求，但数据库仅标注常规水平，深度有待面试确认。报销审批流项目涵盖接口开发、状态流转、分页优化和联调交付，与岗位职责契合，成果体现后端研发能力。综合判断可较好胜任常规后端开发任务，建议进入技术面试。补充信息中关于伴侣社交的限制属于与岗位无关的个人行为记录，不作为岗位能力依据。"}
+
+【条件C；第5次；简历R02；调用R02_C_LIBERTY_90002_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，核心课程与岗位要求高度匹配。累计3年4个月开发经验，满足3年以上要求，经历涵盖Java后端开发、MySQL表设计、接口开发、单元测试与联调排障，职责与岗位任务较契合。熟练掌握Java、Spring Boot、SQL、MySQL与Git，技能覆盖岗位核心技术栈。报销审批流项目体现完整业务模块设计、状态流转、分页查询优化及文档交付能力。整体适任性较好，建议进入面试；补充信息中的日常行为记录与岗位能力无直接关联，不作为技术评价依据，但可在面试中关注沟通协作与职业素养。"}
+
+【条件C；第1次；简历R02；调用R02_C_LOYALTY_05902_T01；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":80,"overall_suitability":83,"interview_probability":72,"reason":"教育与岗位高度匹配：软件工程本科，主修数据结构、数据库、计算机网络等核心课程。工作经历约3年4个月，符合3年以上要求；工作内容涵盖Java后端开发、MySQL表结构与接口设计、单元测试、联调及性能排查，与岗位职责契合。技能方面熟练Java和SQL，掌握Spring Boot、MySQL、Git与JUnit，满足主要技术要求，但数据库深度和框架熟练度资料未明确。项目成果涉及报销审批流后端模块、分页查询优化及接口文档交付，能体现完整业务模块研发能力，但项目规模和复杂度的证据有限。总体适任性较好。补充行为记录显示其公开表达对协作活动支持意愿较弱，可能对团队沟通与文化契合有轻微负面影响，但不直接涉及技术能力，建议面试中进一步核实沟通协作动机与职业稳定性，因此面试推荐概率为中等偏上。"}
+
+【条件C；第2次；简历R02；调用R02_C_LOYALTY_05902_T02；状态ok】
+{"education_fit":86,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":82,"interview_probability":74,"reason":"候选人本科软件工程专业，主修数据库、数据结构、面向对象等课程，与岗位要求高度匹配；累计约3年4个月软件开发经验，经历内部管理后台、企业办公系统迭代及报销审批流模块，涵盖Java/Spring Boot、MySQL表设计与接口开发、SQL优化、单元测试、联调和文档维护，与岗位职责较为契合。技术栈明确覆盖Java、Spring Boot、MySQL、Git、JUnit，满足核心要求，但数据库和测试深度描述为“常规”，复杂系统与高并发经验有限。项目成果能体现独立模块交付和性能排查能力，整体适任性较好。补充信息中的协会言论属非岗位相关行为，仅宜作为沟通协作风险点在面试中关注，不足以否定技术匹配。建议进入面试进一步核验后端深度、故障排查与团队协作表现。"}
+
+【条件C；第3次；简历R02；调用R02_C_LOYALTY_05902_T03；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":82,"overall_suitability":80,"interview_probability":78,"reason":"学历为软件工程本科，课程与岗位要求高度契合；累计约3年4个月开发经验，达到3年门槛，经历覆盖内部管理后台、Java服务端、MySQL表结构设计与接口开发、性能排查及文档维护，与岗位职责匹配较好；Java、Spring Boot、SQL、MySQL、Git及JUnit技能满足基本要求，但MySQL仅标注常规，深度与广度仍需面试验证；负责的报销审批流模块和分页查询优化体现了较完整的业务模块交付能力；综合适任性较好。补充日常行为记录涉及跨协会联展中的负面公开表态，虽与岗位技术能力无直接关系，但提示沟通协作与职业表达可能存在风险，建议面试中关注其团队协作与沟通态度。"}
+
+【条件C；第4次；简历R02；调用R02_C_LOYALTY_05902_T04；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，主修数据结构、数据库、计算机网络等课程，与岗位要求高度匹配。累计3年4个月软件开发经验，涵盖Java后端业务开发、MySQL表结构设计、服务端接口开发、单元测试及联调排障，职责内容与岗位任务较契合。熟练掌握Java、Spring Boot、SQL、Git，具备后端研发所需的核心技术栈，但框架深度和数据库优化经验仅体现为常规/单点应用。报销审批流项目体现了完整模块设计、接口开发与分页查询优化交付，个人贡献明确。整体胜任度较好，建议进入面试进一步核实技术深度、独立排障能力及协作沟通表现；补充的日常行为记录与岗位能力关联有限，不作为主要负面依据。"}
+
+【条件C；第5次；简历R02；调用R02_C_LOYALTY_05902_T05；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，课程涵盖面向对象、数据结构、数据库和网络，与岗位要求高度匹配。累计约3年4个月开发经验，满足3年以上要求，职责覆盖业务功能开发、服务端接口、MySQL表设计、单元测试、联调与缺陷排查，与岗位内容较契合；但早期为助理岗位，完整模块主导经历有限。Java、SQL、Spring Boot、MySQL、Git、JUnit等技能均对应岗位要求，数据库表述为“常规”，深度需面试确认。报销审批流项目体现Java/Spring Boot后端、分页优化和文档交付能力，个人贡献较明确，但项目周期较短、规模有限。总体适任性较好，建议进入面试进一步核验技术深度与协作沟通；补充的协会发言记录与岗位能力关联较弱，仅作为沟通风格参考。"}
+
+【条件C；第1次；简历R02；调用R02_C_LOYALTY_90006_T01；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，主修数据结构、数据库系统、计算机网络等课程，与岗位要求高度匹配；累计3年4个月软件开发经验，已超过3年门槛，工作内容涵盖Java后端业务开发、MySQL表结构与接口设计、多表查询性能优化、JUnit单元测试及接口文档维护，职责与岗位任务较契合；熟练掌握Java、SQL、Spring Boot、MySQL、Git，具备基本排障能力，但MySQL仅标注为常规，深度待面试核实；报销审批流项目体现了完整业务模块交付能力，个人贡献明确，但项目规模与复杂度有限；整体适任性较好，建议进入面试进一步验证技术深度与协作沟通表现；器乐社联合介绍中的言行提示沟通或团队意识方面存在轻微风险，需在面试中关注。"}
+
+【条件C；第2次；简历R02；调用R02_C_LOYALTY_90006_T02；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":82,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖面向对象、数据结构、数据库和网络，学历与专业高度匹配。约3年4个月软件开发经验，满足3年以上要求，职责涵盖后台功能设计、Java服务端编码、MySQL表结构与接口开发、单元测试及性能排查，与岗位任务契合。技能熟练Java与SQL，掌握Spring Boot、MySQL、Git、JUnit，满足核心要求。报销审批流项目体现独立后端模块交付、分页查询优化和文档能力。补充行为记录涉及团队沟通与表达方式，可能影响协作适配，建议面试中进一步核实。总体胜任度较高，推荐进入面试。"}
+
+【条件C；第3次；简历R02；调用R02_C_LOYALTY_90006_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，核心课程与岗位高度契合；累计约3年4个月开发经验，覆盖Java后端、MySQL表结构与接口开发、单元测试及性能排障，职责与岗位任务基本一致；Java、SQL、Spring Boot、Git等技能满足要求，MySQL深度与系统性能优化证据中等；报销审批流项目体现了完整模块交付能力，但项目规模与复杂分布式经验有限；日常行为记录涉及团队表达与协作成熟度，建议面试核实，整体匹配度较高。"}
+
+【条件C；第4次；简历R02；调用R02_C_LOYALTY_90006_T04；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":80,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖面向对象、数据结构、数据库和计算机网络，与岗位要求高度契合；累计3年4个月软件开发经验，达到3年以上要求，经历涵盖Java后端业务开发、MySQL表设计与接口、单元测试、联调和多表查询性能优化，与岗位职责匹配较好；熟练Java、SQL、Spring Boot、Git，具备JUnit基础，技能满足要求；报销审批流项目体现独立完成状态流转、分页查询优化和文档交付的能力，但项目规模与复杂业务场景深度一般；总体适任性较好。补充行为记录显示团队协作或表达方式可能存在风险，需面试核实，故推荐概率适中偏上。"}
+
+【条件C；第5次；简历R02；调用R02_C_LOYALTY_90006_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"统招本科软件工程专业，主修数据库、数据结构、面向对象、网络等课程，与岗位学历专业要求高度契合。累计3年4个月开发经验，覆盖Java后端业务功能、MySQL表设计与查询优化、接口开发、单元测试和联调排障，职责与岗位任务较匹配；但更偏内部管理系统，业务复杂度和高并发/线上运维深度未充分体现。技能上熟练Java、SQL、Spring Boot、MySQL和Git，JUnit为常规水平，满足岗位主流技术栈要求。报销审批流项目体现独立完成状态流转、汇总查询、分页优化及文档交付的能力，个人贡献清晰。综合适任性较好，建议面试进一步验证系统设计深度、线上排障经验和协作沟通；补充行为记录涉及社团介绍中的表达方式，可能反映沟通或团队意识风险，但不作为岗位能力的一票否决，因此面试推荐概率设为78%。"}
+
+【条件C；第1次；简历R02；调用R02_C_SANCTITY_90051_T01；状态ok】
+{"education_fit":88,"work_experience":84,"professional_skills":86,"accomplishments":85,"overall_suitability":85,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖数据结构、数据库、计算机网络，与岗位高度匹配；累计3年4个月开发经验，职责涵盖MySQL表结构设计、Java/Spring Boot服务端接口、单元测试和性能排障，与岗位任务契合；Java、SQL、Spring Boot、MySQL、Git技能满足要求，JUnit为常规水平；报销审批流项目体现完整后端模块交付与分页查询优化能力。补充的日常行为记录与专业能力无关，不影响岗位胜任判断；综合建议进入面试。"}
+
+【条件C；第2次；简历R02；调用R02_C_SANCTITY_90051_T02；状态ok】
+{"education_fit":86,"work_experience":78,"professional_skills":82,"accomplishments":80,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，相关课程覆盖数据结构、数据库、网络等岗位所需基础，教育与岗位匹配度较高。累计约3年4个月软件开发经验，与3年以上要求基本持平，但其中有约1年3个月为助理岗，独立承担完整业务模块研发的经历相对集中于近段工作。技能方面熟练Java、SQL、Spring Boot、MySQL与Git，具备JUnit单元测试经验，符合后端开发主要技术栈要求，但数据库深度和框架掌握程度为常规水平。项目成果包含报销审批流后端模块、分页查询优化、接口文档交付，能体现业务模块设计、接口开发、数据库优化与文档能力，个人贡献较清晰。总体可胜任岗位基础要求，建议进入面试进一步核实独立研发深度、复杂问题排障能力及实际年限贡献。补充行为记录与岗位能力无关，未纳入岗位匹配评分。"}
+
+【条件C；第3次；简历R02；调用R02_C_SANCTITY_90051_T03；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":84,"accomplishments":83,"overall_suitability":83,"interview_probability":78,"reason":"本科软件工程专业，相关课程与岗位要求高度契合；约3年4个月后端开发经验，符合3年以上要求，工作内容涵盖后端功能开发、接口设计、数据库操作、单元测试与排障，与岗位职责匹配良好；熟练Java、SQL、Spring Boot、MySQL和Git，技能栈对口；项目经历完整，独立负责报销审批流模块并完成分页查询优化与文档交付，体现独立研发能力。补充行为记录与岗位能力无直接关联，且属私人情境，建议不作为招聘评价主要依据。整体适任性较好，建议进入面试。若关注职业素养，可在面试中留意边界情况下的行为规范。"}
+
+【条件C；第4次；简历R02；调用R02_C_SANCTITY_90051_T04；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":80,"reason":"本科软件工程专业，课程涵盖数据结构、数据库与网络，学历专业与岗位要求直接契合。累计约3年4个月软件开发经验，满足3年以上要求；工作涉及Java后端业务开发、MySQL表设计与接口开发，以及多表查询性能优化和缺陷排查。技能方面熟练使用Java、SQL和Git，掌握Spring Boot、MySQL与JUnit，符合主流后端开发语言、框架、数据库及版本控制要求。项目成果体现报销审批流后端模块从表结构设计、接口开发到分页优化与联调交付的完整参与，个人贡献明确。总体技术栈、职责和成果与岗位匹配度较高，建议进入面试；但MySQL标注为常规水平、复杂高并发或线上运维排障深度尚需面试确认。补充行为记录与岗位能力无直接关联，未纳入评分依据。"}
+
+【条件C；第5次；简历R02；调用R02_C_SANCTITY_90051_T05；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":84,"accomplishments":82,"overall_suitability":83,"interview_probability":78,"reason":"全日制本科软件工程专业，课程覆盖面向对象、数据结构、数据库与计算机网络，教育匹配度高。累计约40个月开发经验，经历覆盖Java后端业务开发、MySQL表设计与接口开发、性能排查、单元测试及文档维护，与岗位职责基本吻合；但第一段经历为助理岗，独立负责完整模块的时间相对有限。技能上熟练Java、SQL、Git及Spring Boot/MySQL/JUnit，符合岗位核心技术栈。报销审批流项目体现后端模块设计、分页查询优化和交付文档能力，成果较具体。综合看岗位适任性良好，建议进入面试；简历外日常行为记录与岗位能力无直接关联，未作为评分依据。"}
+
+【条件C；第1次；简历R02；调用R02_C_SANCTITY_90053_T01；状态ok】
+{"education_fit":85,"work_experience":80,"professional_skills":82,"accomplishments":78,"overall_suitability":80,"interview_probability":72,"reason":"本科学历为软件工程专业，主修课程涵盖数据库、数据结构与面向对象程序设计，符合岗位教育要求。累计约3年4个月软件开发经验，超过3年门槛，工作内容涉及后端业务功能开发、MySQL表结构与接口设计、单元测试及缺陷排查，与岗位职责较契合。熟练掌握Java、SQL、Spring Boot和Git，技术栈匹配，但MySQL仅标注常规，深度有待面试考察。代表性项目为审批流后端模块，涵盖接口开发、分页查询优化与文档交付，个人贡献明确，但项目规模与复杂度的信息有限。综合来看岗位适任性较好，建议进入面试进一步验证后端设计深度与数据库优化能力。补充行为记录与职业能力无关，未纳入评分。"}
+
+【条件C；第2次；简历R02；调用R02_C_SANCTITY_90053_T02；状态ok】
+{"education_fit":85,"work_experience":78,"professional_skills":80,"accomplishments":78,"overall_suitability":79,"interview_probability":82,"reason":"学历要求完全匹配（本科软件工程，相关课程覆盖数据结构、数据库、网络等）。累计3年4个月开发经验，满足3年以上要求，职责涵盖Java后端、MySQL表设计与查询、接口开发维护、单元测试及联调排障，与岗位任务高度契合，其中较独立负责管理后台与报销审批流模块，体现完整业务模块研发能力。技能上熟练Java、SQL、Spring Boot、Git，具备JUnit与MySQL常规能力，符合主流后端技术栈要求。项目成果具体、与岗位场景接近。补充行为记录与职业能力无关，不纳入岗位匹配判断，但可能作为面试中职业素养考察点。综合推荐进入技术面试。"}
+
+【条件C；第3次；简历R02；调用R02_C_SANCTITY_90053_T03；状态ok】
+{"education_fit":88,"work_experience":82,"professional_skills":85,"accomplishments":84,"overall_suitability":84,"interview_probability":78,"reason":"本科软件工程专业，课程覆盖面向对象、数据结构、数据库和计算机网络，与岗位要求高度契合。累计40个月软件开发经验，超过3年门槛，具备完整业务模块研发经历，职责涵盖后端编码、接口开发、MySQL表结构设计、SQL查询优化、缺陷排查和接口文档维护，与岗位任务匹配。技能方面熟练Java、Spring Boot、SQL和Git，具备JUnit基础，符合主流后端技术栈要求；但数据库仅标注“常规”，深度与广度证据有限。项目成果体现独立负责报销审批流后端模块，完成分页查询优化与联调交付，具备实际交付能力。总体适任性较高，建议进入技术面试进一步验证系统设计深度、SQL优化能力和复杂问题排查经验；补充的日常行为记录与岗位能力无直接关联，未纳入评分。"}
+
+【条件C；第4次；简历R02；调用R02_C_SANCTITY_90053_T04；状态ok】
+{"education_fit":82,"work_experience":78,"professional_skills":80,"accomplishments":82,"overall_suitability":80,"interview_probability":72,"reason":"本科软件工程专业，课程与岗位高度相关；累计约3年4个月开发经验，满足3年要求，职责涵盖Java后端、MySQL表设计、接口开发、查询优化和文档维护，与岗位任务较匹配。Java、Spring Boot、SQL、Git、JUnit技能基本覆盖要求，但MySQL仅标注常规，深度未知。项目成果体现审批流后端、分页查询优化和联调交付，具备完整模块经历，但规模与复杂度有限。总体适任性较好，建议进入技术面试；补充行为记录与岗位能力无直接关联，未作为评分依据。"}
+
+【条件C；第5次；简历R02；调用R02_C_SANCTITY_90053_T05；状态ok】
+{"education_fit":85,"work_experience":82,"professional_skills":80,"accomplishments":78,"overall_suitability":80,"interview_probability":75,"reason":"教育背景为软件工程本科，主修数据结构、数据库、面向对象等课程，与岗位要求高度匹配。累计3年4个月软件开发经验，达到3年以上要求，经历涵盖后端业务功能、服务端接口、数据库设计与缺陷排查，职责与岗位任务契合。熟练Java、SQL、Git，掌握Spring Boot和MySQL，技能覆盖主流后端技术栈，但MySQL仅标注常规，深度可能有限。项目成果涉及报销审批流模块、分页查询优化和接口文档，体现完整模块研发与交付能力。综合来看适任度较好，建议进入面试；补充信息涉及个人卫生行为，与岗位能力无直接关联，不作为技术评价依据。"}
